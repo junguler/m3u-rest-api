@@ -1,7 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/43617410.jpg",Vink Radio
-https://eu10.fastcast4u.com:10490/stream
-#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/73444487.png",Vink Boem Radio
+#EXTINF:-1,Radio Maria Democratic Rep. Congo
+https://dreamsiteradioplayer.it/wf/wfrepdemcongo/?pl=vlc&c=Radio%20Maria%20R%C3%A9p%20.D%C3%A9m.%20du%20Congo?n=867e5376f57a02c604a6
+#EXTINF:-1,Vink Boem Radio
 https://eu10.fastcast4u.com/vinkboem
-#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/16696127.png",vink exyu retro radio
+#EXTINF:-1,vink exyu retro radio
 https://eu10.fastcast4u.com:10490/stream/3/
+#EXTINF:-1,Vink Radio
+https://eu10.fastcast4u.com:10490/stream

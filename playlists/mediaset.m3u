@@ -1,4 +1,14 @@
 #EXTM3U
+#EXTINF:-1,Free FM 80s
+https://freefm80.radioca.st/stream?sid=1
+#EXTINF:-1,Free FM Classics
+https://xxdelgado.radioca.st/stream
+#EXTINF:-1,Free FM Gaita Venezuela
+https://gaita.radioca.st/stream
+#EXTINF:-1,Free FM Rock
+https://freefmrock.radioca.st/stream
+#EXTINF:-1,Free FM World
+https://rocafmadrid.radioca.st/stream
 #EXTINF:-1,Gym Radio
 http://edge.radiomontecarlo.net/rmcweb023
 #EXTINF:-1,ITALIA Amore
@@ -83,6 +93,8 @@ http://icy.unitedradio.it/1052kandMore.mp3
 http://icy.unitedradio.it/105Classics.mp3
 #EXTINF:-1,Radio 105 - Dance 90
 http://icy.unitedradio.it/105Dance90.mp3
+#EXTINF:-1,Radio 105 - HipHop & RnB
+https://icy.unitedradio.it/105HipHopRnB.mp3
 #EXTINF:-1,Radio 105 - HipHop && RnB
 http://icy.unitedradio.it/105HipHopRnB.mp3
 #EXTINF:-1,Radio 105 - Hits
@@ -129,6 +141,8 @@ http://edge.radiomontecarlo.net/rmcweb021
 http://icy.unitedradio.it/SubasioCollection.mp3
 #EXTINF:-1,Subasio Per un'ora d'amore
 http://icy.unitedradio.it/SubasioPerUnOraDAmore.mp3
+#EXTINF:-1,Subasio XL
+https://icy.unitedradio.it/SubasioXL.mp3
 #EXTINF:-1,Traditional Christmas
 http://icecast.unitedradio.it/um033.mp3
 #EXTINF:-1,Virgin Radio Classic Rock
@@ -169,17 +183,3 @@ https://icy.unitedradio.it/Virgin_05.mp3
 https://icy.unitedradio.it/VirginSpecialEvent.mp3
 #EXTINF:-1,XMas Radio
 https://icecast.unitedradio.it/um025.mp3
-#EXTINF:-1,Radio 105 - HipHop & RnB
-https://icy.unitedradio.it/105HipHopRnB.mp3
-#EXTINF:-1,Free FM Rock
-https://freefmrock.radioca.st/stream
-#EXTINF:-1,Free FM Classics
-https://xxdelgado.radioca.st/stream
-#EXTINF:-1,Free FM 80s
-https://freefm80.radioca.st/stream?sid=1
-#EXTINF:-1,Free FM World
-https://rocafmadrid.radioca.st/stream
-#EXTINF:-1,Subasio XL
-https://icy.unitedradio.it/SubasioXL.mp3
-#EXTINF:-1,Free FM Gaita Venezuela
-https://gaita.radioca.st/stream

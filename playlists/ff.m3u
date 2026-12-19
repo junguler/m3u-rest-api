@@ -11,10 +11,10 @@ https://stream04.sigile.net/gulffm-64-aac
 https://streaming.abc-cdn.net.au/audio/hls/localcoffscoast.m3u8
 #EXTINF:-1,Absolut Coffeemusic - 0 - Germany - smooth lounge
 https://edge59.live-sm.absolutradio.de/absolut-coffeemusic
-#EXTINF:-1,Absolut Coffemusic - 128 - Germany - pop
-https://edge59.live-sm.absolutradio.de/absolut-coffeemusic/stream/mp3
 #EXTINF:-1,Absolut coffemusic  - 0 - Germany - pop
 https://absolutradio.de/api/m3u/coffeemusic.m3u
+#EXTINF:-1,Absolut Coffemusic - 128 - Germany - pop
+https://edge59.live-sm.absolutradio.de/absolut-coffeemusic/stream/mp3
 #EXTINF:-1,Antenne Bayern - Coffee Music - 0 - Germany -
 http://s7-webradio.antenne.de/coffee/stream/aacp
 #EXTINF:-1,Antenne Bayern - CoffeeMusic - 128 - Germany - chill - pop
@@ -71,10 +71,10 @@ http://stream.radio.co/s1cffd7347/listen
 http://generation-rohff.ice.infomaniak.ch/generation-rohff.mp3
 #EXTINF:-1,Generations Rohff - 64 - France -
 http://generation-rohff.ice.infomaniak.ch/generation-rohff.aac
-#EXTINF:-1,Haarlem Shuffle - 64 - The Netherlands -
-https://stream.tbmp.nl:8000/haarlemshufflelow.aac
 #EXTINF:-1,Haarlem Shuffle - 320 - The Netherlands - classic hits - hits - oldies
 https://stream.tbmp.nl:8000/haarlemshufflehigh.mp3
+#EXTINF:-1,Haarlem Shuffle - 64 - The Netherlands -
+https://stream.tbmp.nl:8000/haarlemshufflelow.aac
 #EXTINF:-1,Haarlem Shuffle FLAC - 0 - The Netherlands -
 https://stream.tbmp.nl:8000/haarlemshuffle.flac
 #EXTINF:-1,Harbin Traffic Radio - 0 - China -
@@ -125,17 +125,15 @@ http://live.powerhitz.com/officemix?aw 0 req.gdpr=true
 http://2000er.stream.laut.fm/2000er?t302=2018-03-11 09-46-13&uuid=4aedf967-8bec-4e7f-9eff-f44434694924
 #EXTINF:-1,radio 98eins - 192 - Germany - greifswald - offener kanal - public radio
 https://audio-edge-sb7rk.ams.i.radiomast.io/aff8c0f0-5d0c-41d6-83b2-71daff574701
-#EXTINF:-1,Radio Diefflen - 128 - Germany - alternative - rock
-http://stream.laut.fm/radiodiefflen.m3u
 #EXTINF:-1,Radio Diefflen - 128 - Germany - alternative - metal - pop - rock
 https://stream.laut.fm/radiodiefflen.m3u
+#EXTINF:-1,Radio Diefflen - 128 - Germany - alternative - rock
+http://stream.laut.fm/radiodiefflen.m3u
 #EXTINF:-1,Radio Diefflen 80er - 128 - Germany - rock
 http://radiodiefflen80.stream.laut.fm/radiodiefflen80?t302=2026-10-25_17-54-06&uuid=b7549487-7b9f-4f32-042c-03527348cec6
 #EXTINF:-1,Radio Enno - Offener Kanal Nordhausen - 192 -  -
 https://edge62.radio.radioerzgebirge.de/radioerzgebirge-80er?aggregator=redirect
 #EXTINF:-1,Radio ffn - 192 - Germany - pop
-http://ffn.stream24.radiohost.de/ffn_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkyOTQ3NTU0JmQ9Y2I4Yzc2NTNiNTFhNjBmN2YyMzk
-#EXTINF:-1,radio ffn - 192 - Germany -
 http://ffn.stream24.radiohost.de/ffn_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkyOTQ3NTU0JmQ9Y2I4Yzc2NTNiNTFhNjBmN2YyMzk
 #EXTINF:-1,radio ffn - Radio Bollerwagen - 192 - Germany -
 http://ffn.stream24.radiohost.de/radiobollerwagen_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkyOTQ3NTU2JmQ9NTBjOGJiZGNkZGM0MjYzODNjMjM

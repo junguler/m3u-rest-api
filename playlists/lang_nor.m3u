@@ -93,6 +93,8 @@ http://media.radiomodum.no/radio_modum
 http://s2.yesstreaming.net:7157/streamStream
 #EXTINF:-1,Radio Northern Star
 http://5866.cloudrad.io:8018/northernstar.mp3
+#EXTINF:-1,Radio Øst FM 97.3
+http://stream.radio-ost.no/radioost_hq
 #EXTINF:-1,Radio Randsfjord
 http://stream.radiorandsfjord.no/randsfjord128.mp3
 #EXTINF:-1,Radio Riks Oslo
@@ -109,8 +111,6 @@ http://proxima.shoutca.st:8085/stream
 http://stream.radiotromso.no/radiotromso
 #EXTINF:-1,Radio Vinyl
 http://live-bauerno.sharp-stream.com/vinyl_no_mp3
-#EXTINF:-1,Radio Øst FM 97.3
-http://stream.radio-ost.no/radioost_hq
 #EXTINF:-1,Rock Klassiker
 http://live-bauerse-fm.sharp-stream.com/rockklassiker_instream_se_mp3
 #EXTINF:-1,Scansat

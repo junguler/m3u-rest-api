@@ -271,8 +271,6 @@ http://4stream.pl:18226/
 http://s1.slotex.pl:7926/stream
 #EXTINF:-1,Radio Slask
 https://s1.slotex.pl:7022/stream/1/
-#EXTINF:-1,SuperNova
-http://ic2.smcdn.pl/1380-1.mp3
 #EXTINF:-1,Radio Tube - Drum and Bass
 http://91.232.4.33:7022/Radio-TubeDrumandBass
 #EXTINF:-1,Radio UWM 95.9 FM
@@ -463,6 +461,8 @@ http://streaming.g-news.pl/radio/8000/radio.mp3
 http://s1.slotex.pl:7550/
 #EXTINF:-1,Slonsky Radio Hitmix
 http://s1.slotex.pl:7294
+#EXTINF:-1,SuperNova
+http://ic2.smcdn.pl/1380-1.mp3
 #EXTINF:-1,Toksyna FM
 http://s01.toksyna.fm:8000/
 #EXTINF:-1,Toksyna FM Chillout & More

@@ -1,16 +1,4 @@
 #EXTM3U
-#EXTINF:-1,	WDR Sportschau - 2. Fussball Bundesliga-Konferenz LIVE - 128 - Germany -
-http://d111.rndfnk.com/ard/wdr/sportschau/liga2konferenz/mp3/128/stream.mp3?cid=01FCTCEDGFT7H68HFSJPF7JSBG&sid=3LDwmk0wjpJnOKz19SAzT8cv2kS&token=sdm-OfVpEChf67ifVCNtGnzRrjcHK5Jxb2Igf8JiYDw&tvf=er_SkY8Z4hhkMTExLnJuZGZuay5jb20
-#EXTINF:-1, ARYA 88.5 (Mérida) - 88.5 FM - XHRRF-FM - Península Studios - Mérida -  Yucatán - 192 - Mexico - 88.5 fm - américa - anglo - entretenimiento - español - estación - fm - latinoamérica - moi merino - music - mérida - méxico - música - música en inglés - música pop - norteamérica - península studios - pop - pop en inglés - pop music - pop rock - radio - sureste - synthpop - yucatán
-http://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8
-#EXTINF:-1, CAPITAL UK: The UK's No.1 Hit Music Station - Londres -  Inglaterra - 48 - Mexico - capital - capital fm - contemporary hits radio - dab+ - england - entretenimiento - estación - europa - europe - global radio - inglaterra - london - londres - moi merino - music - música - pop - pop music - radio - top hits
-http://79.111.14.76:8000/chamberpop
-#EXTINF:-1, M80 Rádio – Pop - 128 - Portugal - 70s - 80s - 90s - pop
-https://stream-icy.bauermedia.pt/m80pop.aac
-#EXTINF:-1, OYE 89.7 (CDMX) - 89.7 FM - XEOYE-FM - NRM Comunicaciones - Ciudad de México - 32 - Mexico - 89.7 fm - américa - cdmx - ciudad de méxico - entretenimiento - español - estación - fm - latinoamérica - mexico city - moi merino - music - música - música en español e inglés - música pop - norteamérica - nrm comunicaciones - oye - pop - pop en español e inglés - pop music - pop rock - radio - top 40 - top hits - valle de méxico
-https://streaming.positivity.radio/pr/stressrelief/icecast.audio
-#EXTINF:-1, ZOOM 95 95.5 (Hermosillo) - 95.5 FM - XHCD-FM - Hermosillo -  Sonora - 192 - Mexico - 95.5 fm - alternative rock - américa - concesión social - entretenimiento - español - estación - fm - hermosillo - indie rock - latinoamérica - moi merino - méxico - norteamérica - pop - progressive rock - punk rock - radio - rock - rock music - social - sonora
-https://icecast-sibinformburo.cdnvideo.ru/dipolfm
 #EXTINF:-1,101.7 KKIQ - 64 - The United States Of America - adult contemporary
 https://prod-35-169-124-99.amperwave.net/alphacorporate-kkiqfmmp3-ibc4?session-id=7ca2d39587fe5fc941d38fb9a8d1d8ac
 #EXTINF:-1,101.9 Radio Educativa - Campinas - 128 - Brazil - pop & samba - antigas
@@ -81,6 +69,8 @@ http://apostrophe.stream.laut.fm/apostrophe?t302=2026-10-26_09-08-44&uuid=236c89
 https://static.arabella.at/streamadressen/arabella-austropop.m3u
 #EXTINF:-1,Aria 107.4 - 64 - Greece - greek pop - mainstream
 https://online-radio.eu/export/wmp/63206-radio-arina-amg-radio
+#EXTINF:-1,ARYA 88.5 (Mérida) - 88.5 FM - XHRRF-FM - Península Studios - Mérida -  Yucatán - 192 - Mexico - 88.5 fm - américa - anglo - entretenimiento - español - estación - fm - latinoamérica - moi merino - music - mérida - méxico - música - música en inglés - música pop - norteamérica - península studios - pop - pop en inglés - pop music - pop rock - radio - sureste - synthpop - yucatán
+http://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8
 #EXTINF:-1,Aspen Punta - 72 - Uruguay - pop music
 https://securestreams6.autopo.st:2173/
 #EXTINF:-1,Atlantic 252 - 192 - The United Kingdom Of Great Britain And Northern Ireland - 90s - dance - hits - pop
@@ -111,6 +101,8 @@ http://ice-sov.musicradio.com/CapitalLiverpool
 http://media-ice.musicradio.com/CapitalLiverpoolMP3
 #EXTINF:-1,Capital Liverpool - 128 - The United Kingdom Of Great Britain And Northern Ireland -
 http://media-ice.musicradio.com/CapitalLiverpoolMP3.m3u
+#EXTINF:-1,CAPITAL UK: The UK's No.1 Hit Music Station - Londres -  Inglaterra - 48 - Mexico - capital - capital fm - contemporary hits radio - dab+ - england - entretenimiento - estación - europa - europe - global radio - inglaterra - london - londres - moi merino - music - música - pop - pop music - radio - top hits
+http://79.111.14.76:8000/chamberpop
 #EXTINF:-1,Caprice Dance Pop - 320 - The Russian Federation - caprice - dance - pop
 http://79.120.77.11:8000/dancepop
 #EXTINF:-1,Caribbean Hot FM 105.3 - Castries - 128 - Saint Lucia - caribbean music - castries - hot adult contemporary
@@ -191,18 +183,18 @@ http://streaming.exclusive.radio/er/postmalone/icecast.audio
 https://streaming.exclusive.radio/er/policehits/icecast.audio
 #EXTINF:-1,Felicidad - AM 1240 - 24 - Uruguay - cultura - deportes - información - música
 https://live.radyofenomen.com/fenomenpop/abr/fenomenpop/128/chunks.m3u8
-#EXTINF:-1,FIP Pop - 192 - France - pop
-https://icecast.radiofrance.fr/fippop-hifi.aac
 #EXTINF:-1,Fip Pop - 192 - France - eclectic - pop
 https://icecast.radiofrance.fr/fippop-hifi.aac?id=radiofrance
+#EXTINF:-1,FIP Pop - 192 - France - pop
+https://icecast.radiofrance.fr/fippop-hifi.aac
 #EXTINF:-1,FLUX FM Passport Approved - 0 -  -
 http://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-320-3394445?sABC=6nqs0np3%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793002179
 #EXTINF:-1,Flux Kompensator (320) - 0 - Germany - alternative - indie - pop
 https://fluxfm.streamabc.net/flx-fluxpopradio-mp3-320-7349515?sABC=6nqs0np3%230%23qp3n14n89q9264oo4r2874sq2494688r%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1793002179
-#EXTINF:-1,FluxFM - Passport Approved - 0 - Germany - new music
-http://streams.fluxfm.de/passport/aac-64/audio/play.m3u
 #EXTINF:-1,FluxFM - Passport Approved - 0 - Germany -
 http://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-320-3394445?sABC=6nqs0np3%230%237s10809q5sn54n90118no049r2q0ss7q%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1793002179
+#EXTINF:-1,FluxFM - Passport Approved - 0 - Germany - new music
+http://streams.fluxfm.de/passport/aac-64/audio/play.m3u
 #EXTINF:-1,FluxFM - Pop Radio - 0 - Germany - pop
 http://fluxfm.streamabc.net/flx-fluxpopradio-mp3-128-2011353?sABC=6nqs0np3%230%237s10809q5sn54n90118no049r2q0ss7q%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1793002179
 #EXTINF:-1,FM ONE - 128 - Thailand - pop
@@ -339,6 +331,10 @@ http://stream.laut.fm/popklub.m3u
 https://stream.laut.fm/post-rock.m3u
 #EXTINF:-1,Laut.fm Vaporwave - 128 - Germany - synth - synthesizer - synthwave - vaporwave
 http://stream.laut.fm/vaporwave.m3u
+#EXTINF:-1,M80 Rádio – Pop - 128 - Portugal - 70s - 80s - 90s - pop
+https://stream-icy.bauermedia.pt/m80pop.aac
+#EXTINF:-1,OYE 89.7 (CDMX) - 89.7 FM - XEOYE-FM - NRM Comunicaciones - Ciudad de México - 32 - Mexico - 89.7 fm - américa - cdmx - ciudad de méxico - entretenimiento - español - estación - fm - latinoamérica - mexico city - moi merino - music - música - música en español e inglés - música pop - norteamérica - nrm comunicaciones - oye - pop - pop en español e inglés - pop music - pop rock - radio - top 40 - top hits - valle de méxico
+https://streaming.positivity.radio/pr/stressrelief/icecast.audio
 #EXTINF:-1,Poolside - Infinite Mixtapes | NTS - 0 - The United Kingdom Of Great Britain And Northern Ireland - balearic - boogie - sophisti-pop
 http://79.120.77.11:8000/pop
 #EXTINF:-1,Pop Music Station [RU] - 256 - Spain - pop
@@ -375,10 +371,10 @@ http://79.120.77.11:8002/popballads
 http://79.111.14.76:8002/poppunk
 #EXTINF:-1,Radio Caprice - Pop rock / soft rock / power pop - 48 - The Russian Federation - rock
 http://79.120.77.11:8002/poprock
-#EXTINF:-1,Radio Caprice - Post Metal - 48 - The Russian Federation - post metal
-http://79.120.39.202:8002/postmetal
 #EXTINF:-1,Radio Caprice - Post Metal - 320 - The Russian Federation - 320kbps - art metal - instrumental - post metal
 http://79.120.39.202:8000/postmetal
+#EXTINF:-1,Radio Caprice - Post Metal - 48 - The Russian Federation - post metal
+http://79.120.39.202:8002/postmetal
 #EXTINF:-1,Radio Caprice - Power Metal - 320 - The Russian Federation - heavy metal - metal - power metal - radio caprice
 http://79.120.77.11:8000/powermetal.m3u
 #EXTINF:-1,Radio Caprice - Power Metal - 320 - The Russian Federation - metal - power metal
@@ -401,6 +397,8 @@ https://eu10.fastcast4u.com/sampotaz
 https://sonic.portalfoxmix.club/8042/stream
 #EXTINF:-1,WDR Sportschau - 1. Fussball Bundesliga-Konferenz LIVE - 128 - Germany -
 http://f141.rndfnk.com/ard/wdr/sportschau/liga1konferenz/mp3/128/stream.mp3?cid=01FC1VSJES9RB9QKQ7WJ2GJTC5&sid=3LDxggGx1xbnWA2yNHTCOi9fu3X&token=U9jfgQNlIKkdcjX3A_JPbud52mD5ejxAIN2YalQspLs&tvf=P38-ePcZ4hhmMTQxLnJuZGZuay5jb20
+#EXTINF:-1,WDR Sportschau - 2. Fussball Bundesliga-Konferenz LIVE - 128 - Germany -
+http://d111.rndfnk.com/ard/wdr/sportschau/liga2konferenz/mp3/128/stream.mp3?cid=01FCTCEDGFT7H68HFSJPF7JSBG&sid=3LDwmk0wjpJnOKz19SAzT8cv2kS&token=sdm-OfVpEChf67ifVCNtGnzRrjcHK5Jxb2Igf8JiYDw&tvf=er_SkY8Z4hhkMTExLnJuZGZuay5jb20
 #EXTINF:-1,World Music Radio - J-Pop - 0 - The United Arab Emirates - j-pop - world music
 https://streaming.exclusive.radio/er/jpop/icecast.audio
 #EXTINF:-1,World Music Radio - K-Pop - 0 - The United Arab Emirates - k-pop - world music
@@ -413,6 +411,8 @@ http://54.147.245.210/alphacorporate-wxmafmaac-ibc2?session-id=5cb406a8983f80d99
 https://wxpn.xpn.org/xpomp3hi
 #EXTINF:-1,Zaycev.FM Pop - 0 - The Russian Federation - hits - pop music
 https://abs.zaycev.fm/pop128k
+#EXTINF:-1,ZOOM 95 95.5 (Hermosillo) - 95.5 FM - XHCD-FM - Hermosillo -  Sonora - 192 - Mexico - 95.5 fm - alternative rock - américa - concesión social - entretenimiento - español - estación - fm - hermosillo - indie rock - latinoamérica - moi merino - méxico - norteamérica - pop - progressive rock - punk rock - radio - rock - rock music - social - sonora
+https://icecast-sibinformburo.cdnvideo.ru/dipolfm
 #EXTINF:-1,Ακρίτες - 128 - Greece - greek - pontos - traditional
 http://akritespontou.live24.gr/akritespontou
 #EXTINF:-1,Ερμιονίδα - 128 - Greece - greek - mainstream - pop
@@ -441,7 +441,7 @@ https://stream.radio.silpo.ua/silpo
 https://silverrainreg.hostingradio.ru/stavropol.silver128.mp3
 #EXTINF:-1,Сфера-ФМ (Рівне) - 64 - Ukraine - information - music - news - pop - rock - varied
 https://fpsnew2.listen2myradio.com:2199/listen.php?ip=212.84.160.3&port=8386&type=s1
-#EXTINF:-1,鹿泉区FM87.3犀牛电台 - 0 - China - indie - mp3 - music - pop - rock
-http://115.85.182.39/mapofm?type=.mp3
 #EXTINF:-1,안동MBC FM4U - 36 - The Republic Of Korea - k-pop - music - pop
 https://us3new.listen2myradio.com:2199/listen.php?port=8117
+#EXTINF:-1,鹿泉区FM87.3犀牛电台 - 0 - China - indie - mp3 - music - pop - rock
+http://115.85.182.39/mapofm?type=.mp3

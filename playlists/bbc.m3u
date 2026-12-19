@@ -9,8 +9,14 @@ http://kera-ice.streamguys.us/keraliveaacplus
 http://kera-ice.streamguys.us/keralive
 #EXTINF:-1,KFSK 100.9 Petersburg, AK
 http://amber.streamguys.com:4620/kfsk
+#EXTINF:-1,KFSK 103.1 FM
+https://amber.streamguys1.com:4625/
+#EXTINF:-1,Michigan Radio
+https://18123.live.streamtheworld.com:443/WUOMFM_SC
 #EXTINF:-1,WDDE 91.1 Dover, DE
 https://provisioning.streamtheworld.com/pls/WDDEFM.pls
+#EXTINF:-1,WFYI 90.1
+https://wfyi-iad.streamguys1.com/live
 #EXTINF:-1,WFYI 90.1 Indianapolis, IN
 http://wfyi-iad.streamguys1.com/live
 #EXTINF:-1,WMEA 90.1Maine Public Public Broadcasting - Portland, ME
@@ -35,15 +41,9 @@ http://vprbbc.streamguys.net/vprbbc24.mp3
 https://provisioning.streamtheworld.com/pls/WYPR_HD1AAC.pls
 #EXTINF:-1,WYPR-HD2 BBC World Service Stream - Baltimore, MD
 https://provisioning.streamtheworld.com/pls/WYPR_HD2AAC.pls
-#EXTINF:-1,WYSO 91.3 Yellow Springs, OH
-http://playerservices.streamtheworld.com/m3u/WYSOFM.m3u
-#EXTINF:-1,Michigan Radio
-https://18123.live.streamtheworld.com:443/WUOMFM_SC
 #EXTINF:-1,WYSO
 https://26223.live.streamtheworld.com:443/WYSOFM.mp3
-#EXTINF:-1,WFYI 90.1
-https://wfyi-iad.streamguys1.com/live
-#EXTINF:-1,KFSK 103.1 FM
-https://amber.streamguys1.com:4625/
 #EXTINF:-1,WYSO 91.3 Yellow Springs -  OH - 128 - The United States Of America - bbc - npr - pri - public radio
 https://strcdn.klm99.com/8130/stream?aw 0 1st.playerid=qZjjnm85&aw 0 1st.skey=1722099001&aw 0 1st.bundleId=tunein.com&listenerid=48213c18339e02bbc93dc6ed298c2192&aw 0 1st.abtest=&partnerId=qZjjnm85&aw 0 1st.stationId=s2996&aw 0 1st.premium=false&source=TuneIn&aw 0 1st.platform=tunein&aw 0 1st.genre id=g2843&aw 0 1st.class=music&aw 0 1st.ads partner alias=emb.Web&aw 0 azn.planguage=%5ben%2c+es%5d
+#EXTINF:-1,WYSO 91.3 Yellow Springs, OH
+http://playerservices.streamtheworld.com/m3u/WYSOFM.m3u

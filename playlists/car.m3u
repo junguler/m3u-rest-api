@@ -1,14 +1,12 @@
 #EXTM3U
-#EXTINF:-1,Guira FM radio
-https://audio-edge-3mayu.fra.h.radiomast.io/ce42a7f0-b3a7-47ee-9eb2-97009bba3c2a
-#EXTINF:-1,Radio Maria, Bangui radio
-http://dreamsiteradiocp4.com:8056/stream.nsv
 #EXTINF:-1,0nlineradio KARNEVAL - 192 - Germany - carnival - hits - karneval - live - party - rock - traditional
 http://100radio-carcassonne.ice.infomaniak.ch/100radio-carcassonne-128.mp3
 #EXTINF:-1,Abruzzo FM - 128 - Italy - folk music - local music - pescara
 https://africaradio.ice.infomaniak.ch/abidjan128.mp3
 #EXTINF:-1,Ajoin Music - 192 - Belgium - carnaval
 http://streaming.enantena.com:8000/antenacaro128.mp3
+#EXTINF:-1,Antenna Web Bangui Radio
+https://halo.streamerr.co/listen/italiavera/stream.mp3
 #EXTINF:-1,Azúcar 96.7 FM - 32 - Guatemala - banda - cumbia - entretenimiento - grupera - regional mexican
 https://radiostreamingaac.com:8568/azucarzacapa
 #EXTINF:-1,Azúcar FM 99.9 - 32 - Guatemala - banda - entretenimiento - grupera - musica - reggaeton - regional mexican - urbano
@@ -37,6 +35,10 @@ https://streaming.exclusive.radio/er/carpentershits/icecast.audio
 http://icecast.radiofrance.fr/fbpicardie-midfi.mp3
 #EXTINF:-1,Free FM Bucaresti - 320 - Romania - #90s
 http://generations-caraibes.ice.infomaniak.ch/generations-caraibes-high.aac
+#EXTINF:-1,Guira FM radio
+https://audio-edge-3mayu.fra.h.radiomast.io/ce42a7f0-b3a7-47ee-9eb2-97009bba3c2a
+#EXTINF:-1,Hero Radio (Central African Republic)
+https://a2.asurahosting.com:6790/centralafricanrepublic.mp3
 #EXTINF:-1,Jacaranda - 128 - South Africa -
 https://live.jacarandafm.com/jacarandahigh.mp3
 #EXTINF:-1,Juan Calvino Radio  - 128 - Puerto Rico - caribe - cristiana - espiritual - reforma
@@ -51,6 +53,10 @@ http://sc6.radiocaroline.net:8040/;stream.mp3
 https://razvcarp1.radioca.st/;:80/;stream.mp3
 #EXTINF:-1,Radio Don Bosco - 128 - Madagascar - catholic
 https://unlimited11-cl.dps.live/elcarbon/aac/icecast.audio
+#EXTINF:-1,Radio Maria
+http://dreamsiteradiocp4.com:8056/stream
+#EXTINF:-1,Radio Maria, Bangui radio
+http://dreamsiteradiocp4.com:8056/stream.nsv
 #EXTINF:-1,Radio Monaco 98.2 - 128 - Monaco - euro hits - monte carlo
 http://edge.radiomontecarlo.net/RMC.mp3
 #EXTINF:-1,Radio Montecarlo - 128 - Italy -
@@ -77,9 +83,3 @@ https://stream.zuccaradio.com/stream?
 https://montecarlo.hostingradio.ru/montecarlo128.mp3
 #EXTINF:-1,Радио Монте–Карло Санкт-Петербург 105.9 FM - 192 - The Russian Federation - 105 9 fm - 178 - 78 - monte carlo - music - pop - spb
 https://generations-caraibes.ice.infomaniak.ch/generations-caraibes-high.aac
-#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/78567/logo_D11LqbAnkH.png",Antenna Web Bangui Radio
-https://halo.streamerr.co/listen/italiavera/stream.mp3
-#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/78565/logo_YISJnFr7QO.png",Radio Maria
-http://dreamsiteradiocp4.com:8056/stream
-#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/78568/logo_GVXkEe9hB0.png",Hero Radio (Central African Republic)
-https://a2.asurahosting.com:6790/centralafricanrepublic.mp3

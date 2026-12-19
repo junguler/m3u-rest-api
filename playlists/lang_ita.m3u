@@ -315,10 +315,8 @@ http://streaming1.radiodatanet.it:8048/stream
 http://radiocoveruno.stream.laut.fm/radiocoveruno?ref=vtuner
 #EXTINF:-1,Radio Dance Music
 http://stream.radiomusic.net:8130/stream
-#EXTINF:-1,Radio Dancefloor 90
-http://streaming.radiodancefloor.it:443
 #EXTINF:-1,Radio Dancefloor 90s
-http://streaming.radiodancefloor.it:443/
+http://streaming.radiodancefloor.it:443
 #EXTINF:-1,Radio Day 97.6 FM
 http://audio1.meway.tv:8074
 #EXTINF:-1,Radio Delta 100.2 FM - Foligno
@@ -457,8 +455,6 @@ http://37.117.65.249:8000/
 http://nr4.newradio.it:9432/stream.mp3
 #EXTINF:-1,Radio Oreb FM 92.0
 https://stream10.xdevel.com/audio0s978098-2473/stream/icecast.audio
-#EXTINF:-1,Radio Orte
-https://stream10.xdevel.com/audio0s977516-2075/stream/icecast.audio
 #EXTINF:-1,Radio otto Nove Classics
 http://eu1.fastcast4u.com:11440
 #EXTINF:-1,Radio Padania Libera
@@ -499,8 +495,6 @@ http://167.86.86.4:8540/
 http://s6.mediastreaming.it:9068/
 #EXTINF:-1,Radio Puglia 101.7 FM
 http://audio1.meway.tv:8108/
-#EXTINF:-1,Radio Puglia 90.2 FM
-http://audio1.meway.tv:8108
 #EXTINF:-1,Radio Punto Zero 101.1 FM
 http://wma02.fluidstream.net:8080/rpz.mp3
 #EXTINF:-1,Radio RCS

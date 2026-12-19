@@ -1,7 +1,23 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/19378.png",Radio City Sound FM
+#EXTINF:-1,CBFM.ca  Gaelic College - St. Anns, NS
+https://s4.radio.co/s6f58ddb4f/listen?n=8b6a45b30a25834f905b
+#EXTINF:-1,City Sound 97.5 - St. Georges
+http://auds1.intacs.com/citysoundfm?n=50d59b45c5d12154e9b2
+#EXTINF:-1,City Sound 97.5-96.5 FM - Grenada
+http://auds1.intacs.com/citysoundfm.m3u?n=36478032ec5857c2af7b
+#EXTINF:-1,Hot Shotz Radio - Grenada
+http://usa1.fastcast4u.com:3292/stream?n=bf43fd28d0c24bffa411
+#EXTINF:-1,Radio City Sound FM
 https://auds1.intacs.com/citysoundfm
-#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/19381.png",Radio Kiss Caribbean
+#EXTINF:-1,Radio Kiss Caribbean
 https://auds1.intacs.com/caribbeankissfm
-#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/26582369.jpg",Star FM 101.9
+#EXTINF:-1,Raidió na Gaeltachta
+https://14203.live.streamtheworld.com/RTE_RAIDIO_NA_GAELTACHTAAACLC/HLS/playlist.m3u8?tdsdk=rte
+#EXTINF:-1,RTÉ Raidió na Gaeltachta
+https://29345.live.streamtheworld.com/RTE_RAIDIO_NA_GAELTACHTAAACLC/HLS/playlist.m3u8?tdsdk=rte
+#EXTINF:-1,Star FM 101.9
 https://starchild.radioca.st/stream?type=http&nocache=303
+#EXTINF:-1,Star FM 101.9
+https://starchild.radioca.st/?n=69684a8fa42e5576090f
+#EXTINF:-1,Vibes 101.3 - Hillsborough
+http://s2.viastreaming.net:6395/?n=497e90b0345324608aa0

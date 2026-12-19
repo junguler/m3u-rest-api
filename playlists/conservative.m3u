@@ -1,23 +1,83 @@
 #EXTM3U
-#EXTINF:-1,Sud Radio
-https://ice.creacast.com/sudradio
-#EXTINF:-1,Red State Talk
-https://s2.radio.co/s572ad25f7/listen
-#EXTINF:-1,American Voice Radio
-http://s7.reliastream.com:8074/stream/
-#EXTINF:-1,Freedom 95
-https://ice24.securenetsystems.net/WFDM
-#EXTINF:-1,War Room With Owen Shroyer - Infowars
-http://streams.alexjones.media/warroom
-#EXTINF:-1,KZLS &quot;The Eagle&quot; 1640 AM Enid, OK
-http://ice8.securenetsystems.net/KZLS
 #EXTINF:-1,94.3 FM The Talker
 http://ice6.securenetsystems.net/WTRW?&playSessionID=D0AB2839-9D72-BA7B-94094742B6E4DCFE
-#EXTINF:-1,KSLM Radio
-https://kccs-streaming.com/9996/stream.mp3
-#EXTINF:-1,Red State Talk Radio Encore
-https://s2.radio.co/sf03a6a4b2/listen
-#EXTINF:-1,KSFO 560 AM San Francisco, CA
-https://24153.live.streamtheworld.com/KSFOAM_SC
+#EXTINF:-1,American Family Radio: Talk
+https://mediaserver3.afa.net:8443/talk.mp3
+#EXTINF:-1,American Voice Radio
+http://s7.reliastream.com:8074/stream/
+#EXTINF:-1,American Voice Radio Network (AVRN) 1
+http://ca9.rcast.net:8040/stream
+#EXTINF:-1,FM Newsradio 100.7 KXLY 920
+https://player.listenlive.co/28851
+#EXTINF:-1,Freedom 95
+https://ice24.securenetsystems.net/WFDM
+#EXTINF:-1,Infowars
+http://stream.alexjones.media/alexjonesshow-mp3
 #EXTINF:-1,Kontrafunk (AAC 64)
 https://s5.radio.co/sca4082ebb/low
+#EXTINF:-1,KSFO 560 AM San Francisco, CA
+https://24153.live.streamtheworld.com/KSFOAM_SC
+#EXTINF:-1,KSLM Radio
+https://kccs-streaming.com/9996/stream.mp3
+#EXTINF:-1,KZLS &quot;The Eagle&quot; 1640 AM Enid, OK
+http://ice8.securenetsystems.net/KZLS
+#EXTINF:-1,Newsradio 590
+http://ice24.securenetsystems.net/KIDAM
+#EXTINF:-1,Radio 960ThePatriot
+https://960thepatriot.com/listenlive
+#EXTINF:-1,Radio AM970 The Answer
+https://am970theanswer.com/listenlive
+#EXTINF:-1,Radio America 1
+https://s6.yesstreaming.net:18003/ra1
+#EXTINF:-1,Radio Hugh Hewitt 24/7
+https://player.listenlive.co/57161
+#EXTINF:-1,Radio iTalkUS
+https://radio.securenetsystems.net/v5/index.cfm?CFID=a3eaecc7-4989-4547-927c-4998a755685a&CFTOKEN=0&stationCallSign=ITALKUS
+#EXTINF:-1,Radio KFCS
+https://radio.securenetsystems.net/v5/index.cfm?CFID=c2261d7d-6509-4e64-808a-1a1b340c3e22&CFTOKEN=0&stationCallSign=KFCSAM
+#EXTINF:-1,Radio KROP
+http://kropam.streamon.fm/
+#EXTINF:-1,Radio KSVP
+http://ice3.securenetsystems.net/KSVPM
+#EXTINF:-1,Radio KYKN
+https://radio.securenetsystems.net/v5/index.cfm?CFID=5a7a79f4-8156-4541-af7c-7ad0985a66ec&CFTOKEN=0&stationCallSign=KYKN
+#EXTINF:-1,Radio Mike Gallagher 24/7
+https://player.listenlive.co/57131
+#EXTINF:-1,Radio News/Talk 970 WDAY AM & 93.1 FM
+https://radio.securenetsystems.net/cirrusencore/index.cfm?stationCallSign=WDAY
+#EXTINF:-1,Radio NewsTalk 990 WNTP
+https://990theanswer.com/listenlive
+#EXTINF:-1,Radio Real Talk KGX
+https://streamdb4web.securenetsystems.net/v5/index.cfm?stationCallSign=KGX
+#EXTINF:-1,Radio The Answer Atlanta
+https://am920theanswer.com/listenlive
+#EXTINF:-1,Radio The Answer Cleveland
+https://whkradio.com/listenlive
+#EXTINF:-1,Radio The Answer Dallas
+https://660amtheanswer.com/listenlive
+#EXTINF:-1,Radio The Answer Little Rock
+https://1011fmtheanswer.com/listenlive
+#EXTINF:-1,Radio The Answer Orlando
+https://theanswerorlando.com/listenlive
+#EXTINF:-1,Radio The Answer Pittsburgh
+https://theanswerpgh.com/listenlive
+#EXTINF:-1,Radio The Answer Riverside
+https://am590theanswer.com/listenlive
+#EXTINF:-1,Radio The Answer San Antonio
+https://930amtheanswer.com/listenlive
+#EXTINF:-1,Radio The Answer San Francisco
+https://860amtheanswer.com/listenlive
+#EXTINF:-1,Radio The Answer Sarasota
+https://theanswersarasota.com/listenlive
+#EXTINF:-1,Radio The Patriot Minneapolis
+https://am1280thepatriot.com/listenlive
+#EXTINF:-1,Radio WRGA
+https://listen.streamon.fm/wrga
+#EXTINF:-1,Red State Talk Radio
+https://s2.radio.co/s572ad25f7/listen
+#EXTINF:-1,Red State Talk Radio Encore
+https://s2.radio.co/sf03a6a4b2/listen
+#EXTINF:-1,Sud Radio
+https://ice.creacast.com/sudradio
+#EXTINF:-1,War Room With Owen Shroyer - Infowars
+http://streams.alexjones.media/warroom

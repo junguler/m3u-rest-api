@@ -1,8 +1,8 @@
 #EXTM3U
-#EXTINF:-1, M80 Rádio – Ballads - 128 - Portugal - 70s - 80s - 90s - romantic
-https://stream-icy.bauermedia.pt/m80ballads.aac
 #EXTINF:-1,[laut.fm] fallout - 128 -  -
 http://fallout.stream.laut.fm/fallout?t302=2026-10-25_18-32-29&uuid=da19c2bf-87e0-bc45-ae83-39b2aea247d5
+#EXTINF:-1,🕺 Générations Dancehall - 64 - France - dancehall
+https://generations-dancehall.ice.infomaniak.ch/generations-dancehall.aac
 #EXTINF:-1,181.FM - The Ball - 128 - The United States Of America - disco - waynesboro
 http://www.181.fm/stream/pls/181-ball.pls
 #EXTINF:-1,88.9 FM Richmond Valley Radio - 96 - Australia - community radio
@@ -35,6 +35,8 @@ http://drive.uber.radio/uber/crmonserratcaballe/icecast.audio
 http://cbnradio.streamguys1.com/instrumental-128K-fallback
 #EXTINF:-1,Cleveland Browns Radio Network - 64 - The United States Of America - football - local talk - nfl - sports - sports commentary - sports talk - talk radio
 http://antiserver.kuwo.cn/anti.s?rid=MUSIC 190038250&response=res&format=mp3|aac&type=convert url&br=128kmp3&agent=iPhone&callback=getlink&jpcallback=getlink.mp3
+#EXTINF:-1,COOLFM Hazai Kedvencek
+https://mediagw.e-tiger.net/stream/zc19
 #EXTINF:-1,Dancehall / Raggamuffin - Caprice Radio - 320 - The Russian Federation - dancehall
 http://79.111.14.76:8000/dancehall
 #EXTINF:-1,delta radio - Top100 Malle Party - 0 -  -
@@ -101,6 +103,8 @@ https://stream.hallokidsradio.nl/hallokids
 http://media-ice.musicradio.com/HeartCornwallMP3
 #EXTINF:-1,http://stream.laut.fm/fallout.pls - 128 - Germany -
 http://stream.laut.fm/fallout.pls
+#EXTINF:-1,i love radio - the dj by DJ MAG
+https://ilm.stream18.radiohost.de/ilm_iloveradiorock_mp3-192?upd-meta
 #EXTINF:-1,IB3 Ràdio Mallorca - 128 - Spain - local radio
 https://allclassical-ord.streamguys1.com/ICAN
 #EXTINF:-1,Jazz FM (Ciudad de México) - Online - Independiente - Ciudad de México - 0 - Mexico - cdmx - ciudad de méxico - classic jazz - entretenimiento - español - estación - jazz - jazz fm - jazz music - latinoamérica - mexico city - moi merino - music - méxico - música - norteamérica - online - online only - radio - radio online - smooth jazz - valle de méxico - vocal jazz
@@ -117,6 +121,8 @@ http://stream.laut.fm/bavarias-best-ballads.m3u
 https://liferadio-tirol.streamabc.net/43-allesmalle-mp3-192-3656503?sABC=6nqr3q52%230%237s00sr71s506532pp64o899956o6326q%23yvax&aw_0_1st.playerid=link&amsparams=playerid:link;skey:1792949586
 #EXTINF:-1,LiSTNR - Waterfall [Soundscapes] - 130 - Australia - soundscape - waterfall
 http://wz0liw.scahw.com.au/live/waterfall 128.stream/playlist.m3u8
+#EXTINF:-1,M80 Rádio – Ballads - 128 - Portugal - 70s - 80s - 90s - romantic
+https://stream-icy.bauermedia.pt/m80ballads.aac
 #EXTINF:-1,Radio Balla Balla - 128 - Italy - belvedere marittimo - folk music - local music
 http://players.fluidstream.net/radioballaballa.pls
 #EXTINF:-1,RADIO BOB MetallicA - 0 - Germany - rock
@@ -136,8 +142,6 @@ https://sonic.mallocohosting.cl:8036/stream
 #EXTINF:-1,Radio Regenbogen - Metallica - 0 -  -
 http://audiotainment-sw.streamabc.net/atsw-metallica-mp3-128-9732981?sABC=6nqr3q7r%230%23p177788soq53oq7osnp7n360r7o0r560%23gjy&aw_0_1st.playerid=twl&amsparams=playerid:twl;skey:1792949630
 #EXTINF:-1,Radio Satélite (100.7 FM -  Callao) - 72 - Peru - music - música variada
-https://vmg.streamabc.net/117-sawhl-mp3-192-2201492?sABC=6nqr3q7n%230%237s00sr71s506532pp64o899956o6326q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792949626
-#EXTINF:-1,radio SAW Region Halle/Leipzig - 0 - Germany -
 https://vmg.streamabc.net/117-sawhl-mp3-192-2201492?sABC=6nqr3q7n%230%237s00sr71s506532pp64o899956o6326q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792949626
 #EXTINF:-1,radio SAW-Rock Balladen - 0 - Germany - soft rock
 https://vmg.streamabc.net/117-rockballaden-mp3-192-8278130?sABC=6nqr3q7n%230%237s00sr71s506532pp64o899956o6326q%23enqvb-oebjfre&aw_0_1st.playerid=radio-browser&amsparams=playerid:radio-browser;skey:1792949626
@@ -179,5 +183,3 @@ http://valleyfmstream.primcast.com:6674/;stream.mp3
 https://wallisetfutuna.ice.infomaniak.ch/wallisetfutuna-128.mp3
 #EXTINF:-1,河南网络广播·民谣音乐台 - 0 - China - ballads - music
 https://allzic28.ice.infomaniak.ch/allzic28.aac
-#EXTINF:-1,🕺 Générations Dancehall - 64 - France - dancehall
-https://generations-dancehall.ice.infomaniak.ch/generations-dancehall.aac

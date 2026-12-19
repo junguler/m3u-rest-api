@@ -323,6 +323,26 @@ http://stream2.statsradio.com:8036/stream
 http://20593.live.streamtheworld.com/CKOIFM_SC
 #EXTINF:-1,CKRO 97.1 FM
 http://stream2.statsradio.com:8014/stream
+#EXTINF:-1,Classic 21 (RTBF)
+http://redbeemedia.streamabc.net/redbm-classic21-mp3-160-3491794?sABC=6nqsq832%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054770
+#EXTINF:-1,Classic 21 60's (RTBF)
+http://redbeemedia.streamabc.net/redbm-c2160s-mp3-128-2613200?sABC=6nqsq832%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054770
+#EXTINF:-1,Classic 21 70's (RTBF)
+http://redbeemedia.streamabc.net/redbm-c2170s-mp3-128-5029552?sABC=6nqsq832%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054770
+#EXTINF:-1,Classic 21 80's (RTBF)
+http://redbeemedia.streamabc.net/redbm-c2180s-mp3-128-4795946?sABC=6nqsq832%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054770
+#EXTINF:-1,Classic 21 90's (RTBF)
+http://redbeemedia.streamabc.net/redbm-c2190s-mp3-128-2477505?sABC=6nqsq832%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054770
+#EXTINF:-1,Classic 21 Blues (RTBF)
+http://redbeemedia.streamabc.net/redbm-c21blues-mp3-128-1873260?sABC=6nqsq832%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054770
+#EXTINF:-1,Classic 21 Metal (RTBF)
+http://redbeemedia.streamabc.net/redbm-c21metal-mp3-128-5233759?sABC=6nqsq832%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054770
+#EXTINF:-1,Classic 21 Noir Jaune Rock (RTBF)
+http://redbeemedia.streamabc.net/redbm-c21njr-mp3-128-8138268?sABC=6nqsq833%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054771
+#EXTINF:-1,Classic 21 Route 66 (RTBF)
+http://redbeemedia.streamabc.net/redbm-c21route66-mp3-128-5235162?sABC=6nqsq832%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054770
+#EXTINF:-1,Classic 21 Soulpower (RTBF)
+http://redbeemedia.streamabc.net/redbm-c21soul-mp3-128-8685818?sABC=6nqsq833%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054771
 #EXTINF:-1,Classic FM
 http://classicfm.ice.infomaniak.ch/classic-fm.mp3
 #EXTINF:-1,Classik Radio
@@ -589,8 +609,6 @@ http://icecast.radiofrance.fr/fbperigord-midfi.mp3
 http://icecast.radiofrance.fr/fbpicardie-midfi.mp3
 #EXTINF:-1,France Bleu Poitou 106.4 FM
 http://icecast.radiofrance.fr/fbpoitou-midfi.mp3
-#EXTINF:-1,France Bleu Provence 103.6 FM
-http://icecast.radiofrance.fr/fbprovence-midfi.mp3
 #EXTINF:-1,France Bleu Provence à Toulon 102.9 FM
 http://icecast.radiofrance.fr/fbprovence-midfi.mp3
 #EXTINF:-1,France Bleu RCFM 88.2 FM
@@ -747,8 +765,6 @@ http://dancefloor.ice.infomaniak.ch/dancefloor-128.mp3
 http://rnb.ice.infomaniak.ch/rnb-128.mp3
 #EXTINF:-1,Identité Radio
 http://listen.radioking.com/radio/26860/stream/59584
-#EXTINF:-1,IKA FM
-https://www.radiojar.com/g/404/
 #EXTINF:-1,Impact 106.9 FM
 http://impactfm2.ice.infomaniak.ch/impactfmbe-64.aac
 #EXTINF:-1,Impact FM 100% Musette
@@ -1029,20 +1045,20 @@ http://ods-wr01.ice.infomaniak.ch/ods-wr01.mp3
 http://ods-wr03.ice.infomaniak.ch/ods-wr03.mp3
 #EXTINF:-1,One FM 107
 http://onefm.ice.infomaniak.ch/onefm-high.mp3
+#EXTINF:-1,OU FM Rock n Food
+http://ouifmrocknfood.ice.infomaniak.ch/ouifmrocknfood.mp3
 #EXTINF:-1,Ouest FM
 http://163.172.96.134:8162/stream
-#EXTINF:-1,OUI FM BRING THE NOISE
-http://ouifmbringthenoise.ice.infomaniak.ch/ouifmbringthenoise.mp3
 #EXTINF:-1,OUI FM Acoustic
 http://ouifmacoustic.ice.infomaniak.ch/ouifmacoustic.mp3
 #EXTINF:-1,OUI FM Alternatif
 http://ouifm2.ice.infomaniak.ch/ouifm2.mp3
 #EXTINF:-1,OUI FM Blues 'N' Rock
 http://ouifmbluesnrock.ice.infomaniak.ch/ouifmbluesnrock-128.mp3
+#EXTINF:-1,OUI FM BRING THE NOISE
+http://ouifmbringthenoise.ice.infomaniak.ch/ouifmbringthenoise.mp3
 #EXTINF:-1,OUI FM Classic Rock
 http://ouifm3.ice.infomaniak.ch/ouifm3.mp3
-#EXTINF:-1,OUI FM WOODSTOCK
-http://ouifmwoodstock.ice.infomaniak.ch/ouifmwoodstock.mp3
 #EXTINF:-1,OUI FM GIRLS ROCK
 http://ouifmgirlsrock.ice.infomaniak.ch/ouifmgirlsrock.mp3
 #EXTINF:-1,OUI FM Les Slows du Rock
@@ -1065,10 +1081,10 @@ http://ouifmrockfrancais.ice.infomaniak.ch/ouifmrockfrancais.mp3
 http://ouifm5.ice.infomaniak.ch/ouifm5.mp3
 #EXTINF:-1,OUI FM SUMMERTIME
 http://ouifmsummertime.ice.infomaniak.ch/ouifmsummertime.mp3
-#EXTINF:-1,OU FM Rock n Food
-http://ouifmrocknfood.ice.infomaniak.ch/ouifmrocknfood.mp3
 #EXTINF:-1,OUI FM TOP OF THE WEEK
 http://ouifmtopoftheweek.ice.infomaniak.ch/ouifmtopweek.mp3
+#EXTINF:-1,OUI FM WOODSTOCK
+http://ouifmwoodstock.ice.infomaniak.ch/ouifmwoodstock.mp3
 #EXTINF:-1,Outre-mer 1ère
 http://outremer.ice.infomaniak.ch/outremer-128.mp3
 #EXTINF:-1,Oxygene 106.6 FM
@@ -1135,8 +1151,6 @@ http://17563.live.streamtheworld.com/QUB_RADIO_SC
 http://radio.pro-fhi.net:9258/stream2
 #EXTINF:-1,R.i.L 96.2 FM
 http://91.121.29.128:8068/
-#EXTINF:-1,R.SHOW
-http://listen.radioking.com/radio/22937/stream/55661
 #EXTINF:-1,Radio 17bis
 http://listen.radioking.com/radio/444/stream/1754
 #EXTINF:-1,Radio 4910
@@ -1273,16 +1287,12 @@ http://janus.shoutca.st:8696/
 http://listen.senemultimedia.net:8140/stream
 #EXTINF:-1,Radio Klips
 http://radioklips.ice.infomaniak.ch/radioklips-avignon.mp3
-#EXTINF:-1,Radio Kodonso FM
-https://www.radiojar.com/g/404/
 #EXTINF:-1,Radio Kol Aviv 101 FM
 http://broadcast.infomaniak.ch/kolaviv-high.mp3
 #EXTINF:-1,Radio Lac
 http://radiolac.ice.infomaniak.ch/radiolac-high.mp3
 #EXTINF:-1,Radio Lovely
 http://lovely.ice.infomaniak.ch/lovely-128.mp3
-#EXTINF:-1,Radio Lumiere
-https://www.radiojar.com/g/404/
 #EXTINF:-1,Radio M's Est-Parisie
 http://listen.radioking.com/radio/126061/stream/165805
 #EXTINF:-1,Radio Madjoura Nourou Dine Touba
@@ -1425,8 +1435,6 @@ http://broadcast.ice.infomaniak.ch/sensations
 http://serveur2.wanastream.com:46100
 #EXTINF:-1,Radio Shalom 94.8 FM
 http://listen.radioking.com/radio/130300/stream/170152
-#EXTINF:-1,Radio Shalom Haiti
-https://www.radiojar.com/g/404/
 #EXTINF:-1,Radio Show
 http://listen.radioking.com/radio/22937/stream/55661
 #EXTINF:-1,Radio Sofaia Altitude 88.5 FM
@@ -1527,8 +1535,6 @@ http://rcf.streamakaci.com/rcf59.mp3
 http://rcf.streamakaci.com/rcf42.mp3
 #EXTINF:-1,RCF Sud Belgique Bastogne
 http://rcf.streamakaci.com/rcfsudbe.mp3
-#EXTINF:-1,RCH 2000 96.1 FM
-https://www.radiojar.com/g/404/
 #EXTINF:-1,RCI Guadeloupe
 http://stream.rcs.revma.com/v4hf7bwspwzuv
 #EXTINF:-1,RCI Martinique
@@ -1613,26 +1619,6 @@ http://rougeplatine.ice.infomaniak.ch/rougeplatine-high.mp3
 http://rouge-reggae.ice.infomaniak.ch/rouge-reggae-128.mp3
 #EXTINF:-1,RSL Radio
 http://rslradio.ice.infomaniak.ch/rslradio-128.mp3
-#EXTINF:-1,Classic 21 (RTBF)
-http://redbeemedia.streamabc.net/redbm-classic21-mp3-160-3491794?sABC=6nqsq832%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054770
-#EXTINF:-1,Classic 21 60's (RTBF)
-http://redbeemedia.streamabc.net/redbm-c2160s-mp3-128-2613200?sABC=6nqsq832%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054770
-#EXTINF:-1,Classic 21 70's (RTBF)
-http://redbeemedia.streamabc.net/redbm-c2170s-mp3-128-5029552?sABC=6nqsq832%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054770
-#EXTINF:-1,Classic 21 80's (RTBF)
-http://redbeemedia.streamabc.net/redbm-c2180s-mp3-128-4795946?sABC=6nqsq832%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054770
-#EXTINF:-1,Classic 21 90's (RTBF)
-http://redbeemedia.streamabc.net/redbm-c2190s-mp3-128-2477505?sABC=6nqsq832%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054770
-#EXTINF:-1,Classic 21 Blues (RTBF)
-http://redbeemedia.streamabc.net/redbm-c21blues-mp3-128-1873260?sABC=6nqsq832%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054770
-#EXTINF:-1,Classic 21 Metal (RTBF)
-http://redbeemedia.streamabc.net/redbm-c21metal-mp3-128-5233759?sABC=6nqsq832%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054770
-#EXTINF:-1,Classic 21 Route 66 (RTBF)
-http://redbeemedia.streamabc.net/redbm-c21route66-mp3-128-5235162?sABC=6nqsq832%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054770
-#EXTINF:-1,Classic 21 Soulpower (RTBF)
-http://redbeemedia.streamabc.net/redbm-c21soul-mp3-128-8685818?sABC=6nqsq833%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054771
-#EXTINF:-1,Classic 21 Noir Jaune Rock (RTBF)
-http://redbeemedia.streamabc.net/redbm-c21njr-mp3-128-8138268?sABC=6nqsq833%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054771
 #EXTINF:-1,RTBF Jam
 http://redbeemedia.streamabc.net/redbm-jam-mp3-160-7165981?sABC=6nqsq833%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054771
 #EXTINF:-1,RTBF La Premiere
@@ -1641,8 +1627,6 @@ http://redbeemedia.streamabc.net/redbm-lapremiere-mp3-160-7134387?sABC=6nqsq833%
 http://redbeemedia.streamabc.net/redbm-classic21-mp3-160-3491794?sABC=6nqsq835%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054773
 #EXTINF:-1,RTBF Musiq3
 http://redbeemedia.streamabc.net/redbm-musiq3-mp3-320-9308179?sABC=6nqsq836%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054774
-#EXTINF:-1,Tarmac (RTBF)
-http://redbeemedia.streamabc.net/redbm-tarmac-mp3-160-3948377?sABC=6nqsq836%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054774
 #EXTINF:-1,RTBF Tipik
 http://redbeemedia.streamabc.net/redbm-tipik-mp3-160-1909468?sABC=6nqsq836%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054774
 #EXTINF:-1,RTBF Viva+
@@ -1711,6 +1695,8 @@ http://start-adofm.ice.infomaniak.ch/start-adofm-high.mp3
 http://swingfm.ice.infomaniak.ch/swingfm-128.mp3
 #EXTINF:-1,Swiss Art Radio
 http://sirius.shoutca.st:9101/
+#EXTINF:-1,Tarmac (RTBF)
+http://redbeemedia.streamabc.net/redbm-tarmac-mp3-160-3948377?sABC=6nqsq836%230%233rp43s75p1s490q958qn160sqrrr8p73%23ig&aw_0_1st.playerid=vt&amsparams=playerid:vt;skey:1793054774
 #EXTINF:-1,Tavu Radio
 http://listen.radioking.com/radio/258322/stream/303007
 #EXTINF:-1,TCL en Musique
@@ -1743,8 +1729,6 @@ http://listen.radioking.com/radio/262528/stream/307651
 http://listen.radioking.com/radio/8916/stream/19088
 #EXTINF:-1,Tropiques CULTURE
 http://listen.radioking.com/radio/8919/stream/19094
-#EXTINF:-1,Tropiques FM 92.6
-http://listen.radioking.com/radio/8916/stream/19088
 #EXTINF:-1,Tropiques GOLD
 http://listen.radioking.com/radio/8921/stream/19097
 #EXTINF:-1,Tropiques KOMPA

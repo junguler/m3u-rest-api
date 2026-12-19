@@ -1,16 +1,4 @@
 #EXTM3U
-#EXTINF:-1,	Radio Record - Russian Gold - 0 - The Russian Federation - pop - russian
-http://ep256.hostingradio.ru:8052/europaplus256.mp3
-#EXTINF:-1, Chamber Pop - 320 - The Russian Federation -
-http://79.111.14.76:8000/chamberpop
-#EXTINF:-1, M80 Rádio – Pop - 128 - Portugal - 70s - 80s - 90s - pop
-https://stream-icy.bauermedia.pt/m80pop.aac
-#EXTINF:-1, Radiopostaja Mir - Međugorje - 192 - Bosnia And Herzegovina - catholic - christian - religious
-https://io.radyoph.com:8020/katribu
-#EXTINF:-1,  ROCK   by rautemusik (rm.fm) - 192 - Germany - alternative rock - classic rock - hard rock - heavy metal - metal - pop rock - punk - punk rock - rock - soft rock
-https://rautemusik.stream43.radiohost.de/solopiano?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMDA5Nzk0JmQ9ODhjNTA3MTg2OTUyZjU3MDI4NTM
-#EXTINF:-1,  TOP40   by rautemusik (rm.fm) - 192 - Germany - charts - dance - electronic - german - german pop - german rap - hiphop - hits - hot hits - top 40 - top40 - urban
-https://rautemusik.stream48.radiohost.de/top40?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMDA5Nzk0JmQ9ZTc0MjE4MGJiYTc2NjAwZTQ4YzE
 #EXTINF:-1,??????? ????? (RUSSIAN WAVE) - 128 -  - adult - amg - chr - pop - russian
 http://ru1.volna.top/RuWave48
 #EXTINF:-1,.. Atlantica Radio..  - 128 - France - pop
@@ -31,10 +19,10 @@ https://stream.revma.ihrhls.com/zc2505/hls.m3u8?streamid=2505&zip=20779&at=0&bir
 http://1000hiphop.stream.laut.fm/1000hiphop?t302=2026-10-26_11-11-36&uuid=3b518c9a-80ce-01fe-7b24-91da3564768f
 #EXTINF:-1,104.6 RTL Best of Rock - 0 - Germany - pop - rock
 http://rtlberlin.streamabc.net/rtlb-rtlrock-mp3-128-5486104?sABC=6nqs2759%230%237s10809q5sn54n90118no049r2q0ss7q%23enqvb-oebjfre.vasb&aw_0_1st.playerid=radio-browser.info&amsparams=playerid:radio-browser.info;skey:1793009497
-#EXTINF:-1,104.6 RTL Top 40 - 0 - Germany - berlin - charts - pop - top 40
-http://rtlberlin.streamabc.net/rtlb-rtlberlintop40-aacplus-64-8048220?sABC=6nqs2759%230%237s10809q5sn54n90118no049r2q0ss7q%23enqvb-oebjfre.vasb&aw_0_1st.playerid=radio-browser.info&amsparams=playerid:radio-browser.info;skey:1793009497
 #EXTINF:-1,104.6 RTL Top 40 - 0 -  -
 http://rtlberlin.streamabc.net/rtlb-rtlberlintop40-mp3-192-5231514?sABC=6nqs2759%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793009497
+#EXTINF:-1,104.6 RTL Top 40 - 0 - Germany - berlin - charts - pop - top 40
+http://rtlberlin.streamabc.net/rtlb-rtlberlintop40-aacplus-64-8048220?sABC=6nqs2759%230%237s10809q5sn54n90118no049r2q0ss7q%23enqvb-oebjfre.vasb&aw_0_1st.playerid=radio-browser.info&amsparams=playerid:radio-browser.info;skey:1793009497
 #EXTINF:-1,181.FM - BeBop Jazz - 128 - The United States Of America - bebop - jazz - waynesboro
 http://www.181.fm/stream/pls/181-bebop.pls
 #EXTINF:-1,181.FM - UK top 40 - 128 - The United States Of America - pop - top 40 - waynesboro
@@ -101,10 +89,10 @@ http://europa.shoutca.st:8721/stream?type=http&nocache=24274
 https://amoris.sknt.ru/triphop.mp3
 #EXTINF:-1,Antena 2 Ópera - 167 - Portugal - antena 2 - classic - opera - rdp - rtp - ópera
 https://streaming-live.rtp.pt/liveradio/antena2opera80a/playlist.m3u8
-#EXTINF:-1,Antenne 1 Top 40 - 64 -  -
-http://konsolelabs.streamabc.net/94-a1top40-aacplus-64-7392253?listenerid=d3935f8d624744bc35a0b13d93e05079
 #EXTINF:-1,Antenne 1 Top 40 - 128 -  -
 http://konsolelabs.streamabc.net/94-a1top40-mp3-128-8893522?listenerid=7cbce005546e79f64f53e527706063fb
+#EXTINF:-1,Antenne 1 Top 40 - 64 -  -
+http://konsolelabs.streamabc.net/94-a1top40-aacplus-64-7392253?listenerid=d3935f8d624744bc35a0b13d93e05079
 #EXTINF:-1,Antenne Unna - 192 - Germany - news - pop
 https://edge69.radio.antennevorarlberg.at/av-live?aggregator=Radioplayer
 #EXTINF:-1,Antenne vorarlberg Non Stop - 0 - Austria -
@@ -169,6 +157,8 @@ https://stream.cassiopeia-station.ru:5015/stream
 https://live.turadio.stream:7017/catolicaradiopr
 #EXTINF:-1,CFRO Vancouver Cooperative Radio - 128 - Canada -
 https://listen-coopradio.sharp-stream.com/coopradio.mp3
+#EXTINF:-1,Chamber Pop - 320 - The Russian Federation -
+http://79.111.14.76:8000/chamberpop
 #EXTINF:-1,Chill FM GR - 0 - Greece - downtempo - electronic chill-out - lounge - trip-hop
 http://opml.radiotime.com/Tune.ashx?id=s301460&partnerId=16&
 #EXTINF:-1,CHOPIN by Epic Piano - 192 - Germany - chopin - classic - classical - classics - instrumental - piano
@@ -275,10 +265,10 @@ http://mp3.ffh.de/ffhchannels/hqtop40.mp3
 http://icecast.radiofrance.fr/fiphiphop-hifi.aac
 #EXTINF:-1,FIP Hip-Hop - 107 - France - hiphop - music
 https://stream.radiofrance.fr/fiphiphop/fiphiphop.m3u8
-#EXTINF:-1,FIP Pop - 192 - France - pop
-https://icecast.radiofrance.fr/fippop-hifi.aac
 #EXTINF:-1,Fip Pop - 192 - France - eclectic - pop
 https://icecast.radiofrance.fr/fippop-hifi.aac?id=radiofrance
+#EXTINF:-1,FIP Pop - 192 - France - pop
+https://icecast.radiofrance.fr/fippop-hifi.aac
 #EXTINF:-1,Fırat FM - 128 - Türkiye - hits - pop - turkish music
 http://stream.radioparadise.com/mellow-flac
 #EXTINF:-1,Flip Flop-Radio - 128 - Germany -
@@ -297,8 +287,6 @@ http://fluxfm.streamabc.net/flx-fluxpopradio-mp3-128-2011353?sABC=6nqs27rn%230%2
 https://fluxfm.streamabc.net/flx-chillhop-mp3-320-1595440?sABC=6nqs27ro%230%23qp3n14n89q9264oo4r2874sq2494688r%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1793009643
 #EXTINF:-1,FM MUSICAL - 0 - Spain - 80s - pop - variada
 http://stm.gmpro.top:7006/
-#EXTINF:-1,FM ONE - 128 - Thailand - pop
-https://sesion.desdeparaguay.net/hls/playlist.m3u8
 #EXTINF:-1,FOREVER 80-POP - 128 - Italy - 80s - pop
 https://forever80-pop.stream.laut.fm/forever80-pop?t302=2026-10-26_11-14-03&uuid=eac9c2a5-4fdc-c2da-08a5-9ca69c802142
 #EXTINF:-1,France Musique Opera - 192 - France - opera - public radio
@@ -327,12 +315,12 @@ http://opml.radiotime.com/Tune.ashx?id=s247000
 https://ilovemusic.de/ilovehiphop.m3u
 #EXTINF:-1,iHeart Cool Oldies - 24 - The United States Of America - 70s - 80s - pop music
 https://stream.revma.ihrhls.com/zc4418/hls.m3u8?streamid=4418&zip=60629&clientType=web&host=webapp.US&modTime=1706531123554&profileid=8166296424&terminalid=159&territory=US&us privacy=1-N-&callLetters=CTYM-FL&devicename=web-desktop&stationid=4418&dist=iheart&subscription type=free&partnertok=eyJraWQiOiJpaGVhcnQiLCJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJ0ZCIsInN1YiI6IjgxNjYyOTY0MjQiLCJjb3BwYSI6MCwicHJvdmlkZXJJZCI6MjUsImlzcyI6ImloZWFydCIsInVzX3ByaXZhY3kiOiIxWU5OIiwiZGlzdCI6ImloZWFydCIsImV4cCI6MTcwNjYxNzUyNiwiaWF0IjoxNzA2NTMxMTI2LCJvbWlkIjowfQ.NV914fs--xr VJ5N6xSPVNokmxaRhJLMt4ovZz8BY-U&country=US&locale=en-US&site-url=https%3A%2F%2Fwww.iheart.com%2Flive%2Fiheartcountry-4418%2F
-#EXTINF:-1,Indie Pop Rocks! - 64 -  - alternative
-http://somafm.com/indiepop64.pls
 #EXTINF:-1,Indie Pop Rocks! - 128 -  - indie
 http://ice3.somafm.com/indiepop-128-mp3
 #EXTINF:-1,Indie Pop Rocks! - 128 - The United States Of America - pop
 https://ice5.somafm.com/indiepop-128-mp3
+#EXTINF:-1,Indie Pop Rocks! - 64 -  - alternative
+http://somafm.com/indiepop64.pls
 #EXTINF:-1,IndiePopRocks - 128 - The United States Of America -
 https://somafm.com/indiepop130.pls
 #EXTINF:-1,ISEKOI Radio | Non-Stop Ambient - 0 - France - ambient - meditation - relax - relaxation
@@ -395,10 +383,10 @@ http://stream.laut.fm/nonpop.m3u
 http://stream.laut.fm/popklub.m3u
 #EXTINF:-1,Laut.FM SynthPop - 128 - Germany - ebm - electropop - futurepop - new wave - synthpop - synthwave
 http://synthpop.stream.laut.fm/synthpop?t302=2026-10-26_11-14-40&uuid=7970e164-d371-af99-7975-596d64fa359b
-#EXTINF:-1,Laut.fm/radioparty - 128 - Germany - 80's - 90's - discofox oldies - house - laut.fm/radioparty info zur veranstaltung von unsere künstler und immer neue hits am start aus den aktuelle charts und news und nachrichten und das wetter info über unsere radiopartner auf unser radiowebseite ? - pop - rock - rund um die uhr für euch spielen wir für euch ein mix dance - schlager - techno - top40 charts 2000er club musik party-hits hands up hardstyle und noch mehr. wir wünschen euch viel spaß 24/7 . - trance
-http://radioparty.stream.laut.fm/radioparty?t302=2026-10-26_11-14-40&uuid=1f8ceafd-c67f-da2c-1de5-95774634c3d4
 #EXTINF:-1,Laut.fm/radioparty - 128 - Germany - 128 kbit/s - 80's - 90's - deutschland - discofox oldies - house - http://stream.laut.fm/radioparty.m3u - http://stream.laut.fm/radioparty.pls - internet radio - laut.fm/radioparty info zur veranstaltung von unsere künstler und immer neue hits am start aus den aktuelle charts und news und nachrichten und das wetter info über unsere radiopartner auf unser radiowebseite ? - pop - public radio - rock - rund um die uhr für euch spielen wir für euch ein mix dance - schlager - techno - top40 charts 2000er club musik party-hits hands up hardstyle und noch mehr. wir wünschen euch viel spaß 24/7 - trance
 http://stream.laut.fm/radioparty.pls
+#EXTINF:-1,Laut.fm/radioparty - 128 - Germany - 80's - 90's - discofox oldies - house - laut.fm/radioparty info zur veranstaltung von unsere künstler und immer neue hits am start aus den aktuelle charts und news und nachrichten und das wetter info über unsere radiopartner auf unser radiowebseite ? - pop - rock - rund um die uhr für euch spielen wir für euch ein mix dance - schlager - techno - top40 charts 2000er club musik party-hits hands up hardstyle und noch mehr. wir wünschen euch viel spaß 24/7 . - trance
+http://radioparty.stream.laut.fm/radioparty?t302=2026-10-26_11-14-40&uuid=1f8ceafd-c67f-da2c-1de5-95774634c3d4
 #EXTINF:-1,Like Radio - POP (MP3) - 128 - The United Kingdom Of Great Britain And Northern Ireland - pop
 http://likeradiostream.com/likepop
 #EXTINF:-1,Listen.moe (K-Pop) - 256 - The Republic Of Korea - k-pop
@@ -419,6 +407,8 @@ https://drive.uber.radio/uber/lrmandopop/icecast.audio
 https://drive.uber.radio/uber/lrcantopop/icecast.audio
 #EXTINF:-1,M40 PopRock - 128 - France - pop rock
 https://live.m40radio.fr/listen/m40-pop-rock/m40-pop-rock-128.mp3
+#EXTINF:-1,M80 Rádio – Pop - 128 - Portugal - 70s - 80s - 90s - pop
+https://stream-icy.bauermedia.pt/m80pop.aac
 #EXTINF:-1,MAGIC Top100 - 128 - Germany - dance - electronica - electropop - house - pop - rnb - rock - top 100
 http://magic-top100.stream.laut.fm/magic-top100?t302=2026-10-26_11-14-49&uuid=4d8bb32b-3bae-875a-50a4-79032e9e93fc
 #EXTINF:-1,Marbescop - 128 - Spain - andalousie - andalucia - costa del sol - francophone - french culture - french radio - info music - international - radio - radio france
@@ -523,10 +513,10 @@ https://pop-and-wave.stream.laut.fm/pop-and-wave
 http://live-bauerdk.sharp-stream.com/popfm128.mp3
 #EXTINF:-1,Pop Jazz Radio - 128 - Germany - easy listening - jazz - pop jazz
 http://s35.derstream.net/popjazzradio.mp3
-#EXTINF:-1,Pop Lounge Cafe - 128 - Germany -
-http://stream.laut.fm/poploungecafe.pls
 #EXTINF:-1,POP LOUNGE CAFE  - 128 - Germany - ambient - chillout - deep house - electronic - lounge - pop
 https://poploungecafe.stream.laut.fm/poploungecafe?t302=2026-10-26_11-15-13&uuid=62d4854b-8ccb-e2bf-7fee-2e292a75a85a
+#EXTINF:-1,Pop Lounge Cafe - 128 - Germany -
+http://stream.laut.fm/poploungecafe.pls
 #EXTINF:-1,Pop Punk - 320 - The Russian Federation -
 http://79.111.14.76:8000/poppunk
 #EXTINF:-1,Pop Radio 101.5 - 0 - Argentina -
@@ -561,8 +551,6 @@ http://live.radioprob.ro:8888/stream
 https://streams.radiopsr.de/lovesongs/mp3-192/streams.radiopsr.de/play.m3u
 #EXTINF:-1,Q Musik Top40 NL - 96 - The Netherlands -
 https://audio-streaming.qmusic.nl/
-#EXTINF:-1,Qmusic Non-Stop - 96 - The Netherlands -
-https://audio-streaming.qmusic.nl/
 #EXTINF:-1,R.SA Musik Mix Nonstop - 0 - Germany - 1 - 2-tap - 60er - 60iger - 60s - 70er - 70ige - 70s - 80er - 80iger - 80s - die best hits ever - discofox - evergreens - flower power - italo pop - kulthits - nostalgie - oldies - r.sa - ultimative charthits
 http://streams.rsa-sachsen.de/mix-nonstop/mp3-192/streams.rsa-sachsen.de/play.m3u
 #EXTINF:-1,RadCap - Instrumental Hip Hop - 48 - The Russian Federation - hip hop - instrumental - radio caprice
@@ -589,8 +577,6 @@ https://envivo.top:8443/agricultura
 http://stream15.top-ix.org/radioalfacanavese
 #EXTINF:-1,Radio Alto - 120 - France - hits - pop - top40
 http://sl.dnip.com.br:2199/tunein/altopiranhas.pls
-#EXTINF:-1,Radio Amerika Rotterdam - 256 - The Netherlands - americana - oldies - pop
-https://sesion.desdeparaguay.net/hls/playlist.m3u8
 #EXTINF:-1,Radio Antenna Uno - 192 - Italy - classic hits - latino - pop - top 40 - torino
 http://stream5.top-ix.org:8000/antennauno
 #EXTINF:-1,Rádió Antritt - 192 - Hungary - 00s - 80s - 90s - adult contemporary - top 40
@@ -709,6 +695,8 @@ https://radiopacisuganda.radioca.st/stream
 http://radiopaestum.no-ip.biz:8150/listen.pls
 #EXTINF:-1,Radio Popular Herri Irratia - Bilbao - 128 - Spain - local news
 http://79.137.33.224/radiopopular2
+#EXTINF:-1,Radio Record - Russian Gold - 0 - The Russian Federation - pop - russian
+http://ep256.hostingradio.ru:8052/europaplus256.mp3
 #EXTINF:-1,Radio Scoop Bourg - 128 - France -
 http://radioscoopbourg-en-bresse.ice.infomaniak.ch/radioscoop-bourg-128.mp3
 #EXTINF:-1,Radio Scoop Clermont - 128 - France -
@@ -767,6 +755,8 @@ http://energy2000.radioparty.pl:8005/
 http://house.radioparty.pl:8010/
 #EXTINF:-1,Radioparty.pl Vocal Trance - 128 - Poland - party - vocal trance
 http://s2.radioparty.pl:8025/vocaltrance
+#EXTINF:-1,Radiopostaja Mir - Međugorje - 192 - Bosnia And Herzegovina - catholic - christian - religious
+https://io.radyoph.com:8020/katribu
 #EXTINF:-1,radiopoznan.fm - 128 - Poland -
 http://radio.streemlion.com:2190/radioprogram
 #EXTINF:-1,Radioprogram it - 128 -  - simply different
@@ -799,6 +789,8 @@ https://app.rmfon.pl/n/discopolo.pls
 https://app.rmfon.pl/n/top5dance.pls
 #EXTINF:-1,RNZ Parliament MP3 (Sanctuary outside Parliament hours) - 64 - New Zealand - politics - legislative - government - opposition
 http://rockthefolk.stream.laut.fm/rockthefolk?autoplay=1&t302=2026-10-26_11-17-32&uuid=2590e76f-9988-3074-963c-999f25a9c1a6
+#EXTINF:-1,ROCK   by rautemusik (rm.fm) - 192 - Germany - alternative rock - classic rock - hard rock - heavy metal - metal - pop rock - punk - punk rock - rock - soft rock
+https://rautemusik.stream43.radiohost.de/solopiano?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMDA5Nzk0JmQ9ODhjNTA3MTg2OTUyZjU3MDI4NTM
 #EXTINF:-1,Rock & Pop 95.5 FM - 48 - Paraguay - dance - pop - rock - soft
 https://rds3.desdeparaguay.net:8002/rockandpop
 #EXTINF:-1,ROCK ANTENNE Sound of Summer - 128 - Germany - alternative rock - classic rock - pop rock - rock
@@ -899,8 +891,6 @@ http://sunsl.streamabc.net/sunsl-classics-mp3-192-8423201?sABC=66r6n195%230%23oq
 https://edge59.stream.superfly.fm/superfly-hiphop
 #EXTINF:-1,Sureña Stereo - 80 - Colombia - latino - music - rumba - salsa - tropical
 https://www.sverigesradio.se/topsy/direkt/211-hi-mp3.m3u
-#EXTINF:-1,SVR Hanse Radio - 128 - Germany - pop
-https://www.sverigesradio.se/topsy/direkt/132-hi-mp3.m3u
 #EXTINF:-1,Swiss Pop - 128 - Switzerland -
 https://stream.srg-ssr.ch/rsp/aacp_96.m3u
 #EXTINF:-1,Tango Copenhagen - 128 - Denmark -
@@ -937,10 +927,10 @@ http://streaming.topfm951.net:9510/stream
 http://str0.creacast.com/topmusic1
 #EXTINF:-1,Top News - 300 - Thailand - hls video - news - politics & current affairs - tv
 https://live.topnews.co.th/hls/topnews.m3u8
-#EXTINF:-1,Top Radio - 96 - Croatia -
-https://c5.hostingcentar.com/streams/topradio/
 #EXTINF:-1,TOP radio - 128 - Latvia - pop music
 https://topradio.live.advailo.com/topradio/mp3/icecast.audio
+#EXTINF:-1,Top Radio - 96 - Croatia -
+https://c5.hostingcentar.com/streams/topradio/
 #EXTINF:-1,Top Radio - 96 - Croatia - classic hits - classic rock - news talk - rock
 http://c5.hostingcentar.com:8000/streams/topradio/
 #EXTINF:-1,Top Radio Dance - 192 - Belgium - dance - dj mixes - mixed
@@ -951,14 +941,14 @@ http://topradio.stream.laut.fm/topradio?t302=2026-10-26_11-18-03&uuid=8c33ccd8-b
 https://live.advailo.com/topradio/hls/playlist.m3u8
 #EXTINF:-1,top radio retro - 128 - Belgium -
 https://22183.live.streamtheworld.com/TOPRETRO.mp3
+#EXTINF:-1,TOP40   by rautemusik (rm.fm) - 192 - Germany - charts - dance - electronic - german - german pop - german rap - hiphop - hits - hot hits - top 40 - top40 - urban
+https://rautemusik.stream48.radiohost.de/top40?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMDA5Nzk0JmQ9ZTc0MjE4MGJiYTc2NjAwZTQ4YzE
 #EXTINF:-1,Top75 - 128 - Germany -
 http://top75.stream.laut.fm/top75?t302=2026-10-26_11-18-05&uuid=3a7a2f8d-254c-2519-f801-0d0cebc75c6c
 #EXTINF:-1,Topcat Radio - 128 - Spain - catalunya - music
 https://radio.topfm.lt/listen/topfm/topfm-320
 #EXTINF:-1,Tropical Smooth Jazz - 128 - Brazil - jazz - smooth jazz - suave
 https://auds1.intacs.com/tropicalspiceradio
-#EXTINF:-1,Tropicalia 93.9FM - 128 - Paraguay - cumbia - latino - pop urbano - reggaeton - trap - urbano
-https://sesion.desdeparaguay.net/hls/playlist.m3u8
 #EXTINF:-1,TruckStopRadio - 128 - The United Kingdom Of Great Britain And Northern Ireland -
 https://oreo.truckstopradio.co.uk/radio/8000/radio.mp3
 #EXTINF:-1,UCM-The Beat - 128 - The United States Of America - alternative rock - celtic - college radio - country - disney - gospel - heavy metal - kansas city - news - pop - sports - talk show - top 40 - university radio
@@ -1039,10 +1029,10 @@ http://stream.radioreklama.bg/nrj.opus
 https://karl.amgradio.ru/Karl
 #EXTINF:-1,РАДИО КАФЕ - Radio CAFE - 128 - The Russian Federation - amg - chillout - easy - gold - instrumental - pop - relax
 http://cafe.volna.top/Cafe
-#EXTINF:-1,Радио Пассаж - 64 - The Russian Federation - pop
-http://listen.radiopassazh.ru/aac-64
 #EXTINF:-1,Радио Пассаж - 48 - The Russian Federation - french - hits - pop - russian - spanish - top40 - world music
 http://listen.radiopassazh.ru/aac-48
+#EXTINF:-1,Радио Пассаж - 64 - The Russian Federation - pop
+http://listen.radiopassazh.ru/aac-64
 #EXTINF:-1,Радио Рекорд Technopop - 0 - The Russian Federation -
 http://radiorecord.hostingradio.ru/technopop96.aacp
 #EXTINF:-1,Радио Рекорд Tropical - 0 - The Russian Federation -

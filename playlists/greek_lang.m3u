@@ -1,20 +1,20 @@
 #EXTM3U
-#EXTINF:-1,Zucca Radio
-https://stream.zuccaradio.com/stream
-#EXTINF:-1,Mancode Radio
-http://comet.shoutca.st:8366/
-#EXTINF:-1,Laikos FM
-https://netradio.live24.gr/laikos876
 #EXTINF:-1,1055 Rock Radio
 http://radio.1055rock.gr:30000/1055
 #EXTINF:-1,4U Radio
 https://netradio.live24.gr/4uradio931
+#EXTINF:-1,5
+http://solid1.streamupsolutions.com:14456/
 #EXTINF:-1,80sManiaradio
 http://158.69.114.190:8065/stream
 #EXTINF:-1,918 Traffic FM
 http://s5.onweb.gr:8506
 #EXTINF:-1,985 NRG FM
 http://eco.onestreaming.com:8452/stream.mp3
+#EXTINF:-1,987
+http://eco.onestreaming.com:8667/stream/
+#EXTINF:-1,995
+http://s7.myradiostream.com:10432/
 #EXTINF:-1,Akroama FM
 http://s1.onweb.gr:8066/
 #EXTINF:-1,Akroama Radio
@@ -147,6 +147,8 @@ http://s3.onweb.gr:8480
 http://sc2.streamwithq.com:8040/stream/.
 #EXTINF:-1,Fly Radio
 http://eco.onestreaming.com:8272/
+#EXTINF:-1,FM
+http://sc2.streamwithq.com:8052/
 #EXTINF:-1,FM Life 1053
 http://s6.onweb.gr:8044/
 #EXTINF:-1,Focus 888
@@ -217,6 +219,8 @@ http://s1.onweb.gr:8028/
 http://s3.onweb.gr:8472/stream.mp3
 #EXTINF:-1,L Radio 875
 http://s3.onweb.gr:8472/
+#EXTINF:-1,Laikos FM
+https://netradio.live24.gr/laikos876
 #EXTINF:-1,Lakka Souli Radio
 http://eco.onestreaming.com:8286/
 #EXTINF:-1,Lamia FM 1
@@ -255,6 +259,8 @@ http://sc2.streamwithq.com:8054/?
 http://live.magicfmagrinio.net:9500/stream.mp3
 #EXTINF:-1,Mana Ellada
 http://cast.radiohost.ovh:9066/stream.mp3
+#EXTINF:-1,Mancode Radio
+http://comet.shoutca.st:8366/
 #EXTINF:-1,Master FM
 http://streaming.468.gr:9902/
 #EXTINF:-1,Maximum FM 936
@@ -533,8 +539,6 @@ http://radio.ezhellas.com:30570/zbutsam/
 http://eco.onestreaming.com:8010/
 #EXTINF:-1,TOPFM 1064
 http://s6.onweb.gr:8012/stream
-#EXTINF:-1,Traffic FM
-http://s5.onweb.gr:8506/
 #EXTINF:-1,Trance Athens Radio
 https://cast.streams.ovh:8008/stream
 #EXTINF:-1,Trikala Fm Topiki Radiofonia
@@ -555,6 +559,8 @@ https://ice.streams.ovh/volosrtv
 http://51.255.235.165:5160/stream
 #EXTINF:-1,Zbutsam Radio
 http://noc.ezhellas.com:30570/stream.mp3
+#EXTINF:-1,Zucca Radio
+https://stream.zuccaradio.com/stream
 #EXTINF:-1,ερτ-πρωτο
 https://radiostreaming.ert.gr/ert-proto
 #EXTINF:-1,εύδιος-λιμήν
@@ -563,12 +569,6 @@ http://eco.onestreaming.com:8650/
 http://eco.onestreaming.com:8498/
 #EXTINF:-1,ι-μ-φθιώτιδας
 http://eco.onestreaming.com:8264/
-#EXTINF:-1,5
-http://solid1.streamupsolutions.com:14456/
-#EXTINF:-1,FM
-http://sc2.streamwithq.com:8052/
-#EXTINF:-1,987
-http://eco.onestreaming.com:8667/stream/
 #EXTINF:-1,πρακτορείο
 http://s3.onweb.gr:8436/
 #EXTINF:-1,ραδιο-αιολος
@@ -577,7 +577,5 @@ http://eco.onestreaming.com:8552/
 http://s2.e-resellers.gr:8076/
 #EXTINF:-1,ράδιο-σάμος
 http://everest.streams.ovh:1850/stream
-#EXTINF:-1,995
-http://s7.myradiostream.com:10432/
 #EXTINF:-1,χρώμα
 https://hroma1058thess.live24.gr/hroma1058thess

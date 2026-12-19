@@ -1,3 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/44812.png",Radio 1
+#EXTINF:-1,Polynésie 1ère
+https://polynesie.ice.infomaniak.ch/polynesie-128.mp3?n=4b1fa9032db0d98c1a58
+#EXTINF:-1,Polynesie Première
+https://polynesie.ice.infomaniak.ch/polynesie-128.mp3?n=fb5f6fa4d3003b6e817f
+#EXTINF:-1,Radio 1
 https://stream.radio1.ch/128k?1658999243955
+#EXTINF:-1,Tahiti Web Radio
+http://s10.myradiostream.com/:36098/listen.mp3?n=24efecef300f1c3d225c

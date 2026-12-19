@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1,0nlineradio 2000er
+https://0nlineradio.stream42.radiohost.de/0r-2000er?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTA5MTAxJmQ9YTYxODUzMWI4MDdkOTlkMWI0ODM
 #EXTINF:-1,Antenne Niederrhein – Dein 2000er Radio
 https://rnrw.stream43.radiohost.de/rnrw-deinradio03_mp3-192?sid=0182&kombi=funkkombiwest&ar-distributor=ffa0&upd-meta&upd-scheme=https&ref=ffa0&amsparams=ffa0&_art=dD0xNzkyOTA5MTAyJmQ9ZTkyODcxOGU5YWNiNGMxZjZlMzk
 #EXTINF:-1,Antenne Unna – Dein 2000er Radio
@@ -9,6 +11,10 @@ https://irmedia.streamabc.net/irm-channel18-mp3-192-5467655?sABC=5rp3n216%231%23
 https://eifelhitradio.stream.laut.fm/eifelhitradio?t302=2026-10-25_07-13-15&uuid=e0685b3a-ed67-766b-3acd-fc55045af365
 #EXTINF:-1,FFH Die 2000er
 https://mp3.ffh.de/ffhchannels/hq2000er.aac
+#EXTINF:-1,MDR JUMP
+https://radio-hls.mdr.de/hls/live/2112904/mdr-284320-0-hls/index.m3u8
+#EXTINF:-1,MDR JUMP - Im Osten zu Hause und immer deine Lieblingshits!
+https://mdr-radio-hls.akamaized.net/hls/live/2112904/mdr-284320-0-hls/index.m3u8
 #EXTINF:-1,MineMusic – 2000er Hits
 https://minemusic-2000er.stream.laut.fm/minemusic-2000er?t302=2026-10-25_07-13-15&uuid=11da961e-82b0-9699-a5cc-04cdfcf2ad52
 #EXTINF:-1,Radio Bergstadt
@@ -49,6 +55,8 @@ https://rnrw.stream43.radiohost.de/rnrw-deinradio03_mp3-192?addradio&sid=01b1&up
 https://rnrw.stream12.radiohost.de/rnrw-deinradio03_mp3-192?sid=01ab&kombi=westfunk&ar-distributor=ffa0&upd-meta&upd-scheme=https&ref=ffa0&amsparams=ffa0&_art=dD0xNzkyOTA5MTA0JmQ9MDYyZTFjYjgwNzA4NmE1ZWY2MTA
 #EXTINF:-1,Radio WAF – Dein 2000er Radio
 https://rnrw.stream01.radiohost.de/rnrw-deinradio03_aac-64?sid=01be&kombi=owlplus&ar-distributor=f0b7&upd-meta&upd-scheme=https&ref=f0b7&amsparams=f0b7&_art=dD0xNzkyOTA5MTAyJmQ9NjkxNzExYzhlZWM3MWJkZjg5ZGU
+#EXTINF:-1,RPR1. 2000er Dance
+https://audiotainment-sw.streamabc.net/atsw-rpr1webradio-aac-128-3481640?sABC=6nqq9r03%231%23gjy%23zc3&aw_0_1st.playerid=mp3&amsparams=playerid:mp3;skey:1792908803
 #EXTINF:-1,RPR1. Flashback
 https://audiotainment-sw.streamabc.net/atsw-flashback-mp3-128-3846633?sABC=6nqq9qsr%230%23p93p65o94pn950qsn42r6686665q4nqq%23yvirbayvarenqvb&aw_0_1st.playerid=liveonlineradio&amsparams=playerid:liveonlineradio;skey:1792908798
 #EXTINF:-1,Salzburg
@@ -57,11 +65,3 @@ https://salzburg.stream.laut.fm/salzburg?t302=2026-10-25_07-13-18&uuid=ff8b88c4-
 http://rtlberlin.streamabc.net/rtlb-spreeradio2000s-mp3-192-7104426?sABC=6nqq9qsr%230%23536939p8so5np51315nn082722q367ro%23yvirbayvarenqvb.arg&aw_0_1st.playerid=liveonlineradio.net&amsparams=playerid:liveonlineradio.net;skey:1792908798
 #EXTINF:-1,Welle Niederrhein – Dein 2000er Radio
 https://rnrw.stream43.radiohost.de/rnrw-deinradio03_mp3-192?addradio&sid=0188&upd-meta&upd-scheme=https&_art=dD0xNzkyOTA5MTAyJmQ9ZTkyODcxOGU5YWNiNGMxZjZlMzk
-#EXTINF:-1,MDR JUMP
-https://radio-hls.mdr.de/hls/live/2112904/mdr-284320-0-hls/index.m3u8
-#EXTINF:-1,0nlineradio 2000er
-https://0nlineradio.stream42.radiohost.de/0r-2000er?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTA5MTAxJmQ9YTYxODUzMWI4MDdkOTlkMWI0ODM
-#EXTINF:-1,RPR1. 2000er Dance
-https://audiotainment-sw.streamabc.net/atsw-rpr1webradio-aac-128-3481640?sABC=6nqq9r03%231%23gjy%23zc3&aw_0_1st.playerid=mp3&amsparams=playerid:mp3;skey:1792908803
-#EXTINF:-1,MDR JUMP - Im Osten zu Hause und immer deine Lieblingshits!
-https://mdr-radio-hls.akamaized.net/hls/live/2112904/mdr-284320-0-hls/index.m3u8
