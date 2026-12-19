@@ -15,6 +15,8 @@ http://burningheart.stream.laut.fm/burningheart
 http://cashmereradio.out.airtime.pro:8000/cashmereradio_a
 #EXTINF:-1,Concertzender - X-Rated
 https://streams.greenhost.nl:8006/concertzenderlive
+#EXTINF:-1,Concertzender X-Rated
+http://streams.greenhost.nl:8080/concertzenderlive
 #EXTINF:-1,deadradio
 http://deadradio.stream.laut.fm/deadradio
 #EXTINF:-1,Digital Fm
@@ -55,6 +57,8 @@ http://inbetween.stream.laut.fm/inbetween
 http://jazzpages-fm.stream.laut.fm/jazzpages-fm
 #EXTINF:-1,jus
 http://jus.stream.laut.fm/jus
+#EXTINF:-1,Kanal 103 - Skopje
+http://radiostream.neotel.mk/kanal103
 #EXTINF:-1,La Inolvidable (Perote) - 101.1 FM - XHPER-FM - RRADIOTL, A.C. - Perote, VE
 https://streaming.servicioswebmx.com/8078/stream
 #EXTINF:-1,laut.fm Freakout
@@ -74,6 +78,8 @@ http://oliverbartels.stream.laut.fm/oliverbartels
 #EXTINF:-1,otticfm
 http://otticfm.stream.laut.fm/otticfm
 #EXTINF:-1,Path through the Forest
+https://paththroughtheforest.stream.laut.fm/path_through_the_forest?t302=2026-01-14_23-22-56
+#EXTINF:-1,Path through the Forest
 https://paththroughtheforest.stream.laut.fm/path_through_the_forest?t302=2023-04-25_19-31-44&uuid=425515d4-2089-4125-9a35-df47161adb4a
 #EXTINF:-1,prettyinnoise
 http://prettyinnoise.stream.laut.fm/prettyinnoise
@@ -85,11 +91,15 @@ http://progalley.stream.laut.fm/progalley?t302=2023-04-25_19-39-02&uuid=1b5ffa25
 https://control-panel.cloudl2mr.com/
 #EXTINF:-1,Radio Stream Ottawa
 http://radiostreamottawa.listen2myradio.com/
+#EXTINF:-1,SomaFM Sonic Universe (128k MP3)
+https://ice5.somafm.com/sonicuniverse-128-mp3
 #EXTINF:-1,SomaFM Sonic Universe 128k AAC+
 https://ice2.somafm.com/sonicuniverse-128-aac
 #EXTINF:-1,SomaFM Sonic Universe 64k AAC+
 https://ice2.somafm.com/sonicuniverse-64-aac
 #EXTINF:-1,tango nuevo
 http://tango-nuevo.stream.laut.fm/tango-nuevo
+#EXTINF:-1,The Tube | NTS
+https://audio-edge-qse4n.yyz.g.radiomast.io/4983780e-6e6d-4a8b-9b68-8c4d6bdb86dc
 #EXTINF:-1,The Tube | NTS
 https://audio-edge-vqwx4.yyz.g.radiomast.io/4983780e-6e6d-4a8b-9b68-8c4d6bdb86dc

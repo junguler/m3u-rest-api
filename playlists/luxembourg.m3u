@@ -29,6 +29,8 @@ http://server4.streamserver24.com:26607
 https://radio.gen.dance/radio/8030/mobile
 #EXTINF:-1,dimension live
 https://stream2.svrdedicado.org/8182/stream
+#EXTINF:-1,Eldo Radio
+https://generationfm-underground.ice.infomaniak.ch/generationfm-underground-high.mp3
 #EXTINF:-1,Eldoradio
 https://stream.eldo.lu/data/live/radio/eldo/playlist.m3u8
 #EXTINF:-1,ELDORADIO - Alternative Channel
@@ -51,6 +53,8 @@ https://sc.bce.lu/eldo90s
 https://stream.eldo.lu/data/live/radio/eldo90s/playlist.m3u8
 #EXTINF:-1,Eldoradio Alternative
 https://stream.eldo.lu/data/live/radio/eldoalt/playlist.m3u8
+#EXTINF:-1,EldoRadio Alternative
+https://sc.bce.lu/eldoalt
 #EXTINF:-1,Eldoradio Chill
 https://stream.eldo.lu/data/live/radio/eldochill/playlist.m3u8
 #EXTINF:-1,EldoRadio Live
@@ -73,8 +77,12 @@ http://100komma7.stream11.radiohost.de/100komma7-100komma7_mp3-320?addradio&agen
 https://freefm80.radioca.st/stream?sid=1
 #EXTINF:-1,Free FM Classics
 https://xxdelgado.radioca.st/stream
+#EXTINF:-1,Free FM Gaita Venezuela
+https://gaita.radioca.st/stream
 #EXTINF:-1,Free FM Rock
 https://freefmrock.radioca.st/stream
+#EXTINF:-1,Free FM World
+https://rocafmadrid.radioca.st/stream
 #EXTINF:-1,Free Radio Luxembourg - Luxembourg - Luxembourg City
 https://listen.radioking.com/radio/66160/stream/137599
 #EXTINF:-1,Free Radio Luxembourg (FRL)
@@ -85,8 +93,6 @@ https://listen.radioking.com/radio/66160/stream/103807
 http://rtlberlin.streamabc.net/rtlb-rtldebestehits-aacplus-64-5270603?sABC=6nqr6163%230%23p177788soq53oq7osnp7n360r7o0r560%23EnqvbQR&aw_0_1st.playerid=RadioDE&amsparams=playerid:RadioDE;skey:1792958819
 #EXTINF:-1,Generation Dance Radio
 https://radio.gen.dance/radio/8030/hd
-#EXTINF:-1,Gutt Laun
-https://sc.bce.lu/eldoalt
 #EXTINF:-1,Helix Radio
 http://51.255.235.165:5164/
 #EXTINF:-1,Hot Hits UK Listen live
@@ -129,12 +135,18 @@ https://radio-jodlerwirt.stream.laut.fm/radio-jodlerwirt
 http://100komma7.stream11.radiohost.de/100komma7-100komma7_mp3-128?addradio&agend=true&upd-meta&upd-scheme=http&_art=dD0xNzkyOTU5MDM5JmQ9NDM1ZWFlMGM5YWQ1ZDIwZjA0ZjI
 #EXTINF:-1,Radio 100,7
 https://100komma7.stream11.radiohost.de/100komma7-100komma7_mp3-320?agend=true&upd-meta&upd-scheme=https&ref=mp3&amsparams=mp3&_art=dD0xNzkyOTU5MDkxJmQ9NGQwMzlhOGRlOGRlNjYzM2NhNDM
+#EXTINF:-1,radio 100,7
+http://100komma7.stream38.radiohost.de/100komma7-100komma7_mp3-128?addradio&agend=true&upd-meta&upd-scheme=http&_art=dD0xNzkyOTE1MTc2JmQ9YzA2YTdjNTRmNDQxNDNlODExYjE
+#EXTINF:-1,Radio 100,7
+https://100komma7.stream38.radiohost.de/100komma7-100komma7_mp3-128?addradio&agend=true&upd-meta&upd-scheme=https&_art=dD0xNzkyOTE1MTgwJmQ9MGM3YTFhMzIwZWEyNGU1OGYzOTE
 #EXTINF:-1,Radio 100.7 FM
 http://100komma7.stream11.radiohost.de/100komma7-100komma7_mp3-320?agend=true&upd-meta&upd-scheme=http&ref=mp3&amsparams=mp3&_art=dD0xNzkyOTU5MDc1JmQ9ODJiZWM4ZTc1YTQ2MWU0YTkyNjE
 #EXTINF:-1,Radio 100.7 FM radio
 https://100komma7.stream11.radiohost.de/100komma7-100komma7_mp3-128?addradio&agend=true&upd-meta&upd-scheme=https&_art=dD0xNzkyOTU5MTE3JmQ9NDIyZGUxODlmZDcxMWQ2OTVhYTA
 #EXTINF:-1,Radio 100komma7
 https://100komma7.stream11.radiohost.de/100komma7-100komma7_mp3-128?agend=true&upd-meta&upd-scheme=https&ref=mp3&amsparams=mp3&_art=dD0xNzkyOTU5MDM3JmQ9NDFhYTkzYmEwYzhhNjU4YTM0YWU
+#EXTINF:-1,Radio 100komma7
+https://100komma7.stream38.radiohost.de/100komma7-100komma7_mp3-128?agend=true&upd-meta&upd-scheme=https&ref=mp3&amsparams=mp3&_art=dD0xNzkyOTE1MTc1JmQ9NmY5M2QzYjJmOWVjNmUyYWQ0NmI
 #EXTINF:-1,RADIO 20.21
 https://sonic.servsonic.com/8020/stream
 #EXTINF:-1,Radio Ara
@@ -265,5 +277,7 @@ http://rtlberlin.streamabc.net/rtlb-schlagerliebe-mp3-192-5382470?sABC=6nqr6111%
 https://sc.rtl.lu/rtltoday
 #EXTINF:-1,RTL Today Radio – Luxembourg – LU
 https://stream.rtl.lu/data/live/radio/rtltoday/playlist.m3u8
+#EXTINF:-1,SR Fernsehen HD
+https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
 #EXTINF:-1,trickster Real Music Listen live
 https://trickster.stream.laut.fm/trickster?ref=radiode&uuid=8787ac4c-cd94-d9e5-2701-7729f216cfec&t302=2026-10-25_21-06-04

@@ -9,6 +9,8 @@ http://iskon2b.out.airtime.pro:8000/iskon2b_a?n=220790a40897bc398251
 http://hot.out.airtime.pro:8000/hot_a?n=0d35e997e37947b25851
 #EXTINF:-1,2B! Radio Sangam Shri Ram
 http://dard.out.airtime.pro:8000/dard_a?n=d21c952efaa191414c5c
+#EXTINF:-1,60 NORTH RADIO - FLAC
+https://r5.zetcast.net/flac
 #EXTINF:-1,ABP Majha
 https://abp-i.akamaihd.net/hls/live/765531/abpmajha/master.m3u8
 #EXTINF:-1,ABP News
@@ -71,6 +73,8 @@ http://37.59.41.148:7764/
 http://cassini.shoutca.st:8605/stream
 #EXTINF:-1,Ezhisai FM
 https://listen.openstream.co/3506/audio
+#EXTINF:-1,flac
+https://stream.radioparadise.com/mellow-flac
 #EXTINF:-1,Fnf.Fm Hindi
 http://192.99.8.192:5032/stream?n=6b4c572559f1554f369a
 #EXTINF:-1,Gurbani Kirtan
@@ -103,6 +107,12 @@ https://icecast.bkwsu.eu/radio-awaz-pune.mp3
 http://85.25.185.202:8055/
 #EXTINF:-1,Radio Beat Extra
 http://strw3.openstream.co/678?aw_0_1st.collectionid%3D4172%26stationId%3D4172%26publisherId%3D702%26k%3D1792962796
+#EXTINF:-1,Radio BluesFlac
+https://audio-edge-qse4n.yyz.g.radiomast.io/radioblues-flac
+#EXTINF:-1,Radio Bluesflac
+https://audio-edge-jfbmv.sin.d.radiomast.io/radioblues-flac?t=nightvision%3Fs%3D88baf5be-4b2d-416a-afc6-b0d9be7c9f1e
+#EXTINF:-1,Radio Club 80 Trance FLAC
+https://stream.radioclub80.cl:8050/trance80.flac
 #EXTINF:-1,Radio Daijiworld
 https://24293.live.streamtheworld.com/SAM08AAC013_SC
 #EXTINF:-1,Radio Islam
@@ -115,6 +125,8 @@ http://dreamsiteradiocp.com:8002/
 http://85.25.185.202:8134/stream
 #EXTINF:-1,RASONIC RADIO 105.3 FM
 https://us5new.listen2myradio.com:2199/start/rasonic/
+#EXTINF:-1,Royalty Free Music 24/7 - Ogg FLAC - Lossless Stereo
+https://audio-edge-qse4n.yyz.g.radiomast.io/ref-lossless-ogg-flac-stereo
 #EXTINF:-1,Sai Global Harmony
 http://stream.radiosai.net:8002/
 #EXTINF:-1,Shakthi 104.1 Tamil FM
@@ -131,6 +143,8 @@ http://live.tamilkuyilradio.com:8095/
 http://s3.yesstreaming.net:7019/thayagam48K
 #EXTINF:-1,Traditores Radio
 http://158.69.227.214:8125/
+#EXTINF:-1,TrancePulse [FLAC]
+http://stream.trance.ie:8000/tpmixes
 #EXTINF:-1,V V Radio
 http://music2.vvradio.co.in:2802/stream2
 #EXTINF:-1,Virijallu FM

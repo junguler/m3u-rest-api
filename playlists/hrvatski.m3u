@@ -3,6 +3,8 @@
 https://ec2s.crolive.com.hr:2535/stream
 #EXTINF:-1,Antena Zagreb
 http://live.antenazagreb.hr:8000/
+#EXTINF:-1,ARTPOP Rijeka
+http://radioartpop.listen2myradio.com
 #EXTINF:-1,BIR
 http://188.40.62.20:8090/stream
 #EXTINF:-1,bravo!
@@ -19,6 +21,16 @@ http://c5.hostingcentar.com:8442/
 http://streams.extrafm.hr:8110/
 #EXTINF:-1,FolkyTon
 https://ec2s.crolive.com.hr:6035/stream
+#EXTINF:-1,Free FM 80s
+https://freefm80.radioca.st/stream?sid=1
+#EXTINF:-1,Free FM Classics
+https://xxdelgado.radioca.st/stream
+#EXTINF:-1,Free FM Gaita Venezuela
+https://gaita.radioca.st/stream
+#EXTINF:-1,Free FM Rock
+https://freefmrock.radioca.st/stream
+#EXTINF:-1,Free FM World
+https://rocafmadrid.radioca.st/stream
 #EXTINF:-1,Gradski radio Virovitica
 http://85.17.172.242:8040/live.mp3
 #EXTINF:-1,Happy FM, Velika Gorica
@@ -26,11 +38,19 @@ http://c5.hostingcentar.com:9543/
 #EXTINF:-1,HIT Radio, Sinj
 http://s8.iqstreaming.com:8012/stream.mp3
 #EXTINF:-1,HRT - HR1
+https://25643.live.streamtheworld.com/PROGRAM1.mp3
+#EXTINF:-1,HRT - HR1
 https://23623.live.streamtheworld.com/PROGRAM1.mp3
+#EXTINF:-1,HRT - HR2
+https://23613.live.streamtheworld.com/PROGRAM2.mp3
 #EXTINF:-1,HRT - HR2
 https://29341.live.streamtheworld.com/PROGRAM2.mp3
 #EXTINF:-1,HRT - HR3
+https://23623.live.streamtheworld.com/PROGRAM3.mp3
+#EXTINF:-1,HRT - HR3
 https://29083.live.streamtheworld.com/PROGRAM3.mp3
+#EXTINF:-1,HRT - Radio Sljeme
+https://25633.live.streamtheworld.com/SLJEME.mp3
 #EXTINF:-1,HRT - Radio Sljeme
 https://25603.live.streamtheworld.com/SLJEME.mp3
 #EXTINF:-1,Hrvatski Radio Krugoval - Kassel
@@ -47,6 +67,8 @@ https://klfmorgborg.radioca.st/
 http://65.108.124.70:9294/stream
 #EXTINF:-1,mojRADIO
 http://live.mojradio.hr:8194/
+#EXTINF:-1,Narodni Radio Goga
+http://cmr-hosting.com:8440/stream
 #EXTINF:-1,Narodni Radio Goga
 https://cmr-hosting.com:7013/
 #EXTINF:-1,Novi Radio
@@ -139,6 +161,10 @@ https://chopin.bizmusic.net/radio/8030/radio.mp3
 http://176.9.113.180:8084/stream
 #EXTINF:-1,Radio More
 https://s5.radio.co/s8cf5effc6/listen
+#EXTINF:-1,Radio Mreznica
+https://stream3.dns69it.com/*.mp3
+#EXTINF:-1,Radio Narodni
+http://live.narodni.hr:8063/
 #EXTINF:-1,Radio Nova Gradiška
 http://comet.shoutca.st:8050/stream
 #EXTINF:-1,Radio Ogulin
@@ -173,6 +199,8 @@ http://c5.hostingcentar.com:8092/stream
 http://s8.iqstreaming.com:8026/stream
 #EXTINF:-1,Radio Srce Posavine
 http://s2.free-shoutcast.com:18246/
+#EXTINF:-1,RADIO SRCE ZAGORJA
+http://shaincast.caster.fm:30175/listen.mp3?authn4b24db4fbc5e04d47d2734752dee2677
 #EXTINF:-1,Radio Stubica
 http://radiostubica.hc.hr:7010/&amptype=mp3
 #EXTINF:-1,Radio Sunce, Split
@@ -187,6 +215,8 @@ https://ec2s.crolive.com.hr:2265/stream
 https://ec2s.crolive.com.hr:1690/stream
 #EXTINF:-1,Rmb Marija Bistrica
 http://178.218.163.171:8024/stream
+#EXTINF:-1,Room FM
+http://65.108.198.245:8856/;
 #EXTINF:-1,Sjeverni.FM
 https://live.sjeverni.fm/radio/8000/radio.mp3
 #EXTINF:-1,Slavonski Radio

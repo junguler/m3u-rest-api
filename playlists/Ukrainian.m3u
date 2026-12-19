@@ -99,8 +99,6 @@ https://765211.live.tvstitch.com/playlist.m3u8?source=aHR0cHM6Ly9zdHJlYW12aWRlby
 http://onair.lviv.fm:8000/lviv.fm
 #EXTINF:-1,lyuks-fm
 https://765211.live.tvstitch.com/stream.m3u8?&m=aHR0cHM6Ly9zdHJlYW12aWRlby5sdXhuZXQudWEvbHV4X2Fkdi9tYXN0ZXIubTN1OA==&u=&channel=luxfm
-#EXTINF:-1,MAXIMUM
-https://lux.radio.tvstitch.com/kyiv/max_adv_sd
 #EXTINF:-1,Maximum
 https://765211.live.tvstitch.com/playlist.m3u8?source=aHR0cHM6Ly9zdHJlYW12aWRlby5sdXhuZXQudWEvbWF4aW11bV9hZHYvaW5kZXgubTN1OA==&w=1280&h=720&master=maximum&client=&session=bda6b8b506aac596d681e44cf0387d48&ott_provider_id=765211&bitrate=128000&variant=0&alt_audio=0
 #EXTINF:-1,MFM 912
@@ -321,6 +319,8 @@ http://radio.nrcu.gov.ua:8000/ur1-kh-mp3
 http://radio.nrcu.gov.ua:8000/ur1-rv-mp3
 #EXTINF:-1,UAFM
 http://live.uafm.org:9001/uafm
+#EXTINF:-1,Ucrania FM
+https://sonicpanel.streaming10.net:8084/stream
 #EXTINF:-1,Ukraine 112 TV
 http://app.live.112.events/hls/112hd_mid/index.m3u8
 #EXTINF:-1,Ukrainian radio Ltava
@@ -365,6 +365,8 @@ http://radio.ukr.radio:8000/ur4-mp3-m
 http://radio.ukr.radio:8000/rui-aacp-ulow
 #EXTINF:-1,Голос надії,,
 https://s4.radio.co/s052c88338/listen
+#EXTINF:-1,Громадське радіо
+https://hromadske.radio/radio_https_upstream
 #EXTINF:-1,Житомирська хвиля
 http://radio.nrcu.gov.ua:8000/ur1-zt-aacplus
 #EXTINF:-1,Закарпаття FM
@@ -423,6 +425,8 @@ https://s3.radio.co/sa3e464c40/listen
 https://stream.appradiofm.com/stream?url=http://noasrv.caster.fm:10001/live
 #EXTINF:-1,Радіо Канал Благодаті
 http://noasrv.caster.fm:10001/live
+#EXTINF:-1,Радіо Київстар Chill & Lounge
+https://radio.kyivstar.ua/stream/chill/master.m3u8
 #EXTINF:-1,Радіо Київстар Electro
 https://radio.kyivstar.ua/stream/elektro/master.m3u8
 #EXTINF:-1,Радіо Київстар Golden Hits
@@ -431,6 +435,14 @@ https://radio.kyivstar.ua/stream/gold/master.m3u8
 https://radio.kyivstar.ua/stream/sport/master.m3u8
 #EXTINF:-1,Радіо Київстар Made in Ukraine
 https://radio.kyivstar.ua/stream/ukraine/master.m3u8
+#EXTINF:-1,Радіо Київстар Retro
+https://radio.kyivstar.ua/stream/retromusic/master.m3u8
+#EXTINF:-1,Радіо Київстар Rock
+https://radio.kyivstar.ua/stream/rock/master.m3u8
+#EXTINF:-1,Радіо Київстар Urban
+https://radio.kyivstar.ua/stream/rap/master.m3u8
+#EXTINF:-1,Радіо Київстар World Charts
+https://radio.kyivstar.ua/stream/worldchart/master.m3u8
 #EXTINF:-1,Радіо Київстар. Top Hits
 https://radio.kyivstar.ua/stream/tophits/master.m3u8
 #EXTINF:-1,Радіо Культура
@@ -445,6 +457,8 @@ http://radio.ukr.radio:8000/ur3-mp3
 http://radio.ukr.radio:8000/ur3-aacplus-l
 #EXTINF:-1,Радіо Лампа
 https://cast.gossdhosting.com/listen/radio_lampa/radio.mp3
+#EXTINF:-1,Радіо Максимум
+https://lux.radio.tvstitch.com/kyiv/max_adv_sd
 #EXTINF:-1,Радіо Максимум
 http://lux.radio.tvstitch.com/kyiv/max_adv_hd
 #EXTINF:-1,Радіо Максимум 94.2

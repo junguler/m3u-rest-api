@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1,106.7 Hot FM Agoo
+http://88.99.195.180:8027/stream
+#EXTINF:-1,90.5 Hot FM Baguio
+http://148.251.43.149:8675/stream
 #EXTINF:-1,Arctic Outpost Radio
 https://radio.streemlion.com:3715/stream?n=aad0e0d21f35745df64f
 #EXTINF:-1,Bandit
@@ -11,6 +15,16 @@ https://streams.radio.co/s07e510a23/listen
 https://lyd.radioene.no/elverum.mp3
 #EXTINF:-1,FM 8000 Bodø
 https://radio8000.radioca.st/radio8000
+#EXTINF:-1,Free FM 80s
+https://freefm80.radioca.st/stream?sid=1
+#EXTINF:-1,Free FM Classics
+https://xxdelgado.radioca.st/stream
+#EXTINF:-1,Free FM Gaita Venezuela
+https://gaita.radioca.st/stream
+#EXTINF:-1,Free FM Rock
+https://freefmrock.radioca.st/stream
+#EXTINF:-1,Free FM World
+https://rocafmadrid.radioca.st/stream
 #EXTINF:-1,Gudbrandsdal Radioen
 https://lyd.radioene.no/gdal.mp3
 #EXTINF:-1,Guovdageainnu Lagasradio

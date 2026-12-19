@@ -1,10 +1,14 @@
 #EXTM3U
+#EXTINF:-1,1LIVE Fiehe
+http://d131.rndfnk.com/ard/wdr/1live/chillout/mp3/128/stream.mp3?cid=01GRBW9YMFF3AKBC3JQ513E69J&sid=2R8xbmrjVGTxchm1HrD3Pzub5y7&token=NCiF1Ti5m7qLACdXj8jEmbKAc_6QfJbGrS8v7DTWjwI&tvf=wnrPsd0-aBdkMTMxLnJuZGZuay5jb20
 #EXTINF:-1,all wat gaud is
 http://all-wat-gaud-is.stream.laut.fm/all-wat-gaud-is
 #EXTINF:-1,an ro art
 http://an-ro-art.stream.laut.fm/an-ro-art
 #EXTINF:-1,braintrip radio
 http://braintrip-radio.stream.laut.fm/braintrip-radio
+#EXTINF:-1,ByteFM | HH-UKW
+http://bytefm.stream18.radiohost.de/bytefm-hamburg_mp3-128?addradio&_art=dD0xNzkyOTEzMTA4JmQ9NjVkNTBjZWExZjNmOTcyOTY5MjM&upd-meta&upd-scheme=http
 #EXTINF:-1,disco old inn in aurich ostfriesland
 http://disco-old-inn-in-aurich-ostfriesland.stream.laut.fm/disco-old-inn-in-aurich-ostfriesland
 #EXTINF:-1,krautrocker
@@ -15,6 +19,12 @@ http://krautrockworld.stream.laut.fm/krautrockworld
 http://millennium.stream.laut.fm/millennium
 #EXTINF:-1,oldinn resort
 http://oldinn-resort.stream.laut.fm/oldinn-resort
+#EXTINF:-1,Progspectaculum
+https://progspectaculum.stream.laut.fm/progspectaculum?t302=2026-10-25_08-20-06&uuid=0b499e38-35e5-efe2-1701-9de29e9c7012
+#EXTINF:-1,Radio Sunrise
+http://streams.radiosunrise.de:8006/aac
+#EXTINF:-1,Radio Sunrise 202
+http://streams.radiosunrise.de:8006/mp3/
 #EXTINF:-1,reddrock
 http://reddrock.stream.laut.fm/reddrock
 #EXTINF:-1,rheydt

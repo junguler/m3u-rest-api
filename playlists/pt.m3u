@@ -19,6 +19,8 @@ https://27443.live.streamtheworld.com/RADIO_89FM_ADP.aac?n=07300bfae3f8080f92f2
 https://servidor40-4.brlogic.com:8044/live
 #EXTINF:-1,91 Rock - Curitiba web
 http://servidor40.brlogic.com:8044/live?n=68e6de1d9f5eaf9e0841
+#EXTINF:-1,91FM
+https://sp0.redeaudio.com/9878/stream?n=d756573136891da72384
 #EXTINF:-1,92 FM Porto Alegre
 https://1592747t.ha.azioncdn.net/primary/92fm.sdp/playlist.m3u8?n=298fb7203737f1916dea
 #EXTINF:-1,92.6FM
@@ -67,6 +69,10 @@ https://player.stream2.com.br/proxy/8382
 https://sp0.redeaudio.com/9870/stream
 #EXTINF:-1,Altitude FM
 http://centova.radio.com.pt:9034/
+#EXTINF:-1,Alto Tamega FM
+http://188.93.231.97:9300/?n=c9a210e3229a72ad0a57
+#EXTINF:-1,Alvor FM
+http://centova.radios.pt:8469/stream
 #EXTINF:-1,Alvorada FM 94.9
 https://27323.live.streamtheworld.com/RADIO_ALVORADAAAC_SC
 #EXTINF:-1,Ango Contactos
@@ -109,8 +115,6 @@ https://streaming-live.rtp.pt/liveradio/antena3madeira80a/playlist.m3u8?n=57bcc9
 http://centova.radio.com.pt:9456/?n=6737e888d069ac2ebe92
 #EXTINF:-1,Antena Minho
 http://centova.radios.pt:9464/
-#EXTINF:-1,Antena Sul
-https://nl.digitalrm.pt:8022/stream
 #EXTINF:-1,Antena Sul FM
 http://wz3.dnip.com.br/antenasulfmhd/antenasulfmhd.stream/playlist.m3u8
 #EXTINF:-1,antenAZero
@@ -211,6 +215,8 @@ https://player.xcast.com.br/proxy/11406
 http://centova.radio.com.pt:9466/?n=08bd20dc8e8b23f56f52
 #EXTINF:-1,Canal FM 100.5
 http://centova.radios.pt:9466/
+#EXTINF:-1,Cantinho dos Emigrantes
+https://cast.redewt.net:9825/stream?n=a7059022c2e0d103a37d
 #EXTINF:-1,Capão FM
 http://cast4.audiostream.com.br:8656/mp3
 #EXTINF:-1,Capim FM
@@ -287,6 +293,8 @@ https://stm47.stmsrv.com:16180/stream?n=3d52c11a6a8bb47c7a57
 https://s33.maxcast.com.br:8102/live?id=318579252156
 #EXTINF:-1,DCLM Radio - Portuguese
 https://airtime.dclm.org/radio/8110/portuguese?n=4e30bad5c3766e05aecd
+#EXTINF:-1,Deep in Radio
+http://s3.viastreaming.net:8525/?n=f5a619cf8cba5647ce26
 #EXTINF:-1,Diana FM
 http://centova.radio.com.pt:9460/
 #EXTINF:-1,Diana FM
@@ -393,6 +401,8 @@ http://wz4.dnip.com.br:13155/
 https://ec2.yesstreaming.net:3275/stream
 #EXTINF:-1,Goiás FM 104.9
 http://wz6.dnip.com.br/goiasfmradio/goiasfmradio.stream/playlist.m3u8
+#EXTINF:-1,GoloFM
+https://sp0.redeaudio.com/8154/stream?n=7a2db1a58defd00bd932
 #EXTINF:-1,Gospel FM
 http://shoutcast2.s12.com.br:16000/
 #EXTINF:-1,Gospel Mix SP
@@ -505,6 +515,8 @@ http://pannatal.jmvstream.com:8522/stream/?n=9d4846378902139a1001
 https://shout25.crossradio.com.br:24030//1?n=bca1e8fafdadbc86776a
 #EXTINF:-1,Kiss Fm 101.2
 https://nl.digitalrm.pt:8024/stream
+#EXTINF:-1,KLBS
+http://war.str3am.com:7770/klbs?n=77cec8346014af9e0224
 #EXTINF:-1,Kombination
 http://servidor25.brlogic.com:8164/live
 #EXTINF:-1,Kriola
@@ -579,6 +591,8 @@ http://stm5.xcast.com.br:9170/
 http://stm3.xcast.com.br:7612/
 #EXTINF:-1,Mega Hits
 https://29340.live.streamtheworld.com/MEGA_HITSAAC_SC
+#EXTINF:-1,Mega Hits
+https://29346.live.streamtheworld.com/MEGA_HITSAAC_SC
 #EXTINF:-1,Mega Hits Portugal
 https://25503.live.streamtheworld.com:443/MEGA_HITSAAC_SC?dist=onlineradiobox
 #EXTINF:-1,Mega Web Rádio
@@ -905,6 +919,8 @@ http://centova.radio.com.pt:9464/?n=53c25a7efd884b2eb86d
 http://centova.radios.pt:8565/
 #EXTINF:-1,Rádio Antena Sul - Almodôvar
 https://nl.digitalrm.pt:8014/stream
+#EXTINF:-1,Rádio Antena Sul - Viana do Alentejo
+https://nl.digitalrm.pt:8022/stream
 #EXTINF:-1,Rádio Arara FM 87.9
 http://stm15.xcast.com.br:6800/
 #EXTINF:-1,Radio Araticu FM
@@ -1025,6 +1041,8 @@ https://8533.brasilstream.com.br/stream
 http://cast2.hoost.com.br:9104/live
 #EXTINF:-1,RADIO BRAZIL
 https://servidor37-5.brlogic.com:8830/live
+#EXTINF:-1,Rádio Brigantia
+http://centova.radios.pt:8491/stream
 #EXTINF:-1,Rádio Cabrito
 http://sc.radiocabrito.com:13386/
 #EXTINF:-1,Radio Cachoeira AM
@@ -1129,12 +1147,16 @@ http://r18.ciclano.io:9693/stream
 http://whd1.webradios.com.br:8570/8570
 #EXTINF:-1,Rádio Cister
 http://centova.radio.com.pt:8453/?n=28a2be10c6f49582689f
+#EXTINF:-1,Rádio Cister FM
+http://centova.radio.com.pt:8453/
 #EXTINF:-1,Radio Classicos Sertanejos
 http://stm29.streaminghd.net.br:11554/
 #EXTINF:-1,Rádio Classics
 http://sv11.hdradios.net:7234/
 #EXTINF:-1,Radio CLima
 http://stm3.painelvox.com:6740/
+#EXTINF:-1,Rádio Club de Angra
+https://nl.digitalrm.pt:8104/stream
 #EXTINF:-1,Radio Clube
 https://audio.serv.pt/8020/stream.mp3?_=6
 #EXTINF:-1,Rádio Clube 98
@@ -1143,6 +1165,8 @@ http://srv05.brasilstream.com.br:9061/stream
 http://centova.radios.pt:9538/
 #EXTINF:-1,Rádio Clube Asas do Atlântico
 http://centova.radios.pt:9538/stream
+#EXTINF:-1,Rádio Clube da Covilhã
+http://centova.radios.pt:9450/
 #EXTINF:-1,Rádio Clube da Feira
 http://centova.radio.com.pt:9544/?n=e6cb04d199584612a8d4
 #EXTINF:-1,Radio Clube da Feira
@@ -1207,12 +1231,16 @@ http://cast.hoost.com.br:8602/live
 https://player.xcast.com.br/proxy/10908
 #EXTINF:-1,Rádio Condestável
 http://centova.radio.com.pt:8427/?n=688b43cbd6eef16a68fb
+#EXTINF:-1,Rádio Condestável
+http://centova.radio.com.pt:8427/
 #EXTINF:-1,Rádio Conectados
 https://servidor31-1.brlogic.com:8126/live
 #EXTINF:-1,Radio Congonhas 91.3 FM
 https://player.stream2.com.br/proxy/7036
 #EXTINF:-1,Radio Coração do Alentejo
 https://sonic.servsonic.com/8016/stream
+#EXTINF:-1,Rádio Cova da Beira
+http://centova.radios.pt:8467/
 #EXTINF:-1,Radio Criativa FM
 http://stm49.stmsrv.com:9452/stream?icy=http
 #EXTINF:-1,Rádio cristã Online
@@ -1265,6 +1293,8 @@ https://sonic.servsonic.com/8012/stream
 https://sonic.servsonic.com/8012/stream?1683801601025
 #EXTINF:-1,RADIO DU VALE
 http://stm6.painelvox.com:13468/
+#EXTINF:-1,Rádio Dueça
+http://109.71.41.6:8008/
 #EXTINF:-1,Rádio Educadora 1390 AM
 http://radio.caeteweb.com.br:8070/
 #EXTINF:-1,Radio Educadora 90.3 FM
@@ -1551,6 +1581,8 @@ https://8557.brasilstream.com.br/stream
 https://webradio.amsolution.com.br/radio/8320/lideranca
 #EXTINF:-1,Rádio Limite
 http://centova.radio.com.pt:9408/?n=9a55ee9a6753a3357f98
+#EXTINF:-1,Rádio Limite
+http://centova.radio.com.pt:9408/
 #EXTINF:-1,Radio Limite 89
 http://centova.radio.com.pt:9408/stream/
 #EXTINF:-1,Radio Linear
@@ -1617,6 +1649,8 @@ http://radio1.suaradionanet.net:10056/stream
 https://radiometalon.com/listen/radio_metal_on_the_heavy/radio.mp3
 #EXTINF:-1,Radio Metal On: 80s HNH
 https://radiometalon.com/radio/8030/radio.mp3
+#EXTINF:-1,Radio Metal On: The Brutal
+https://radiometalon.com/radio/8010/radio.mp3?n=2091df44d84956cf8c62
 #EXTINF:-1,Radio Metal On: The Heavy
 https://radiometalon.com/radio/8000/radio.mp3
 #EXTINF:-1,Rádio Metrópole 101.3 FM
@@ -1683,6 +1717,8 @@ https://radios.justweb.pt/8034/stream?n=773d94fd20b0eaf536f4
 https://radios.justweb.pt:7016/index
 #EXTINF:-1,Radio Nova
 http://centova.radios.pt:9528/?n=15875e0a1fbeca7fd55e
+#EXTINF:-1,Rádio Nova
+http://centova.radios.pt:9528/
 #EXTINF:-1,Rádio Nova 98.9 FM
 http://centova.radio.com.pt:9528/?n=b1db8486e186893ea17a
 #EXTINF:-1,Radio Nova Antena RNA
@@ -1809,6 +1845,10 @@ https://sslradio.servsonic.com/9308/
 http://sv15.hdradios.net:7432/stream
 #EXTINF:-1,Rádio Portugal Mais
 https://sv15.hdradios.net:7432/stream.nsv
+#EXTINF:-1,Radio Portugal Mais
+https://sv15.hdradios.net:7432/stream?n=2e2b0e8718ad895aee78
+#EXTINF:-1,Radio Portuguesa do Var
+https://sonic.servsonic.com:7003/?n=0312e65576561dfd7b71
 #EXTINF:-1,Rádio Positiva
 https://nl.digitalrm.pt:8016/stream
 #EXTINF:-1,Radio Pousada AM
@@ -1873,6 +1913,8 @@ https://22653.live.streamtheworld.com/RADIO_RENASCENCAAAC_SC
 https://23543.live.streamtheworld.com/RADIO_RENASCENCA_SC?dist=onlineradiobox
 #EXTINF:-1,Radio Renascença
 https://29339.live.streamtheworld.com/RADIO_RENASCENCA_SC?dist=radioly
+#EXTINF:-1,Rádio Renascença
+https://27953.live.streamtheworld.com/RADIO_RENASCENCAAAC_SC
 #EXTINF:-1,Rádio Riba – Távora
 http://centova.radio.com.pt:9542/
 #EXTINF:-1,Rádio Riba-Távora
@@ -2085,6 +2127,10 @@ http://109.71.41.6:8100/
 http://stm16.conectastm.com:7664/voltfm
 #EXTINF:-1,Radio Vox 1110 AM
 http://suaradio2.dyndns.ws:10531/stream
+#EXTINF:-1,Rádio Voz da Raia
+http://centova.radio.com.pt:8557/
+#EXTINF:-1,Rádio Voz da Ria
+http://centova.radios.pt:8541/stream/1/
 #EXTINF:-1,Radio Voz De Alenquer
 https://ec2.yesstreaming.net:3735/stream
 #EXTINF:-1,Radio Voz De Alenquer
@@ -2099,6 +2145,8 @@ https://sp0.redeaudio.com/8092/stream
 http://01.bitstreaming.info:8360/
 #EXTINF:-1,Radio Voz do Sorraia
 https://s01.transmissaodigital.com:7390/;
+#EXTINF:-1,Rádio Voz do Sorraia
+http://centova.radio.com.pt:8511/
 #EXTINF:-1,Radio Voz do Tua
 https://servidor37-3.brlogic.com:7128/live
 #EXTINF:-1,Radio Voz Profetica
@@ -2191,6 +2239,8 @@ http://s01.transmissaodigital.com:7404/
 https://stm28.srvaudio.com.br:9718/stream
 #EXTINF:-1,Regional FM 106.3
 http://08.stmip.net:7046/
+#EXTINF:-1,REWIND 2000s
+https://2000.streeemer.com/listen/2000s/radio.aac?n=78326d3f7a4aa9343457
 #EXTINF:-1,RFB - Rádio Fórum Boticas
 http://188.93.231.97:9300/
 #EXTINF:-1,RFI - Noticiário em Português
@@ -2207,14 +2257,22 @@ https://25653.live.streamtheworld.com/RFMAAC_SC
 https://rfm.lmn.fm/rfm.mp3
 #EXTINF:-1,RFM
 https://25443.live.streamtheworld.com/RFMAAC_SC
+#EXTINF:-1,RFM
+https://22343.live.streamtheworld.com/RFMAAC_SC
 #EXTINF:-1,RFM - 80's
 https://22603.live.streamtheworld.com/GR80SRFMAAC_SC
+#EXTINF:-1,RFM - 80's
+https://25223.live.streamtheworld.com/GR80SRFMAAC_SC
 #EXTINF:-1,RFM - Dancefloor
 https://29345.live.streamtheworld.com/DANCEONTHEFLOORAAC_SC
+#EXTINF:-1,RFM - Dancefloor
+https://29347.live.streamtheworld.com/DANCEONTHEFLOORAAC_SC
 #EXTINF:-1,RFM - Oceano Pacífico Online
 https://29339.live.streamtheworld.com/OCEANPACIFICAAC_SC
 #EXTINF:-1,RFM - On the Rock
 https://25453.live.streamtheworld.com/RFMONTHEROCKAAC_SC
+#EXTINF:-1,RFM - On the Rock
+https://22673.live.streamtheworld.com/RFMONTHEROCKAAC_SC
 #EXTINF:-1,RMP - Rádio Mundo Portugal
 http://sp0.redeaudio.com:8022/stream
 #EXTINF:-1,Rones FM
@@ -2269,6 +2327,8 @@ https://stream-icy.bauermedia.pt/smooth.aac
 https://stream-icy.bauermedia.pt/smooth.aac?n=115a258c8233f55d3d0e
 #EXTINF:-1,Smooth Jazz Portugal
 https://stream-hls.bauermedia.pt/smojazz.aac/playlist.m3u8?n=705d199c8ab34737254f
+#EXTINF:-1,SmoothFM Soul
+https://stream-icy.bauermedia.pt/smoothsoul.aac?n=68fbe260bf2abac1485d
 #EXTINF:-1,SmoothJazz Brasil
 http://ingest4sc.cdn.upx.com:8176
 #EXTINF:-1,Só Kakarecos Disco
@@ -2361,6 +2421,8 @@ http://centova.radio.com.pt:8243/?n=e8f2625cca73f83a9290
 http://centova.radio.com.pt:9470/?n=3de6b4a0a1779a1adea4
 #EXTINF:-1,TSF Rádio Notícias
 https://tsfdirecto.tsf.pt/tsfdirecto.mp3
+#EXTINF:-1,TSF Rádio Notícias
+http://tsfdirecto.tsf.pt/tsfdirecto.mp3
 #EXTINF:-1,Tucano FM
 http://centova13.ciclanohost.com.br:8056/stream?n=bda78d36bc21953c2c2b
 #EXTINF:-1,TugaFm
@@ -2383,6 +2445,8 @@ https://nl.digitalrm.pt:8110/stream
 http://paineldj.com.br:11738/stream.mp3
 #EXTINF:-1,Vale FM 87.9
 http://centova.euroti.com.br:8354/
+#EXTINF:-1,Valor Local
+https://sp0.redeaudio.com/8108/stream?n=7c2d0074e639f43f8544
 #EXTINF:-1,Vanguarda AM
 http://audio.flaresoft.com.br:9982/
 #EXTINF:-1,Vertentes FM
@@ -2441,6 +2505,8 @@ https://servidor32-1.brlogic.com:8044/live
 http://streaming19.hstbr.net:8228/live
 #EXTINF:-1,Woman Radio
 http://servidor18.brlogic.com:7682/live
+#EXTINF:-1,Wonder 80s
+https://80.streeemer.com/listen/80s/radio.mp3?n=d74e9ee27f9b89a6252a
 #EXTINF:-1,Xangri-Lá FM
 http://cast4.audiostream.com.br:8659/mp3
 #EXTINF:-1,Yesbananas Radio Web

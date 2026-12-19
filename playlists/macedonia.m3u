@@ -27,16 +27,16 @@ https://biserradioohrid.radioca.st/stream?type=httpu0026amp;nocache=1573
 https://born79.stream.laut.fm/born79?t302=2026-10-25_21-37-32&uuid=423f63cf-7097-00b7-4e37-5062f01a8279
 #EXTINF:-1,Bum Kumanovo
 http://iandonov.radioca.st/;stream/1
-#EXTINF:-1,City Radio
+#EXTINF:-1,CAPITOL FM MP3 128 Kbps Skopje Macedonia
+http://176.9.117.123:9996/
+#EXTINF:-1,City Radio 94.7
 http://176.9.117.123:9998/stream/
-#EXTINF:-1,City Radio
-http://176.9.117.123:9998/;stream/1
 #EXTINF:-1,City Radio 94.7
 http://176.9.117.123:9998/
+#EXTINF:-1,City Radio Macedonia
+http://176.9.117.123:9998/;stream/1
 #EXTINF:-1,City Radio, Skopje
 http://176.9.117.123:9998/live
-#EXTINF:-1,Club FM
-http://176.9.117.123:9996/
 #EXTINF:-1,Club FM 103.4
 http://176.9.117.123:9996/stream/
 #EXTINF:-1,COMMUNITYRADIODE Listen live
@@ -271,10 +271,14 @@ https://visual.shoutca.st/stream/radiobar
 https://live.mkdstream.com/listen/rabrovo/rarab
 #EXTINF:-1,Retroradio.FM - Smooth Easy Hits
 http://s1.skyradio.com.mk:8002/
+#EXTINF:-1,RFM 91.3
+http://213.133.109.18:10004
 #EXTINF:-1,RFM 91.3 - North Macedonia
 http://213.133.109.18:10004/stream
 #EXTINF:-1,rockin Listen live
 https://rockin.stream.laut.fm/rockin?ref=radiode&uuid=f132462d-f2f9-bb7d-22ce-c82b412d995d&t302=2026-10-25_21-37-32
+#EXTINF:-1,RTV - Radio Novi Sad 3
+http://212.200.230.50:1935/rns3/treciprogram/livestream/stream.m3u8
 #EXTINF:-1,Samo MK
 https://radiostream.neotel.mk/samomk
 #EXTINF:-1,SamoMK

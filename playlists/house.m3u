@@ -2737,6 +2737,8 @@ https://strw3.openstream.co/391?aw_0_1st.collectionid%3D2679%26stationId%3D2679%
 https://tower.hayva.ru/ql3b2-96
 #EXTINF:-1,Electro Swing
 https://electro-swing.stream.laut.fm/electro-swing?t302=2026-10-28_13-08-49&uuid=e644d04f-69ce-cf95-4dd8-8defcedc8199
+#EXTINF:-1,electro swing
+http://electro-swing.stream.laut.fm/electro-swing
 #EXTINF:-1,Electro Swing Radio
 https://streamer.radio.co/s2c3cc784b/listen
 #EXTINF:-1,Electro Swing radio
@@ -3351,6 +3353,8 @@ https://funkyfresh.stream.laut.fm/funkyfresh?t302=2026-10-28_13-17-21&uuid=8edd0
 http://funkyliciousradio.listen2myradio.com/
 #EXTINF:-1,funkytown
 https://funkytown.stream.laut.fm/funkytown?t302=2026-10-28_13-02-53&ref=radiode&uuid=98d1c5b9-02dc-4ede-a35f-e3749c0b72a2
+#EXTINF:-1,funkytown bibahouse
+http://funkytown-bibahouse.stream.laut.fm/funkytown-bibahouse
 #EXTINF:-1,FunX Dance
 http://icecast.omroep.nl/funx-dance-bb-mp3
 #EXTINF:-1,FUSION FM
@@ -3589,6 +3593,8 @@ http://groovediggi.stream.laut.fm/groovediggi
 https://grooveradio.stream.laut.fm/grooveradio?t302=2026-10-28_13-03-01&ref=radiode&uuid=c1bdacb0-b9ea-9741-e1bb-c0c9d83c1f73
 #EXTINF:-1,GrooveRadio
 https://streams.radio.co/s14193ab17/listen
+#EXTINF:-1,grooveradio
+http://grooveradio.stream.laut.fm/grooveradio
 #EXTINF:-1,GrooveWave Dance
 https://stm1.srvif.com:7498/
 #EXTINF:-1,GrooveX Radio
@@ -3717,6 +3723,8 @@ http://hesseneins.stream.laut.fm/hesseneins
 http://46.105.124.120:8604/stream/
 #EXTINF:-1,HEXX 9 Radio - 256 - The United States Of America - ambient - darkwave - ebm - film - gothic - witch house - witchhouse
 http://hirschmilch.de:7000/prog-house.aac
+#EXTINF:-1,HEXX 9 Radio - 256 - The United States Of America - ambient - darkwave - ebm - film - gothic - witch house - witchhouse
+http://79.120.77.11:8002/witchhouse
 #EXTINF:-1,Hi Fm
 https://listen-hifmtemp.sharp-stream.com/hifmmid.mp3?
 #EXTINF:-1,HIDDEN AFFAIRS Radio
@@ -4759,6 +4767,8 @@ https://lippe-sound.stream.laut.fm/lippe-sound?t302=2026-10-28_14-05-00&uuid=6e5
 http://lippe-sound-club.stream.laut.fm/lippe-sound-club
 #EXTINF:-1,Lippe Sound House
 https://lippe-sound-house.stream.laut.fm/lippe-sound-house?t302=2026-10-28_13-20-21&ref=radiode&uuid=32ab457f-28b8-8ab6-5bad-876cb3ed364e
+#EXTINF:-1,lippe sound house
+http://lippe-sound-house.stream.laut.fm/lippe-sound-house
 #EXTINF:-1,Lippe Sound Radio
 https://lippe-sound.stream.laut.fm/lippe-sound?t302=2026-10-28_13-02-00&ref=radiode&uuid=db3ee628-b083-8520-5127-2e835a4497e2
 #EXTINF:-1,Lippe Sound Radio Club
@@ -6531,8 +6541,6 @@ http://79.120.77.11:8002/synthpop
 http://213.141.131.10:8002/tribalhouse
 #EXTINF:-1,Radio Caprice Deep House - Дип-хаус
 http://79.120.39.202:8002/deephouse
-#EXTINF:-1,Radio Caprice WITCH HOUSE - 48 - The Russian Federation - dark house - witch house
-http://79.120.77.11:8002/witchhouse
 #EXTINF:-1,Radio Carrizal Listen live
 https://relay.stream.enacast-cloud.com:40054/radiocarrizal128.mp3
 #EXTINF:-1,Radio Cava
@@ -8815,12 +8823,16 @@ https://0nlineradio.stream13.radiohost.de/technolovers-techhouse?ref=radiobrowse
 https://0nlineradio.stream39.radiohost.de/technolovers-afro-house?ref=radiode&upd-meta&upd-scheme=https&_art=dD0xNzkzMTkwMzQyJmQ9YjdmYWFkZmM0MmNhZWEzMWRhZDA
 #EXTINF:-1,Technolovers DIRTY HOUSE
 https://0nlineradio.stream13.radiohost.de/technolovers-dirty-house?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMTg5MTI2JmQ9MDdkZWE3MmQwYmE0MmQ3MDI2ZjM
+#EXTINF:-1,Technolovers DIRTY HOUSE
+https://0nlineradio.stream13.radiohost.de/technolovers-dirty-house?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzg3NTA5MjU5JmQ9NzQwM2E5NTJmMTBmMzgwZDc0NjQ
 #EXTINF:-1,Technolovers EDM
 https://0nlineradio.stream13.radiohost.de/technolovers-edm?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMTg5MTI2JmQ9MWViZGMxMGJkYzI4ODM3MzY4Y2M
 #EXTINF:-1,Technolovers ELECTRO
 https://0nlineradio.stream13.radiohost.de/technolovers-electro?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMTk0MjYwJmQ9MzRkMmUyYjQ3MGFmYWQ0NmIwNWQ
 #EXTINF:-1,Technolovers ELECTRO HOUSE
 https://0nlineradio.stream39.radiohost.de/technolovers-electro-house?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMTg5MTI2JmQ9M2IyMTU5MDU4ZDViYjQ4NWEzZTA
+#EXTINF:-1,Technolovers ELECTRO HOUSE
+https://0nlineradio.stream42.radiohost.de/technolovers-electro-house?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzg3NTA5MjU4JmQ9MjFkNmZmZDJlNmE5YWU0YTA4MWE
 #EXTINF:-1,Technolovers FESTIVAL SOUNDS
 https://0nlineradio.stream13.radiohost.de/technolovers-festivalsounds?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMTg5MTI3JmQ9ZTllOGQwOWMzNzA5NWE0YjNkZmY
 #EXTINF:-1,Technolovers FUNKY HOUSE
@@ -8829,6 +8841,8 @@ https://0nlineradio.stream13.radiohost.de/technolovers-funky-house?ref=radiode&u
 https://0nlineradio.stream13.radiohost.de/technolovers-future-house?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMTg5MTI3JmQ9NmQ5YTliNTc1MzM5M2JkZmUzOTA
 #EXTINF:-1,Technolovers HOUSE
 https://0nlineradio.stream39.radiohost.de/technolovers-house?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMTg5MTI2JmQ9MjQ5Y2I4NDZjZjcxOTI5NGExNzg
+#EXTINF:-1,Technolovers HOUSE
+https://0nlineradio.stream42.radiohost.de/technolovers-house?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzg3NTA5MjU3JmQ9ZTlkMzFiMWViYjNlNjZjNWE5NmE
 #EXTINF:-1,Technolovers IBIZA HOUSE
 https://0nlineradio.stream39.radiohost.de/technolovers-ibiza-house?ref=radiode&upd-meta&upd-scheme=https&_art=dD0xNzkzMTkwMzQxJmQ9ODEwOWM4NmNlYzM0OWFjYTMzMTU
 #EXTINF:-1,Technolovers LATIN HOUSE

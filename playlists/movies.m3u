@@ -6,7 +6,11 @@ https://0nlineradio.stream42.radiohost.de/0r-cinema-hits?upd-meta&upd-scheme=htt
 #EXTINF:-1,1.FM - Bombay Beats India Radio
 https://strmreg.1.fm/bombaybeats_mobile_mp3
 #EXTINF:-1,1.FM - Movie Soundtrack
+https://strm112.1.fm/moviesoundtracks_mobile_mp3
+#EXTINF:-1,1.FM - Movie Soundtrack
 http://strm112.1.fm/moviesoundtracks_mobile_mp3
+#EXTINF:-1,1.FM - Movie Soundtracks Hits - Cinematic Soundtracks from Switzerland
+https://strm112.1.fm/moviesoundtracks_mobile_mp3?stream
 #EXTINF:-1,4Lobos Bollywood Radio
 https://puma.streemlion.com:4135/stream
 #EXTINF:-1,a.tv Augsburg
@@ -180,6 +184,8 @@ http://eu6.fastcast4u.com:5099/;stream
 #EXTINF:-1,Fnf.Fm Hindi
 http://192.99.8.192:5032/;stream
 #EXTINF:-1,France Musique La B.O.
+https://icecast.radiofrance.fr/francemusiquelabo-hifi.aac
+#EXTINF:-1,France Musique La B.O.
 http://icecast.radiofrance.fr/francemusiquelabo-hifi.aac
 #EXTINF:-1,Georgia One TV
 http://tv.cdn.xsg.ge/gpb-1tv/tracks-v1a1/mono.m3u8
@@ -199,6 +205,8 @@ http://cast2.asurahosting.com:8569/stream
 https://edge.iono.fm/xice/129_medium.aac
 #EXTINF:-1,HJ94.1 Boom FM Georgetown
 http://192.99.8.192:3630/stream
+#EXTINF:-1,Hotmix Movies
+https://streaming.hotmixradio.com/hotmix-movies-en-mp3?
 #EXTINF:-1,http://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 http://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 #EXTINF:-1,Hum Tum Radio
@@ -219,6 +227,12 @@ http://wms.shared.streamshow.it/italia2/mp4:italia2/chunklist_w723662020.m3u8
 http://jzr-wr20.ice.infomaniak.ch/jzr-wr20.mp3
 #EXTINF:-1,Kaihwa TV
 http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8
+#EXTINF:-1,Klassik Radio - Klassik Dreams - 0 - Germany - classical - movie soundtracks
+https://klassikr.streamabc.net/klr-movienational-aac-128-2085172?sABC=67588q63%230%23orq240r0103qo0337onr6o922140oq34%23fryrpg&zrgnvq=30snso6o-7124-49o1-n3r1-8on846o7986s&ezfvq=fryrpg-jro&aw 0 1st.playerid=select%26metaid%3D30fafb6b-7124-49b1-a3e1-8ba846b7986f%26rmsid%3Dselect-web&amsparams=playerid:select%26metaid%3D30fafb6b-7124-49b1-a3e1-8ba846b7986f%26rmsid%3Dselect-web;skey:1733856611
+#EXTINF:-1,Klassik Radio Movie
+https://klassikr.streamabc.net/klr-movienational-aac-128-2085172?listenerid=f91a034fd0e982c2ff68447c67718243
+#EXTINF:-1,Klassik Radio Movie - 0 - Germany - movie soundtracks - soundtracks
+https://klassikr.streamabc.net/klr-movienational-aac-128-2085172?listenerid=7cbce005546e79f64f53e527706063fb
 #EXTINF:-1,Kronehit TV
 https://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
 #EXTINF:-1,KTK TV
@@ -231,6 +245,8 @@ https://pavo.prostreaming.net:8034/stream?hash=1631464002154.mp3
 http://stream.kxsf.fm:8000/kxsf
 #EXTINF:-1,La Grande Evasion
 https://www.lagrandeevasion.fr/wp-content/uploads/song/2021/06/the-boys-arrive_60b90a7eb0ce5_aac.m4a
+#EXTINF:-1,Lauri Radio
+https://das-edge13-live365-dal02.cdnstream.com/a17876
 #EXTINF:-1,laut.fm 007
 http://007.stream.laut.fm/007?t302=2023-04-25_19-34-28&uuid=295b6fc5-ad87-4178-9be1-bfeb8a0f061a
 #EXTINF:-1,laut.fm Cinemaitaliano
@@ -251,6 +267,8 @@ http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8
 https://listen-lycaradio.sharp-stream.com/1035.mp3
 #EXTINF:-1,M Radio Génériques TV
 https://mfmwr-021.ice.infomaniak.ch/mfmwr-021.mp3
+#EXTINF:-1,Magic of the Mouse Radio
+https://das-edge62-live365-dal03.cdnstream.com/a07079
 #EXTINF:-1,Miami Beach Radio
 https://streaming.radiostreamlive.com/miamibeachradio_devices
 #EXTINF:-1,Michi 90&#039;s Radio
@@ -295,12 +313,16 @@ https://hbhamra4.radioca.st/;
 http://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
 #EXTINF:-1,Planet Ambi HD Radio
 https://planetambi.radioca.st/stream
+#EXTINF:-1,Play Cine Tapes - Cinematic Soundtracks from Albania
+https://business.playfm.al:8130/cinetapes
 #EXTINF:-1,Power Hit Radio
 https://n03a-eu.rcs.revma.com/f31w7e0fveuvv?rj-ttl=5&rj-tok=AAABiLP4vmEAemisnp4GxXxL0g
 #EXTINF:-1,Radio Aashiqanaa
 https://sonic.onlineaudience.co.uk/8114/stream
 #EXTINF:-1,Radio Afsana
 http://us9.streamingpulse.com:7058/stream
+#EXTINF:-1,Radio Art - Film Scores - 96 - Greece - classical - film - film music - movies
+https://radiodomeldo.ro/movie
 #EXTINF:-1,Radio Central 24
 https://casper.radioca.st/stream?1670257388383
 #EXTINF:-1,Radio Disney Toluca - 102.1 FM - XHTOM-FM - Grupo Siete - Toluca, Estado de México
@@ -323,8 +345,30 @@ https://server4.ujala.nl/stream/2/listen.mp3
 http://stream.radiobollyfm.in:8201/;
 #EXTINF:-1,RadioMás (Orizaba) - 105.5 FM - XHOBA-FM - RTV (Radio Televisión de Veracruz) - La Perla / Orizaba, VE
 https://streamingcwsradio30.com/8228/laperlaorizaba
+#EXTINF:-1,RMF Classic Hans Zimmer - Cinematic Soundtracks from Poland
+https://rs201-krk.rmfstream.pl/CLASSICPLUSZIM
+#EXTINF:-1,RMF Classic John Williams - Cinematic Soundtracks from Poland
+https://rs101-krk.rmfstream.pl/CLASSICPLUSWIL
+#EXTINF:-1,RMF Classic Morricone Westerny - Cinematic Soundtracks from Poland
+https://rs201-krk.rmfstream.pl/CLASSICPLUSWES
+#EXTINF:-1,RMF Classic Muzyka Oscarowa - Cinematic Soundtracks from Poland
+https://rs101-krk-cyfronet.rmfstream.pl/CLASSICPLUSOSC
+#EXTINF:-1,RMF Classic Na pirackich wodach - Cinematic Soundtracks from Poland
+https://rs103-krk-cyfronet.rmfstream.pl/CLASSICPLUSPIR
+#EXTINF:-1,RMF Classic Śródziemie - Cinematic Soundtracks from Poland
+https://rs202-krk.rmfstream.pl/CLASSICPLUSSRD
+#EXTINF:-1,RMF Classic Świat Czarodziejów - Cinematic Soundtracks from Poland
+https://rs202-krk.rmfstream.pl/CLASSICPLUSCZA
+#EXTINF:-1,RMF Classic Tarantino - Cinematic Soundtracks from Poland
+https://rs202-krk.rmfstream.pl/CLASSICPLUSTAR
+#EXTINF:-1,RMF Classic Thor - Cinematic Soundtracks from Poland
+https://rs102-krk-cyfronet.rmfstream.pl/CLASSICPLUSTHO
+#EXTINF:-1,RMF Muzyka filmowa - Cinematic Soundtracks from Poland
+https://rs102-krk-cyfronet.rmfstream.pl/MUZYKAFILMOWA
 #EXTINF:-1,RMF ON – RMF Muzyka filmowa
 http://195.150.20.242:8000/rmf_muzyka_filmowa
+#EXTINF:-1,RMF Piosenka filmowa - Cinematic Soundtracks from Poland
+https://rs201-krk.rmfstream.pl/PIOSENKAFILMOWA
 #EXTINF:-1,RTV Noord Holland (NH Radio)
 https://ice.cr6.streamzilla.xlcdn.com:8000/sz=nhnieuws=NHRadio_mp3
 #EXTINF:-1,Sangeet Radio 95.1 FM
@@ -341,6 +385,8 @@ http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
 https://skai-live-back.siliconweb.com/media/cambria4/index.m3u8
 #EXTINF:-1,Sky Arabia News TV
 https://stream.skynewsarabia.com/hls/sna_720.m3u8
+#EXTINF:-1,Sky Radio Movie Hits
+https://22723.live.streamtheworld.com/SRGSTR28.mp3
 #EXTINF:-1,Sportify - Bollywood Workout
 https://drive.uber.radio/uber/sportifybollywood/icecast.audio
 #EXTINF:-1,STAR TV
@@ -361,6 +407,8 @@ http://edge18.vedge.infomaniak.com/livecast/tvm3/playlist.m3u8
 https://edge20.vedge.infomaniak.com/livecast/tvm3/playlist.m3u8
 #EXTINF:-1,UCTV - University of California
 https://59e8e1c60a2b2.streamlock.net/509/509.stream/playlist.m3u8
+#EXTINF:-1,United Music Movies Pop
+https://icy.unitedradio.it/um030.mp3
 #EXTINF:-1,V V Radio
 http://music2.vvradio.co.in:2802/stream2
 #EXTINF:-1,Vahon Hindustani Radio

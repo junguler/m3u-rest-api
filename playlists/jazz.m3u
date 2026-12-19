@@ -713,8 +713,6 @@ https://14093.live.streamtheworld.com/KFMH_99_PLUSAAC_SC?dist=onlineradiobox
 http://s7.viastreaming.net:9140/
 #EXTINF:-1,99.9 CBC Music Vancouver
 https://26733.live.streamtheworld.com/CBUFM_CBC.mp3?DIST=TuneIn&amp;TGT=TuneIn&amp;maxServers=2&amp;gdpr=1&amp;partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc4MTkwNDEyMSwiaXNzIjoidGlzcnYifQ.2r3EiDKICKptukRgB8dWd_nql3lt_TspsM9KkZvbPAU
-#EXTINF:-1,A 1 ONE JAZZ FM WEB
-https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,A Bowl of Soul A Mixed Stew of Soul Music
 https://das-edge93-live365-dal05.cdnstream.com/a91220
 #EXTINF:-1,A Little Taste Of Heaven
@@ -2499,10 +2497,14 @@ http://easymeck24.stream.laut.fm/easymeck24
 http://live.radiostudio.be/eazyfm.m3u
 #EXTINF:-1,EBS Radio
 https://azura.ebsmedia.ro/radio/8010/live128.mp3
+#EXTINF:-1,EC_classical_background_music
+https://0nlineradio.stream42.radiohost.de/classical-classical-background-music?upd-meta&upd-scheme=https&_art=dD0xNzkyOTE4MjQxJmQ9ZjViMTBmYWVkMDMwMTNlOGQ3MjQ
 #EXTINF:-1,EC_classical_pop
 https://0nlineradio.stream13.radiohost.de/classical-classical-pop?upd-meta&upd-scheme=https&_art=dD0xNzkzMTk4MDkxJmQ9YWYwODQ2NzQzMzllYTI4MTk2MWQ
 #EXTINF:-1,EC_classical_pop
 https://0nlineradio.stream42.radiohost.de/classical-classical-pop?upd-meta&upd-scheme=https&_art=dD0xNzkyOTEyOTI2JmQ9MTczOGY2NjBlNGVlZjg5NTg1OTA
+#EXTINF:-1,EC_classical_romance
+https://0nlineradio.stream42.radiohost.de/classical-classical-romance?upd-meta&upd-scheme=https&_art=dD0xNzkyOTE4MjQxJmQ9YjlmMjE3NDc4Y2ZjZTRkZmE3ZjA
 #EXTINF:-1,EC_classical_sunrise
 https://0nlineradio.stream13.radiohost.de/classical-classical-sunrise?upd-meta&upd-scheme=https&_art=dD0xNzkzMTk4MDg0JmQ9Yzg5MjRkMGI3ZjNiYTBkMzc0MjI
 #EXTINF:-1,EclecticJazz
@@ -2685,6 +2687,8 @@ https://0nlineradio.stream42.radiohost.de/classical-classical-background-music?u
 https://0nlineradio.stream39.radiohost.de/classical-classical-dinner?upd-meta&upd-scheme=https&_art=dD0xNzkzMTkzODAyJmQ9MWU0MzE3MjI5ZDI2MjFiYWVhZWM
 #EXTINF:-1,EPIC CLASSICAL - Classical Hotel Lounge
 https://0nlineradio.stream39.radiohost.de/classical-classical-hotel-lounge?upd-meta&upd-scheme=https&_art=dD0xNzkzMTk3MTEyJmQ9MGVlZTExMWE1MDI2NDIwMWM4OTM
+#EXTINF:-1,EPIC CLASSICAL - Classical Hotel Lounge
+https://0nlineradio.stream42.radiohost.de/classical-classical-hotel-lounge?upd-meta&upd-scheme=https&_art=dD0xNzkyOTEyOTI0JmQ9ODY4NzQ2OWFhMTY5M2JjNTk5OTI
 #EXTINF:-1,EPIC CLASSICAL - Classical Oldies
 https://0nlineradio.stream39.radiohost.de/classical-classical-oldies?upd-meta&upd-scheme=https&_art=dD0xNzkzMTkzODAyJmQ9MzNkNWRiMmRmNWQ5MWViZjNkYmY
 #EXTINF:-1,EPIC CLASSICAL - Classical Piano
@@ -3425,6 +3429,8 @@ https://aud-stream-groove.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
 https://groovefm.stream.laut.fm/groovefm
 #EXTINF:-1,Groove Wave Lounge
 https://stm1.srvif.com:7576/?n=44f697d49664d41baf50
+#EXTINF:-1,Groove Wave Lounge
+https://stm1.srvif.com:7576/;
 #EXTINF:-1,Groove Wave Top Jazz
 https://stm1.srvif.com:7530/
 #EXTINF:-1,groovefinders
@@ -3613,6 +3619,8 @@ https://streaming.hotmixradio.com/hotmix-blues-en-mp3?
 https://streaming.hotmixradio.com/hotmix-cocktail-jazz-en-mp3?
 #EXTINF:-1,Hotmix Piano Bar
 https://streaming.hotmixradio.com/hotmix-piano-bar-en-mp3?provider=radiobrowser
+#EXTINF:-1,Hotmixradio Cocktail Jazz
+https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,Hotmixradio Jazz
 https://streaming.hotmixradio.com/hotmix-jazz-en-mp3?
 #EXTINF:-1,hotrod
@@ -4423,8 +4431,6 @@ https://jazzpusher.stream.laut.fm/jazzpusher?t302=2026-10-28_14-22-27&ref=radiod
 http://jazzpusher.stream.laut.fm/jazzpusher?ref=vtuner
 #EXTINF:-1,JazzRad.io
 http://62.149.196.16:8040/stream/1/
-#EXTINF:-1,JazzRadio
-https://streaming.radio.co/s774887f7b/listen
 #EXTINF:-1,JazzRadio (MRG.fm)
 http://62.149.196.16:8040/stream1
 #EXTINF:-1,JazzRadio (MRG.fm) radio
@@ -4439,6 +4445,8 @@ http://prem1.jazzradio.com/bassjazz_aac?25c88fe5a6f25f32a2e7f03c
 http://streaming.radio.co/s774887f7b/listen
 #EXTINF:-1,Jazzradio Berlin 106,8
 http://streaming.radio.co/s774887f7b/listen.m3u
+#EXTINF:-1,JazzRadio Berlin`s best Jazz
+https://streaming.radio.co/s774887f7b/listen
 #EXTINF:-1,JazzRadio Berlin`s best Jazz
 http://streaming.radio.co/s774887f7b/listen?n=c6c9f569f3e92fa0c3e9
 #EXTINF:-1,JazzRadio Current Jazz
@@ -9543,8 +9551,12 @@ https://audio-edge-qse4n.yyz.g.radiomast.io/ae0b58a2-0a97-484e-8f75-ef32ff194325
 https://audio-edge-vqwx4.yyz.g.radiomast.io/700d62fe-dcc8-4171-a430-0f0393320b3d
 #EXTINF:-1,The Jazz Groove (East)
 http://audio-edge-vqwx4.yyz.g.radiomast.io/ae0b58a2-0a97-484e-8f75-ef32ff194325
+#EXTINF:-1,The Jazz Groove (East)
+http://audio-edge-cmc51.fra.h.radiomast.io/ae0b58a2-0a97-484e-8f75-ef32ff194325
 #EXTINF:-1,The Jazz Groove (West)
 http://audio-edge-vqwx4.yyz.g.radiomast.io/700d62fe-dcc8-4171-a430-0f0393320b3d
+#EXTINF:-1,The Jazz Groove (West)
+http://audio-edge-cmc51.fra.h.radiomast.io/700d62fe-dcc8-4171-a430-0f0393320b3d
 #EXTINF:-1,The Jazz Groove East
 http://audio-edge-qse4n.yyz.g.radiomast.io/ae0b58a2-0a97-484e-8f75-ef32ff194325?n=ef94b8b2e073860cc937
 #EXTINF:-1,The Jazz Groove Mix #2

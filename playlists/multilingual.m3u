@@ -5,10 +5,16 @@ http://c4.auracast.net:8050/stream
 https://28803.live.streamtheworld.com/3ZZZAAC.aac
 #EXTINF:-1,4EEB 4EB-FM 98,1
 https://23163.live.streamtheworld.com/4EB.mp3
+#EXTINF:-1,98.5 CKWR
+https://stream2.statsradio.com:8150/stream
+#EXTINF:-1,98.5 CKWR Real Community Radio - 320 - Canada - community - local radio - multicultural
+https://streaming.abc-cdn.net.au/audio/hls/ramulti.m3u8
 #EXTINF:-1,AKTIEF!
 http://www.clubfmserver.be:8000/aktief.mp3
 #EXTINF:-1,AlMusic Radio
 https://almusic-radio.stream.laut.fm/almusic-radio?t302=2026-10-26_08-29-11&uuid=f7e2721f-da68-7444-dc81-0fa6d51e5415
+#EXTINF:-1,Antena - 102.5 FM - XHES-FM - GRD Multimedia - Chihuahua -  Chihuahua - 128 - Mexico - 102.5 fm - américa - antena - chihuahua - chihuahua city - entretenimiento - español - estación - fm - grd multimedia - hablada - latinoamérica - moi merino - méxico - norteamérica - noticias - noticias en español - noticias locales - noticias nacionales e internacionales - noticias y comentarios - radio - radio hablada - tv
+https://br.lucasmultimedia.com/stream.ogg
 #EXTINF:-1,AraBel FM
 http://arabelfm.ice.infomaniak.ch/arabelprodcastfm.mp3
 #EXTINF:-1,AshiyaRadio〜アシヤ・ラヂヲ〜
@@ -21,15 +27,17 @@ http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low
 http://edge-audio-03-gos2.sharp-stream.com/ssvcbfbs1.mp3
 #EXTINF:-1,Bible Baptist Radio Chuuk
 https://streaming.radio.co/s25a6afba9/listen
-#EXTINF:-1,CHIN 1540
-http://ice7.securenetsystems.net/CHINAM
+#EXTINF:-1,CHHA 1610 &quot;Voces Latinas&quot; Toronto, ON
+http://72.139.27.130:100/broadwave.mp3?src=1&rate=1
 #EXTINF:-1,CHIN Ottawa
 https://ice7.securenetsystems.net/CJLLFM
 #EXTINF:-1,CHIN Radio Toronto
 https://ice7.securenetsystems.net/CHINAM
 #EXTINF:-1,CHIN-919
 http://ice24.securenetsystems.net/CHINFM1
-#EXTINF:-1,CHIN-FM
+#EXTINF:-1,CHIN-AM 1540 Toronto, ON
+http://ice7.securenetsystems.net/CHINAM
+#EXTINF:-1,CHIN-FM 100.7 Toronto, ON
 http://ice7.securenetsystems.net/CHINFM
 #EXTINF:-1,China Plus Radio
 https://sk.cri.cn/kenya.m3u8
@@ -37,7 +45,7 @@ https://sk.cri.cn/kenya.m3u8
 http://ice2.securenetsystems.net/HUMSAFAR
 #EXTINF:-1,CIDI 99.1FM
 http://s2.radioservers.biz:9998/stream
-#EXTINF:-1,CINA
+#EXTINF:-1,CINA 1650 AM Mississauga, ON
 http://ice8.securenetsystems.net/CINA
 #EXTINF:-1,CINA Radio
 http://ice9.securenetsystems.net/CINAFM3?&playSessionID=9E0925AC-90E6-8860-AEE00AB033FBFE79
@@ -47,16 +55,22 @@ http://ice5.securenetsystems.net/CIRV
 https://ice5.securenetsystems.net/CIRV
 #EXTINF:-1,CIRV-FM
 http://ice5.securenetsystems.net:80/CIRV
+#EXTINF:-1,CIRV-HD3 88.9 "Thaalam FM"(Tamil Stream) Toronto, ON
+https://ec4.yesstreaming.net:1990/stream
 #EXTINF:-1,City Radio
 http://eu7.fastcast4u.com:6166/
 #EXTINF:-1,CJLL 97.9 &quot;CHIN Radio Ottawa&quot;, ON
 http://ice7.securenetsystems.net/CJLLFM
 #EXTINF:-1,CJMR
 https://provisioning.streamtheworld.com/pls/CJMRAMAAC.pls
+#EXTINF:-1,CKYE-FM 93.1 "Red FM" Vancouver, BC
+https://ice24.securenetsystems.net/CKYE
 #EXTINF:-1,Classic Hits Mix 106
 https://classichits106.stream.laut.fm/classichits106?uuid=09cec34b-b839-2fc6-db1f-b0b37645aa8a&refde=&t302=2026-10-26_08-29-27
 #EXTINF:-1,Connect FM
 https://stream.rcs.revma.com/f6tn0q3t2f8uv
+#EXTINF:-1,D99 (Monterrey) - 98.9 FM - XHJD-FM - Multimedios Radio - Monterrey -  NL - 128 - Mexico - 98.9 - 98.9 fm - alternative rock - baladas en ingles - d96 - d99 - entretenimiento - estación - indie - indie rock - ingles - juvenil - mex - mexico - monterrey - multimedios - multimedios radio - music - musica - mx - méxico - música - música pop - nuevo leon - nuevo león - pop en ingles - pop en inglés - pop rock - radio - rock - rock en ingles - soft rock
+http://listen.senemultimedia.net:8090/stream
 #EXTINF:-1,Diamond FM
 https://edge.iono.fm/xice/160_medium.aac
 #EXTINF:-1,DOT Radio
@@ -75,12 +89,20 @@ https://finnradioone.stream.laut.fm/finnradioone?t302=2026-10-26_08-29-03&uuid=a
 https://live.fm.sr/sranan/stream
 #EXTINF:-1,Fmascri-1
 http://radiofmascri.dyndns.org:33456/stream/3/
+#EXTINF:-1,FMTú (Torreón) - 102.7 FM - XHRCA-FM - Multimedios Radio - Torreón -  Coahuila - 128 - Mexico - 102.7 fm - coahuila - durango - estación - fm - gómez palacio - juvenil - latin music - latin pop - latin urban - latino urbano - latinoamérica - mainstream urban - moi merino - multimedios - multimedios radio - music - méxico - música - música en español - música pop - música urbana - norteamérica - pop - pop music - radio - torreón - tu música hoy - urban - urbana - urbano
+http://listen.senemultimedia.net:8070/stream
 #EXTINF:-1,Fox
 http://foxfm.atunwadigital.streamguys1.com/foxfm
 #EXTINF:-1,France Bleu Elsass
 https://icecast.radiofrance.fr/fbelsass-midfi.mp3?ID=pd569ib97j
+#EXTINF:-1,Free FM 80s
+https://freefm80.radioca.st/stream?sid=1
 #EXTINF:-1,Free FM 89.0 Independent Community Media
 https://live.accessmedia.nz/FreeFM.stream_aac/playlist.m3u8
+#EXTINF:-1,Free FM Classics
+https://xxdelgado.radioca.st/stream
+#EXTINF:-1,Free FM Rock
+https://freefmrock.radioca.st/stream
 #EXTINF:-1,Fun Radio
 https://funradiobe.ice.infomaniak.ch/funradiobe-high.mp3
 #EXTINF:-1,Gagasi FM
@@ -99,6 +121,8 @@ https://str3.openstream.co/1182?aw_0_1st.collectionid%3D4339%26stationId%3D4339%
 https://tv.cdn.xsg.ge/radioimedi/stream01/index.m3u8
 #EXTINF:-1,Izwelenala FM
 http://edge.iono.fm/xice/izwelenala_live_medium.aac
+#EXTINF:-1,JAM FM Türk
+http://rtlberlin.streamabc.net/rtlb-turk-mp3-192-2135483?sABC=6nqqo8po%230%23536939p8so5np51315nn082722q367ro%23yvirbayvarenqvb&aw_0_1st.playerid=liveonlineradio&amsparams=playerid:liveonlineradio;skey:1792915659
 #EXTINF:-1,Jesus Coming FM - Amharic
 http://live.jesuscomingfm.com:8238/
 #EXTINF:-1,Jesus Coming FM - Assamese
@@ -157,12 +181,16 @@ http://ktfm.ice.infomaniak.ch/ktfm-high.mp3
 https://stream.l-fm.nl:8443/
 #EXTINF:-1,La Urban Radio
 https://st1.urbanrevolution.es:8443/laurbanfm.mp3
+#EXTINF:-1,LibelulaChile señal 7 - 0 - Chile - multimedia
+https://multimedialcn.com/player/html5/pgr/?pl=vlc&c=Praise%20Global%20Radio
 #EXTINF:-1,Living Room Music Radio
 http://manager7.streamradio.fr:2520/stream
 #EXTINF:-1,MBC Radio
 http://ais-sa1.streamon.fm/7182_32k.aac?starttime=1566493927
 #EXTINF:-1,Medi 1
 https://live.medi1.com/medi1/playlist.m3u8
+#EXTINF:-1,Milenio Radio (Monterrey) - 1090 AM - XEAU-AM - Multimedios Radio - Monterrey -  Nuevo León - 32 - Mexico - 1090 am - am - estación - información - information - informativa - latinoamérica - local information - local news - milenio radio - moi merino - monterrey - multimedios - multimedios radio - méxico - news - norteamérica - noticias - noticias cortas - noticias en español - noticias locales - noticias nacionales e internacionales - noticias opinion - noticias y comentarios - nuevo león - radio
+http://listen.radioking.com/radio/29717/stream/65708
 #EXTINF:-1,Motsweding FM
 https://29043.live.streamtheworld.com/MOTSWEDING.mp3
 #EXTINF:-1,Multicultural Radio .ca
@@ -173,6 +201,8 @@ https://25703.live.streamtheworld.com/MUNGANALONENEAAC.aac
 https://stream.revma.ihrhls.com/zc8772/hls.m3u8
 #EXTINF:-1,Oasis SA Radio
 https://ec3.yesstreaming.net:1405/stream
+#EXTINF:-1,Opus 94 (Ciudad de México) - 94.5 FM - XHIMER-FM - IMER - Ciudad de México
+http://s2.mexside.net/8016/stream
 #EXTINF:-1,PBC Saut Ul Quran Chanel
 https://whmsonic.radio.gov.pk:7003/stream
 #EXTINF:-1,PLAY Radio
@@ -183,6 +213,8 @@ http://stream.playradio.me:8001/play-me.aac
 http://edge.iono.fm/xice/pukfm_live_medium.aac
 #EXTINF:-1,R Kosova 2
 http://82.114.72.2:8098/
+#EXTINF:-1,RaBe Radio Bern Switzerland - 192 - Switzerland - multikulti
+https://listen.senemultimedia.net:8002/stream
 #EXTINF:-1,radio 100,7
 http://100komma7.stream39.radiohost.de/100komma7-100komma7_mp3-320?agend=true&upd-meta&upd-scheme=http&ref=mp3&amsparams=mp3&_art=dD0xNzkyOTk5OTY4JmQ9ZmY2MGY2ZjkyMTRlYTE3NDQzMDc
 #EXTINF:-1,Radio 1600
@@ -201,6 +233,8 @@ http://136.243.134.202:8098/stream
 https://listen.radioking.com/radio/3657/stream/11144
 #EXTINF:-1,Radio Gospel Jesus a Vida
 http://servidor40.brlogic.com:8004/live
+#EXTINF:-1,Radio Horizonte 101.1 MHZ
+https://server7.hostradios.com/8118/stream
 #EXTINF:-1,Radio Houtstok  Online
 https://24293.live.streamtheworld.com/SAM02AAC98_SC
 #EXTINF:-1,Rádio Hunter.FM - Tropical
@@ -223,6 +257,8 @@ https://orf-live.ors-shoutcast.at/ooe-q2a
 https://tv.cdn.xsg.ge/gpb-radio1/tracks-a1/mono.m3u8
 #EXTINF:-1,Radio Pepito
 http://usa2.fastcast4u.com:3236/1/
+#EXTINF:-1,Radio Quito 760 AM
+https://streamingecuador.net:8332/radioquito?1679294453918
 #EXTINF:-1,Radio Sitges
 https://s2.radio.co/s8e5dffe5e/listen
 #EXTINF:-1,Radio Skadar
@@ -233,8 +269,12 @@ https://radioserver.dk/skive
 http://streaming.enantena.com:8000/radiotamaraceite128.mp3
 #EXTINF:-1,Radio Tivat
 https://radio.dukahosting.com/8008/stream
+#EXTINF:-1,Radio UNAM
+https://tv.radiohosting.online:9486/stream
 #EXTINF:-1,RADIO UYLENSPIEGEL FOLK RADIO
 https://listen.radioking.com/radio/474857/stream/531260
+#EXTINF:-1,RADIO ZION 540 (Tijuana) - 540 AM - XESURF-AM - Zion Multimedia - Tijuana -  Baja California - 96 - Mexico - 540 am - am - américa - baja california - california - christian - christian contemporary - christian music - christian talk - christian-gospel - christmas music - contemporary christian - cristian - cristiana - cristianas - cristiano - español - estación - latinoamérica - mensajes cristianos - moi merino - musica cristiana - méxico - música religiosa - norteamérica - radio - radio cristiana - religion - religiosa - religious - religión - religous - san diego - spanish christian - tijuana - zion multimedia
+http://zionmultimedia.live/radio/8010/radio.mp3
 #EXTINF:-1,Radiolla
 http://air.radiolla.com/radiolla.192k.mp3
 #EXTINF:-1,Radiolla Mantra
@@ -245,6 +285,8 @@ http://air.radiolla.com/volta192k
 http://stream.radiosai.net:8002/asiastream
 #EXTINF:-1,Radiostudioweb
 http://nrf1.newradio.it:9550/
+#EXTINF:-1,radioYpsilon - Wir hör'n uns! - 160 - Austria - multicultural
+https://vetrina.multi-radio.com/romanticaradio
 #EXTINF:-1,Radju Malta 2
 http://s11.myradiostream.com:4954/listen.mp3?nocache=1792999706
 #EXTINF:-1,RauteMusik.FM Oriental
@@ -265,6 +307,10 @@ https://29344.live.streamtheworld.com/LIGWALAGWALA.mp3
 https://sbs-ice.streamguys1.com/sbs-arabic-tunein
 #EXTINF:-1,SBS PopAraby
 http://sbs-ice.streamguys1.com/sbs-arabic
+#EXTINF:-1,SBS PopAsia
+https://sbs-ice.streamguys1.com/sbs-popasia
+#EXTINF:-1,SBS PopAsia - 97 - Australia - c-pop - cantonese - chinese pop - cpop - hong kong music - j-pop - japanese music - jpop - k-pop - korean music - kpop - multicultural - pop music - taiwanese pop
+https://server.multimediamb.com/9324/sensitiva
 #EXTINF:-1,SBS PopDesi
 https://sbs-ice.streamguys1.com/sbs-popdesi-tunein
 #EXTINF:-1,SBS Radio 1
@@ -297,12 +343,20 @@ https://usmaradio.out.airtime.pro/usmaradio_a
 http://s13.myradiostream.com:40212/
 #EXTINF:-1,Voice of Nigeria
 http://50.116.99.96:8000/stream
+#EXTINF:-1,WDR COSMO
+http://f131.rndfnk.com/ard/wdr/cosmo/live/mp3/128/stream.mp3?cid=01FC1T8CET1M6TA2P4PQ2YA5NC&sid=2R8xWUSORUFftcTBb89o060Lmx5&token=ZuQBymUOqkH1endKrXpPZDUahv4CMiQvKjrCmHChb8o&tvf=aRTw-9M-aBdmMTMxLnJuZGZuay5jb20
+#EXTINF:-1,WDR COSMO
+https://f141.rndfnk.com/ard/wdr/cosmo/live/mp3/128/stream.mp3?cid=01FC1T8CET1M6TA2P4PQ2YA5NC&sid=3LB7Zhv3J92KWaf2Y5pjkAU5EJB&token=aVxzqQO_FuPr49cw5pmHmWXTnJ8qv8fNKLAshQKXfoE&tvf=2xA8RPHK4RhmMTQxLnJuZGZuay5jb20
 #EXTINF:-1,Wellington Access Radio
 https://live.accessmedia.nz/Wellington.stream_aac/playlist.m3u8
 #EXTINF:-1,West Africa Democracy Radio
 http://westafricademocracyradio.ice.infomaniak.ch/westafricademocracyradio.mp3
 #EXTINF:-1,WFNU-LP
 http://noasrv.caster.fm:10078/stream
+#EXTINF:-1,WNWI 1080 Oak Lawn -  IL - 52 - The United States Of America - chicago - ethnic programming - multicultural - multilingual - oak lawn
+https://vnno-ne-2-tf-multi-playlist-zmp3.zmdcdn.me/Wbo0diyYozY/zhls/playback-realtime/audio/e75e51f26db784e9dda6/audio.m3u8
+#EXTINF:-1,Work From Home radio
+http://89.39.189.73:8000/
 #EXTINF:-1,WUST 1120 AM - DMV's BIN
 https://stream.revma.ihrhls.com/zc8726
 #EXTINF:-1,Zodiak Broadcasting Station

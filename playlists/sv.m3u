@@ -27,14 +27,24 @@ http://streamingcontrol.com:9108/
 http://server2.watahosting.com:8004/radio.mp3?type=http&nocache=38
 #EXTINF:-1,Euro 80's Radio
 https://strmreg.1.fm/80s_90s_mobile_mp3
+#EXTINF:-1,Exa 91.3 FM
+http://158.69.219.162:8028/
 #EXTINF:-1,Exa FM
 http://158.69.219.162:8028/start
+#EXTINF:-1,Exa FM 91.3 El Salvador
+http://158.69.219.162:8028/stream?n=c344be84189ec31b1eb1
+#EXTINF:-1,Exa FM El Salvador
+http://158.69.219.162:8028/?n=289890b454ebbaf7d1b9
 #EXTINF:-1,Explosión Latina 503
 https://jm8n.net/8086/stream
 #EXTINF:-1,FM Globo
 http://158.69.219.162:8026/stream/
+#EXTINF:-1,FM Globo 93.3
+http://158.69.219.162:8026/stream?n=f968e66448bb3b15b41d
 #EXTINF:-1,FM The Best
 https://stream9.mexiserver.com:7098/stream
+#EXTINF:-1,Globo 93.3 FM
+http://158.69.219.162:8026/start
 #EXTINF:-1,Guldkanalen 60-tal
 http://stream.dbmedia.se/gk60tal96
 #EXTINF:-1,Guldkanalen 70-tal
@@ -61,6 +71,8 @@ http://solid55.streamupsolutions.com:32000/stream?n=cbddb9f222ae797a2dd8
 https://sp4.colombiatelecom.com.co/8028/stream
 #EXTINF:-1,La Mejor FM - 98.9 FM
 http://158.69.219.162:8024/start
+#EXTINF:-1,La Mejor FM 98.9
+http://158.69.219.162:8024/stream?n=fe9c0c5d69c2172d92eb
 #EXTINF:-1,Laser 92.9 Ingles
 https://sp4.colombiatelecom.com.co/8032/stream
 #EXTINF:-1,Laser Español
@@ -137,12 +149,16 @@ https://whmsonic.playerfullhd.com/9498/stream
 https://server2.watahosting.com/radio/8004/radio.mp3
 #EXTINF:-1,Radio Estereo Vision 90.5 FM
 https://server2.watahosting.com/radio/8018/radio.mp3
+#EXTINF:-1,Radio Estereo Vision 90.5 FM
+http://158.69.219.162:8018/
 #EXTINF:-1,Radio Evangelica Internacional Renacer YSEA 90.5 FM
 https://whmsonic.playerfullhd.com/8006/stream
 #EXTINF:-1,Radio Fiesta
 https://sp4.colombiatelecom.com.co/8026/stream
 #EXTINF:-1,Radio Fiesta
 https://sp4.colombiatelecom.com.co/8026/stream#
+#EXTINF:-1,Radio Fuerza
+https://s22.myradiostream.com:8212/listen.mp3?n=23e51b419bef3c77dc7a?nocache=1792951030
 #EXTINF:-1,Radio Fuerza Zacatecoluca
 https://s22.myradiostream.com/:8212/
 #EXTINF:-1,Radio Fuerza Zacatecoluca
@@ -165,14 +181,28 @@ http://s2.radio.co/sfbf5f5b85/listen?n=969e585d43fd6c53dcaa
 https://streamingned.com:7114/stream
 #EXTINF:-1,Radio Krokom
 http://radiokrokom.ddns.net/
+#EXTINF:-1,Radio La Campirana
+http://195.154.33.87:7206/?n=934461fca484c55a9f6e
+#EXTINF:-1,Radio La Paz FM
+https://stream.consultoradas.com/8042/stream?n=0898ade2ffaa83eeae1c
 #EXTINF:-1,Radio La Voz Salvadora
 https://whmsonic.playerfullhd.com/8096/s
+#EXTINF:-1,Radio Láser Español
+https://sp4.colombiatelecom.com.co/8030/stream?n=289ddd076b14edb04522
+#EXTINF:-1,Radio Láser Inglés
+https://sp4.colombiatelecom.com.co/8032/stream?n=74877994d83e4a4f5bb0
 #EXTINF:-1,Radio Lemuel
 http://195.154.33.87:9308/stream.nsv
+#EXTINF:-1,Radio Lemuel
+http://195.154.33.87:9308/
 #EXTINF:-1,Radio Luz y Verdad
 https://dattavolt.com/8354/stream
 #EXTINF:-1,Radio Maria Auxiliadora El Salvador (Oficial)
 https://auxiliadorasv.radio12345.com/
+#EXTINF:-1,Radio María El Salvador 107.3 FM
+http://dreamsiteradiocp.com:8098/stream?n=73170d96e191b085d406
+#EXTINF:-1,Radio Nacional de El Salvador  - 96.9
+https://streamingcwsradio30.com/8156/stream?n=17a42ab376195d862582
 #EXTINF:-1,Radio Nacional El Salvador
 https://streamingcwsradio30.com/8156/stream/1/
 #EXTINF:-1,Radio Nacka 99,9
@@ -203,6 +233,8 @@ https://c11.radioboss.fm:18303/stream
 https://media.dominiocreativo.com:8010/radiorx
 #EXTINF:-1,Radio Salem
 http://streamingcontrol.com:8500/
+#EXTINF:-1,Radio Salem 92.5
+http://streamingcontrol.com:8500/?n=61dcfa3fa2492f866267
 #EXTINF:-1,Radio San Francisco Lempa
 https://whmsonic.playerfullhd.com/8032/stream
 #EXTINF:-1,Radio Sandviken
@@ -217,10 +249,14 @@ https://sc1.radiosotenas.se/
 https://static-cdn.sr.se/laddahem/podradio/SRI_en_sweToday/2020/08/SRI_en_sweToday_20200817_1630_5f3aa4e8.mp3
 #EXTINF:-1,Radio Tendencia On Line
 https://tecnoservix.stream/proxy/radiotendencia?mp=/stream
+#EXTINF:-1,Radio Tiempo 900 AM
+http://192.99.41.102:5028/index.html?sid=1
 #EXTINF:-1,Radio Topp 40 Sverige
 https://live-bauersehls.sharp-stream.com/topp40_aac/playlist.m3u8
 #EXTINF:-1,Radio VEA - El Salvador
 https://ss.redradios.net:8052/stream#
+#EXTINF:-1,Radio Verdad 95.7 FM | Voz del Pentecostes
+https://cloudstream2036.conectarhosting.com/8168/stream?n=14cd8912daebe38b77a3
 #EXTINF:-1,Radio Vicentina 503
 http://centova.hostingelectrica.net:8264/index.htmlstream.nsv
 #EXTINF:-1,Radio Vida 90.5 FM El Salvador
@@ -231,6 +267,10 @@ https://jm8n.net/8014/stream
 https://sonicpanel.cloudstreaming.eu/8020/streamstream.nsv
 #EXTINF:-1,Radio Vivencias Musicales
 http://65.60.45.74:5340/
+#EXTINF:-1,Radio YSKL 104.1 FM
+https://media.dominiocreativo.com:8000/stream/1/?n=ed0be13ebb7fb6210784
+#EXTINF:-1,Radio YSUCA, 91.7 FM
+https://fast.citrus3.com:8314/stream?n=7c8de1f319133af21323
 #EXTINF:-1,Radio Zona 503
 https://jm8n.net:7025/
 #EXTINF:-1,Radio Zona 503 - Radio de El Salvador
@@ -246,6 +286,8 @@ https://live-bauerse-fm.sharp-stream.com/rockklassiker_instream_se_aacp
 #EXTINF:-1,Rock Nation
 http://147.135.130.215:8172/
 #EXTINF:-1,Scan 96.1
+http://158.69.200.1:8022/stream?n=c420f3092d650b7f6444
+#EXTINF:-1,Scan 96.1 FM
 http://158.69.200.1:8022/stream/
 #EXTINF:-1,Shalom Radio Te Bendice
 https://tecnoservix.stream/proxy/shalomradio?mp=/stream
@@ -407,3 +449,7 @@ http://media.dominiocreativo.com:8000/radioyskl
 https://fast.citrus3.com:8314/stream
 #EXTINF:-1,YXY 105.7
 http://158.69.200.1:8020/stream/
+#EXTINF:-1,YXY 105.7
+http://158.69.200.1:8020/stream?n=850e10ab4732071a8c9f
+#EXTINF:-1,YXY 105.7 FM
+http://158.69.200.1:8020/start

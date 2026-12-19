@@ -49,6 +49,8 @@ http://radio3.siamlivehost.com:4106
 https://us.gbnus.com/live/th_sound.stream/playlist.m3u8
 #EXTINF:-1,Isan FM 98
 http://radio11.plathong.net:8900/stream.mp3?n=ebcb9c981c3ba4eb78c0
+#EXTINF:-1,JS 100
+http://103.246.19.203:8004/listen.pls?sid=1?n=1dcd707b989376444fe0
 #EXTINF:-1,JS100
 http://103.246.19.203:8004/stream?type=http&nocache=145?n=5fd04750fa0d022a902e
 #EXTINF:-1,Kiss FM Pattaya
@@ -77,12 +79,16 @@ https://radio14.plathong.net/7002/stream.mp3
 http://myradio3.plathong.net:8480/?type=http&nocache=388
 #EXTINF:-1,Radio Trip Phuket- 89.75 FM
 http://media.login.in.th:1150
+#EXTINF:-1,Samui Island Radio
+http://198.7.62.157:10040
 #EXTINF:-1,Sawasdee106.2
 http://radio11.plathong.net:7002/
 #EXTINF:-1,Shan Online Radio
 http://radio11.plathong.net:7114/
 #EXTINF:-1,Sukson Radio
 http://stream.pjcdn.com:9000/SuksonRadio?t=1461247913065
+#EXTINF:-1,Sukson Radio | International Easy Listening
+https://stream.pjcdn.com:8000/SuksonRadio?n=3b60ba7bebcdbcb8b679
 #EXTINF:-1,Sukson Radio | Thai Easy Listening เพลงไทย
 https://stream.pjcdn.com:9000/SuksonRadio?n=b25e850cace8f27233d4
 #EXTINF:-1,Sukson Radio สุขสันต์ เรดิโอ | Thai Looktung เพลงลูกทุ่ง
@@ -151,6 +157,8 @@ http://radio1.siamlivehost.com:8001/?n=7bb1db3f175fefc5df3b
 https://radio10.plathong.net/7110/stream.mp3?n=ce2d178beefba061b8f4
 #EXTINF:-1,วัดป่าไทรงาม (Wat Sai Ngam)
 http://103.22.182.105:7110/
+#EXTINF:-1,วัดพุทธาวาส ภูสิงห์
+http://radio1.serverradio.net:8060/?n=742d0e4924370c0a4d95
 #EXTINF:-1,วิทยุวัดนายโรง
 http://103.7.56.219:4106/?n=b5c054b0d7f4083b3722
 #EXTINF:-1,วิทยุเสียงนครพิงค์ XFM ( Xfm Chiangmai )

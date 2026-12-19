@@ -1,5 +1,9 @@
 #EXTM3U
-#EXTINF:-1,1.FM - Kids FM
+#EXTINF:-1,@SkazkiNaroda in Telegram Radio
+https://stream03.pcradio.app/skazki_naroda-med
+#EXTINF:-1,1.FM - Kids FM Radio
+https://strmreg.1.fm/kidsfm_mobile_mp3
+#EXTINF:-1,1.FM – Kids FM Radio
 http://strm112.1.fm/kidsfm_mobile_mp3
 #EXTINF:-1,100FM Radius - Ad
 https://gb25.streamgates.net/radios-audio/100Ad/playlist.m3u8
@@ -9,6 +13,8 @@ https://gb25.streamgates.net/radios-audio/100Stars/playlist.m3u8
 https://gb25.streamgates.net/radios-audio/100Disney/playlist.m3u8
 #EXTINF:-1,100FM Radius - Kids
 https://gb25.streamgates.net/radios-audio/100Kids/playlist.m3u8
+#EXTINF:-1,105.9 ShineFM – CJRY-FM
+http://shinefm.streamguys1.com/cjry
 #EXTINF:-1,181.FM - Christmas Kids
 http://www.181.fm/stream/pls/181-xkids.pls
 #EXTINF:-1,181.fm - Christmas Kids
@@ -21,12 +27,22 @@ http://vmg.streamabc.net/117-hitsfuerkids-aacplus-64-5182462?listenerid=d3935f8d
 https://vmg.streamabc.net/117-hitsfuerkids-mp3-128-7606026?aggregator=&aw_0_1st.playerid=&listenerid=7cbce005546e79f64f53e527706063fb
 #EXTINF:-1,3ABN Radio
 http://war.str3am.com:7180/live
+#EXTINF:-1,93.9 KPDQ – KPDQ-FM
+http://18533.live.streamtheworld.com/KPDQFM
+#EXTINF:-1,94,3 rs2 – 80’s
+http://topradio.stream07.radiohost.de/rs2_128?agend=true&upd-meta&upd-scheme=http&_art=dD0xNzkyOTU3ODkzJmQ9MzI3Y2FjMDAxODRiMWYwN2Q4OTI
 #EXTINF:-1,ABC Kids listen
 https://streaming.abc-cdn.net.au/audio/hls/abckids.m3u8
+#EXTINF:-1,ABC triple j
+https://streaming.abc-cdn.net.au/audio/hls/triplejnsw.m3u8
+#EXTINF:-1,ABC Triple J Queensland 20220701
+https://streaming.abc-cdn.net.au/audio/hls/triplejqld.m3u8
 #EXTINF:-1,Abiding Radio Kids songs and Bible stories
 http://streams.abidingradio.org:7810/1?n=c3db0679b25c327764be
-#EXTINF:-1,Abiding Radio Kids' songs and Bible stories
+#EXTINF:-1,Abiding Radio Kids&#039; songs and Bible stories
 http://streams.abidingradio.org:7810/1
+#EXTINF:-1,Activa 89.7
+http://www.tuasesorweb.com:8032/;
 #EXTINF:-1,Adonia-KidsRadio
 https://puma.streemlion.com:1935/stream
 #EXTINF:-1,Adonia-KidsRadio
@@ -49,6 +65,8 @@ http://allzic05.ice.infomaniak.ch/allzic05
 https://allzic16.ice.infomaniak.ch/allzic16.mp3?type=.mp3/stream.mp3
 #EXTINF:-1,Allzic Radio 0/4 ans
 http://allzic14.ice.infomaniak.ch/allzic14.mp3
+#EXTINF:-1,Allzic Radio 4/7 ans
+http://allzic15.ice.infomaniak.ch/allzic15.mp3
 #EXTINF:-1,Allzic Radio 7-12 ans
 http://allzic16.ice.infomaniak.ch/allzic16.mp3
 #EXTINF:-1,Allzic Radio 7/12
@@ -79,19 +97,23 @@ http://allzic16.ice.infomaniak.ch/allzic16
 https://www.antenne.de/webradio/channels/hits-fuer-kids.m3u
 #EXTINF:-1,Antenne Bayern - Hits für Kids
 https://s7-webradio.webradio.de/hits-fuer-kids?aw_0_1st.playerid=AntenneBayernWebPlayer&aw_0_1st.listenerid=undefined&aw_0_1st.skey=1591007472&aw_0_req.gdpr=true&aw_0_1st.spotcom=%5B%5D&token=ed757448
+#EXTINF:-1,Antenne Bayern – Hits für Kids
+http://s2-webradio.antenne.de/hits-fuer-kids
 #EXTINF:-1,ANTENNE BAYERN Hits fur Kids
 https://s4-webradio.antenne.de/hits-fuer-kids?aw_0_1st.playerid=MyTuner
 #EXTINF:-1,ANTENNE BAYERN Hits fur Kids
 https://s7-webradio.antenne.de/hits-fuer-kids
 #EXTINF:-1,Antenne Bayern Hits für Kids
 https://s2-webradio.antenne.de/hits-fuer-kids
+#EXTINF:-1,Antenne Bayern Hits für Kids
+https://s4-webradio.webradio.de/hits-fuer-kids
 #EXTINF:-1,Antenne Bayern Hits für Kids Radio
 https://s5-webradio.webradio.de/hits-fuer-kids
 #EXTINF:-1,Ativa FM
 http://linux1.rd8.com.br:8000/ativafmjaguare
 #EXTINF:-1,Baby FM
 http://a5.radioheart.ru:8012/RH1916
-#EXTINF:-1,Baby FM
+#EXTINF:-1,Baby FM - Детское радио
 https://a5.radioheart.ru:8012/RH1916
 #EXTINF:-1,BabyJoy
 https://25633.live.streamtheworld.com/SC009_SO1AAC.aac
@@ -107,8 +129,16 @@ https://streaming.hotmixradio.com/hotmix-baby-fr-mp3?token=9dc7600af52b1a1f42949
 http://www.radio.pionier.net.pl/stream.pls?radio=babyradio
 #EXTINF:-1,BNR Radio Hlapeta
 https://e106-ts.cdn.bg/regstations/fls/Hlapeta.stream/playlist.m3u8
+#EXTINF:-1,Bright.FM Kids
+http://str1.hollanddata.eu:8020/stream
 #EXTINF:-1,BrightFM Kids
 http://str1.hollanddata.eu:8020/?n=cc56d62b4a8509fbf72c
+#EXTINF:-1,BrightFM Kids
+http://str1.hollanddata.eu:8020/;
+#EXTINF:-1,BrightFM Kids
+http://str1.hollanddata.eu:8020/
+#EXTINF:-1,Calm Kids
+https://drive.uber.radio/uber/calmkids/icecast.audio
 #EXTINF:-1,Calm Radio Lullaby
 http://streams.calmradio.com:19728/stream/1/
 #EXTINF:-1,Capital FM ( FAKE )
@@ -117,12 +147,20 @@ http://icecast.thisisdax.com/Capital
 https://tower.hayva.ru/qxz9o-96
 #EXTINF:-1,CBN Superbook Radio
 https://streams.cbnradio.com/superbook-128K
+#EXTINF:-1,CCTV-少儿伴音
+https://piccpndali.v.myalicdn.com/audio/cctv14_2.m3u8
+#EXTINF:-1,Christelijke Gereformeerde Kerk Middelharnis
+http://server.cgkmiddelharnis.nl:8000/stream
 #EXTINF:-1,Classic Radio International
 https://streaming.brol.tech/rtfmlounge
+#EXTINF:-1,COOLFM YouTube HOT HITS!
+https://mediagw.e-tiger.net/stream/zc22
 #EXTINF:-1,Cristo Viene
 https://hd.streamingfullhd.net/8086/stream
 #EXTINF:-1,cron
 http://cron.stream.laut.fm/cron
+#EXTINF:-1,CSN Radio – KKJA
+http://ice7.securenetsystems.net/CSNAAC
 #EXTINF:-1,Csukás Meserádió
 https://mr-stream.connectmedia.hu/4611/mr10.mp3
 #EXTINF:-1,D PARK RADIO - 3 Disney Christmas
@@ -139,12 +177,18 @@ https://stream70.hearthis.at/9b05940b9fb6250feeaf84a797b9d951.mp3
 https://0nlineradio.stream13.radiohost.de/0r-trending-charts?ref=tiny&path=addrad.io%2F4455g64&upd-meta&upd-scheme=https&_art=dD0xNzkzMDYwNTI3JmQ9MDA2NTdlMzVlNGE1YTA4NmVjNjc
 #EXTINF:-1,Die Maus
 http://f111.rndfnk.com/ard/wdr/diemaus/live/mp3/128/stream.mp3?cid=01FC1VFAABMQBZFV7ARBV5QZ6W&sid=3LFt0aObPYEZyYdNtD6jxUEJjsC&token=lbWLklww0OF7bfRc3q0byn8Xs6YHWzb-skLQOz6eqRc&tvf=G-vd7oFP4hhmMTExLnJuZGZuay5jb20
+#EXTINF:-1,Die Maus
+http://f131.rndfnk.com/ard/wdr/diemaus/live/mp3/128/stream.mp3?cid=01FC1VFAABMQBZFV7ARBV5QZ6W&sid=2R91fzIMIin4ZToDsdsItVvSAAp&token=08H9XbJltwmFrfCP1kiIKTZI9qvpotR3OAes-B2iLss&tvf=rK85E7FAaBdmMTMxLnJuZGZuay5jb20
 #EXTINF:-1,Die Maus radio
 http://f141.rndfnk.com/ard/wdr/diemaus/live/mp3/128/ct/stream.mp3?aggregator=onlineradiobox-com&cid=01FC1VFAABMQBZFV7ARBV5QZ6W&sid=3LFsn4h2HMgZOoeFUQ8FYMI6DpG&token=4BTT0CEHQXVwK1sTDkLprw5YmkJS3g02lICw6FY2RZk&tvf=PGxG1WhP4hhmMTQxLnJuZGZuay5jb20
+#EXTINF:-1,Digital 106.5 FM
+https://cast.zuperdns.net/8020/stream/;stream.mp3
 #EXTINF:-1,Disney Village Radio
 https://webradio.ice.infomaniak.ch/webradio-128.mp3?type=.mp3/stream.mp3
 #EXTINF:-1,DMagicWorld! - Movie Music
 https://quincy.torontocast.com:2805/stream
+#EXTINF:-1,Domi Media Radio
+http://radio.shoutcastmedia.net:8302/stream
 #EXTINF:-1,DParkRadio - Disney Background Music
 https://str3.openstream.co/578?aw_0_1st.collectionid%3D3127%26stationId%3D3127%26publisherId%3D602%26k%3D1793060221
 #EXTINF:-1,DParkRadio - Disney Channel 3
@@ -155,6 +199,10 @@ https://strw3.openstream.co/1474?aw_0_1st.collectionid%3D4661%26stationId%3D4661
 https://str3.openstream.co/274?aw_0_1st.collectionid%3D7179%26stationId%3D7179%26publisherId%3D94%26k%3D1793060221
 #EXTINF:-1,DR Ramasjang / Ultra Radio
 http://live-icy.gslb01.dr.dk/A/A24L.mp3
+#EXTINF:-1,EBS TV-Kids
+http://ebsonairios.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+#EXTINF:-1,Effect Radio – KEFX
+http://ice6.securenetsystems.net/EFXAAC
 #EXTINF:-1,Efteling Kids Radio
 http://playerservices.streamtheworld.com/m3u/TLPSTR07.m3u
 #EXTINF:-1,Efteling Kids Radio
@@ -165,6 +213,8 @@ https://29093.live.streamtheworld.com/TLPSTR07.mp3
 https://media-edge2.hostin.live/efteling.mp3?source=eftelingcom
 #EXTINF:-1,Efteling Radio
 http://ice.cr5.streamzilla.xlcdn.com:8000/sz=efteling=hdstream
+#EXTINF:-1,El Lobo (Chihuahua) - 106.1 FM - XHSU-FM - Sistema Radio Lobo - Chihuahua, CH
+http://streamingcwsradio30.com/8172/stream
 #EXTINF:-1,En Tu Presencia Stereo radio
 https://stream20.usastreams.com:7094/stream
 #EXTINF:-1,Energy Disney Hits Radio
@@ -173,16 +223,50 @@ https://edge10.streamonkey.net/energy-disneyhits?aggregator=energyde
 https://ic1.smcdn.pl/6220-1.aac
 #EXTINF:-1,ESSENTIEL kidz
 http://essentielradioing.streamakaci.com/essentielkidz.mp3?n=b16d9db820bdee1c1209
+#EXTINF:-1,ESSENTIEL kidz
+http://essentielradioing.streamakaci.com/essentielkidz.mp3
 #EXTINF:-1,ESSENTIEL Radio - Kids
 https://essentielradioing.streamakaci.com:80/essentielkidz.mp3
 #EXTINF:-1,Europa-Park Radio
 https://edge62.streamonkey.net/fho-europaradio
+#EXTINF:-1,Exa FM Ciudad Obregón - 99.3 FM - XHOX-FM - Radio Grupo García de León - Ciudad Obregón, SO
+https://streamingcwsradio30.com:7056/;
+#EXTINF:-1,Exa FM Comitán - 95.7 FM - XHCTS-FM - Radio Cañón / NTR Medios de Comunicación - Comitán, CS
+https://streaming.servicioswebmx.com/8242/stream
+#EXTINF:-1,Exa FM El Salvador
+http://158.69.219.162:8028/;
+#EXTINF:-1,Exa FM Las Vegas - 94.5 FM - KXLI - Radio Activo Broadcasting, LLC - Las Vegas, Nevada
+https://ice9.securenetsystems.net/KXLI
+#EXTINF:-1,Exa FM Los Mochis - 98.9 FM - XHMPM-FM - Grupo RSN - Los Mochis, SI
+https://sp2.servidorrprivado.com:10858/stream
+#EXTINF:-1,Exa FM Oaxaca - 98.5 FM - XHNR-FM - ORO (Organización Radiofónica de Oaxaca) - Oaxaca, OA
+http://ororadio2.serverroom.us:4638/;
+#EXTINF:-1,Exa FM San Juan del Río - 99.1 FM - XHVI-FM - San Juan del Río, Querétaro
+https://tv.radiohosting.online:8352/stream
+#EXTINF:-1,Exa FM Tapachula - 91.5 FM / 1000 AM - XHTAC-FM / XETAC-AM - Radio Cañón / NTR Medios de Comunicación - Tapachula, CS
+https://streaming.servicioswebmx.com/8248/stream
+#EXTINF:-1,Exa FM Taxco - 92.9 FM - XHTXO-FM - Radio Cañón / NTR Medios de Comunicación - Taxco, GR
+https://streaming.servicioswebmx.com/8290/stream
+#EXTINF:-1,Exa FM Villahermosa - 88.5 FM / 740 AM - XHKV-FM / XEKV-AM - Radio Cañón - Villahermosa, Tabasco
+https://streamingcwsradio30.com/8122/stream
+#EXTINF:-1,Éxitos (Matamoros) - 91.3 FM - XHMLS-FM - Grupo Radio Avanzado - Matamoros, Tamaulipas
+https://ice8.securenetsystems.net/EXITO913
+#EXTINF:-1,Fairy tales for children Radio
+https://stream03.pcradio.app/Skazki-med
 #EXTINF:-1,Faith FM
 https://streamdb3web.securenetsystems.net/v5/index.cfm?stationCallSign=CJTWFM
 #EXTINF:-1,Faith FM
 https://content96k.faithfm.com.au/sq/caseywolverton/CW-56%20Expectations%20-%2001-07-22.mp3
+#EXTINF:-1,Faith FM
+https://ice7.securenetsystems.net/CJTWFM
 #EXTINF:-1,FaithFM
 https://streamdb5web.securenetsystems.net/v5/CHJXFM?CFID=8a1f2328-f4d9-4527-96ec-7242cbdc7876&CFTOKEN=0
+#EXTINF:-1,FaithFM
+https://ice7.securenetsystems.net/CHJXFM
+#EXTINF:-1,FaithTalk – WTBN
+http://17813.live.streamtheworld.com/WTBNAM
+#EXTINF:-1,FaithTalk 970 – WNIV / WLTA
+http://18493.live.streamtheworld.com/WNIVAM
 #EXTINF:-1,Family 89.5
 http://193.227.111.111:8002/?n=dad86062d226ec4777cf
 #EXTINF:-1,Family&#x27;R Radio
@@ -191,8 +275,14 @@ https://familyr.ice.infomaniak.ch/familyr-96.aac
 https://floppyfm.stream.laut.fm/floppyfm
 #EXTINF:-1,FluxFM - Kinder
 http://fluxfm.streamabc.net/flx-kinder1-aacplus-64-6394992?sABC=6nqss197%230%233rp43s75p1s490q958qn160sqrrr8p73%23fgernzf.syhksz.qr&n=d390538b77774439f48a&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1793061271
+#EXTINF:-1,FluxFM - Kinder
+http://fluxfm.streamabc.net/flx-kinder1-mp3-320-6048954?sABC=64480r3s%230%23n1q9s1ns4osoonq326452q0po510q6pp%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1682443839
+#EXTINF:-1,FluxFM - Kool Kids
+http://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-320-3394445?sABC=645n9s83%230%230n2rn2o7281p087qrpn972o9099r4q9r%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1683660675
 #EXTINF:-1,FM 777
 https://777fm.stream.laut.fm/777fm?t302=2022-10-21_06-16-30&uuid=6adc27e6-0d1d-4f24-8bd3-8a071bb76230
+#EXTINF:-1,FM 777
+https://777fm.stream.laut.fm/777fm?t302=2023-04-25_20-05-14&uuid=de25e245-e52e-45a0-a28f-0469af768918
 #EXTINF:-1,FM 777 radio
 https://777fm.stream.laut.fm/777fm?t302=2026-10-27_01-35-12&uuid=2f97a289-94da-3195-f198-8a50c0fa33b7
 #EXTINF:-1,For Kids - Kidz Bop
@@ -221,16 +311,20 @@ https://drive.uber.radio/uber/forkidzpophits/icecast.audio
 https://drive.uber.radio/uber/forkidzsleep/icecast.audio
 #EXTINF:-1,For Kids Toddler Tunes
 https://drive.uber.radio/uber/forkidztoddlertunes/icecast.audio
-#EXTINF:-1,For Kids Wake & Shake
+#EXTINF:-1,For Kids Wake &amp; Shake
 https://drive.uber.radio/uber/forkidzwakeandshake/icecast.audio
 #EXTINF:-1,Fun Kids
 https://listen-funkids.sharp-stream.com/funkids.mp3
+#EXTINF:-1,Fun Kids – Junior
+http://listen-funkids.sharp-stream.com/funkidsjunior.mp3
 #EXTINF:-1,Fun Kids Classical
 https://stream.rcs.revma.com/s1gvh2z3tm0uv
 #EXTINF:-1,Fun Kids Junior
 http://listen-funkids.sharp-stream.com/funkidsjunior.mp3?n=1818e1986ac540072b62
 #EXTINF:-1,Fun Kids Junior
 http://listen-funkids.sharp-stream.com/funkidsjunior.mp3?device=aggregator
+#EXTINF:-1,Fun Kids Junior
+https://listen-funkids.sharp-stream.com/funkidsjunior.mp3?device=liveradioonline
 #EXTINF:-1,Fun Kids Junior Radio
 https://listen-funkids.sharp-stream.com/funkidsjunior.mp3
 #EXTINF:-1,Fun Kids Naps
@@ -241,14 +335,14 @@ https://stream.rcs.revma.com/0gpwvpz3tm0uv
 https://stream.rcs.revma.com/6m5ucmz3tm0uv
 #EXTINF:-1,Fun Kids Radio
 https://listen-funkids.sharp-stream.com/funkids.mp3?n=35cff34ba32e1c0e1ac2
+#EXTINF:-1,Fun Kids Radio
+https://listen-funkids.sharp-stream.com/funkids.mp3?device=streema
 #EXTINF:-1,Fun Kids Soundtracks
 https://stream.rcs.revma.com/x8wbda03tm0uv
 #EXTINF:-1,Fun Radio For Kids - Bedtime Stories
 https://drive.uber.radio/uber/forkidzbedtimestories/icecast.audio?n=06fa95b4a1af9c8a7102
 #EXTINF:-1,Funky Kids Radio
 http://ice6.securenetsystems.net/FKRADIO
-#EXTINF:-1,Funky Kids Radio
-https://ice6.securenetsystems.net/FKRADIO
 #EXTINF:-1,Funky Kids Radio
 https://streamdb3web.securenetsystems.net/v5/index.cfm?stationCallSign=FKRADIO
 #EXTINF:-1,Generations - Noël
@@ -259,6 +353,8 @@ https://generations-njs.ice.infomaniak.ch/generations-njs.aac
 https://listen.radioking.com/radio/497599/stream/554719
 #EXTINF:-1,GénériKids
 http://yp.shoutcast.com/sbin/tunein-station.m3u?id=99180966
+#EXTINF:-1,GENERIKIDS
+http://streamingp.shoutcast.com/JamendoLounge
 #EXTINF:-1,Genesis 102.7 HD Radio
 https://streaming01.radiosenlinea.com.ar:9478/stream
 #EXTINF:-1,GenZii Radio
@@ -277,20 +373,32 @@ https://c32.radioboss.fm:8451/stream
 https://ice.cr6.streamzilla.xlcdn.com:8000/sz=Hallokidsradio=mp3?token=2e1eefc4ce08062170365603f06bfdd6&time=609bccb7?n=c07f8e7089b67162f208
 #EXTINF:-1,Hallokids Radio
 https://stream.hallokidsradio.nl/hallokids
+#EXTINF:-1,Hallokids Radio
+https://ice.cr6.streamzilla.xlcdn.com:8000/sz=Hallokidsradio=mp3?token=2e1eefc4ce08062170365603f06bfdd6&time=609bccb7
+#EXTINF:-1,Halloweenradio.net – Kids
+http://radio1.streamserver.link:8030/hrk-mp3
 #EXTINF:-1,Happy Rock Radio Caroline 259
 https://happy.radiocaroline.nl/listen/classic_rock/radio128.mp3
 #EXTINF:-1,Himlen TV7
 http://vod.tv7.fi:1935/tv7-se/mp4:tv7-se.stream_720p/playlist.m3u8
 #EXTINF:-1,Hits für Kids - Ostseewelle - Kids' Favorites from Germany
 https://irmedia.streamabc.net/irm-owhitsfuerkids-mp3-192-9974357?sABC=6nqqoqn0%231%23cynl.zc3%23qzjro&aw_0_1st.playerid=dmweb&amsparams=playerid:dmweb;skey:1792916896
+#EXTINF:-1,Hmong Kaaj Sab Christian Radio
+http://s4.viastreaming.net:8870/
 #EXTINF:-1,Hola920 Radio
 https://server1.intermediacolombia.com:8004/stream?
 #EXTINF:-1,Hotmixradio Babymixradio
 https://streaming.hotmixradio.com/hotmix-baby-fr-mp3?
+#EXTINF:-1,HOTT 95.3 FM
+https://ice64.securenetsystems.net/HOTT953
 #EXTINF:-1,iHR Family Top 40 Countdown
 https://stream.revma.ihrhls.com/zc7013
 #EXTINF:-1,Illertal FM -  Kidsclub Illerfrösche
 https://kidsclub-illerfroesche.stream.laut.fm/kidsclub-illerfroesche
+#EXTINF:-1,Increase Radio
+http://das-edge63-live365-dal03.cdnstream.com/a13643
+#EXTINF:-1,iQ Kids Radio
+https://26343.live.streamtheworld.com/SAM04AAC89.mp3
 #EXTINF:-1,IRIB Radio Abadan
 https://s1.cdn3.iranseda.ir/liveedgeprovincial/radio-abadan/playlist.m3u8
 #EXTINF:-1,IRIB Radio Gilan
@@ -299,10 +407,20 @@ https://s1.cdn3.iranseda.ir/liveedgeprovincial/radio-gilan/playlist.m3u8
 https://s1.cdn3.iranseda.ir/liveedgeprovincial/radio-golestan/playlist.m3u8
 #EXTINF:-1,Jayaprithvi F.M.
 https://streaming.softnep.net:10824/stream
+#EXTINF:-1,Jazz Radio – Gospel
+http://jazz-wr07.ice.infomaniak.ch/jazz-wr07-64.aac
 #EXTINF:-1,Jazz Radio Spain
 https://stream.tunerplay.com/radio/8020/jazzradiospain.mp3
+#EXTINF:-1,JENNiRADIO
+http://das-edge93-live365-dal05.cdnstream.com/a31857
 #EXTINF:-1,JENNiRADIO radio
 https://das-edge93-live365-dal05.cdnstream.com/a31857
+#EXTINF:-1,Jozi FM
+http://edge.iono.fm/xice/51_medium.aac
+#EXTINF:-1,K Digital - 102.7 FM - XHPQUI-FM - Tequisquiapan, Querétaro
+https://stream3.mexiserver.com:10167/stream?type=http&nocache=842;
+#EXTINF:-1,K-Love – KFMK
+https://emf-seg001077.cdnstream1.com/seg001077-i64.aac?platform=tunein&city=des-moines&country=united-states&geo_api=abstract_ip&latitude=41.5868654&longitude=-93.6249494&opawg_result=false&region=iowa&segment=001077&t=1&k=ZjUlpssGEafvTpBnVVH4P_t222vX0sbIUgmtqiXbUWys7v8SSCTGNDSd6tRBiPyg9VRkKvU5poo9xHGHOJfHJcPewsj-vjn_eF9Pse94zXAcLsrZE9s4jDj2M7BH6OzyVybk
 #EXTINF:-1,KCMP Minnesota Public Radio Rock the Cradle Stream - Northfield, MN
 http://rockthecradle.stream.publicradio.org/rockthecradle.mp3?n=a97226200620634a6527
 #EXTINF:-1,Ketnet
@@ -311,6 +429,8 @@ https://vrt.streamabc.net/vrt-ketnethits-mp3-128-2953600?sABC=6nqsrq82%230%2395q
 http://vrt.streamabc.net/vrt-ketnethits-mp3-128-2953600?sABC=6nqss116%230%233rp43s75p1s490q958qn160sqrrr8p73%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793061142
 #EXTINF:-1,Keys for Kids Radio
 https://das-edge14-live365-dal02.cdnstream.com/a78246_2
+#EXTINF:-1,KFAX AM 1100 – KFAX
+http://13743.live.streamtheworld.com/KFAXAM
 #EXTINF:-1,Kids Club Radio
 https://stream.revma.ihrhls.com/zc6551
 #EXTINF:-1,Kids FM Radio
@@ -329,6 +449,8 @@ https://listen.openstream.co/5591/audio
 https://kids-radio.stream.laut.fm/kids-radio?ref=web-app&ampstart_time=1608189636896&ampt302=2020-12-17_08-20-38&ampuuid=ee8ba11d-6674-4321-8a13-ba6f521a34a3
 #EXTINF:-1,KidsDotRadio
 https://s5.radio.co/s4970b26b9/low
+#EXTINF:-1,KiDz HuB (KZUB) Radio
+https://ice6.securenetsystems.net/FKRADIO
 #EXTINF:-1,KiDz HuB (PMPS) Radio
 https://radio.securenetsystems.net/v5/index.cfm?CFID=cbf21116-0f95-4d0d-aec1-f6d99c7253ac&CFTOKEN=0&stationCallSign=PMPS
 #EXTINF:-1,Kika
@@ -337,12 +459,22 @@ https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
 https://kinderlieder-123.stream.laut.fm/kinderlieder-123?t302=2018-08-07_13-46-09&uuid=c62ef0ac-70b7-4f1d-b615-e5cb35043b49
 #EXTINF:-1,Kinder Rockradio
 http://kinderrockradio.stream.laut.fm/kinderrockradio?t302=2026-10-27_01-16-28&uuid=08025634-707c-288a-321e-684dd5ffaa2b
+#EXTINF:-1,Kinder Rockradio
+https://kinderrockradio.stream.laut.fm/kinderrockradio
+#EXTINF:-1,Kinder Weihnachts Radio
+https://kinderweihnachtsradio.stream.laut.fm/kinderweihnachtsradio
 #EXTINF:-1,Kinder-Weihnacht
 http://kinderweihnachtsradio.stream.laut.fm/kinderweihnachtsradio?t302=2026-10-27_01-16-28&uuid=a7bceec6-269d-df65-5625-bc8993847308
+#EXTINF:-1,Kinder-Weihnacht
+http://kinderweihnachtsradio.stream.laut.fm/kinderweihnachtsradio?t302=2023-04-25_19-30-24&uuid=901ec6fe-de8d-4dc9-bf0d-663b6f6ad1a9
 #EXTINF:-1,Kinderlieder
 https://kinderlieder.stream.laut.fm/kinderlieder
 #EXTINF:-1,Kinderlieder
 https://kinderradio.stream.laut.fm/kinderradio?ref=web-app&start_time=1603994726683&t302=2020-10-29_19-05-27&uuid=324a9db1-6761-4525-9cc3-454b60d6871a
+#EXTINF:-1,Kinderlieder
+http://kinderlieder.stream.laut.fm/kinderlieder?t302=2026-10-25_20-46-48&uuid=78932f76-73aa-9b12-d7b1-a894be4e5d8c
+#EXTINF:-1,Kinderlieder
+https://kinderlieder.stream.laut.fm/kinderlieder?t302=2026-10-25_07-33-15&uuid=4df8296f-3d61-d175-5ef4-ed201dad663a
 #EXTINF:-1,Kinderlieder 123
 https://kinderlieder-123.stream.laut.fm/kinderlieder-123
 #EXTINF:-1,Kinderlieder Radio
@@ -351,14 +483,28 @@ http://kinderlieder.stream.laut.fm/kinderlieder?t302=2026-10-27_01-16-28&uuid=61
 http://kinderlieder-123.stream.laut.fm/kinderlieder-123?t302=2026-10-27_01-16-28&uuid=830e7efc-90c3-6232-18fa-7639ccc7fe3e
 #EXTINF:-1,Kinderlieder-Plus
 https://1-plus-kinderradio.stream.laut.fm/1-plus-kinderradio
+#EXTINF:-1,Kinderlieder-Plus
+https://1-plus-kinderradio.stream.laut.fm/1-plus-kinderradio?t302=2026-10-25_07-33-15&uuid=251df2b1-d9e6-b151-4279-240fc4f02f2c
 #EXTINF:-1,KinderOhrenKino
 https://kinderohrenkino.stream.laut.fm/kinderohrenkino
+#EXTINF:-1,kinderohrenkino
+http://kinderohrenkino.stream.laut.fm/kinderohrenkino?t302=2026-10-25_20-46-48&uuid=34946407-298d-b133-d79f-f7865f6cd5fd
 #EXTINF:-1,Kinderradio
 https://kinderradio.stream.laut.fm/kinderradio
+#EXTINF:-1,Kinderradio Anhalt
+https://kinderradio-anhalt.stream.laut.fm/kinderradio-anhalt?t302=2023-09-19_12-32-29&uuid=82eff6a6-db16-4990-8d62-6988b42aba26
+#EXTINF:-1,Kinderradio Anhalt
+http://kinderradio-anhalt.stream.laut.fm/kinderradio-anhalt?t302=2026-10-25_07-33-15&uuid=804d310b-2bf6-5312-0216-7e0d1f5ad8af
 #EXTINF:-1,Kinderradio Countrygirl
 https://kinderradio-countrygirl.stream.laut.fm/kinderradio-countrygirl
+#EXTINF:-1,Kinderradio Hoppel
+https://kinderradio-hoppel.stream.laut.fm/kinderradio-hoppel?t302=2023-09-19_12-44-59&uuid=94b2be5f-cf34-40e7-ad32-a9dc05342443
 #EXTINF:-1,Kinderradio Hoppel radio
 https://kinderradio-hoppel.stream.laut.fm/kinderradio-hoppel?t302=2026-10-27_01-35-25&uuid=4016e677-6348-aefa-3d14-006b802aab6d
+#EXTINF:-1,Kinderweihnachtsradio
+http://kinderweihnachtsradio.stream.laut.fm/kinderweihnachtsradio?t302=2026-10-25_20-46-49&uuid=5334c428-a48a-dc9c-8614-de9bf741dba2
+#EXTINF:-1,KJIL – KJLJ
+http://ice41.securenetsystems.net/KJILW
 #EXTINF:-1,Klassik Radio - für Kids [AAC 64 kbit/s]
 https://klassikr.streamabc.net/klr-kidstechnisat-aacplus-64-7515360?sABC=6nqss19p%230%2395q64q64o5955spp88231s902311qo31%23fgernz.xynffvxenqvb.qr&aggregator=hoererdirekt?n=c52ad54587fd93b07763&aw_0_1st.playerid=stream.klassikradio.de&amsparams=playerid:stream.klassikradio.de;skey:1793061276
 #EXTINF:-1,Klassik Radio - Klassik für Kinder
@@ -371,7 +517,9 @@ https://klassikr.streamabc.net/klr-kidstechnisat-aacplus-64-7515360?sABC=6nqss19
 https://ice5.securenetsystems.net/KMUN
 #EXTINF:-1,KPFC 91.9 FM
 https://streamdb3web.securenetsystems.net/v5/SWEENEY
-#EXTINF:-1,KPSU
+#EXTINF:-1,KPFC-FM – KPFC
+http://ice7.securenetsystems.net/SWEENEY
+#EXTINF:-1,KPSU – KPSU-cc
 https://streamer.radio.co/scad0cc067/listen
 #EXTINF:-1,La Voz de la Verdad Radio
 https://cloudstream2034.conectarhosting.com/8062/stream
@@ -383,30 +531,82 @@ https://cloudstream2034.conectarhosting.com/8062/stream;stream.nsv
 http://kinderradio.stream.laut.fm/kinderradio?t302=2026-10-27_01-16-28&uuid=0359aec4-5e76-f381-fc8a-eb1c8fad5eaa
 #EXTINF:-1,Laut.fm Minidisco im Urlaub
 http://stream.laut.fm/minidisco.m3u
+#EXTINF:-1,Laut.fm Minidisco im Urlaub
+https://minidisco.stream.laut.fm/minidisco?pl=m3u&t302=2023-05-10_13-18-53&uuid=b466b3dd-de81-4199-9be1-38a93bc9277d
 #EXTINF:-1,LaVoz 887
 http://www.listen2myradio.com/
 #EXTINF:-1,Life Radio Station
 https://c28.radioboss.fm:18046/stream
+#EXTINF:-1,LifeSongs – WPEF FM
+https://lifesongs.streamguys1.com/lifesongs-aac
+#EXTINF:-1,LifeTalk Kids
+http://ais-sa1.streamon.fm/7013_64k.aac/playlist.m3u8
+#EXTINF:-1,LifeTalk Radio – KHTL-LP
+http://ais-sa1.streamon.fm/7013_64k.aac?starttime=1610897783
 #EXTINF:-1,Little Rockers Radio
 https://streamdb5web.securenetsystems.net/v5/index.cfm?stationCallSign=LRRADIO
+#EXTINF:-1,Los 40
+https://26643.live.streamtheworld.com:443/LOS40_COLOMBIAAAC.aac
+#EXTINF:-1,LOS40 Agua Prieta - 99.9 FM - XHNNO-FM - Grupo Radiofónico ZER - Agua Prieta, SO
+https://live.zuperdns.net/9990/stream/;stream.mp3
+#EXTINF:-1,LOS40 Aguascalientes - 95.7 FM - XHAGA-FM - Grupo Radiofónico ZER - Aguascalientes, AG
+https://cast.zuperdns.net/8030/stream/
+#EXTINF:-1,LOS40 Delicias - 100.5 FM - XHBZ-FM - Sigma Radio - Delicias, Chihuahua
+http://sigmaradio.stream:9004/index?ver=249101
+#EXTINF:-1,LOS40 Guadalajara - 102.7 FM - XEHL-FM - Radiópolis - Guadalajara, JC
+https://26223.live.streamtheworld.com:443/LOS40_GDLAAC.aac
+#EXTINF:-1,LOS40 León - 93.1 FM - XHERZ-FM - Grupo Audiorama Comunicaciones  - León, GT
+https://ss1.audiorama.com.mx:6634/stream
+#EXTINF:-1,LOS40 León - 93.1 FM - XHERZ-FM - Grupo Audiorama Comunicaciones - León, GT
+https://ss1.audiorama.com.mx:6634/;
+#EXTINF:-1,LOS40 Xalapa - 104.1 FM - XHGR-FM - Xalapa, VE
+https://streaming.servicioswebmx.com/8138/stream
 #EXTINF:-1,LRT OPUS radio
 https://stream-live.lrt.lt/opus/master.m3u8
 #EXTINF:-1,Lullabies Radio
 https://stream.revma.ihrhls.com/zc7249
 #EXTINF:-1,M Radio - Disney
 https://mfmwr-002.ice.infomaniak.ch/mfmwr-002.aac?i=78504
+#EXTINF:-1,M Radio – Comptines
+http://mfmwr-019.ice.infomaniak.ch/mfmwr-019.mp3
+#EXTINF:-1,Magia 101
+https://magia101.streaming.radiogrupo.com/
 #EXTINF:-1,Manuel Canganjo
 https://mytuner-radio.com/radio/country/angola-stations
+#EXTINF:-1,Mas Flo 107.7
+https://vsstreaming.com/8026/stream
+#EXTINF:-1,Máxima Ciudad del Carmen - 98.9 FM - XHCMN-FM - Grupo RADIOSA - Ciudad del Carmen, CM
+http://www.tuasesorweb.com:8016/stream/1/
+#EXTINF:-1,Máxima Ciudad Obregón - 97.7 FM - XHHO-FM - Grupo RADIOSA - Ciudad Obregón, SO
+http://www.tuasesorweb.com:8020/;
+#EXTINF:-1,Máxima Hermosillo - 96.3 FM - XHVS-FM - Grupo RADIOSA - Hermosillo, SO
+http://tuasesorweb.com:8028/;
+#EXTINF:-1,Máxima Morelia - 100.9 FM - XHI-FM - Grupo RADIOSA - Morelia, MI
+http://www.tuasesorweb.com:8002/;
+#EXTINF:-1,MDR KULTUR FIGARINO
+https://odattachmentmdr-a.akamaihd.net/mp4audiomobil/d/digas-d2d7bb65-cfd1-4a46-a456-831365170ae9-0a15de5e5053_d2.mp3
 #EXTINF:-1,MDR tweens
 http://avw.mdr.de/streams/991101-0_aac_high.m3u
 #EXTINF:-1,MDR TWEENS
 https://avw.mdr.de/streams/991101-0_aac_high.m3u?n=c18eec3463c4fc599245
-#EXTINF:-1,mdr TWEENS radio
-https://stream.tbmp.nl:8000/sinterklaasradiohigh.aac
+#EXTINF:-1,MDR tweens
+http://d111.rndfnk.com/ard/mdr/991101/0/mp3/128/stream.mp3?cid=01FBQ1C4TX1ZSXVC7JBEYNVDDJ&sid=2R8xncUUvkENZ9AFZtSL1b1bG3f&token=EvAnb7MTpiKLNLf9KLyk1aTjv_lKhXMHqiJxZ4SdXZQ&tvf=pZKj7PM-aBdkMTExLnJuZGZuay5jb20
 #EXTINF:-1,mdr TWEENS Radio
 https://f111.rndfnk.com/ard/mdr/991101/0/mp3/128/stream.mp3?cid=01FBQ1C4TX1ZSXVC7JBEYNVDDJ&sid=3LFt6zoeeLQqUj6bK6irtMF06C1&token=W5QNWklmiaqZY-_emKAABP8Uz7s4mOxodkjKBSZtHvI&tvf=CZ169o1P4hhmMTExLnJuZGZuay5jb20
 #EXTINF:-1,Mini Flux
 https://fluxfm.streamabc.net/flx-kinder1-mp3-128-2866827
+#EXTINF:-1,Mix FM
+https://26643.live.streamtheworld.com:443/MIXFM_SAOPAULOAAC.aac
+#EXTINF:-1,Moranbah 4RFM 96.6MHz FM Community Radio Central Queensland
+https://stream.4rfm.com.au/1
+#EXTINF:-1,Mouv&#039; (LQ)
+http://icecast.radiofrance.fr/mouv-lofi.mp3
+#EXTINF:-1,Multi-Pulti Radio
+https://stream03.pcradio.app/Kinder-med
+#EXTINF:-1,My Bridge Radio – KHZY
+http://ais-sa1.streamon.fm/7069_64k.aac
+#EXTINF:-1,NewLife FM – WMVV
+http://ice6.securenetsystems.net:80/WMVV
 #EXTINF:-1,NEXT KIDS WORLDWIDE
 http://149.56.175.167:5335/stream
 #EXTINF:-1,Nick Radio
@@ -415,6 +615,8 @@ https://c3.radioboss.fm:8323/stream
 https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/05/5f/bd/055fbd96-05be-38c2-4d74-9d17f5a308c0/mzaf_5513899158731285409.plus.aac.ep.m4a
 #EXTINF:-1,Nuevo Renacimiento radio
 https://ice.cr1.streamzilla.xlcdn.com:8000/sz=efteling=hdstream
+#EXTINF:-1,Órbita 106.7 FM
+https://s2.mexside.net/8044/stream
 #EXTINF:-1,Ostseewelle - Hits für Kids Radio
 https://irmedia.streamabc.net/irm-owhitsfuerkids-mp3-192-9974357
 #EXTINF:-1,Oxygen Kids
@@ -423,38 +625,64 @@ https://oxygenmusic.hu:8443/oxygenkids_128
 https://paidaki975.radioca.st/
 #EXTINF:-1,Park World Radio
 https://das-edge62-live365-dal03.cdnstream.com/a89698
+#EXTINF:-1,Park World Radio
+http://das-edge12-live365-dal02.cdnstream.com/a89698
+#EXTINF:-1,Plus FM
+http://sensationsnormandie.ice.infomaniak.ch/sensations-normandie.aac
+#EXTINF:-1,Plus Radio US – Klinci
+http://26313.live.streamtheworld.com/SP_R3150576_SC
+#EXTINF:-1,Pop Extremo
+https://www.popextremo.mx/envivo
+#EXTINF:-1,POP FM (CDMX) - Online - www.popfm.mx - Ciudad de México
+https://ice42.securenetsystems.net/POP
 #EXTINF:-1,PopCanKids.ca
 https://carina.streamerr.co/stream/8226
 #EXTINF:-1,portal cristianos
 http://servidor24.brlogic.com:7728/live?type=.m3u
 #EXTINF:-1,PR DIGITAL RADIO
 http://audio.livecastnet.com:1660/stream
+#EXTINF:-1,Praise 89.3 – WPJN
+http://das-edge93-live365-dal05.cdnstream.com/a97247
 #EXTINF:-1,Prameswara FM radio
 http://prameswarafm.onlivestreaming.net:10390/live
 #EXTINF:-1,Pucki
 https://pucki.stream.laut.fm/pucki
+#EXTINF:-1,Pulsar
+https://streamingcwsradio30.com:7021/stream
 #EXTINF:-1,Purzelradio
 https://s5.radio.co/sa760ba7af/listen
 #EXTINF:-1,R.SH  Hits für große Kids Radio
 https://regiocast.streamabc.net/regc-rsh2000er8000492-aacplus-64-1490376?sABC=6nqss280%230%2395q64q64o5955spp88231s902311qo31%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793061504
+#EXTINF:-1,R.SH – Kids
+http://regiocast.streamabc.net/regc-rsh2000er8000492-mp3-192-3406398?sABC=6nqr5po9%230%23p177788soq53oq7osnp7n360r7o0r560%23fgerrzn&aw_0_1st.playerid=streema&amsparams=playerid:streema;skey:1792957625
 #EXTINF:-1,R.SH Kids
 https://regiocast.streamabc.net/regc-rsh2000er8000492-aacplus-64-1490376?sABC=6nqsrqq3%230%2395q64q64o5955spp88231s902311qo31%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793060307
 #EXTINF:-1,Radijojo FM
 https://radijojo.org/de/livestream/musikstunde_caribbean_cruise.mp3?1493669796047
+#EXTINF:-1,Radijojo FM
+http://radijojo.org/de/livestream/musikstunde_clueso.mp3
 #EXTINF:-1,Radijojo FM radio
 https://radijojo.org/de/livestream/radiobrucke_istanbul_berlin.mp3
 #EXTINF:-1,Radio 7 - KinderWeihnacht
 https://radio7.streamabc.net/87-kinderweihnacht-mp3-192-3841212
+#EXTINF:-1,Radio 7 – Hits für Kids
+https://radio7.streamabc.net/87-hitsfuerkids-mp3-192-3353207
 #EXTINF:-1,Radio 74 radio
 http://radio74.ice.infomaniak.ch/radio74.aac
 #EXTINF:-1,Radio Ada radio
 http://audio.radioada.rs:9010/stream
+#EXTINF:-1,Radio Alabaré
+http://edge.mixlr.com/channel/hoxsb
 #EXTINF:-1,Radio Antenne Bayern Hits fuer Kids
 http://s1-webradio.antenne.de/hits-fuer-kids
+#EXTINF:-1,Radio Arca de Salvacion
+http://www.puertoplataradio.com:8000/stream/
 #EXTINF:-1,Radio Balkan Dečija
 https://radiobalkan.live/radio/live/decija.mp3
 #EXTINF:-1,Radio Barbouillots radio
 https://stream.rcvfm.fr:8000/barbouillots-192k.mp3
+#EXTINF:-1,Rádio Boas Novas
+http://directradios.net:9100/stream/
 #EXTINF:-1,Radio Boo
 https://cloudwebradio.com/8164/stream
 #EXTINF:-1,Radio Bravo! Kids
@@ -467,6 +695,8 @@ https://fhhalle.streamabc.net/fhhal-brockenkinderzeit-mp3-256-7589034?sABC=6nqsr
 https://fhhalle.streamabc.net/fhhal-brockenkinderzeit-mp3-256-7589034?sABC=6nqss2n5%230%2395q64q64o5955spp88231s902311qo31%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793061541
 #EXTINF:-1,Radio Brocken Kinderzeit
 https://fhhalle.streamabc.net/fhhal-brockenkinderzeit-mp3-256-7589034?sABC=6nqss301%230%2395q64q64o5955spp88231s902311qo31%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793061633
+#EXTINF:-1,Radio Brocken Kinderzeit
+https://fhhalle.streamabc.net/fhhal-brockenkinderzeit-mp3-256-7589034?sABC=65097550%230%234r22236104s8nr3n29rss56oo6qo07n6%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1695118672
 #EXTINF:-1,Radio Brocken Weihnachtsradio - Kids
 https://fhhalle.streamabc.net/fhhal-rbxmaskids-mp3-128-9576115
 #EXTINF:-1,Radio Bus
@@ -481,6 +711,10 @@ http://s1.slotex.pl:7410/;
 https://s1.slotex.pl:7410/stream
 #EXTINF:-1,Radio Chrzescijanin - Dzieci
 http://s1.slotex.pl:7410/;stream.nsv
+#EXTINF:-1,Radio Chrzescijanin – Dla Dzieci
+http://s1.slotex.pl:7410/
+#EXTINF:-1,Radio Cireșarii
+http://s3.radio.co/s6c0a773ad/listen
 #EXTINF:-1,RADIO CLASIC KIDS
 https://live.radioclasic.com/listen/radio_clasic_kids/live.mp3
 #EXTINF:-1,Radio Colorin
@@ -497,10 +731,18 @@ https://stream-icy.bauermedia.pt/rckids.aac?n=ad2403810919171d8850
 https://contactkids.ice.infomaniak.ch/contactkids-192.mp3
 #EXTINF:-1,Radio Courvi
 http://158.69.219.162:8028/start
+#EXTINF:-1,Radio Cristo La Solucion
+http://www.genexservicios.com:8048/stream/
 #EXTINF:-1,Radio Cron
 https://cron.stream.laut.fm/cron
+#EXTINF:-1,Radio Cron
+https://cron.stream.laut.fm/cron?t302=2023-04-25_19-48-23&uuid=61aa7afb-60b4-41dc-a278-c789dc94e988
 #EXTINF:-1,Radio Cron radio
 https://cron.stream.laut.fm/cron?t302=2026-10-27_01-35-17&uuid=34fa1e20-11bb-b05f-9d65-b2a5ab1f78c5
+#EXTINF:-1,Radio Dialogue
+http://rcf.streamakaci.com/rcf13.mp3
+#EXTINF:-1,Radio Dios De Pacto
+http://edmenstudio.net:8001/stream/
 #EXTINF:-1,Rádio Disney
 https://27603.live.streamtheworld.com/DISNEY_BRA_SP.mp3
 #EXTINF:-1,Radio Disney
@@ -511,6 +753,8 @@ https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/67fe714d82a1ac0e129ae3
 https://live-us.streann.tech/disneypanama/disneypanama/chunks.m3u8
 #EXTINF:-1,Radio Disney Panama
 https://14623.live.streamtheworld.com/LOS40_PAN_SC
+#EXTINF:-1,Radio Disney Toluca - 102.1 FM - XHTOM-FM - Grupo Siete - Toluca, Estado de México
+https://26373.live.streamtheworld.com:443/XHTOMFMAAC.aac
 #EXTINF:-1,Radio DouDou
 https://listen.radioking.com/radio/11565/stream/22961
 #EXTINF:-1,Radio Doudou
@@ -525,8 +769,12 @@ http://live1.jupinfo.fr:8000/radiobebe
 https://stream1.jupinfo.fr:8443/radiobebe
 #EXTINF:-1,Radio Epiayu Stereo
 https://radios0790.vegamultimedioshn.com:8302/stream
+#EXTINF:-1,Radio Esperance – Chant Gregorien
+http://esperance.streamakaci.com/gregorien.mp3
 #EXTINF:-1,Radio Esperanza Chepén
 https://server.streamingradios.net/8150/stream
+#EXTINF:-1,Radio Evangelio Vivo
+http://streaming507.net:8016/stream
 #EXTINF:-1,Radio Family
 http://193.227.111.111:8002/;
 #EXTINF:-1,Radio Family 89.5 Fm
@@ -537,14 +785,22 @@ http://193.227.111.111:8002/
 https://ice17.fluidstream.net/like.aac
 #EXTINF:-1,Radio Fun Kids Junior
 https://listen-funkids.sharp-stream.com/funkidsjunior.mp3?device=tunein
+#EXTINF:-1,Radio Galaxy Ingolstadt
+http://funkhaus-ingolstadt.stream24.net/galaxy-ingolstadt.mp3
 #EXTINF:-1,Radio Globo FM Norte
 https://18073.live.streamtheworld.com/GLOBO_NORTEAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Radio Globo FM Sur
 https://15123.live.streamtheworld.com/GLOBO_SURAAC.aac?dist=onlineradiobox
+#EXTINF:-1,Radio Gospel de Campo Formoso
+https://casthttps1.suaradionanet.net/10544/stream
+#EXTINF:-1,Radio Horeb
+http://rs16.stream24.org:8000/horeb.mp3
 #EXTINF:-1,Radio Infantil
 https://sp.mex1.stableserver.net/9268/stream
 #EXTINF:-1,Radio ISAAC 98.1 FM
 https://ice66.securenetsystems.net/FFBN
+#EXTINF:-1,Radio Joven Adventista
+http://cloudstream2032.conectarhosting.com:9786/stream
 #EXTINF:-1,Radio Junior
 https://stream.votreradiosurlenet.eu/radiojunior.mp3
 #EXTINF:-1,Radio Junior
@@ -557,10 +813,14 @@ https://keksplanet.stream.laut.fm/keksplanet
 https://radiokids4m3.stream.laut.fm/radiokids4m3
 #EXTINF:-1,Radio Kinderwelle
 https://kinderwelle.stream.laut.fm/kinderwelle
+#EXTINF:-1,Radio Kinderwelle
+http://kinderwelle.stream.laut.fm/kinderwelle?pl=m3u&#038t302=2021-01-17_15-50-34&#038uuid=cae71201-67ee-4214-84b3-0d7238876ad2
 #EXTINF:-1,Radio KiRaKa
 http://0nlineradio.stream42.radiohost.de/0r-trending-charts?ref=tiny&path=addrad.io%2F4WRNdX&upd-meta&upd-scheme=http&_art=dD0xNzkyOTIxODIwJmQ9N2FhYTY0YWUyZmQwN2NkYWFhOTQ
 #EXTINF:-1,Radio Kol-Chai Music - רק ילדים
 https://live.kcm.fm/06
+#EXTINF:-1,Radio Kolbe Sat
+http://116.202.241.212:7021/stream/
 #EXTINF:-1,radio kueken swiss
 http://radio-kueken-swiss.stream.laut.fm/radio-kueken-swiss
 #EXTINF:-1,Radio Küken
@@ -569,16 +829,52 @@ https://radio-kueken.stream.laut.fm/radio-kueken?t302=2026-10-27_01-18-08&uuid=8
 https://radio-kueken-swiss.stream.laut.fm/radio-kueken-swiss?t302=2019-12-24_01-22-15&ampuuid=518c5bbc-93d6-4415-9cb2-38ebc640bfbc
 #EXTINF:-1,Radio Küken Schweiz
 https://radio-kueken-swiss.stream.laut.fm/radio-kueken-swiss?t302=2026-10-27_01-38-31&uuid=04059266-dd81-c8e3-d716-eb23451dd02b
+#EXTINF:-1,Radio La Poderosa – KXZY-LP
+http://s3.radio.co/s46eb03411/listen
 #EXTINF:-1,Radio Maranatha
 https://stream5.305stream.com:7031/live/;
+#EXTINF:-1,Radio Maria Canada – Italian – CIRA-FM-SCA1
+http://dreamsiteradiocp4.com:8016/
+#EXTINF:-1,Radio Maria Congo
+http://dreamsiteradiocp.com:8120/stream/
+#EXTINF:-1,Radio Maria Kosovo
+http://dreamsiteradiocp.com:8110/stream/
+#EXTINF:-1,Radio Maria Malta – Radju Marija
+http://dreamsiteradiocp2.com:8096/stream/
+#EXTINF:-1,Radio María Panamá
+http://dreamsiteradiocp.com:8082/stream/
+#EXTINF:-1,Radio Maria Paraguay
+http://dreamsiteradiocp2.com:8068/stream/
+#EXTINF:-1,Radio Maria Philippines
+http://dreamsiteradiocp2.com:8052/stream/
+#EXTINF:-1,Radio Maria Romania – Hungarian
+http://dreamsiteradiocp4.com:8026/stream/
+#EXTINF:-1,Radio Maria Serbia – Hungarian
+http://dreamsiteradiocp.com:8014/stream/
+#EXTINF:-1,Radio Maria USA – Italian – WBAI-SCA1
+http://dreamsiteradiocp4.com:8018/stream/
+#EXTINF:-1,Radio Maria USA – KDEI
+http://dreamsiteradiocp.com:8094/stream/
+#EXTINF:-1,Radio Maria USA English
+http://dreamsiteradiocp4.com:8006/stream/
+#EXTINF:-1,Radio Marija
+http://dreamsiteradiocp.com:8034/stream/
 #EXTINF:-1,Radio Miudos
 http://109.71.41.6:8038/stream/1/
 #EXTINF:-1,Rádio Miúdos radio
 https://s5.radio.co/s9c516a065/listen
+#EXTINF:-1,Radio Mojdeh
+http://ic2317.c1261.fast-serv.com:80/rm64
+#EXTINF:-1,Radio Moyo (Tecomán) - Online - Tecomán, CL
+http://163.172.198.16:8541/;
 #EXTINF:-1,Radio Neige-Folle
 https://strw3.openstream.co/1144?aw_0_1st.collectionid%3D3990%26stationId%3D3990%26publisherId%3D1168%26k%3D1793060284
+#EXTINF:-1,Rádio Nova Bayeux Web
+http://streaming05.hstbr.net:8060/live
 #EXTINF:-1,Radio Novo Mundo Kids
 http://stm2.srvvox.com.br:7084/stream
+#EXTINF:-1,Radio Nueva Generación
+http://streaming.weblivestreaming.com:8046/stream/
 #EXTINF:-1,Radio Nuevo Renacimiento
 https://stream9.mexiserver.com/8084/;
 #EXTINF:-1,Radio Olive Kids
@@ -587,8 +883,12 @@ https://16613.live.streamtheworld.com/RADIO_OLIVE_CLUB_S04AAC.aac?dist=onlinerad
 https://14623.live.streamtheworld.com/RADIO_OLIVE_CLUB_S04AAC.aac
 #EXTINF:-1,Radio Ouistiti
 https://radioouistiti2.ice.infomaniak.ch/radioouistiti-high.mp3
+#EXTINF:-1,Radio Paraíso
+https://stream.eleden.com/wtpm.aac/wtpm.aac.stream/chunklist_w568737399.m3u8
 #EXTINF:-1,Radio Pomme d&amp#39Api
 https://listen.radioking.com/radio/361753/stream/411352
+#EXTINF:-1,Radio Progreso 90.5
+http://streamingcontrol.com:9110/stream
 #EXTINF:-1,RADIO PSR Grosse Kids
 https://streams.radiopsr.de/kids/mp3-192/streams.radiopsr.de/play.m3u?n=205246a2f25deb3f42e5
 #EXTINF:-1,RADIO PSR Hits fuer kleine Kids
@@ -607,6 +907,8 @@ http://centova.radios.pt:8445/stream/;
 https://audiotainment-sw.streamabc.net/atsw-kinderlieder-mp3-128-6463801?sABC=6nqsrqq6%230%2395q64q64o5955spp88231s902311qo31%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793060310
 #EXTINF:-1,Radio Regenbogen - Kinderlieder
 https://audiotainment-sw.streamabc.net/atsw-kinderlieder-mp3-128-6463801?sABC=6nqss2n9%230%2395q64q64o5955spp88231s902311qo31%23enqvbfcvaare&aw_0_1st.playerid=radiospinner&amsparams=playerid:radiospinner;skey:1793061545
+#EXTINF:-1,Radio Regenbogen - Kinderlieder
+https://audiotainment-sw.streamabc.net/atsw-kinderlieder-mp3-128-6463801?sABC=65097568%230%234r22236104s8nr3n29rss56oo6qo07n6%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1695118696
 #EXTINF:-1,Radio Regenbogen Kinderlieder
 https://audiotainment-sw.streamabc.net/atsw-kinderlieder-mp3-128-6463801?sABC=6nqss250%230%2395q64q64o5955spp88231s902311qo31%23fgernzvggre&aw_0_1st.playerid=streamitter&amsparams=playerid:streamitter;skey:1793061456
 #EXTINF:-1,Radio Regenbogen Kinderlieder
@@ -629,6 +931,8 @@ https://strw3.openstream.co/1209?aw_0_1st.collectionid%3D4372%26stationId%3D4372
 http://vmg.streamabc.net/117-hitsfuerkids-mp3-128-7606026?sABC=6nqsrq6r%231%23fgernz.zc3%23enqvb-oebjfre&aw_0_1st.playerid=radio-browser&amsparams=playerid:radio-browser;skey:1793060206
 #EXTINF:-1,Radio SAW - Hits für Kids
 http://vmg.streamabc.net/117-hitsfuerkids-mp3-128-7606026?sABC=6nqss165%231%23fgernz.zc3%23NccZvaq-ncc-ncc&aw_0_1st.playerid=AppMind-app-app&amsparams=playerid:AppMind-app-app;skey:1793061221
+#EXTINF:-1,Radio Schwany – Märchen Radio
+https://hoamatwelle.spcast.eu/stream
 #EXTINF:-1,Radio SCOOP - kids
 https://scoopscoopy.ice.infomaniak.ch/radioscoop-scoopy-64.aac
 #EXTINF:-1,Radio Skadar
@@ -637,6 +941,8 @@ http://radioservis.me:8050/radioskadar
 https://radioservis.me:8050/radioskadar
 #EXTINF:-1,Radio Slavoslovlje radio
 http://radio.eparhijabacka.info:8000/RadioSlavoslovlje
+#EXTINF:-1,Radio Stereo Shaddai 103.5
+http://ss.redradios.net:8028/stream
 #EXTINF:-1,Radio Stereo Sinai
 https://whmsonic.playerfullhd.com:7090/
 #EXTINF:-1,Rádio Studio Souto - Clube da Crianca
@@ -647,6 +953,8 @@ https://centova5.transmissaodigital.com:20020/
 https://centova4.transmissaodigital.com:20104/
 #EXTINF:-1,Radio SUARA GRATIA FM
 https://ssg.streamingmurah.com:8224/;
+#EXTINF:-1,Rádio Super FM 90.1
+http://servidor32.brlogic.com:8200/live
 #EXTINF:-1,RADIO SURYOYO - CHILDREN
 http://stream.radiosuryoyo.com:8000/children.mp3
 #EXTINF:-1,Radio Taddy - Classics
@@ -681,6 +989,8 @@ https://irmedia.streamabc.net/irm-rtdeutschpopnonstop-mp3-128-8615155
 https://irmedia.streamabc.net/irm-rtgutenachtmusik-mp3-128-7283575
 #EXTINF:-1,Radio Teddy - Gute Nacht Musik
 http://irmedia.streamabc.net/irm-rtgutenachtmusik-mp3-128-7283575?sABC=6nqsrq6r%231%23cynl.zc3%23jro&aw_0_1st.playerid=web&amsparams=playerid:web;skey:1793060206
+#EXTINF:-1,Radio Teddy - Gute Nacht Musik
+http://irmedia.streamabc.net/irm-rtgutenachtmusik-mp3-128-7283575?sABC=64480r35%231%23cynl.zc3%23jro&aw_0_1st.playerid=web&amsparams=playerid:web;skey:1682443829
 #EXTINF:-1,Radio Teddy - Kinder Disco
 http://irmedia.streamabc.net/irm-rtkinderdisco-mp3-128-9308364?sABC=6nqsrq6r%231%23cynl.zc3%23jro&aw_0_1st.playerid=web&amsparams=playerid:web;skey:1793060206
 #EXTINF:-1,Radio TEDDY - Kinderdisco
@@ -693,10 +1003,14 @@ https://irmedia.streamabc.net/irm-rtkinderlieder-mp3-128-8310381
 https://irmedia.streamabc.net/irm-channel10-mp3-128-6868055?sABC=6nqss19s%231%23cynl.zc3%23qzuhojro&sabcsid=3024868989&context=fHA6LTE=?n=a49a23950b8d21c67fdb&aw_0_1st.playerid=dmhubweb&amsparams=playerid:dmhubweb;skey:1793061279
 #EXTINF:-1,Radio TEDDY - Kita Kabelsalat
 https://irmedia.streamabc.net/irm-channel10-mp3-128-6868055?sABC=6nqss2n4%231%23cynl.zc3%23jro&aw_0_1st.playerid=web&amsparams=playerid:web;skey:1793061540
+#EXTINF:-1,Radio TEDDY - Kita Kabelsalat
+https://irmedia.streamabc.net/irm-channel10-mp3-128-6868055?sABC=650978n3%231%23cynl.zc3%23jro&aw_0_1st.playerid=web&amsparams=playerid:web;skey:1695119523
 #EXTINF:-1,Radio Teddy - Livestream
 http://irmedia.streamabc.net/irm-rtlive-mp3-128-6306268?sABC=6nqsrq6r%231%23cynl.zc3%23jro&aw_0_1st.playerid=web&amsparams=playerid:web;skey:1793060206
 #EXTINF:-1,Radio Teddy - Rolf Zuckowski
 https://irmedia.streamabc.net/irm-rtzuckowski-mp3-128-1807802?sABC=6nqss19s%231%23cynl.zc3%23qzuhojro&sabcsid=3024868989&context=fHA6LTE=?n=e7e181afea8d55dd8845&aw_0_1st.playerid=dmhubweb&amsparams=playerid:dmhubweb;skey:1793061279
+#EXTINF:-1,Radio Teddy - Rolf Zuckowski
+https://irmedia.streamabc.net/irm-rtzuckowski-mp3-128-1807802?sABC=644812q1%231%23cynl.zc3%23qzuhojro&sabcsid=3024868989&context=fHA6LTE=&aw_0_1st.playerid=dmhubweb&amsparams=playerid:dmhubweb;skey:1682445009
 #EXTINF:-1,Radio TEDDY - Schlager
 https://irmedia.streamabc.net/irm-channel08-mp3-128-6687022
 #EXTINF:-1,Radio Teddy - TEDDY Cool
@@ -707,6 +1021,8 @@ https://irmedia.streamabc.net/irm-rtteddycool-mp3-128-5525267?sABC=60225o2q%231%
 http://irmedia.streamabc.net/irm-rtweihnachtslieder-mp3-128-1989390?sABC=6nqsrq6s%231%23cynl.zc3%23jro&aw_0_1st.playerid=web&amsparams=playerid:web;skey:1793060207
 #EXTINF:-1,Radio TEDDY - Weihnachtslieder
 https://irmedia.streamabc.net/irm-rtweihnachtslieder-mp3-128-1989390
+#EXTINF:-1,Radio TEDDY – Kita Kabelsalat
+https://irmedia.streamabc.net/irm-channel10-mp3-128-6868055?sABC=6nqqn2nq%231%23cynl.zc3%23jro&aw_0_1st.playerid=web&amsparams=playerid:web;skey:1792909997
 #EXTINF:-1,Radio TEDDY Bayern
 https://irmedia.streamabc.net/irm-teddylivebayern-mp3-128-7716289
 #EXTINF:-1,Radio TEDDY Classics
@@ -723,8 +1039,10 @@ https://irmedia.streamabc.net/irm-irmz4pqzboyfzoz15b-mp3-128-6218660
 https://irmedia.streamabc.net/irm-rtzuckowski-mp3-128-1807802
 #EXTINF:-1,Radio TEDDY Sachsen
 https://irmedia.streamabc.net/irm-rtscsn-mp3-128-4273919
-#EXTINF:-1,Radio United Music Lullaby
-http://icy.unitedradio.it/um055.mp3
+#EXTINF:-1,Radio UCentral
+http://unlimited3-cl.dps.live/ucentral/aac/icecast.audio
+#EXTINF:-1,RADIO UDEO
+https://xhudo-megacaster.radioca.st/stream
 #EXTINF:-1,Radio United Music Super Baby
 http://icy.unitedradio.it/um081.mp3
 #EXTINF:-1,Radio VRT Ketnet Hits
@@ -743,6 +1061,8 @@ http://stream.radionlkids.nl/rnlkids
 https://icestr-9511ff7r45b03c2.rai.it/11.mp3
 #EXTINF:-1,RAI Radio Kids
 https://radiokids-live.akamaized.net/hls/live/2032600/radiokids/radiokids/playlist.m3u8
+#EXTINF:-1,RAI Radio Kids
+https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S94966552/WlznU7GmJkjL/icecast
 #EXTINF:-1,RauteMusik KIDS Radio
 https://rautemusik.stream43.radiohost.de/main?upd-meta&upd-scheme=https&_art=dD0xNzkzMDYxODQ5JmQ9YmUyNWIyM2QxMWNhYjhhNTcxMTU
 #EXTINF:-1,RCS 91.2 FM Lisboa radio
@@ -757,6 +1077,10 @@ http://suaradio1.dyndns.ws:13213/stream
 http://c23.radioboss.fm:8035/stream
 #EXTINF:-1,RDR Rewind Radio
 https://c23.radioboss.fm:8035/stream
+#EXTINF:-1,Reactor (Ciudad de México) - 105.7 FM - XHOF-FM - IMER - Ciudad de México
+http://s2.mexside.net/8002/stream
+#EXTINF:-1,Reactor 105.7
+https://s2.mexside.net/8002/stream
 #EXTINF:-1,Renacer Radio
 https://sp.unoredcdn.net/8150/stream
 #EXTINF:-1,Resurrection Radio
@@ -765,10 +1089,14 @@ https://www.radiojar.com/g/404/
 https://rs201-krk-cyfronet.rmfstream.pl/BABYF
 #EXTINF:-1,RMF Dla dzieci
 http://195.150.20.8/BABY?n=5272ea39f53d6473ffa3
+#EXTINF:-1,RMF Dla dzieci
+http://195.150.20.8/BABY
 #EXTINF:-1,RMF dla dzieci - Kids' Favorites from Poland
 https://rs202-krk-cyfronet.rmfstream.pl/BABY
 #EXTINF:-1,RMF Dla dzieci + FAKTY
 http://195.150.20.8/BABYF?n=103e707bd0be325b7c32
+#EXTINF:-1,RMF Dla dzieci + FAKTY
+http://195.150.20.8/BABYF
 #EXTINF:-1,Rock the Cradle
 https://rockthecradle.stream.publicradio.org/rockthecradle.aac
 #EXTINF:-1,Rock the Cradle - Minnesota
@@ -777,34 +1105,74 @@ http://rockthecradle.stream.publicradio.org:80/rockthecradle.mp3
 https://audiotainment-sw.streamabc.net/atsw-kidshits-mp3-128-8032487?sABC=6nqsrr04%230%2395q64q64o5955spp88231s902311qo31%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793060356
 #EXTINF:-1,RPR1. Hits für Kids
 https://audiotainment-sw.streamabc.net/atsw-kidshits-mp3-128-8032487?sABC=6nqss253%230%2395q64q64o5955spp88231s902311qo31%23fgernzvggre&aw_0_1st.playerid=streamitter&amsparams=playerid:streamitter;skey:1793061459
+#EXTINF:-1,RPR1. Hits für Kids
+https://audiotainment-sw.streamabc.net/atsw-kidshits-mp3-128-8032487?sABC=6509756p%230%234r22236104s8nr3n29rss56oo6qo07n6%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1695118700
 #EXTINF:-1,RPR1. Kinderlieder
 https://audiotainment-sw.streamabc.net/atsw-kidshits-mp3-128-8032487?sABC=6nqss2pr%230%2395q64q64o5955spp88231s902311qo31%23enqvbfcvaare&aw_0_1st.playerid=radiospinner&amsparams=playerid:radiospinner;skey:1793061582
 #EXTINF:-1,RPR1.Hits für Kids
 https://audiotainment-sw.streamabc.net/atsw-kidshits-mp3-128-8032487?sABC=6nqss257%230%2395q64q64o5955spp88231s902311qo31%23gjy27&aw_0_1st.playerid=twl27&amsparams=playerid:twl27;skey:1793061463
+#EXTINF:-1,RPR1.Kinderlieder
+http://audiotainment-sw.streamabc.net/atsw-kidshits-aacplus-64-8440120?sABC=64480rs1%230%23n1q9s1ns4osoonq326452q0po510q6pp%23gjy&aw_0_1st.playerid=twl&amsparams=playerid:twl;skey:1682444017
 #EXTINF:-1,RTÉjr Radio
 https://www.rte.ie/radio/rtejrradio/shows/?sort=ranked
+#EXTINF:-1,RTP – Radio ZigZag
+http://streaming-live.rtp.pt/liveradio/zigzag80a/playlist.m3u8
 #EXTINF:-1,RTP ZIG ZAG
 https://saarwoodradio.stream.laut.fm/saarwoodradio
 #EXTINF:-1,SAARwooD Radio
 https://saarwoodradio.stream.laut.fm/saarwoodradio?t302=2026-10-27_01-19-15&uuid=f650e554-06ec-7ca8-9557-80038b4f4e0a
-#EXTINF:-1,Schwany Radio 7
-https://hoamatwelle.spcast.eu/stream
+#EXTINF:-1,SAARwooD Radio
+https://saarwoodradio.stream.laut.fm/saarwoodradio?t302=2023-04-25_19-46-00&uuid=41379e73-6157-42b8-bea8-e0cd5617b445
+#EXTINF:-1,Schwany 7 - Märchen
+https://maerchenradio.spcast.eu/stream?time=1792964576
 #EXTINF:-1,Schwany Radio 7
 https://maerchenradio.spcast.eu/stream?time=1792909990
+#EXTINF:-1,Seasons Radio
+https://seasons-radio.stream.laut.fm/seasons-radio
+#EXTINF:-1,Sensación 95.5 (Xalapa) - 95.5 FM - XHTP-FM - Oliva Radio - Banderilla / Xalapa, VE
+http://sss.cnwks.ws:8322/;
 #EXTINF:-1,Shouting Fire
 http://bmir-ice.streamguys.com/live
+#EXTINF:-1,Sinterklaas Radio
+https://stream.tbmp.nl:8000/sinterklaasradiohigh.aac
 #EXTINF:-1,Sinterklaas Radio
 http://stream.tbmp.nl:8000/sinterklaasradiohigh.mp3?n=87b06011b6ead8a76e92
 #EXTINF:-1,SinterklaasRadio
 http://stream01.sintradio.nl/
 #EXTINF:-1,SinterklaasRadio
 https://stream02.dotpoint.nl/listen/sinterklaasradio/radio.mp3
+#EXTINF:-1,SinterklaasRadio
+https://stream06.dotpoint.nl:8004/stream
+#EXTINF:-1,Smooth 90.1fm
+https://s25.myradiostream.com/:15172/listen.mp3?nocache=1682450342
 #EXTINF:-1,Smooth FM 90.1
 https://s25.myradiostream.com:15172/?type=http&ampnocache=1608962687?0.3198317771003969
+#EXTINF:-1,Sol Stereo (Cozumel) - 89.9 FM / 810 AM - XHRB-FM / XERB-AM - Cozumel, Quintana Roo
+https://securestream.mxradio.xyz/cozumel/
 #EXTINF:-1,Sorcerer Radio
 https://srsounds.com/iphone.m3u
+#EXTINF:-1,SRF Virus
+http://livestreaming-node-2.srg-ssr.ch/srgssr/srfvirus/mp3/128
+#EXTINF:-1,Stereo Exodo
+http://159.69.43.96:9988/stream/
 #EXTINF:-1,SUARA GRATIA FM Radio
 https://ssg.streamingmurah.com:8224/
+#EXTINF:-1,SUPER (Acapulco) - 94.5 FM - XHNU-FM - Grupo Audiorama Comunicaciones  - Acapulco, GR
+https://ss1.audiorama.com.mx:6608/super
+#EXTINF:-1,SUPER (Acapulco) - 94.5 FM - XHNU-FM - Grupo Audiorama Comunicaciones - Acapulco, GR
+https://ss1.audiorama.com.mx:6608/;
+#EXTINF:-1,SUPER (Chilpancingo) - 102.7 FM / 680 AM - XHCHG-FM / XECHG-AM - Grupo Audiorama Comunicaciones  - Chilpancingo, GR
+https://ss1.audiorama.com.mx:6616/super
+#EXTINF:-1,SUPER (Chilpancingo) - 102.7 FM / 680 AM - XHCHG-FM / XECHG-AM - Grupo Audiorama Comunicaciones - Chilpancingo, GR
+https://ss1.audiorama.com.mx:6616/;
+#EXTINF:-1,SUPER (Colima) - 98.9 FM - XHERL-FM - Radiorama - Colima, CL
+http://s1.audiorama.mx:6644/stream
+#EXTINF:-1,SUPER (Colima) - 98.9 FM - XHERL-FM - Radiorama - Colima, Colima
+https://ss1.audiorama.com.mx:6644/stream
+#EXTINF:-1,SUPER (Mexicali) - 89.9 FM - XHSOL-FM - Grupo Audiorama Comunicaciones  - Mexicali, BC
+https://ss1.audiorama.com.mx:6590/super
+#EXTINF:-1,SUPER (Mexicali) - 89.9 FM - XHSOL-FM - Grupo Audiorama Comunicaciones - Mexicali, BC
+https://ss1.audiorama.com.mx:6590/;
 #EXTINF:-1,Superloustic
 https://radio.superloustic.com/listen
 #EXTINF:-1,Sveriges Radio - Radioapans knattekanal
@@ -819,14 +1187,34 @@ https://strw3.openstream.co/1576?aw_0_1st.collectionid%3D4802%26stationId%3D4802
 https://das-edge12-live365-dal02.cdnstream.com/a83687
 #EXTINF:-1,Teen Beatz Radio
 https://audiotainment-sw.streamabc.net/atsw-rrteenbeatzradio-mp3-128-5569730?sABC=6nqss257%230%2395q64q64o5955spp88231s902311qo31%23fgernzvggre&aw_0_1st.playerid=streamitter&amsparams=playerid:streamitter;skey:1793061463
+#EXTINF:-1,The Dove – WDVV
+http://carolinachristian.streamguys1.com/DoveRadio
 #EXTINF:-1,The International Children’s Arts Network (ICAN)
 https://allclassical-ord.streamguys1.com/ICAN
+#EXTINF:-1,The Life FM – WSWS
+http://ice41.securenetsystems.net/WHQA
+#EXTINF:-1,The Lighthouse WECC 89.3 – WECC-FM
+http://ice8.securenetsystems.net/WECC
 #EXTINF:-1,The Rock Radio Network
 http://192.241.185.108:8000/stream/
 #EXTINF:-1,The Saturday Light Brigade radio
 https://26343.live.streamtheworld.com/SAM01AAC49_SC?dist=onlineradiobox
+#EXTINF:-1,The ShieldFM – WAOG-LP
+http://streaming.radio.co/s56323fdac/listen
+#EXTINF:-1,The Truth Radio Network – AM 820 – KUTR
+http://199.184.153.60:8018/
+#EXTINF:-1,The Word 100.7 FM – KWRD-FM
+http://18233.live.streamtheworld.com/KWRDFM
+#EXTINF:-1,The Word FM – W291BC
+https://ice23.securenetsystems.net/WORDFM
+#EXTINF:-1,The Word FM – WZXM
+http://ice23.securenetsystems.net/WORDFM
+#EXTINF:-1,Thuthi FM
+http://streams.radio.co/s790fe269d/listen
 #EXTINF:-1,Tilos Mese Radio
 http://stream.tilos.hu:8000/mese
+#EXTINF:-1,Tinolino Radio
+https://tinolinoradio.stream.laut.fm/tinolinoradio?t302=2026-10-25_07-33-18&uuid=50c02202-2ff7-2c08-9d8a-a1ea0fcbe552
 #EXTINF:-1,Tiny Tunes Radio
 https://s3.fleetradionetwork.com:6046/?ver=557287
 #EXTINF:-1,Tiny Tunes Radio
@@ -841,8 +1229,14 @@ https://superrtl.streamabc.net/srtl-toggo-mp3-192-3253152?sABC=68q99p6n%230%23n8
 https://superrtl.streamabc.net/srtl-chillen-mp3-192-6476456?sABC=6nqsrqo4%230%2395q64q64o5955spp88231s902311qo31%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793060276
 #EXTINF:-1,TOGGO Radio – Chillen
 https://superrtl.streamabc.net/srtl-chillen-mp3-192-6476456?sABC=6nqss270%230%2395q64q64o5955spp88231s902311qo31%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793061488
+#EXTINF:-1,TOGGO Radio – Chillen
+https://superrtl.streamabc.net/srtl-chillen-mp3-192-6476456?sABC=65097n01%230%234r22236104s8nr3n29rss56oo6qo07n6%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1695119873
+#EXTINF:-1,TOGGO Radio – Deutsch-Pop
+https://superrtl.streamabc.net/srtl-deutsch-mp3-192-4061650?sABC=65097975%230%234r22236104s8nr3n29rss56oo6qo07n6%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1695119733
 #EXTINF:-1,TOGGO Radio – Familien Mix
 https://superrtl.streamabc.net/srtl-familienmix-mp3-192-3838430?sABC=6nqss290%230%2395q64q64o5955spp88231s902311qo31%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793061520
+#EXTINF:-1,TOGGO Radio – Familien Mix
+https://superrtl.streamabc.net/srtl-familienmix-mp3-192-3838430?sABC=65097n01%230%234r22236104s8nr3n29rss56oo6qo07n6%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1695119873
 #EXTINF:-1,TOGGO Radio – Kinderzimmer
 https://superrtl.streamabc.net/srtl-kinderzimmer-mp3-192-8755408?sABC=6nqsrqr3%230%2395q64q64o5955spp88231s902311qo31%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793060323
 #EXTINF:-1,TOGGO Radio – Kinderzimmer
@@ -851,22 +1245,32 @@ https://superrtl.streamabc.net/srtl-kinderzimmer-mp3-192-8755408?sABC=6nqss271%2
 https://superrtl.streamabc.net/srtl-party-mp3-192-1161728?sABC=6nqsrqp5%230%2395q64q64o5955spp88231s902311qo31%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793060293
 #EXTINF:-1,TOGGO Radio – Party
 https://superrtl.streamabc.net/srtl-party-mp3-192-1161728?sABC=6nqss263%230%2395q64q64o5955spp88231s902311qo31%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793061475
+#EXTINF:-1,TOGGO Radio – Party
+https://superrtl.streamabc.net/srtl-party-mp3-192-1161728?sABC=65097974%230%234r22236104s8nr3n29rss56oo6qo07n6%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1695119732
 #EXTINF:-1,TOGGO Radio – Spielen
 https://superrtl.streamabc.net/srtl-spielen-mp3-192-8940187?sABC=6nqsrqpo%230%2395q64q64o5955spp88231s902311qo31%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793060299
 #EXTINF:-1,TOGGO Radio – Spielen
 https://superrtl.streamabc.net/srtl-spielen-mp3-192-8940187?sABC=6nqss29r%230%2395q64q64o5955spp88231s902311qo31%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793061534
+#EXTINF:-1,TOGGO Radio – Spielen
+https://superrtl.streamabc.net/srtl-spielen-mp3-192-8940187?sABC=65097n01%230%234r22236104s8nr3n29rss56oo6qo07n6%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1695119873
 #EXTINF:-1,TOGGO Radio – Sport Hits
 https://superrtl.streamabc.net/srtl-sporthits-mp3-128-9063651?sABC=6nqsrqp8%230%2395q64q64o5955spp88231s902311qo31%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793060296
 #EXTINF:-1,TOGGO Radio – Wachmach Songs
 https://superrtl.streamabc.net/srtl-wachmachsongs-mp3-128-6555695?sABC=6nqsrqp8%230%2395q64q64o5955spp88231s902311qo31%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793060296
 #EXTINF:-1,TOGGO Radio – Wachmach Songs
 https://superrtl.streamabc.net/srtl-wachmachsongs-mp3-128-6555695?sABC=6nqss26q%230%2395q64q64o5955spp88231s902311qo31%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793061485
+#EXTINF:-1,TOGGO Radio – Wachmach Songs
+https://superrtl.streamabc.net/srtl-wachmachsongs-mp3-128-6555695?sABC=65097n01%230%234r22236104s8nr3n29rss56oo6qo07n6%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1695119873
 #EXTINF:-1,TOGGO Radio – Weihnachten
 https://superrtl.streamabc.net/srtl-weihnachten-mp3-128-6850363?sABC=6nqsrqo5%230%2395q64q64o5955spp88231s902311qo31%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793060277
+#EXTINF:-1,TOGGO Radio – Weihnachten
+https://superrtl.streamabc.net/srtl-weihnachten-mp3-128-6850363?sABC=65097n01%230%234r22236104s8nr3n29rss56oo6qo07n6%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1695119873
 #EXTINF:-1,TOGGO Radio – Woozle Mix
 https://superrtl.streamabc.net/srtl-woozlesmusik-mp3-192-5840694?sABC=6nqsrqp8%230%2395q64q64o5955spp88231s902311qo31%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793060296
 #EXTINF:-1,TOGGO Radio – Woozle Mix
 https://superrtl.streamabc.net/srtl-woozlesmusik-mp3-192-5840694?sABC=6nqss262%230%2395q64q64o5955spp88231s902311qo31%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793061474
+#EXTINF:-1,TOGGO Radio – Woozle Mix
+https://superrtl.streamabc.net/srtl-woozlesmusik-mp3-192-5840694?sABC=65097974%230%234r22236104s8nr3n29rss56oo6qo07n6%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1695119732
 #EXTINF:-1,TOGGO Radio Deutsch-Pop
 http://superrtl.streamabc.net/srtl-deutsch-mp3-192-4061650?sABC=6nqss1n0%230%233rp43s75p1s490q958qn160sqrrr8p73%23&n=17d847da0dc9aae72a8e&aw_0_1st.playerid=&amsparams=playerid:;skey:1793061280
 #EXTINF:-1,TOGGO Radio Party
@@ -883,32 +1287,70 @@ https://sp.unoredcdn.net/8140/stream
 https://sp.unoredcdn.net/8140/streamstream.nsv
 #EXTINF:-1,Tune Disney Radio
 http://162.244.80.106:8108/stream
+#EXTINF:-1,tuxtepExa FM Tuxtepec - 101.3 FM - XHPTUX-FM - Grupo Rojaz - Tuxtepec, OA
+https://stream5.mexiserver.com:1007/;
 #EXTINF:-1,UniKid Radio
 http://listen1.myradio24.com:9000/2455
 #EXTINF:-1,Unique Stylez Radio
 https://sp3.streams.ovh/8020/stream
+#EXTINF:-1,United Music – Kids – Lullaby
+http://icy.unitedradio.it/um055.mp3
 #EXTINF:-1,United Music Lullaby
 https://icy.unitedradio.it/um055.mp3
 #EXTINF:-1,United Music Super Baby Radio
 https://icy.unitedradio.it/um081.mp3
+#EXTINF:-1,Uno Mas Para Cristo
+http://163.172.198.16:8314/stream/
+#EXTINF:-1,UnserDing (56 kbit/s)
+http://f141.rndfnk.com/ard/sr/ud/mp3/64/stream.mp3?aggregator=audiostreamio&cid=01FG960VJVFJ0W1Z1CF5VSH6X5&sid=2R8xZqCFwpI8rtd86rtXrNGQQ72&token=JCCuyMZ4VSPe5N8wmg_Vp_2OGqoGOa0h88Hv51bVyic&tvf=MD1SQ9o-aBdmMTQxLnJuZGZuay5jb20
+#EXTINF:-1,Utvarp Bodun
+http://bodun.is:8000/stream
 #EXTINF:-1,Vagalume.FM - Disney Hits
 https://stream.vagalume.fm/hls/1520610897818233/aac.m3u8
 #EXTINF:-1,Voice of Charity
 http://cassini.shoutca.st:9496/xstream
+#EXTINF:-1,Voz de Alerta Radio
+http://panel.lifestreammedia.net:8036/stream
 #EXTINF:-1,VRT Ketnet Hits
 http://vrt.streamabc.net/vrt-ketnethits-mp3-128-2953600?sABC=6nqsrq5p%230%233rp43s75p1s490q958qn160sqrrr8p73%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793060188
+#EXTINF:-1,Wave 94 – WAKU
+https://ice6.securenetsystems.net/WAKU
+#EXTINF:-1,WBCL Radio – WBCJ
+http://ice9.securenetsystems.net/WBCL
+#EXTINF:-1,WBCL Radio – WBCL
+http://ice9.securenetsystems.net/WBCL?playSessionID=95FC4D26-9A55-1D86-E784D6A9AE296493
+#EXTINF:-1,WDR Kiraka
+http://0nlineradio.stream39.radiohost.de/0r-trending-charts?ref=tiny&path=addrad.io%2F4WRNfm&upd-meta&upd-scheme=http&_art=dD0xNzkyOTU4MDEwJmQ9ODY1YzMwZWFiOWE4N2ViYjQ1MzU
 #EXTINF:-1,WDVR 91.9 FM
 http://win10.fast-serv.com/wdvr45/stream.nsv
+#EXTINF:-1,Web Radio Disney Village
+http://webradio.ice.infomaniak.ch:80/webradio-128
 #EXTINF:-1,WEE Nation Radio
 https://live365.com/station/WEE-Nation-Radio-a08255
 #EXTINF:-1,WITT Radio
 https://www.919witt.stream/stream
+#EXTINF:-1,WJCX 99.5 FM – WJCX
+http://ice7.securenetsystems.net:80/WJCX
+#EXTINF:-1,WPGM-AM
+http://ice66.securenetsystems.net/WPGMFM
+#EXTINF:-1,WWJB – W266AI
+http://ice3.securenetsystems.net/WWJB
+#EXTINF:-1,WZYN – WZYN
+http://192.241.185.108:8074/stream
+#EXTINF:-1,Ya! FM Villahermosa - 95.7 FM - XHTAB-FM - Grupo Pazos - Villahermosa, TB
+https://sgaudio.centrocibernetico.com/yafmvillahermosa
 #EXTINF:-1,YourClassical Children
 https://classicalkids.stream.publicradio.org/classicalkids.aac
+#EXTINF:-1,YourTime-FM
+https://yourtime-fm.stream.laut.fm/yourtime-fm
+#EXTINF:-1,Z 88.3 FM – WPOZ
+https://ice.zradio.org/z/high.mp3
 #EXTINF:-1,Z88.3 FM
 http://ice.zradio.org/z/high.mp3
 #EXTINF:-1,Zig Zag
 https://streaming-live.rtp.pt/liveradio/zigzag80a/chunklist.m3u8
+#EXTINF:-1,Λυδία FM 94.2
+http://81.171.10.41:1086/
 #EXTINF:-1,Айсын FM radio
 http://s0.radioheart.ru:8000/RH65571
 #EXTINF:-1,Веснушка FM Radio
@@ -925,8 +1367,14 @@ https://abs.zaycev.fm/zaychata256k
 https://rr-nerpa.hostingradio.ru/nerpa96.aacp
 #EXTINF:-1,Радио "Машенька"
 https://sergeisam.fvds.ru:5385/radio
+#EXTINF:-1,Радио Kids Hits
+https://listen4.myradio24.com/kidshits
 #EXTINF:-1,Радио Гамаюн
 http://gamaun.online:8020/radio
+#EXTINF:-1,Радио Детский Хит
+https://deti.amgradio.ru/Deti
+#EXTINF:-1,Радио Поколение Z
+https://listen7.myradio24.com/djmashkoff
 #EXTINF:-1,Радио Соня
 https://rr-sonya.hostingradio.ru/sonya96.aacp
 #EXTINF:-1,Радио Юникид

@@ -46,7 +46,7 @@ http://stream.rcs.revma.com/ygxn9vgennruv
 #EXTINF:-1,CKYE-FM 93.1 "Red FM" Vancouver, BC
 https://casper.radioca.st/;
 #EXTINF:-1,CKYR-FM 106.7 "Red FM" Calgary, AB
-http://radio.punjabrocks.com:9988/;
+https://ice10.securenetsystems.net/CKYR
 #EXTINF:-1,Connect FM 91.5
 https://stream.rcs.revma.com/ygxn9vgennruv
 #EXTINF:-1,Connect FM 91.5
@@ -116,6 +116,8 @@ https://18543.live.streamtheworld.com/KRPIAMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Live Gurbani - Sri Darbar Sahib (SGPC)
 https://live.sgpc.net:8443/;stream.mp3
 #EXTINF:-1,Live Kirtan Sri Harmandir Sahib
+https://live.sgpc.net:8443/;nocache=889896
+#EXTINF:-1,Live Kirtan Sri Harmandir Sahib
 https://live.sgpc.net:8443/nocache=889869
 #EXTINF:-1,masalabeats
 http://usa10.fastcast4u.com:7070/
@@ -127,12 +129,18 @@ https://ais-sa1.streamon.fm/7681_48k.aac
 http://ais-sa1.streamon.fm/7681_64k.mp3
 #EXTINF:-1,Parwaaz Radio (US)
 http://192.99.8.192:3404/
+#EXTINF:-1,Plenty Valley FM - Mill Park, Melbourne - 88.6 FM (AAC+)
+http://28803.live.streamtheworld.com/3PVRAAC.aac
+#EXTINF:-1,Plenty Valley FM - Mill Park, Melbourne - 88.6 FM (MP3)
+http://23193.live.streamtheworld.com/3PVR.mp3
 #EXTINF:-1,Potpourri Radio
 https://ice3.securenetsystems.net/PPOURRI
 #EXTINF:-1,Punjab Rocks Radio
 http://radio.punjabrocks.com:9988/
 #EXTINF:-1,Punjab Rocks Radio
 http://radio.punjabrocks.com:9988/punjab
+#EXTINF:-1,Punjab Rocks Radio - 64 - India - classic rock - rock
+http://radio.punjabrocks.com:9988/;
 #EXTINF:-1,Punjab Rocks Radio - Kirtan Radio
 http://radio.punjabrocks.com:9958/
 #EXTINF:-1,Punjabi Radio 102.7 FM - VF5111-FM
@@ -163,14 +171,10 @@ https://xlradio.co.uk:8000/&amp
 https://a7.asurahosting.com:8140/radio.mp3
 #EXTINF:-1,RED FM
 https://ice24.securenetsystems.net/CKYE?playSessionID=FEC6C3A5-AAAF-839F-F4F9CC684849AEA6
-#EXTINF:-1,RED FM - CKYE-FM
-https://ice24.securenetsystems.net/CKYE
-#EXTINF:-1,RED FM 106.7 - CKYR-FM
-https://ice10.securenetsystems.net/CKYR
-#EXTINF:-1,RED FM 88.9 - CIRV-FM
-https://ice9.securenetsystems.net/CIRVFM
 #EXTINF:-1,RED FM Toronto 88.9 FM
-https://live.sgpc.net:8443/;nocache=889896
+https://ice9.securenetsystems.net/CIRVFM
+#EXTINF:-1,RED FM Vancouver 89.1 FM / 93.1FM
+https://ice24.securenetsystems.net/CKYE
 #EXTINF:-1,Sabras Radio
 http://radio.canstream.co.uk:8025/live.mp3
 #EXTINF:-1,Sadeaala Radio
@@ -179,6 +183,8 @@ https://shoutcast2.wirelessbelgie.be/christina
 http://streamer.radio.co/sdea88e226/listen
 #EXTINF:-1,SHER E PUNJAB AM 600
 https://ais-sa1.streamon.fm/7676_48k.aac
+#EXTINF:-1,SHER E PUNJAB AM 600 - 95 - Canada - abbotsford - punjab - punjabi - sher - surrey
+http://radio.punjabrocks.com:9998/taal
 #EXTINF:-1,Sher E Punjab AM 600 - CKSP
 http://ais-sa1.streamon.fm/7676_48k.aac/playlist.m3u8
 #EXTINF:-1,Sher-E-Punjab Radio

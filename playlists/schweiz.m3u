@@ -37,6 +37,8 @@ http://breakradio.ice.infomaniak.ch/breakradio-128.aac
 https://stream.breathfm.de/listen/mainstream/high.mp3
 #EXTINF:-1,Christmas Radio.FM
 https://xmasfm1.dmd2streaming.com/christmasradiofm-128.mp3
+#EXTINF:-1,Classic | Radio Swiss
+http://livestreaming-node-3.srg-ssr.ch/srgssr/rsc_de/mp3/128
 #EXTINF:-1,COUNTRY MUSIC
 https://countrymusic.stream.laut.fm/countrymusic
 #EXTINF:-1,Country Radio Switzerland
@@ -65,6 +67,16 @@ https://chmedia.streamabc.net/79-ffm-mp3-192-2470075?sABC=6nqr576p%230%237s00sr7
 https://srv.mediastriming.com/8016/stream
 #EXTINF:-1,francisco maria
 https://server.vendaslotus.pt:7005/
+#EXTINF:-1,Free FM 80s
+https://freefm80.radioca.st/stream?sid=1
+#EXTINF:-1,Free FM Classics
+https://xxdelgado.radioca.st/stream
+#EXTINF:-1,Free FM Gaita Venezuela
+https://gaita.radioca.st/stream
+#EXTINF:-1,Free FM Rock
+https://freefmrock.radioca.st/stream
+#EXTINF:-1,Free FM World
+https://rocafmadrid.radioca.st/stream
 #EXTINF:-1,Freedom Radio, Genf
 http://stream.radio-freedom.co.uk:8040/stream.mp3
 #EXTINF:-1,gayradio
@@ -87,8 +99,12 @@ https://hitradioz.stream.laut.fm/hitradioz?t302=2026-10-25_20-24-42&uuid=d5b9fd2
 https://housedelights.stream.laut.fm/housedelights?t302=2026-10-25_20-27-04&uuid=178f531c-56a1-8962-3a88-fd09c9b1d204
 #EXTINF:-1,husi
 http://husi.stream.laut.fm/husi
+#EXTINF:-1,Jazz | Radio Swiss
+http://livestreaming-node-4.srg-ssr.ch/srgssr/rsj/mp3/128
 #EXTINF:-1,Jukebox - Nonstop Music
 https://kreuzbergswiss.spcast.eu/stream?time=1792956321
+#EXTINF:-1,kanalk
+https://kanalk.streamabc.net/91-kanalk-mp3-192-5146873?sABC=6nqqp08o%230%23p93p65o94pn950qsn42r6686665q4nqq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792917643
 #EXTINF:-1,Kiss Collector
 https://dr2101.ice.infomaniak.ch/dr2101.mp3
 #EXTINF:-1,Kuschelrock
@@ -115,6 +131,8 @@ https://stream.rcs.revma.com/bsa1cyuup42vv
 https://monstraudio.stream.laut.fm/monstraudio?t302=2026-10-25_20-24-48&uuid=2a441009-5e9e-d633-6bcd-226fdfd9c308
 #EXTINF:-1,my105 Dj Radio
 http://my105.stream16.radiohost.de/my105-djradio_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkyOTU2NzMyJmQ9YjkxMjlkOGZiZTNkZTg4YzhmM2U
+#EXTINF:-1,Neo1
+https://neo1.ice.infomaniak.ch/neo1.mp3
 #EXTINF:-1,Neo1 Radio
 http://neo1.bcast.infomaniak.ch/neo1.mp3?
 #EXTINF:-1,One FM, Genf

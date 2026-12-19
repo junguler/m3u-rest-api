@@ -1,6 +1,16 @@
 #EXTM3U
+#EXTINF:-1,/currentholiday.mp3
+https://currentholiday.stream.publicradio.org/currentholiday.mp3
+#EXTINF:-1,/holiday1.aac
+https://wgbh-live.streamguys1.com/holiday1.aac
+#EXTINF:-1,/holiday2.aac
+https://wgbh-live.streamguys1.com/holiday2.aac
+#EXTINF:-1,/holiday3.aac
+https://wgbh-live.streamguys1.com/holiday3.aac
 #EXTINF:-1,0nlineradio - Christmas
 http://0nlineradio.stream39.radiohost.de/0r-christmas?upd-meta&upd-scheme=http&_art=dD0xNzkyOTY0MDUyJmQ9OWIzNWY5OTE1MGNiMWU2YjI4NTI
+#EXTINF:-1,0nlineradio AMERICAN CHRISTMAS
+https://0nlineradio.stream13.radiohost.de/0r-us-christmas?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTQ3MTUxJmQ9MjczMzE0MmZmN2E1YjY5ZjU5YTE
 #EXTINF:-1,1.FM - Always-Christmas Radio
 http://strm112.1.fm/christmas_mobile_mp3
 #EXTINF:-1,1000 Webradios - 1000 Christmas Hits
@@ -13,6 +23,8 @@ https://schlagerweihnacht.stream.laut.fm/schlagerweihnacht?t302=2026-10-25_22-28
 http://rtlberlin.streamabc.net/rtlb-rtlxms-mp3-128-4695411?sABC=6nqr7496%230%23p177788soq53oq7osnp7n360r7o0r560%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792963734
 #EXTINF:-1,105'5 Spreeradio - Weinhnachts Radio
 http://rtlberlin.streamabc.net/rtlb-spreeradioxms-mp3-128-6704955?sABC=6nqr7495%230%23p177788soq53oq7osnp7n360r7o0r560%23xbafbyr&aw_0_1st.playerid=konsole&amsparams=playerid:konsole;skey:1792963733
+#EXTINF:-1,113.fm Mistletoe
+http://75.102.53.58:80/1051
 #EXTINF:-1,181.FM - Christmas Blender
 https://listen.181fm.com/181-xblender_128k.mp3
 #EXTINF:-1,181.FM - Christmas Classics
@@ -97,6 +109,8 @@ http://bigrradio.cdnstream1.com/5192_128
 http://bigrradio.cdnstream1.com/5193_128
 #EXTINF:-1,217FM - Your Continuous Christmas Favorites
 http://88.198.5.134:8023/stream
+#EXTINF:-1,24/7 Christmas Music Radio Station
+https://das-edge93-live365-dal05.cdnstream.com/a29903
 #EXTINF:-1,80s80s Christmas
 http://regiocast.streamabc.net/regc-80s80sevent014441101-mp3-192-8841017?sABC=6nqr74p0%230%23p177788soq53oq7osnp7n360r7o0r560%23ighare&aw_0_1st.playerid=vtuner&amsparams=playerid:vtuner;skey:1792963776
 #EXTINF:-1,89.0 RTL X-Mas
@@ -130,9 +144,13 @@ http://rnrw.stream48.radiohost.de/rnrw-deinevent_mp3-192?ar-distributor=f0b2&sid
 #EXTINF:-1,Antenne Niedersachsen - X-Mas
 https://antnds.streamabc.net/ands-antndsxmas-mp3-128-3716776?sABC=6nqr748q%230%237s00sr71s506532pp64o899956o6326q%23enqvbcynlre&aw_0_1st.playerid=radioplayer&amsparams=playerid:radioplayer;skey:1792963725
 #EXTINF:-1,Antenne Niedersachsen X-Mas
+https://antnds.streamabc.net/ands-antndsxmas-mp3-192-3713335?sABC=650972s7%230%234r22236104s8nr3n29rss56oo6qo07n6%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1695118071
+#EXTINF:-1,Antenne Niedersachsen X-Mas
 http://antnds.streamabc.net/ands-antndsxmas-mp3-192-3713335?sABC=6nqr74pp%230%23p177788soq53oq7osnp7n360r7o0r560%23ighare&aw_0_1st.playerid=vtuner&amsparams=playerid:vtuner;skey:1792963788
 #EXTINF:-1,Antenne Vorarlberg Christkindlradio
 http://edge68.radio.antennevorarlberg.at/av-christkindl?aggregator=vtuner
+#EXTINF:-1,Arabella holiday - 128 - Austria -
+https://static.arabella.at/streamadressen/arabella-holiday.m3u
 #EXTINF:-1,BB Radio - Weihnachts-Hits
 http://irmedia.streamabc.net/irm-bbweihnachtshits-mp3-128-9371142?sABC=6nqr74pq%230%23p177788soq53oq7osnp7n360r7o0r560%23ighare_jro_zc3&aw_0_1st.playerid=vtuner_web_mp3&amsparams=playerid:vtuner_web_mp3;skey:1792963789
 #EXTINF:-1,BestNetRadio - Christmas Classics
@@ -155,8 +173,14 @@ http://bigrradio.cdnstream1.com/5153_128
 https://bigrradio.cdnstream1.com/5190_128
 #EXTINF:-1,Big R Radio - Christmas Country
 https://bigrradio.cdnstream1.com/5191_128
+#EXTINF:-1,Big R Radio - Christmas Rock
+https://bigrradio.cdnstream1.com/5192_128
+#EXTINF:-1,Big R Radio - Christmas Top 40
+https://bigrradio.cdnstream1.com/5193_128
 #EXTINF:-1,Black Soul Christmas
 http://regiocast.streamabc.net/wmu-black-mp3-192-3708746?sABC=6nqr74pr%230%23p177788soq53oq7osnp7n360r7o0r560%23ighare&aw_0_1st.playerid=vtuner&amsparams=playerid:vtuner;skey:1792963790
+#EXTINF:-1,BLUE RIDGE GOSPEL - WBRG-DB
+https://das-edge14-live365-dal02.cdnstream.com/a57520
 #EXTINF:-1,Calm Radio - Christmas
 http://streams.calmradio.com:1428/stream/
 #EXTINF:-1,Calm Radio - Classical Christmas
@@ -181,10 +205,16 @@ https://christmasfm.cdnstream1.com/2550_64.aac
 https://christmasfm.cdnstream1.com/2547_128.mp3
 #EXTINF:-1,Christmas FM – Classics
 https://christmasfm.cdnstream1.com/2550_128.mp3
+#EXTINF:-1,Christmas FM Classical
+https://das-edge13-live365-dal02.cdnstream.com/a11929
 #EXTINF:-1,Christmas FM Classical & Carols
 http://christmasfm.cdnstream1.com/2549_128.mp3
 #EXTINF:-1,Christmas FM Classics
 http://christmasfm.cdnstream1.com/2550_128.mp3
+#EXTINF:-1,Christmas FM Ireland
+https://das-edge12-live365-dal02.cdnstream.com/a59515
+#EXTINF:-1,Christmas FM North Pole
+https://das-edge11-live365-dal03.cdnstream.com/a09909
 #EXTINF:-1,Christmas Hits Radio
 http://stream.dotpoint.nl:8019
 #EXTINF:-1,Christmas Oldies
@@ -197,6 +227,8 @@ http://christmasrob.stream.laut.fm/christmasrob?ref=vtuner
 http://christmasradio24.stream.laut.fm/christmasradio24?ref=vtuner
 #EXTINF:-1,ChristmasRadio.COM
 http://das-edge63-live365-dal03.cdnstream.com/a40683
+#EXTINF:-1,ChristmasRadio.com™
+https://das-edge13-live365-dal02.cdnstream.com/a40683
 #EXTINF:-1,ChristmasRadio.fm
 http://xmasfm1.dmd2streaming.com/christmasradiofm-128.mp3
 #EXTINF:-1,ChristmasRadio24
@@ -205,6 +237,8 @@ http://christmasradio24.stream.laut.fm/christmasradio24?t302=2026-10-25_22-28-44
 http://christmasweihnachten.stream.laut.fm/christmasweihnachten?ref=vtuner
 #EXTINF:-1,Cool FM - Karacsonyi Zenek
 http://mediagw.viacomkft.hu:8000/stream/zc27
+#EXTINF:-1,COOLFM Karácsonyi Dalok
+https://mediagw.e-tiger.net/stream/zc27
 #EXTINF:-1,Country Christmas
 http://countrychristmas.stream.laut.fm/countrychristmas?t302=2026-10-25_22-29-08&uuid=55ebfc47-a2af-4c96-a3ee-859855488cc1
 #EXTINF:-1,Country Western Radio - Country Christmas
@@ -215,8 +249,12 @@ https://croonerradio_christmas.ice.infomaniak.ch/croonerradio-christmas-midfi.mp
 http://croonerradio_christmasvintage.ice.infomaniak.ch/croonerradio-christmasvintage-midfi.mp3
 #EXTINF:-1,CROOZE – christmas CROOZE
 http://stream.dbmedia.se/dbkjulMP3
+#EXTINF:-1,CRYPT THEATER 💀- Look Behind You, You Never Know Who, Or What Is Following You!
+https://das-edge93-live365-dal05.cdnstream.com/a29186
 #EXTINF:-1,Dansbandskanalen Julmusik
 https://stream.dbmedia.se/dbkjulMP3
+#EXTINF:-1,Dead Air
+https://das-edge14-live365-dal02.cdnstream.com/a43471
 #EXTINF:-1,DeadAir.co
 http://das-edge14-live365-dal02.cdnstream.com/a43471
 #EXTINF:-1,delta radio - Heavy X-Mas
@@ -229,6 +267,8 @@ http://deltaradio.streamabc.net/regc-deltaliveshsued-mp3-192-5217032?sABC=6nqr75
 http://deltaradio.streamabc.net/regc-deltaliveshsued-mp3-192-5217032?sABC=6nqr74qn%230%23p177788soq53oq7osnp7n360r7o0r560%23ighare&aw_0_1st.playerid=vtuner&amsparams=playerid:vtuner;skey:1792963802
 #EXTINF:-1,delta radio X-Mas
 http://deltaradio.streamabc.net/regc-deltaxmas-mp3-192-3645957?sABC=6nqr74qn%230%23p177788soq53oq7osnp7n360r7o0r560%23ighare&aw_0_1st.playerid=vtuner&amsparams=playerid:vtuner;skey:1792963802
+#EXTINF:-1,DJ HiPrayze Radio
+https://das-edge12-live365-dal02.cdnstream.com/a17570
 #EXTINF:-1,DParkRadio - Halloween
 https://str3.openstream.co/1246?aw_0_1st.collectionid%3D4287%26stationId%3D4287%26publisherId%3D1270%26k%3D1792963745
 #EXTINF:-1,Easy 101.5
@@ -263,10 +303,18 @@ http://freshgrass.streamguys1.com/folkalley-holiday-128mp3
 http://ice.stream.frequence3.net/xmas-128.mp3
 #EXTINF:-1,Frostynuts laut.fm
 http://frostynuts.stream.laut.fm/frostynuts?ref=vtuner
+#EXTINF:-1,Fulcrum Radio
+https://das-edge12-live365-dal02.cdnstream.com/a24818
 #EXTINF:-1,FunHouse Radio USA
 http://das-edge14-live365-dal02.cdnstream.com/a02627
 #EXTINF:-1,Generations - Noël
 http://generations-thema.ice.infomaniak.ch/generations-thema.mp3
+#EXTINF:-1,Globus Guld Jul
+https://stream.probroadcast.dk/guldjul
+#EXTINF:-1,Globus Guld Jul - 192 - Denmark - christmas - holiday
+http://holidaygym.emitironline.com/
+#EXTINF:-1,Gospel KDML Praise Radio
+https://das-edge11-live365-dal03.cdnstream.com/a18793
 #EXTINF:-1,GotRadio - Christmas Celebration
 http://gr02.cdnstream.com:8560/
 #EXTINF:-1,GotRadio - Country Christmas
@@ -297,8 +345,14 @@ http://hitradio-christmas.stream.laut.fm/hitradio-christmas?ref=vtuner
 https://edge69.radio.hitradio-rtl.de/hrrtl-xmas?aggregator=redirect
 #EXTINF:-1,Ho Ho Radio
 http://s4.radio.co/sca2412a51/listen
+#EXTINF:-1,HOLIDAY ONLINE RADIO | ALLZIC NOEL
+https://allzic32.ice.infomaniak.ch/allzic32.mp3
+#EXTINF:-1,HOLIDAY ONLINE RADIO | RADIO MONTE CARLO NOVOGODNEE RADIO
+https://mc-newyear.hostingradio.ru/newyear96.aacp
 #EXTINF:-1,HOLIDAYS ONLINE RADIO | GOTRADIO HEAVENLY HOLIDAYS
 https://pureplay.cdnstream1.com/6021_128.mp3
+#EXTINF:-1,Housevolution Station
+https://housevolution.radioca.st/mp3
 #EXTINF:-1,Hyperadio Event von laut.fm
 http://hyperadio-event.stream.laut.fm/hyperadio-event?ref=vtuner
 #EXTINF:-1,I Love Music - I Love XMAS
@@ -309,6 +363,8 @@ http://ilm.stream12.radiohost.de/ilm_ilovexmas_mp3-192?upd-meta&upd-scheme=http&
 https://stream.radio.co/sb947e1883/listen
 #EXTINF:-1,Jazz Radio Christmas Jazz
 http://jzr-events-01.ice.infomaniak.ch/jzr-events-01.mp3
+#EXTINF:-1,Jolly Ol' Soul - 128 - The United States Of America - christmas - holiday - soul - xmas
+https://drive.uber.radio/uber/jjrbillieholiday/icecast.audio
 #EXTINF:-1,Jul i Innlandet
 http://lyd.radioene.no/jul.mp3
 #EXTINF:-1,Kersthit-Radio laut.fm
@@ -338,6 +394,8 @@ http://la-radio-plus-thema.ice.infomaniak.ch/la-radio-plus-thema.mp3
 #EXTINF:-1,LandesWelle WeihnachtsWelle
 https://edge18.streamonkey.net/landeswelle-weihnachtswelle?aggregator=rewrite/mp3-192/vtn/
 #EXTINF:-1,Life Radio Christmas
+https://liferadio.streamabc.net/lfr-xmas-mp3-192-9652166?sABC=6nqqnnn0%230%23p93p65o94pn950qsn42r6686665q4nqq%23fgernz.yvsrenqvb.ng&aw_0_1st.playerid=stream.liferadio.at&amsparams=playerid:stream.liferadio.at;skey:1792912032
+#EXTINF:-1,Life Radio Christmas
 http://liferadio.streamabc.net/lfr-xmas-mp3-192-9652166?sABC=6nqr74rs%230%23p177788soq53oq7osnp7n360r7o0r560%23enqvbcynlre&aw_0_1st.playerid=radioplayer&amsparams=playerid:radioplayer;skey:1792963823
 #EXTINF:-1,Limited.FM - Nonstop Christmas! laut.fm
 http://nonstopchristmas.stream.laut.fm/nonstop_christmas?ref=vtuner
@@ -347,6 +405,8 @@ http://regiocast.streamabc.net/wmu-lounge-mp3-192-5152722?sABC=6nqr74s0%230%23p1
 http://dasweihnachtsradio.stream.laut.fm/das_weihnachtsradio?ref=vtuner
 #EXTINF:-1,LoveHits.net XMAS
 http://dasweihnachtsradio.stream.laut.fm/das_weihnachtsradio
+#EXTINF:-1,Lüneburger Radio
+https://luneburgerradio.spcast.eu/stream.mp3?time=1792946842
 #EXTINF:-1,Magic Christmas laut.fm
 http://magic-christmas.stream.laut.fm/magic-christmas?ref=vtuner
 #EXTINF:-1,MAGIC XMAS
@@ -359,6 +419,8 @@ http://freemusickerst.stream.laut.fm/freemusickerst?uuid=339934c2-3392-24aa-70b8
 https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,Metal Xmas von laut.fm
 http://metal-xmas.stream.laut.fm/metal-xmas?ref=vtuner
+#EXTINF:-1,Mistletoe Radio (Christmas) - 128 - The United States Of America - christmas music - holiday - oldies - traditional
+https://holiday.stream.publicradio.org/peacefulpiano.mp3
 #EXTINF:-1,Mix 106 FM
 http://14123.live.streamtheworld.com/WVNOFMAAC_SC
 #EXTINF:-1,MPR Classical - Holiday Stream
@@ -367,6 +429,8 @@ http://holiday.stream.publicradio.org/holiday_cms.mp3
 https://cms.stream.publicradio.org/cms.mp3
 #EXTINF:-1,Musikwunsch laut.fm
 http://musikwunsch.stream.laut.fm/musikwunsch?ref=vtuner
+#EXTINF:-1,My Christmas Station
+https://das-edge14-live365-dal02.cdnstream.com/a31559
 #EXTINF:-1,my105 Christmas
 http://my105.stream16.radiohost.de/my105-xmas_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkyOTY0MTI5JmQ9NjhiOGY1NzM3NWFhZDFhZTdkNGY
 #EXTINF:-1,NE-WS - Dein Weihnachts Radio
@@ -380,7 +444,11 @@ http://regiocast.streamabc.net/regc-noraweihnachten-mp3-192-8269748?sABC=6nqr754
 #EXTINF:-1,NORA Weihnachten Stream
 http://regiocast.streamabc.net/regc-noraweihnachten-mp3-192-8269748?sABC=6nqr74s8%230%23p177788soq53oq7osnp7n360r7o0r560%23ighare&aw_0_1st.playerid=vtuner&amsparams=playerid:vtuner;skey:1792963832
 #EXTINF:-1,Nordpolradio
+https://nordpolradio.stream.laut.fm/nordpolradio?t302=2023-04-25_19-36-07&uuid=1c5d0535-88fb-4261-948c-96a53b86e08f
+#EXTINF:-1,Nordpolradio
 http://nordpolradio.stream.laut.fm/nordpolradio?t302=2026-10-25_22-30-33&uuid=e8d11f36-d97e-1f6f-a431-a68c7003ba67
+#EXTINF:-1,O Christmas Songs
+https://das-edge11-live365-dal03.cdnstream.com/a48553
 #EXTINF:-1,O Christmas Songs
 http://das-edge11-live365-dal03.cdnstream.com/a48553
 #EXTINF:-1,Ostsee Xmas laut.fm
@@ -391,12 +459,18 @@ http://irmedia.streamabc.net/irm-oswweihnachtshits-mp3-192-1642943?sABC=6nqr74sn
 http://listen.57fm.com:80/rcxmas
 #EXTINF:-1,Pauke laut.fm
 http://pauke.stream.laut.fm/pauke?ref=vtuner
+#EXTINF:-1,PEP Agency Radio XMAS
+http://144.76.219.22:8138/stream
 #EXTINF:-1,Pop Radio
 http://ice64.securenetsystems.net/WHLMFM
+#EXTINF:-1,POWERHITZ.COM - Christmas Hits
+http://216.235.89.171:80/millennium
 #EXTINF:-1,Privateness laut.fm
 http://privateness.stream.laut.fm/privateness?ref=vtuner
 #EXTINF:-1,Qmusic Christmas
 http://audio-streaming.qmusic.nl/
+#EXTINF:-1,R.SA Sommer - 0 - Germany - 60s - 70s - 80s - 90s - bbq- barbeque - evergreens - fun - happy vibes - holiday - party - power - r.sa - relaxing - sachsen - summer hits - summer radio - sun
+https://radiogroup.stream18.radiohost.de/radio-holiday_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzkyOTQ3MTUyJmQ9NjVmMGRkMTE2NDQwNTAyZjA3MWY
 #EXTINF:-1,R101 Christmas
 http://icy.unitedradio.it/R101_558.aac
 #EXTINF:-1,Radio *Neige-Folle*
@@ -511,7 +585,7 @@ http://rnrw.stream34.radiohost.de/rnrw-deinevent_mp3-192?addradio&sid=01b7&upd-m
 http://rnrw.stream34.radiohost.de/rnrw-deinevent_mp3-192?ar-distributor=f0b2&sid=0150&kombi=RKK&upd-meta&upd-scheme=http&ref=f0b2&amsparams=f0b2&_art=dD0xNzkyOTY0MTY0JmQ9OTJiNDUzMmZhOGQ2OTM1Mjk4ZTU
 #EXTINF:-1,Radio RVA Noel
 http://rva-thema.ice.infomaniak.ch/rva-thema.mp3
-#EXTINF:-1,Radio Santa Claus
+#EXTINF:-1,Radio Santa Claus - Devices
 https://streaming.radiostreamlive.com/radiosantaclaus_devices
 #EXTINF:-1,radio SAW - Weihnachten
 http://vmg.streamabc.net/117-weihnachten-mp3-128-5376842?listenerid=7cbce005546e79f64f53e527706063fb
@@ -531,6 +605,8 @@ http://live.radiosun.ro/suncolinde
 http://irmedia.streamabc.net/irm-rtweihnachtslieder-mp3-128-1989390?sABC=6nqr751n%230%23p177788soq53oq7osnp7n360r7o0r560%23ighare_jro_zc3&aw_0_1st.playerid=vtuner_web_mp3&amsparams=playerid:vtuner_web_mp3;skey:1792963866
 #EXTINF:-1,Radio Tequila Romania - Colinde
 http://colinde.radiotequila.ro:8989/stream/
+#EXTINF:-1,Radio The Alway's Christmas Channel
+http://kea.cdnstream.com/1837_128
 #EXTINF:-1,Radio Ton - Weihnachten
 http://radioton.stream24.radiohost.de/radioton-popup1_mp3-192?usid=0-0-H-M-V-02&ref=vtunercom&upd-meta&upd-scheme=http&_art=dD0xNzkyOTY0MTY3JmQ9MzhjNzRkYmFmNTY3NWVhNGU0MTM
 #EXTINF:-1,Radio Vest - Weihnachts
@@ -575,6 +651,8 @@ http://195.150.20.242:8000/rmf_sloneczne_przeboje
 http://rmfstream1.interia.pl/rmf_swieta
 #EXTINF:-1,RMF Top 30 Swieta
 http://rmfstream1.interia.pl/rmf_top_30_swieta
+#EXTINF:-1,Rob's Christmas Madness      WREM-DB
+https://das-edge14-live365-dal02.cdnstream.com/a07706
 #EXTINF:-1,ROCK ANTENNE Xmas Rock
 http://s2-webradio.rockantenne.de/xmas-rock/stream/mp3?aw_0_1st.playerid=vTuner
 #EXTINF:-1,RPR1. - Weihnachtslieder
@@ -591,6 +669,8 @@ https://regiocast.streamabc.net/regc-schlagerplanetevent018872124-mp3-192-630399
 http://schlagerweihnacht.stream.laut.fm/schlagerweihnacht?ref=vtuner
 #EXTINF:-1,Schwany Weihnachtsradio
 http://weihnachtsradio.spcast.eu/stream?time=1792963881
+#EXTINF:-1,Seasons & Celebrations Radio
+https://das-edge62-live365-dal03.cdnstream.com/a03466
 #EXTINF:-1,Seasons Radio
 https://seasons-radio.stream.laut.fm/seasons-radio?t302=2026-10-25_22-28-45&uuid=07ccc7f7-82db-b0f1-15db-6ec10171e985
 #EXTINF:-1,Sinterklaas Radio
@@ -599,6 +679,10 @@ http://stream01.sintradio.nl/
 http://29023.live.streamtheworld.com/SRGSTR08
 #EXTINF:-1,Sky Radio Christmas
 http://25223.live.streamtheworld.com/SRGSTR08.mp3?dist=vtuner
+#EXTINF:-1,Smooth Jazz CD 101.9 Christmas
+https://das-edge12-live365-dal02.cdnstream.com/a36687
+#EXTINF:-1,Smooth Jazz Florida Christmas
+https://das-edge12-live365-dal02.cdnstream.com/a69399
 #EXTINF:-1,Sofa FM Jolly Ol' Soul
 http://ice1.somafm.com/jollysoul-128-mp3
 #EXTINF:-1,Soma FM Christmas Lounge
@@ -609,6 +693,10 @@ http://ice3.somafm.com/xmasrocks-128-mp3
 http://ice3.somafm.com/jollysoul-128-mp3
 #EXTINF:-1,Soma FM Xmas in Frisko
 http://ice3.somafm.com/xmasinfrisko-128-mp3
+#EXTINF:-1,SomaFM Jolly Ol&#039; Soul
+https://ice1.somafm.com/jollysoul-128-mp3
+#EXTINF:-1,SomaFM Xmas in Frisko
+https://ice5.somafm.com/xmasinfrisko-128-aac
 #EXTINF:-1,Sorcerer Radio – Santa by Sorcerer Radio
 http://14223.live.streamtheworld.com/SP_R2670862.mp3
 #EXTINF:-1,South Coast Radio - Christmas UK
@@ -619,20 +707,26 @@ https://ais-sa2.cdnstream1.com/2553_128.mp3
 http://rtlberlin.streamabc.net/rtlb-spreeradioxms-mp3-128-6704955?sABC=6nqr7529%230%23p177788soq53oq7osnp7n360r7o0r560%23ighare&aw_0_1st.playerid=vtuner&amsparams=playerid:vtuner;skey:1792963881
 #EXTINF:-1,Star FM XXXMas Rock
 http://starfm.streamabc.net/30-christmasrock-mp3-128-1649166?sABC=6nqr752n%230%23p177788soq53oq7osnp7n360r7o0r560%23jrofrvgr&aw_0_1st.playerid=webseite&amsparams=playerid:webseite;skey:1792963882
+#EXTINF:-1,Sunny 105 - Feel Good Christmas Variety
+http://us5.internet-radio.com:8121/stream
 #EXTINF:-1,tannenbaumradio laut.fm
 http://tannenbaumradio.stream.laut.fm/tannenbaumradio?ref=vtuner
 #EXTINF:-1,That Christmas Channel
 http://los.cdnstream.com/1102_128
-#EXTINF:-1,The Alway's Christmas Channel
-http://kea.cdnstream.com/1837_128
 #EXTINF:-1,The Christmas Lite
 http://naxos.cdnstream.com/1304_64
+#EXTINF:-1,The Christmas Station
+https://stream.radio.co/s63541ce9b/listen
 #EXTINF:-1,The Cutting Edge of Christmas
 http://s5.radio.co/sb3c8084dd/listen
+#EXTINF:-1,The Oldies Warehouse
+https://das-edge12-live365-dal02.cdnstream.com/a44590
 #EXTINF:-1,The Wave - relaxing radio
 http://rtlberlin.streamabc.net/rtlb-thewave-mp3-192-6243615?sABC=6nqr752s%230%23p177788soq53oq7osnp7n360r7o0r560%23ighare&aw_0_1st.playerid=vtuner&amsparams=playerid:vtuner;skey:1792963887
 #EXTINF:-1,Twentyfour von laut.fm
 http://twentyfour.stream.laut.fm/twentyfour?ref=vtuner
+#EXTINF:-1,Uncle Todd's Monster Music
+https://das-edge14-live365-dal02.cdnstream.com/a94095
 #EXTINF:-1,United Music – Holiday Radio – Christmas Night
 http://icy.unitedradio.it/um085.mp3
 #EXTINF:-1,United Music – Holiday Radio – Xmas Choir
@@ -688,12 +782,14 @@ http://107.150.36.50:8025/christmas2
 #EXTINF:-1,WOTR Word of Truth Radio - Instrumental Christmas
 http://107.150.36.50:8025/christmas1
 #EXTINF:-1,WQXR Holiday Channel
+https://stream.wqxr.org/qxr-special.aac
+#EXTINF:-1,WQXR Holiday Channel
 http://stream.wqxr.org/qxr-special.aac
 #EXTINF:-1,WUMB Holiday
 http://wumb.streamguys1.com/wumb919hol
 #EXTINF:-1,Xmas
 https://xmas.stream.laut.fm/xmas?t302=2026-10-25_22-28-45&uuid=aa277738-da9a-a28d-8a4a-1a102465f045
-#EXTINF:-1,Радио Монте-Карло - Новогоднее радио
-https://mc-newyear.hostingradio.ru/newyear96.aacp
+#EXTINF:-1,Your Classical - Holiday
+https://holiday.stream.publicradio.org/holiday_yc.mp3?cb=8282040137
 #EXTINF:-1,Русское Радио - Зимнее Любимое
 https://rr-zimlub.hostingradio.ru/zimlub96.aacp

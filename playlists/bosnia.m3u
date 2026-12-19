@@ -3,6 +3,8 @@
 https://r.name.ba:7312/
 #EXTINF:-1,125 Bpm Listen live
 https://125bpm.stream.laut.fm/125bpm?t302=2026-10-26_16-53-49&uuid=bdfd7fb4-2469-07dd-e4c2-bc752f9ae692
+#EXTINF:-1,92.3 The Fox
+https://16643.live.streamtheworld.com/KOFXFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,94,3 rs2 - 80er Party Listen live
 https://topradio.stream01.radiohost.de/rs2-80er-party_mp3-192?agend=true&upd-meta&upd-scheme=https&_art=dD0xNzkzMDMwMzMwJmQ9NTA5ZGYwYzU0Y2I4MTA1ODEzNzY
 #EXTINF:-1,Abdulbasit Abdulsamad
@@ -17,6 +19,8 @@ https://altertainment.stream.laut.fm/altertainment?t302=2026-10-26_16-53-49&uuid
 https://stream1.srvnetplus.com:18090/
 #EXTINF:-1,Antena Radio 88.7 FM
 https://radio.tnt.ba:8020/live
+#EXTINF:-1,Antena Radio Jelah
+https://radio.tnt.ba/radio/8020/live
 #EXTINF:-1,Antena Radio, Jelah Tešanj
 https://radio.tnt.ba/radio/8020/live?1616060583
 #EXTINF:-1,ANTENA Sarajevo
@@ -29,10 +33,16 @@ https://stream.rsgmedia.ba/listen/antena_sarajevo/radio.mp3
 http://cast2.name.ba:8103/;
 #EXTINF:-1,Balkan Hip-Hop Radio
 http://centova.dukahosting.com:2022/;listen.pls?sid=1
+#EXTINF:-1,Balkan Hip-Hop Radio
+http://centova.dukahosting.com:2022/
+#EXTINF:-1,Bet Fratellooo
+https://pegasus.nucast.co.uk:8036/
 #EXTINF:-1,Bezlja
 https://azuracast-nuremberg.myautodj.com/listen/station_667_1778243173/radio.mp3
 #EXTINF:-1,BH R1 - BH Radio 1
 http://webtvstream.bhtelecom.ba/bh_radio1.m3u8
+#EXTINF:-1,BH Radio 1
+https://webtvstream.bhtelecom.ba/hls5/bh_radio1.m3u8
 #EXTINF:-1,BHRT BH Radio 1
 https://webtvstream.bhtelecom.ba/bh_radio1.m3u8
 #EXTINF:-1,BIH Radio
@@ -41,20 +51,18 @@ http://188.40.62.20:8034/;
 http://188.40.62.20:8034/stream.mp3
 #EXTINF:-1,Bihac Caffe
 https://radiobihaclive.radioca.st/stream;
-#EXTINF:-1,BIR
-http://188.40.62.20:8090/
 #EXTINF:-1,Bir Radio
 http://188.40.62.20:8090/;
+#EXTINF:-1,Bir Radio - 96.5 FM
+http://188.40.62.20:8090/
 #EXTINF:-1,BN
 https://stream.radiobn.net/;?type=htto&nocache=11
 #EXTINF:-1,BN Radio
 http://stream.rtvbn.com:8000/
 #EXTINF:-1,BN Radio
 https://stream.radiobn.net/;stream.mp3
-#EXTINF:-1,BN Radio 99.9 FM
-https://stream.radiobn.net/
-#EXTINF:-1,Bobar
-https://stream1.srvnetplus.com:18039/radio/8020/radio.mp3?type=.mp3/*.mp3
+#EXTINF:-1,BN Radio
+https://stream.radiobn.net/*.mp3
 #EXTINF:-1,Bobar Radio Studio B2
 https://stream.radios.rs:9082/stream
 #EXTINF:-1,Bosanski Brod
@@ -63,16 +71,18 @@ http://quasar.shoutca.st:8287/;;audio.mp3
 http://quasar.shoutca.st:8287/audio.mp3?
 #EXTINF:-1,Bosanski Brod Radio
 http://quasar.shoutca.st:8287/audio.mp3
+#EXTINF:-1,Bosanski Radio
+https://pegasus.nucast.co.uk:8036/stream.nsv
 #EXTINF:-1,Bosanski Radio Aksamluk
 https://pegasus.nucast.co.uk:8036/stream
-#EXTINF:-1,Busovača
-https://ec2s.crolive.com.hr:1515/stream
+#EXTINF:-1,ChilledCow
+https://ilm.stream18.radiohost.de/ilm_ilovechillhop_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzkyOTk5MTc4JmQ9ZTdhNWEwYzk5ZmY5YzEyZTFhNjg
+#EXTINF:-1,CMS Radio
+https://c13.radioboss.fm:18190/stream
 #EXTINF:-1,Connect Radio
 https://a2.asurahosting.com:7210/radio.mp3
 #EXTINF:-1,Das
 http://158.69.119.6:8095/;&type=mp3
-#EXTINF:-1,Das
-http://158.69.119.6:8095/&amptype=mp3
 #EXTINF:-1,Das Extra Radio Bijeljina
 http://158.69.119.6:8085/;&type=mp3
 #EXTINF:-1,Daš Extra Radio Bijeljina
@@ -89,18 +99,28 @@ http://158.69.119.6:8095/stream
 http://158.69.119.6:8095/\u0026type=mp3
 #EXTINF:-1,Day Dee Eurodance
 https://daydeeeurodance.stream.laut.fm/daydeeeurodance?t302=2026-10-26_16-53-51&uuid=3e3a730a-01ba-649a-fdf5-3a40d65eee97
+#EXTINF:-1,Day Dee Eurodance
+http://daydeeeurodance.stream.laut.fm/daydeeeurodance?t302=2026-10-26_08-14-33&uuid=3a11bbcd-aee4-0649-ae7e-f828de02cc91
 #EXTINF:-1,Day Dee Eurodance Radio
 http://daydeeeurodance.stream.laut.fm/daydeeeurodance?t302=2026-10-25_07-28-10&uuid=8b0b237b-5525-38e9-8aa9-a15736838adf
 #EXTINF:-1,Day Dee Eurodance radio
 https://daydeeeurodance.stream.laut.fm/daydeeeurodance
 #EXTINF:-1,Day Dee Eurodance Radio
 http://daydeeeurodance.stream.laut.fm/daydeeeurodance?t302=2026-10-26_16-53-53&uuid=79eb3632-b8b3-c216-c519-df742877b5eb
+#EXTINF:-1,Dernek Radio
+http://stm1.ifantasy.com.br:7216/
+#EXTINF:-1,DiV Radio Prijedor
+https://eliot.vestreams.com/8002/stream
 #EXTINF:-1,DM Radio Bijeljina
 http://stream.dmradio-bijeljina.com:8000//stream/1
 #EXTINF:-1,DM Radio Bijeljina
 http://stream.dmradio-bijeljina.com:8000//;stream/1
 #EXTINF:-1,Džungla
 http://team-data.ba:8030/?type=http&nocache=57
+#EXTINF:-1,Džungla Live II
+http://cast2.name.ba:9054/;
+#EXTINF:-1,Džungla Live III
+http://cast2.name.ba:8006/;
 #EXTINF:-1,Esoterica Radio S1
 https://esoterica.servemp3.com:444/listen/bigroom_electrohouse/radio.mp3
 #EXTINF:-1,Esoterica Radio S2
@@ -165,12 +185,14 @@ http://5.9.95.57:8102/stream
 http://188.40.62.20:8004/stream
 #EXTINF:-1,Kameleon
 http://138.201.198.218:8075/
-#EXTINF:-1,Kameleon radio
+#EXTINF:-1,Kameleon - 102.7 MHz FM, Tuzla, Bosnia and Herzegovina
 http://138.201.198.218:8075/stream.nsv
 #EXTINF:-1,Kameleon Radio
 http://138.201.198.218:8075/stream
 #EXTINF:-1,Kontakt
 http://mojstream.eu:8114/stream.nsv
+#EXTINF:-1,Kontakt
+https://mojstream.eu:8114/stream.nsv
 #EXTINF:-1,Kontakt Radio
 http://mojstream.eu:8114/stream.mp3
 #EXTINF:-1,Kontakt Radio
@@ -183,6 +205,8 @@ http://mojstream.eu:8114/;
 https://s1.mojstream.eu:8114/;
 #EXTINF:-1,Krajiki Radio Knepolje
 http://stream1.srvnetplus.com:8051/stream
+#EXTINF:-1,Krajiški Radio Dubica
+https://stream1.srvnetplus.com:18039/radio/8020/radio.mp3?type=.mp3/*.mp3
 #EXTINF:-1,Krajiški Radio Dubica
 https://stream1.srvnetplus.com:18039/
 #EXTINF:-1,Krajiški Radio Dubica
@@ -211,8 +235,12 @@ https://r.name.ba:7322/stream
 http://mfmwr-007.ice.infomaniak.ch/mfmwr-007.mp3
 #EXTINF:-1,Magic
 http://stream.iradio.pro:8034/stream
+#EXTINF:-1,MC-Radio-Cenga
+https://server4p.com:7005/
 #EXTINF:-1,Mega Mix Radio
 http://178.33.135.244:21648/stream
+#EXTINF:-1,Mega Mix Radio
+http://178.33.135.244:21648/
 #EXTINF:-1,Moj Radio
 https://webtvstream.bhtelecom.ba/moj_radio.m3u8
 #EXTINF:-1,Myrhael Angel  Mostar Vibe radio
@@ -227,6 +255,8 @@ http://server1.tnt.ba:8010/
 http://server1.tnt.ba:8010/stream/
 #EXTINF:-1,Narodni radio Tuzla
 http://server1.tnt.ba:9080/stream/
+#EXTINF:-1,Narodni radio Tuzla
+http://server1.tnt.ba:9080/stream.nsv
 #EXTINF:-1,Narodni Radio Tuzla – Tuzla – Federation of Bosnia and Herzegovina – Bosnia and Herzegovina
 http://server1.tnt.ba:9080
 #EXTINF:-1,Narodni radio Zenica
@@ -245,6 +275,8 @@ http://188.40.62.20:8070/stream
 https://s2.myradiostream.com:5584/;stream.mp3
 #EXTINF:-1,Novi Radio Bihać
 http://188.40.62.20:8044/;stream.mp3?_=1
+#EXTINF:-1,Novi Radio Bihać
+https://webtvstream.bhtelecom.ba/novi_radio_bihac.m3u8
 #EXTINF:-1,Novi Radio Bihac 101.6 FM
 http://cast2.name.ba:8119/stream/
 #EXTINF:-1,Obiteljski Radio Valentino
@@ -257,6 +289,8 @@ http://solid24.streamupsolutions.com:8005/listen.pls?sid=1
 http://s8.iqstreaming.com:8050/stream
 #EXTINF:-1,Pakao Radio
 https://www.pakaoradio.net/pakaoradio.m3u
+#EXTINF:-1,Party Radio
+https://s2.radioparty.pl:8015/stream
 #EXTINF:-1,Patrisamato Radio
 https://patrisamato.com/listen/live/radio.mp3
 #EXTINF:-1,Pirate Rock 95.4 FM Listen live
@@ -265,6 +299,8 @@ https://stream.piraterock.se:8100/webradio
 http://188.40.62.20:8032/stream
 #EXTINF:-1,POP FM
 http://188.40.62.20:8032/stream.nsv
+#EXTINF:-1,POP FM
+https://live-bauerdk.sharp-stream.com/popfm128.mp3
 #EXTINF:-1,Pop FM - Slusaj glasno!!!
 http://188.40.62.20:8032/;stream.nsv
 #EXTINF:-1,Pop FM Bosnia and Herzegovina
@@ -279,16 +315,22 @@ https://webtvstream.bhtelecom.ba/radio_7_tuzla.m3u8
 http://94.130.11.28:8000/stream/1/
 #EXTINF:-1,Radio 8
 https://stream1.custom.ba/listen/radio_8/radio.mp3
+#EXTINF:-1,Radio 8
+https://live.radio8.de/radio8.mp3?ref=radio.de
 #EXTINF:-1,Radio 8 FM 106.8
 http://94.130.11.28:8000/
 #EXTINF:-1,Radio Active Zenica - Bosnia and Herzegovina - Zenica
 https://activezenica.radiokitstream.org/activezenica.mp3
+#EXTINF:-1,Radio Antena M - 87.6 FM
+https://stream.appradiofm.com/stream?url=http://radioservis.me:8010/antenamlive
 #EXTINF:-1,Radio Arena
 http://dione.shoutca.st:8229/
 #EXTINF:-1,Radio Arena
 http://dione.shoutca.st:8229/stream
 #EXTINF:-1,Radio Arena
 http://dione.shoutca.st:8229/;stream.nsv
+#EXTINF:-1,Radio Arena
+https://fps4.listen2myradio.com:2199/listen.php?ip=http://109.169.23.123&ampport=9552&amptype=s1
 #EXTINF:-1,Radio ASK Ilidža
 https://webtvstream.bhtelecom.ba/radio_ask.m3u8
 #EXTINF:-1,Radio Avlija
@@ -297,6 +339,8 @@ http://51.255.127.128:8900/
 http://51.255.127.128:8900/;
 #EXTINF:-1,Radio BA
 https://webtvstream.bhtelecom.ba/radio_ba.m3u8
+#EXTINF:-1,Radio Bagrem
+http://158.69.114.190:8050/
 #EXTINF:-1,Radio Balkan Music (BIH)
 https://media.radioexs.com/stream/radiobalkanmusic
 #EXTINF:-1,Radio BalkanEUcom
@@ -343,7 +387,9 @@ https://edge2.sr.se/p4nbtn-mp3-96
 http://89.111.229.113:7200/petrovac
 #EXTINF:-1,Radio Bosanski Petrovac
 https://webtvstream.bhtelecom.ba/radio_bosanski_petrovac.m3u8
-#EXTINF:-1,Radio Breza radio
+#EXTINF:-1,Radio Breza
+https://sonicpanel.vmakerhost.com/8029/stream
+#EXTINF:-1,Radio Breza - 100.1 FM
 https://sonicpanel.vmakerhost.com/8192/stream
 #EXTINF:-1,Radio Bugojno
 https://s3.free-shoutcast.com/stream/18156
@@ -351,10 +397,14 @@ https://s3.free-shoutcast.com/stream/18156
 https://ec2s.crolive.com.hr:1510/stream
 #EXTINF:-1,Radio Čapljina
 http://s8.iqstreaming.com:8016/
+#EXTINF:-1,Radio Čapljina
+http://s8.iqstreaming.com:8016/stream
 #EXTINF:-1,Radio Čaršija
 http://cast2.name.ba:8081/
 #EXTINF:-1,Radio Carsija
 http://cast2.name.ba:8081/;
+#EXTINF:-1,Radio Daš
+http://158.69.119.6:8095/&amptype=mp3
 #EXTINF:-1,Radio DAŠ
 http://158.69.119.6:8095/&type=mp3
 #EXTINF:-1,Radio Das
@@ -369,24 +419,48 @@ https://stream.radiodijaspora.com/radio/8020/radio.mp3
 https://stream.radiodijaspora.com/radio/8010/radio.mp3
 #EXTINF:-1,Radio Doboj
 http://188.40.62.20:8034/
-#EXTINF:-1,Radio Dzungla II
+#EXTINF:-1,Radio Džungla Doboj 2
 http://cast2.name.ba:9054/
-#EXTINF:-1,Radio Dzungla Treci
+#EXTINF:-1,Radio Džungla Doboj 3
 http://cast2.name.ba:8006/
 #EXTINF:-1,Radio Energy
 http://188.40.62.20:8032/
 #EXTINF:-1,Radio Energy Balkans
 http://stream.ghost.rs.ba/radio/8000/radio.mp3
+#EXTINF:-1,Radio Energy Balkans
+https://stream.appradiofm.com/stream?url=http://stream.ghost.rs.ba/radio/8000/radio.mp3
 #EXTINF:-1,Radio Energy BH
 http://stream.ghost.rs.ba:8000/live
 #EXTINF:-1,Radio EXS
 https://media.radioexs.com/stream/radioexs
+#EXTINF:-1,Radio EXS
+https://media.radioexs.com:2020/stream/radioexs
+#EXTINF:-1,Radio Facebook SLO
+https://stream1.srvnetplus.com:18026/
 #EXTINF:-1,Radio Feral Kalesija
 https://webtvstream.bhtelecom.ba/radio_feral_kalesija.m3u8
+#EXTINF:-1,Radio Gbg
+http://62.210.188.38:8050/relay
+#EXTINF:-1,Radio Gbg LAGANINI
+https://stream.radiogbg.se:8050/relay3
+#EXTINF:-1,Radio Gbg Laganini
+http://62.210.188.38:8050/relay3
+#EXTINF:-1,Radio Gbg NARODNA
+https://stream.radiogbg.se:8050/relay2
+#EXTINF:-1,Radio Gbg Narodna
+http://62.210.188.38:8050/relay2
+#EXTINF:-1,Radio Gbg SEVDAH
+https://stream.radiogbg.se:8050/relay4
+#EXTINF:-1,Radio Gbg Sevdah
+http://62.210.188.38:8050/relay4
+#EXTINF:-1,Radio Gbg ZABAVNA
+https://stream.radiogbg.se:8050/relay
 #EXTINF:-1,Radio Goražde
 https://webtvstream.bhtelecom.ba/radio_gorazde.m3u8
 #EXTINF:-1,Radio Goražde
 https://webtvstream.bhtelecom.ba/hls5/radio_gorazde.m3u8
+#EXTINF:-1,Radio Goražde
+https://webtvstream.bhtelecom.ba/gorazde_cam2.m3u8
 #EXTINF:-1,Radio Gracanica
 https://radio.pa-hosting.de:1040/
 #EXTINF:-1,Radio Gračanica
@@ -395,8 +469,6 @@ https://webtvstream.bhtelecom.ba/radio_gracanica.m3u8
 https://webtvstream.bhtelecom.ba/radio_gradacac.m3u8
 #EXTINF:-1,Radio Gradiška – Bosanska Gradiška – Republika Srpska – Bosnia and Herzegovina
 https://us7.streamingpulse.com/1134/?pl=winamp&c=Radio%20Gradi%C5%A1ka%2098,8%20MHz%20|%20Frekvencija%20nove%20energije
-#EXTINF:-1,Radio Grmljavina
-https://stream.grmljavina.net/listen/radio_grmljavina/radio
 #EXTINF:-1,Radio Grude
 https://radio.pa-hosting.de:1040/;
 #EXTINF:-1,Radio Grude
@@ -409,6 +481,8 @@ https://s3.free-shoutcast.com/stream/18038
 https://s3.free-shoutcast.com/stream/18038/;stream.mp3
 #EXTINF:-1,Radio HIT FM
 https://webtvstream.bhtelecom.ba/radio_hit_fm.m3u8
+#EXTINF:-1,Radio Hrankovic
+http://eu1.fastcast4u.com:2616/stream?type=.mp3
 #EXTINF:-1,Radio K3 FM - Bosnia and Herzegovina - Prnjavor
 https://s1.mojstream.eu:8164/stream
 #EXTINF:-1,Radio Kalesijski - Bosnia and Herzegovina - Kalesija
@@ -421,6 +495,8 @@ https://stream1.srvnetplus.com:18102/stream.nsv
 http://138.201.198.218:8075/;stream.nsv
 #EXTINF:-1,Radio Kameleon
 https://webtvstream.bhtelecom.ba/radio_kameleon.m3u8
+#EXTINF:-1,Radio Kameleon
+https://radiokameleon.radioca.st/
 #EXTINF:-1,Radio Kameleon 102.7 FM - Bosnia and Herzegovina - Tuzla
 https://radiokameleon.radioca.st/;
 #EXTINF:-1,RADIO KISS KISELJAK
@@ -435,12 +511,16 @@ http://mojstream.eu:8114/;stream.nsv
 http://158.69.119.6:8030/stream
 #EXTINF:-1,Radio Kopice
 http://cast2.name.ba:8030/
+#EXTINF:-1,Radio Kostajnica (Радио Костајница)
+http://de1.streamingpulse.com:7002/stream.mp3
 #EXTINF:-1,Radio Lexero
 http://comet.shoutca.st:8040/lexero
 #EXTINF:-1,Radio Lipovac Brcko
 http://stream1.srvnetplus.com:8129/stream
 #EXTINF:-1,Radio Lipovac Brcko
 http://stream1.srvnetplus.com:8129/;stream.mp3
+#EXTINF:-1,Radio Lipovac Brčko
+https://stream1.srvnetplus.com:18129/;
 #EXTINF:-1,Radio Livno FM 91.5 - Bosnia and Herzegovina - Livno
 https://r.name.ba:7322/stream/;
 #EXTINF:-1,Radio Ljubavi
@@ -453,6 +533,8 @@ https://team-data.ba:9030/stream.mp3
 http://www.team-data.ba:8030/stream/
 #EXTINF:-1,Radio M
 http://team-data.ba:8030/;?type=httpu0026nocache=57
+#EXTINF:-1,Radio M - 98.7 FM
+http://team-data.ba:8030/?type=http&nocache=863
 #EXTINF:-1,Radio M - Caffe
 http://team-data.ba:8032/;?type=http&nocache=283
 #EXTINF:-1,Radio M - Caffe
@@ -477,10 +559,10 @@ http://team-data.ba:8038/;?type=http&nocache=268
 http://team-data.ba:8038/?type=http&ampnocache=268
 #EXTINF:-1,Radio M Evergreen
 http://team-data.ba:8038/?type=http&nocache=268
+#EXTINF:-1,Radio M Ex-Yu
+http://team-data.ba:8034/?type=http&ampnocache=247
 #EXTINF:-1,Radio M ExYu
 http://team-data.ba:8034/;?type=http&nocache=247
-#EXTINF:-1,Radio M ExYu
-http://team-data.ba:8034/?type=http&ampnocache=247
 #EXTINF:-1,Radio M ExYu
 http://team-data.ba:8034/?type=http&nocache=247
 #EXTINF:-1,Radio M ExYu
@@ -545,9 +627,9 @@ https://merak-gecko.radioca.st/stream
 https://merak-gecko.radioca.st/stream?1766173777501
 #EXTINF:-1,Radio Merak radio
 http://176.9.113.180:8084/stream
-#EXTINF:-1,Radio MIR Međugorje
-https://radio-medjugorje.com/stream
-#EXTINF:-1,Radio Mix
+#EXTINF:-1,Radio Miljacka
+https://stream1.custom.ba/listen/radio_miljacka/radio.mp3
+#EXTINF:-1,Radio MIX, BiH
 https://stream.rsgmedia.ba/listen/radio_mix/radio.mp3
 #EXTINF:-1,Radio MIX, BiH
 http://77.78.198.84:8000/
@@ -562,9 +644,11 @@ http://live.rcast.net:8660/stream
 #EXTINF:-1,Radio Olovo
 http://sonicpanel.vmakerhost.com:8038/stream
 #EXTINF:-1,Radio Olovo
-http://s8.iqstreaming.com:8016/stream
+http://sonicpanel.vmakerhost.com:8038/*.mp3
 #EXTINF:-1,Radio Orlovo Polje
 http://solid24.streamupsolutions.com:8005/
+#EXTINF:-1,Radio Orlovo Polje
+http://solid24.streamupsolutions.com:8005/stream.mp3
 #EXTINF:-1,Radio Oscar C - Dance mix
 https://fps6.listen2myradio.com:2199/listen.php?ip=78.129.237.53u0026port=8429u0026type=s1:
 #EXTINF:-1,Radio Oscar C - Narodna
@@ -577,12 +661,22 @@ https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17u0026port=8080u0
 https://radio.dukahosting.com/8020/stream
 #EXTINF:-1,Radio Otvorena Mreža
 http://188.40.62.20:8026/stream/
+#EXTINF:-1,Radio Otvorena Mreza
+http://s8.iqstreaming.com:8050/
 #EXTINF:-1,Radio Papo
 https://stm2.srvif.com:7182/stream
+#EXTINF:-1,Radio Papo
+https://stm2.srvif.com:7182/
+#EXTINF:-1,Radio Papo
+https://stm2.srvif.com:7182/?type=http&nocache=2
+#EXTINF:-1,Radio Posavina
+https://cmr-hosting.com/8500/stream
 #EXTINF:-1,Radio Posavina Zagreb
 http://cmr-hosting.com:8500/;stream.mp3
 #EXTINF:-1,Radio Posavina Zagreb
 http://cmr-hosting.com:8500/stream.mp3
+#EXTINF:-1,Radio Posusje
+https://generationfm-underground.ice.infomaniak.ch/generationfm-underground-high.mp3
 #EXTINF:-1,Radio Prača
 https://webtvstream.bhtelecom.ba/radio_praca.m3u8
 #EXTINF:-1,Radio R Vogosca
@@ -591,6 +685,8 @@ http://188.40.62.20:8018/;
 http://server4p.com:8020/stream
 #EXTINF:-1,Radio Rajska Dolina
 https://server4p.com/8020/;
+#EXTINF:-1,Radio Rajska Dolina
+https://server4p.com:7009/
 #EXTINF:-1,Radio Rajska Dolina radio
 https://server4p.com/8020/stream
 #EXTINF:-1,Radio Rama
@@ -599,12 +695,16 @@ http://stream1.srvnetplus.com:8157/stream
 https://stream1.srvnetplus.com:18157/stream/;
 #EXTINF:-1,Radio Republike Srpske
 http://parh.rtrs.tv:1935/radio/live/playlist.m3u8
+#EXTINF:-1,Radio Republike Srpske
+https://radio.rtrs.tv/radio/live/playlist.m3u8
 #EXTINF:-1,Radio RS
 http://radio.rtrs.tv:1935/radio/live/playlist.m3u8
 #EXTINF:-1,Radio RTRS
 https://webtvstream.bhtelecom.ba/radio_rtrs.m3u8
 #EXTINF:-1,Radio RTV Puls Brčko distrikt BiH
 https://a8.asurahosting.com:6730/radio.mp3
+#EXTINF:-1,Radio Rujnica
+http://cast2.name.ba:8115/
 #EXTINF:-1,Radio Rujnica Zavidovici
 https://r.name.ba:7115/stream
 #EXTINF:-1,Radio S BiH
@@ -617,16 +717,24 @@ https://stream.master-dizajn.com/8020/stream
 http://quasar.shoutca.st:8174/stream
 #EXTINF:-1,Radio Sarajevo
 https://443-1.autopo.st/45?type=http
+#EXTINF:-1,Radio Sedmica
+http://c24.radioboss.fm/stream/234
 #EXTINF:-1,Radio Sehara
 https://cast.name.ba:8000/
 #EXTINF:-1,Radio Sehara
 https://cast.name.ba:8000/;
+#EXTINF:-1,RADIO SENI KRAJINA
+https://server4p.com/8004/stream/
+#EXTINF:-1,Radio Seni Krajina
+https://server4p.com:7001/stream?icy=http
 #EXTINF:-1,Radio Slon FM
 http://31.47.0.130:88/broadwavehigh.mp3
 #EXTINF:-1,Radio Srbac
 https://stream1.srvnetplus.com:18000/?1762824151938
 #EXTINF:-1,Radio Srbac
 https://stream1.srvnetplus.com:18000/;?1762824151938
+#EXTINF:-1,Radio Srbac
+https://stream1.srvnetplus.com:18000/?1754650494425
 #EXTINF:-1,Radio Srce Kozare
 http://cmr-hosting.com:9730/stream
 #EXTINF:-1,Radio Srce Posavine
@@ -639,6 +747,8 @@ https://r.name.ba:7312/stream
 https://r.name.ba:7056/stream/
 #EXTINF:-1,Radio TEDDY - Deutschpop Nonstop Listen live
 https://irmedia.streamabc.net/irm-rtdeutschpopnonstop-mp3-128-8615155?sABC=6nqs778p%230%237s9nor35sqs26922qn82156pn20n2o24%23enqvbqr_jro&aw_0_1st.playerid=radiode_web&amsparams=playerid:radiode_web;skey:1793030028
+#EXTINF:-1,Radio Televizija BN
+https://stream.radiobn.net/
 #EXTINF:-1,Radio Televizija BN
 https://stream.radiobn.net/listen.mp3?type=.mp3/stream.mp3
 #EXTINF:-1,Radio TK
@@ -679,6 +789,8 @@ https://webtvstream.bhtelecom.ba/radio_valentino.m3u8
 https://otv.ovh/live_radio/orv/icecast.audio
 #EXTINF:-1,Radio Velika Kladusa - RVK
 https://rvk2021.radioca.st/stream
+#EXTINF:-1,Radio Velkaton
+http://188.40.62.20:8044/stream.mp3
 #EXTINF:-1,Radio Velkaton 107.0 FM
 http://188.40.62.20:8044/stream
 #EXTINF:-1,Radio Veseli Bosanac
@@ -697,16 +809,28 @@ http://s3.viastreaming.net:7230/
 http://188.40.62.20:8080/stream
 #EXTINF:-1,Radio Visoko
 http://188.40.62.20:8080/
+#EXTINF:-1,Radio Visoko
+http://188.40.62.20:8080/live/type=mp3
 #EXTINF:-1,Radio Vogošca
 http://188.40.62.20:8018/
 #EXTINF:-1,Radio Vogošca
 http://188.40.62.20:8018/listen.pls
 #EXTINF:-1,Radio Vogošća
 http://188.40.62.20:8018/stream.mp3
+#EXTINF:-1,Radio Vogošća
+https://webtvstream.bhtelecom.ba/radio_vogosca.m3u8
+#EXTINF:-1,Radio Vrbovac
+http://cast2.name.ba:8046/
+#EXTINF:-1,Radio Vucilovac
+https://eu57-sonic.instainternet.com/8002/stream
+#EXTINF:-1,Radio Zavidovići
+http://cast2.name.ba:8077/stream
 #EXTINF:-1,Radio Zenit
 http://5.189.168.133:8020/1
 #EXTINF:-1,Radio Zenit
 http://5.189.168.133:8020/
+#EXTINF:-1,Radio Zenit
+http://5.189.168.133:8020/stream/1/
 #EXTINF:-1,Radio Zenit - caffe
 http://5.189.168.133:8020/stream/2/
 #EXTINF:-1,Radio Zenit - caffe
@@ -719,6 +843,10 @@ http://sonicpanel.vmakerhost.com:8042/listen.pls./
 https://broadcast.radioponiente.org:8034/listen.pls
 #EXTINF:-1,RadioMajevica.com
 https://live.radiomajevica.com:7520/live
+#EXTINF:-1,Radiopostaja Mir Međugorje
+https://radio-medjugorje.com/stream
+#EXTINF:-1,RadioRoyal
+http://streamplus31.leonex.de:37034/
 #EXTINF:-1,Rajska Dolina
 https://server4p.com:7009/stream
 #EXTINF:-1,Rama radio
@@ -732,9 +860,9 @@ https://slusaj.off.ba/radio/8000/robot
 #EXTINF:-1,RP RADIO
 http://s2.free-shoutcast.com:18044/;
 #EXTINF:-1,RSG
-http://195.201.112.14:9000/stream
-#EXTINF:-1,RSG
 https://stream.rsgmedia.ba/listen/radio_stari_grad/radio.mp3
+#EXTINF:-1,RSG Radio
+http://195.201.112.14:9000/stream
 #EXTINF:-1,RSG Radio 104.3 FM
 http://195.201.112.14:9000/
 #EXTINF:-1,RTG Domovina
@@ -751,8 +879,6 @@ http://stream.leftor.com/tunein/rtvvogos.asx
 https://r.name.ba:7115/;stream.mp3
 #EXTINF:-1,Rujnica radio
 https://r.name.ba:7115/stream.mp3
-#EXTINF:-1,RV-Radio
-https://eu57-sonic.instainternet.com/8002/stream
 #EXTINF:-1,RVK
 http://rvk2021.radioca.st:8206/stream
 #EXTINF:-1,Slon Radio Tuzla
@@ -760,9 +886,19 @@ http://31.47.0.130:88/broadwavehigh.mp3?src=1
 #EXTINF:-1,Srce Krajine
 https://srv.mediastriming.com/8330/stream
 #EXTINF:-1,Star Radio (Boem) BiH
+https://stream.grmljavina.net/listen/radio_grmljavina/radio
+#EXTINF:-1,Star Radio (Boem) BiH
 https://radiostar.pro/stream/boemilive.php
+#EXTINF:-1,Stazama Nade
+https://streams.radio.co/s714338b63/listen
+#EXTINF:-1,Štivor
+https://stivor.stream.laut.fm/stivor?t302=2026-10-26_08-16-46&uuid=d180d883-040e-f148-00e1-6c52c5441610
+#EXTINF:-1,Studentski eFM Radio
+https://ec2s.crolive.com.hr:1515/stream
 #EXTINF:-1,Studio ONYX Radio
 https://stream.master-dizajn.com/8030/stream
+#EXTINF:-1,Therapy: Sounds Radio
+https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,Thrash Metal
 http://79.120.77.11:8000/thrashmetal
 #EXTINF:-1,TNT Radio Sarajevo
@@ -777,22 +913,28 @@ http://server1.tnt.ba:9000/stream/
 http://server1.tnt.ba:9060/stream/
 #EXTINF:-1,TNT Radio Zenica
 http://server1.tnt.ba:9070/;stream.nsv
+#EXTINF:-1,TNT Radio Zenica
+http://server1.tnt.ba:9070/
 #EXTINF:-1,TNT Tuzla – 91.2 FM – Tuzla – Federation of Bosnia and Herzegovina – Bosnia and Herzegovina
 http://server1.tnt.ba:9060/
 #EXTINF:-1,Trend Radio FM 91.6 - Bosnia and Herzegovina - Velika Kladuša
 https://trendradio-codus.radioca.st/;
 #EXTINF:-1,USK 2 Radio
 https://radiousk2.radioca.st/stream
+#EXTINF:-1,Velika Kladusa
+https://8040.brasilstream.com.br/stream?listening-from-radio-garden=1660801613
 #EXTINF:-1,Velkaton
 http://188.40.62.20:8044/stream.mp3?_=1
 #EXTINF:-1,VLADIX  Radio 2 shuffle
 http://vladix.dukahosting.com:8000/
 #EXTINF:-1,VLADIX 2 shuffle
 http://vladix.dukahosting.com:8000/sid=1
-#EXTINF:-1,Zenit
-http://5.189.168.133:8020/stream/1/
+#EXTINF:-1,yugotopia-beat-club
+https://yugotopia-beat-club.stream.laut.fm/yugotopia-beat-club?uuid=31d7e892-71f4-5cba-ccbf-40e2fae5a059&ref=radiode&t302=2026-10-26_08-14-57
 #EXTINF:-1,Zenit radio
 http://centova.dukahosting.com:2022/listen.pls?sid=1
+#EXTINF:-1,Zivoteka Exs Uzivo
+https://media.radioexs.com/stream/zivoteka
 #EXTINF:-1,Радио Републике Српске
 https://parh.rtrs.tv/radio/live/chunklist_.m3u8
 #EXTINF:-1,РТРС Радио Републике Српске

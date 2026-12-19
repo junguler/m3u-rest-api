@@ -466,11 +466,11 @@ https://radio.host.com.py:7064/;
 #EXTINF:-1,Radio Diferente
 https://radio.host.com.py/9522/;
 #EXTINF:-1,Radio Digital 88.5 Fm
-http://streaming.camaronhosting.com:8036/;
-#EXTINF:-1,Radio Digital 88.5 Fm
 https://radio.host.com.py/8036/;
 #EXTINF:-1,Radio Digital 88.5 FM – 88.5 FM – PY-ASU
 http://streaming.camaronhosting.com:8036/
+#EXTINF:-1,Radio Digital 88.5 Fm Paraguay
+http://streaming.camaronhosting.com:8036/;
 #EXTINF:-1,Radio Digital 88.5 FM Paraguay
 https://radio.host.com.py:7226/
 #EXTINF:-1,Radio Digital FM
@@ -671,6 +671,8 @@ http://radio.host.com.py/8058/stream
 https://radio.host.com.py/8058/stream
 #EXTINF:-1,Radio Naranjaty
 https://naranjaty.com/listen/radio_naranjaty/player.mp3
+#EXTINF:-1,Radio Ñopotyvo 89.3 Fm
+http://streaming.camaronhosting.com:8070/;stream.nsv
 #EXTINF:-1,Radio Ñuai FM 94.9 - Paraguay - Doctor Juan Manuel Frutos
 https://cdn.streaming.com.py:7154/stream
 #EXTINF:-1,Radio Obedira Satelital 102.1 FM

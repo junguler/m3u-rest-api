@@ -19,6 +19,8 @@ http://radio105.makbots.com:21010/
 http://stream.zemi.mk:8003/1
 #EXTINF:-1,Radio 5 FM - Veles Macedonia
 http://5fm.mk:8000/audio.mp3?hash=1478520326602
+#EXTINF:-1,Radio Bravo
+https://bravo-bobanex.radioca.st/
 #EXTINF:-1,Radio Bravo Smooth Jazz Mix Radio
 http://server.webnetradio.net:5490/stream??n=cd762fd402194031f375
 #EXTINF:-1,Radio Fortuna
@@ -27,18 +29,24 @@ https://radiofortuna.ipradio.mk/
 http://dreamsiteradiocp.com:8118/stream?n=a83ec2d24bdc041b2cf7
 #EXTINF:-1,Radio MEFF
 http://s32.myradiostream.com:16040/
+#EXTINF:-1,Radio MEFF Prilep Macedonia
+https://s32.myradiostream.com:16040/
 #EXTINF:-1,Radio Vati
 http://radiostream.neotel.mk:8000/radiovati
 #EXTINF:-1,Radio Vmro Makedonija
 http://s2.free-shoutcast.com:18158
 #EXTINF:-1,RadioBar
 https://visual.shoutca.st:8122/stream?n=9a9c146b0863bca14b2c
+#EXTINF:-1,RTV - Radio Novi Sad 3
+http://212.200.230.50:1935/rns3/treciprogram/livestream/stream.m3u8?n=fd6a54cfbff99d6ee6cb
 #EXTINF:-1,Samo MK
 https://radiostream.neotel.mk/samomk?n=cbdd9df5dd4578012c55
 #EXTINF:-1,SamoMK
 http://radiostream.neotel.mk/samomk?n=06d2cc965c28f3c0623f
 #EXTINF:-1,SKY FOLK
 https://eu.live.skyfolk.mk/live.m3u8?n=8d3a70b5958cd03f72da
+#EXTINF:-1,Time Fm
+https://s2.free-shoutcast.com/stream/18058
 #EXTINF:-1,Time FM Gevgelija
 https://s2.free-shoutcast.com/stream/18058?n=d0af8ba7fd7bd9f0075c
 #EXTINF:-1,Urban FM 90.8 Skopje

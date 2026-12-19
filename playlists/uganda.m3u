@@ -15,6 +15,10 @@ https://maggie.torontocast.com:2020/stream/100greatestofthe80s
 http://cast3.asurahosting.com:8127/stream
 #EXTINF:-1,88.2 Sanyu FM
 http://s44.myradiostream.com:8138/
+#EXTINF:-1,88.2 Sanyu FM - 88.2 FM (MP3)
+http://s44.myradiostream.com:8138/listen.mp3?nocache=1792914860
+#EXTINF:-1,88.2 Sanyu FM - Kampala - 88.2 FM (MP3)
+https://s44.myradiostream.com:8138/listen.mp3?nocache=1792914860
 #EXTINF:-1,88.2 Sanyu FM - Kampala - 88.2 FM (MP3)
 http://s44.myradiostream.com:8138/listen.mp3?nocache=1793042049
 #EXTINF:-1,88.2 Sanyu FM - Kampala - 88.2 FM (MP3)
@@ -34,9 +38,9 @@ http://5229.cloudrad.io:8316/live
 #EXTINF:-1,91.3 Lift Worship US
 https://emg.streamguys1.com/lift-website
 #EXTINF:-1,91.6 Christ Fm
-http://5.135.154.69:15664/
-#EXTINF:-1,91.6 Christ Fm
 http://5.135.154.69:15664/;
+#EXTINF:-1,91.6 Christ Fm
+http://5.135.154.69:15664/
 #EXTINF:-1,94.8 XFM Kampala
 https://stream.hydeinnovations.com:2020/stream/xfm/stream
 #EXTINF:-1,95.1 Kiss FM Jakarta
@@ -87,7 +91,7 @@ http://titan.shoutca.st:8070/stream?type=httpu0026nocache=57
 https://fps5.listen2myradio.com:2199/listen.php?ip=78.129.139.48\u0026port=8024\u0026type=ice\u0026mount=stream
 #EXTINF:-1,Beast Trace Radio
 https://fps5.listen2myradio.com:2199/listen.php?ip=78.129.139.48&ampampport=8024&ampamptype=ice&ampampmount=stream
-#EXTINF:-1,Beat FM
+#EXTINF:-1,Beat FM - Kampala - 96.3 FM (MP3)
 http://5230.cloudrad.io:8354/live
 #EXTINF:-1,Beat FM Uganda
 http://5230.cloudrad.io:8354/
@@ -137,6 +141,8 @@ http://216.55.178.11:8008/
 http://s39.myradiostream.com:15664/
 #EXTINF:-1,Christ FM 91.6
 https://s39.myradiostream.com/:15664/?type=http&nocache=1666173612?0.453382532430731
+#EXTINF:-1,Christ FM 91.6 - Kampala - 91.6 FM (AAC)
+https://s39.myradiostream.com/:15664/;
 #EXTINF:-1,Christ FM 91.6 - Kampala - 91.6 FM (AAC)
 http://s39.myradiostream.com/:15664/
 #EXTINF:-1,Christ FM 91.6 - Kampala - 91.6 FM (AAC)
@@ -257,14 +263,14 @@ https://servidor38.brlogic.com:7218/live
 http://139.162.195.139:8030/radio.mp3
 #EXTINF:-1,Kcf radio Uganda
 https://c24.radioboss.fm/stream/185
-#EXTINF:-1,KCFCH RADIO
-https://c24.radioboss.fm:18185/stream
 #EXTINF:-1,KIIRA FM 88.6 Radio
 https://s3.free-shoutcast.com/stream/18132
 #EXTINF:-1,KIIS Uganda
 http://14867.cloudrad.io:9224/live
 #EXTINF:-1,Kiruhura FM 98.6
 https://c18.radioboss.fm:8597/stream
+#EXTINF:-1,Kitintale Christian Fellowship
+https://c24.radioboss.fm:18185/stream
 #EXTINF:-1,KKCR 91.7FM radio
 https://kkcradio.urdt.net:8000/radio.mp3
 #EXTINF:-1,Krak On Radio
@@ -275,10 +281,10 @@ http://www.streamcontrol.net:10010/
 http://media-ice.musicradio.com/LBCUK
 #EXTINF:-1,Luweero Online Radio
 https://a6.asurahosting.com:6920/radio.mp3
-#EXTINF:-1,MCF Radio 98.7
-http://152.228.170.37:8000/
 #EXTINF:-1,MCF RADIO 98.7
 http://5230.cloudrad.io:8354/;
+#EXTINF:-1,MCF Radio 98.7
+http://152.228.170.37:8000/
 #EXTINF:-1,MCF Radio 98.7 FM
 http://shaincast.caster.fm/get_podcast.php
 #EXTINF:-1,MCF RADIO UG
@@ -291,7 +297,7 @@ https://kathy.torontocast.com:2800/stream/1/
 https://listen.radioking.com/radio/746983/stream/813619
 #EXTINF:-1,My Radio
 http://myradioug.duckdns.org:8000/radio.mp3
-#EXTINF:-1,Namirembe FM
+#EXTINF:-1,NAMIREMBE FM
 https://s11.myradiostream.com:24382/listen.mp3
 #EXTINF:-1,Namirembe FM 93.9 - Uganda - Kampala
 https://s11.myradiostream.com:24382/listen.mp3?nocache=1736279637
@@ -325,8 +331,6 @@ http://s44.myradiostream.com:8138/;
 http://162.244.80.52:8732/;stream.mp3
 #EXTINF:-1,Radio Benediction Dominican
 https://samuel.i-radio.co:9000/radiobendicion
-#EXTINF:-1,Radio Christ FM 91.6
-https://s39.myradiostream.com/:15664/;
 #EXTINF:-1,Radio for Jesus
 http://s2.stationplaylist.com:7132/listen.aac
 #EXTINF:-1,Radio Hills FM 100.4

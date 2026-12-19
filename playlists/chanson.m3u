@@ -1,10 +1,18 @@
 #EXTM3U
+#EXTINF:-1,1.FM - Chillout Lounge Radio
+http://strm112.1.fm/chilloutlounge_mobile_mp3
+#EXTINF:-1,1.FM – Chillout Lounge Radio
+http://str0.creacast.com/oxy-meaux
 #EXTINF:-1,100 % NL Liefde
 https://22713.live.streamtheworld.com/WEB03_AAC.aac?dist=onlineradiobox
 #EXTINF:-1,100 % NL Liefde Radio
 https://29023.live.streamtheworld.com/WEB03_MP3.mp3
 #EXTINF:-1,100% France - Radios 100FM
 https://gb25.streamgates.net/radios-audio/100France/playlist.m3u8
+#EXTINF:-1,101.RU - France
+http://pub0101.101.ru:8000/stream/pro/aac/64/68
+#EXTINF:-1,101.RU - Кабаре «Шансон»
+http://pub0101.101.ru:8000/stream/pro/aac/64/49
 #EXTINF:-1,101.ru - Шансон
 https://pub0102.101.ru:8443/stream/pro/aac/64/50?
 #EXTINF:-1,60s Forever Listen live
@@ -55,6 +63,8 @@ https://listen.radioking.com/radio/6640/stream/63289
 https://listen2.myradio24.com/8068
 #EXTINF:-1,Atamah - Атаман FM
 https://listen9.myradio24.com/ataman
+#EXTINF:-1,Atlantic Bay
+https://das-edge93-live365-dal05.cdnstream.com/a90696
 #EXTINF:-1,Azur FM 67 - Sélestat
 http://listen.radioking.com/radio/74173/stream/112156
 #EXTINF:-1,Beat FM 102.5 Listen live
@@ -65,6 +75,8 @@ https://belrtl.ice.infomaniak.ch/belrtl-mp3-192.mp3
 https://audiotainment-sw.streamabc.net/atsw-russia-mp3-128-8184454?sABC=6n8o49o6%230%23n4505s9489o0579n45rp8213qqsr39nq%23gjy23&aw_0_1st.playerid=twl23&amsparams=playerid:twl23;skey:1787513270
 #EXTINF:-1,bigFM World Beats
 https://audiotainment-sw.streamabc.net/atsw-worldbeats-mp3-128-8690292?sABC=6n8o49o6%230%23n4505s9489o0579n45rp8213qqsr39nq%23gjy08&aw_0_1st.playerid=twl08&amsparams=playerid:twl08;skey:1787513270
+#EXTINF:-1,Black Corvette
+https://radio2.vip-radios.fm:18084/stream-AAC-BlackCorvette
 #EXTINF:-1,BrooklynFM (BFM)
 https://stream.bfmradio.us/stream128/
 #EXTINF:-1,ByteFM | HH-UKW
@@ -117,6 +129,10 @@ https://stream3.vestaradio.com/CRMR
 https://chantefrance.ice.infomaniak.ch/chantefrance-128.mp3
 #EXTINF:-1,Chante France 60&#039;s
 https://chantefrance60s.ice.infomaniak.ch/chantefrance60s-128.mp3
+#EXTINF:-1,Chante France 70's
+https://chantefrance70s.ice.infomaniak.ch/chantefrance70s-128.mp3
+#EXTINF:-1,Chante France 80's
+https://chantefrance80s.ice.infomaniak.ch/chantefrance80s-128.mp3
 #EXTINF:-1,Chante France Emotion
 https://chantefranceemotion.ice.infomaniak.ch/chantefranceemotion-128.mp3
 #EXTINF:-1,Chante France Nouveautes
@@ -135,6 +151,8 @@ https://streaming.nrjaudio.fm/oumvjj8fnozc?
 https://streaming.nrjaudio.fm/ouo6c87nfibk?
 #EXTINF:-1,Chillout-Area Listen live
 https://chillout-area.stream.laut.fm/chillout-area?t302=2026-10-26_11-24-24&uuid=e4a5f6e8-0d28-4c49-a167-d24ca16796a1
+#EXTINF:-1,Ciel Bleu
+https://radiocielbleu.ice.infomaniak.ch/radiocielbleu.mp3
 #EXTINF:-1,CITERADIO
 https://azuracast.bprl.fr/listen/citeradio/CITERADIO
 #EXTINF:-1,City Radio Remscheid Listen live
@@ -153,6 +171,20 @@ https://croonerradio_franksinatra.ice.infomaniak.ch/croonerradio-franksinatra-mi
 https://croonerradio-franksinatra.ice.infomaniak.ch/croonerradio-franksinatra-midfi.mp3
 #EXTINF:-1,Danske 80'er Hits Listen live
 https://live-bauerdk.sharp-stream.com/DK_HQ_RP05.aac
+#EXTINF:-1,Delta +
+http://delta.ice.infomaniak.ch/delta-128.aac
+#EXTINF:-1,Delta FM - 100% Hits
+http://deltahits.ice.infomaniak.ch/deltahits-192.mp3
+#EXTINF:-1,Delta FM - Party
+http://deltaparty.ice.infomaniak.ch/deltaparty-128.mp3
+#EXTINF:-1,Delta FM Boulogne/Mer
+http://deltafmboulogne.ice.infomaniak.ch/deltafmboulogne-high.mp3
+#EXTINF:-1,Delta FM Calais
+http://deltafmregion.ice.infomaniak.ch/deltafmregion-128.mp3
+#EXTINF:-1,Delta FM Dunkerque
+https://deltafmdunkerque.ice.infomaniak.ch/deltafmdunkerque-high.aac
+#EXTINF:-1,Delta FM Saint-Omer
+http://deltafmsaintomer.ice.infomaniak.ch/deltafmsaintomer-high.mp3
 #EXTINF:-1,Delta Piraat Radio
 http://stream.deltafm.nl:8125/
 #EXTINF:-1,Deutschland Tanzt Listen live
@@ -161,6 +193,8 @@ https://deutschland-tanzt.stream.laut.fm/deutschland-tanzt?t302=2026-10-26_11-24
 https://diversitefm2.ice.infomaniak.ch/diversitefm2-192.mp3
 #EXTINF:-1,DJ Infinity Listen live
 https://djinfinity.stream.laut.fm/djinfinity?t302=2026-10-26_11-24-18&uuid=56e90da9-f22d-c8be-3daa-c5198f93aacf
+#EXTINF:-1,DKL Dreyeckland - Vos Plus Belle Chansons
+https://stream.rcs.revma.com/cvcrbdtzmwzuv.mp3
 #EXTINF:-1,Don Ruby Radio
 https://donruby.stream.laut.fm/donruby
 #EXTINF:-1,Douce France
@@ -181,6 +215,10 @@ https://2.mystreaming.net/er/leonardcohen/icecast.audio
 https://live.radiostudio.be/enjoyfm
 #EXTINF:-1,FGL Fréquence Grands Lacs
 http://str31.creacast.com:80/fgl
+#EXTINF:-1,FIP
+http://icecast.radiofrance.fr/fip-midfi.mp3
+#EXTINF:-1,FIP à Bordeaux
+https://icecast.radiofrance.fr/fip-midfi.mp3
 #EXTINF:-1,FIP Sacré Français !
 http://icecast.radiofrance.fr/fipsacrefrancais-hifi.aac
 #EXTINF:-1,Flash FM 88.4
@@ -201,6 +239,8 @@ https://icecast.radiofrance.fr/fbauxerre-midfi.mp3?ID=pd569ib97j
 https://icecast.radiofrance.fr/fbauxerre-lofi.mp3?ID=pd569ib97j
 #EXTINF:-1,France Bleu Azur
 https://icecast.radiofrance.fr/fbazur-midfi.mp3?ID=pd569ib97j
+#EXTINF:-1,France Bleu Azur
+https://icecast.radiofrance.fr/fbazur-midfi.mp3?ID=76zqey582k
 #EXTINF:-1,France Bleu Bearn
 https://icecast.radiofrance.fr/fbbearn-midfi.mp3?ID=pd569ib97j
 #EXTINF:-1,France Bleu Bearn
@@ -337,6 +377,8 @@ https://icecast.radiofrance.fr/fbroussillon-midfi.mp3?ID=pd569ib97j
 https://icecast.radiofrance.fr/fbroussillon-lofi.mp3?ID=pd569ib97j
 #EXTINF:-1,France Bleu Saint-Étienne Loire
 https://icecast.radiofrance.fr/fbstetienne-midfi.mp3?ID=pd569ib97j
+#EXTINF:-1,France Bleu Saint-Étienne Loire
+https://icecast.radiofrance.fr/fbstetienne-midfi.mp3
 #EXTINF:-1,France Bleu Sud Lorraine
 https://icecast.radiofrance.fr/fbsudlorraine-midfi.mp3?ID=pd569ib97j
 #EXTINF:-1,France Bleu Sud Lorraine
@@ -353,6 +395,8 @@ http://icecast.radiofrance.fr/fbtouraine-midfi.mp3
 https://icecast.radiofrance.fr/fbvaucluse-midfi.mp3?ID=pd569ib97j
 #EXTINF:-1,Francophone - Radio Islam en français
 http://104.7.66.64:8099/;?icy=http
+#EXTINF:-1,Francophonie Express
+https://listen.radioking.com/radio/11098/stream/22268
 #EXTINF:-1,Fränkisch Spoken
 https://fraenkisch-spoken.stream.laut.fm/fraenkisch-spoken
 #EXTINF:-1,French feeling
@@ -361,6 +405,10 @@ https://d2jkfj9lazd7el.cloudfront.net/audio/phrase/french/19148-43.18-normalized
 https://frenchtunes.stream.laut.fm/frenchtunes?t302=2026-10-26_11-24-15&uuid=0f23c3d0-d487-39bc-e86a-762940e16957
 #EXTINF:-1,FrenchTunes Radio
 https://frenchtunes.stream.laut.fm/frenchtunes
+#EXTINF:-1,Fréquence K
+https://frequencek.ice.infomaniak.ch:80/frequencek-128.mp3
+#EXTINF:-1,Frequence Plus Andenne
+https://frequenceplusandenne.ice.infomaniak.ch/frequenceplusandenne-192.mp3
 #EXTINF:-1,Fréquence Verte 92.8 FM
 https://listen.radioking.com/radio/209212/stream/252133
 #EXTINF:-1,Gainsbaradio
@@ -369,6 +417,8 @@ https://stream.votreradiosurlenet.eu/gainsbaradio.mp3
 http://live.gofm.ro:9128/;
 #EXTINF:-1,gofm.ro
 http://live.gofm.ro:9128/
+#EXTINF:-1,gofm.ro
+https://live.gofm.ro:9128/
 #EXTINF:-1,Hapchot Radio
 https://listen.radioking.com/radio/3046/stream/9362
 #EXTINF:-1,Happyness Amiens
@@ -417,8 +467,6 @@ https://icecast.radiofrance.fr/fbpaysdesavoie-midfi.mp3
 https://icecast.radiofrance.fr/fbprovence-midfi.mp3
 #EXTINF:-1,ici Roussillon Radio
 https://icecast.radiofrance.fr/fbroussillon-midfi.mp3
-#EXTINF:-1,ici Saint-Étienne Loire Radio
-https://icecast.radiofrance.fr/fbstetienne-midfi.mp3
 #EXTINF:-1,ici Sud Lorraine Radio
 https://icecast.radiofrance.fr/fbsudlorraine-midfi.mp3
 #EXTINF:-1,ici Touraine Radio
@@ -433,6 +481,8 @@ http://imagineradio.ice.infomaniak.ch/imagineradio-192.mp3
 https://impactfm.ice.infomaniak.ch/impactfm-128.mp3
 #EXTINF:-1,Impact FM
 https://impactfm.ice.infomaniak.ch/impactfm-64.aac
+#EXTINF:-1,Impact FM - Chansons françaises
+http://chansonfrancaise.ice.infomaniak.ch/chansonfrancaise-64.aac
 #EXTINF:-1,Impact FM – Années 60
 https://impactfm-annees60.ice.infomaniak.ch/impactfm-annees60-64.aac
 #EXTINF:-1,La Jefa Radio Colombia
@@ -451,6 +501,12 @@ https://listen.radioking.com/radio/93388/stream/131857
 https://mfm.ice.infomaniak.ch/mfm-128.mp3
 #EXTINF:-1,M Radio
 https://mfm.ice.infomaniak.ch/mfm-64.aac
+#EXTINF:-1,M Radio
+https://mfm.ice.infomaniak.ch/mfm-128
+#EXTINF:-1,M Radio
+http://mradio-lyon.ice.infomaniak.ch/mradio-lyon.aac
+#EXTINF:-1,M Radio - 100% Enfoirés
+http://mfmwr-011.ice.infomaniak.ch/mfmwr-011.mp3
 #EXTINF:-1,M Radio - 100% Live
 https://mfmwr-008.ice.infomaniak.ch/mfmwr-008.mp3
 #EXTINF:-1,M Radio - Au travail
@@ -459,26 +515,54 @@ https://mradio-au-travail.ice.infomaniak.ch/mradio-au-travail.mp3
 https://mfmwr-002.ice.infomaniak.ch/mfmwr-002.aac
 #EXTINF:-1,M Radio - Duos
 https://icecast.radiofrance.fr/fbchampagne-midfi.mp3?ID=pd569ib97j
+#EXTINF:-1,M Radio - Duos
+https://mfmwr-015.ice.infomaniak.ch/mfmwr-015.mp3
+#EXTINF:-1,M Radio - Fitness
+https://mfmwr-004.ice.infomaniak.ch/mfmwr-004.mp3
 #EXTINF:-1,M Radio - Francophonie
 https://icecast.radiofrance.fr/fbstetienne-lofi.mp3?ID=pd569ib97j
 #EXTINF:-1,M Radio - French Touch
 https://mfmwr-003.ice.infomaniak.ch/mfmwr-003.mp3
 #EXTINF:-1,M Radio - Karaoké
 http://mfmwr-028.ice.infomaniak.ch/mfmwr-028.aac
+#EXTINF:-1,M Radio - Live
+https://mfmwr-008.ice.infomaniak.ch/mfmwr-008.aac
 #EXTINF:-1,M Radio - Lyon
 https://mradio-lyon.ice.infomaniak.ch/mradio-lyon.aac
 #EXTINF:-1,M Radio - N°1 du Top 50
 https://mfmwr-007.ice.infomaniak.ch/mfmwr-007.mp3
 #EXTINF:-1,M Radio - Nouveautés
 https://mfmwr-005.ice.infomaniak.ch/mfmwr-005.mp3
+#EXTINF:-1,M Radio - Séducteurs
+https://mfmwr-017.ice.infomaniak.ch/mfmwr-017.mp3
+#EXTINF:-1,M Radio - Tubes du grenier
+http://mfmwr-001.ice.infomaniak.ch/mfmwr-001.mp3
+#EXTINF:-1,M Radio - Voix du Sud
+http://voix-du-sud.ice.infomaniak.ch/voix-du-sud.mp3
 #EXTINF:-1,M Radio - Voix Féminines
 https://mfmwr-013.ice.infomaniak.ch/mfmwr-013.mp3
+#EXTINF:-1,M Radio - Voix féminines
+http://mfmwr-013.ice.infomaniak.ch/mfmwr-013.mp3
+#EXTINF:-1,M Radio – 100% Quebec
+http://mfmwr-004.ice.infomaniak.ch/mfmwr-004.mp3
+#EXTINF:-1,M Radio – Duos
+http://mfmwr-015.ice.infomaniak.ch/mfmwr-015.mp3
+#EXTINF:-1,M Radio – La francophonie
+http://mfmwr-018.ice.infomaniak.ch/mfmwr-018.mp3
+#EXTINF:-1,M Radio – Nouveautés
+http://mfmwr-005.ice.infomaniak.ch/mfmwr-005.mp3
+#EXTINF:-1,M Radio – Nouvelle Scène
+http://mfmwr-012.ice.infomaniak.ch/mfmwr-012.mp3
+#EXTINF:-1,M Radio – Séducteurs
+http://mfmwr-017.ice.infomaniak.ch/mfmwr-017.mp3
+#EXTINF:-1,M Radio – Talents de la télé
+http://mfmwr-025.ice.infomaniak.ch/mfmwr-025.mp3
+#EXTINF:-1,M Radio – Voix féminines
+http://streaming.radio.co/s513d4e3ca/listen
 #EXTINF:-1,M Radio 100% Céline Dion
 http://mfmwr-023.ice.infomaniak.ch/mfmwr-023.mp3
 #EXTINF:-1,M Radio 100% comédies musicales
 http://mfmwr-014.ice.infomaniak.ch/mfmwr-014.mp3
-#EXTINF:-1,M Radio 100% Enfoirés
-http://mfmwr-011.ice.infomaniak.ch/mfmwr-011.mp3
 #EXTINF:-1,M Radio 100% Goldman
 https://mfmwr-016.ice.infomaniak.ch/mfmwr-016.mp3
 #EXTINF:-1,M Radio 100% Goldman
@@ -489,8 +573,6 @@ http://mfmwr-006.ice.infomaniak.ch/mfmwr-006.mp3
 http://mfmwr-008.ice.infomaniak.ch/mfmwr-008.mp3
 #EXTINF:-1,M Radio 100% Nougaro
 http://mfmwr-007.ice.infomaniak.ch/mfmwr-007.mp3
-#EXTINF:-1,M Radio 100% Québec
-http://mfmwr-004.ice.infomaniak.ch/mfmwr-004.mp3
 #EXTINF:-1,M Radio Années 2000
 https://mfmwr-020.ice.infomaniak.ch/mfmwr-020.mp3
 #EXTINF:-1,M Radio Années 80
@@ -507,14 +589,8 @@ https://mfmwr-026.ice.infomaniak.ch/mfmwr-026.mp3
 https://mfmwr-022.ice.infomaniak.ch/mfmwr-022.mp3
 #EXTINF:-1,M Radio Dessins Animés
 https://mfmwr-002.ice.infomaniak.ch/mfmwr-002.mp3
-#EXTINF:-1,M Radio Duos
-https://mfmwr-015.ice.infomaniak.ch/mfmwr-015.mp3
-#EXTINF:-1,M Radio Duos
-http://mfmwr-015.ice.infomaniak.ch/mfmwr-015.mp3
 #EXTINF:-1,M Radio Francophonie
 https://mfmwr-018.ice.infomaniak.ch/mfmwr-018.mp3
-#EXTINF:-1,M Radio Francophonie
-http://mfmwr-018.ice.infomaniak.ch/mfmwr-018.mp3
 #EXTINF:-1,M Radio French Touch
 http://mfmwr-003.ice.infomaniak.ch/mfmwr-003.mp3
 #EXTINF:-1,M Radio Génériques TV
@@ -523,28 +599,18 @@ https://mfmwr-021.ice.infomaniak.ch/mfmwr-021.mp3
 http://mfmwr-021.ice.infomaniak.ch/mfmwr-021.mp3
 #EXTINF:-1,M Radio Nouvelle Scène
 https://mfmwr-012.ice.infomaniak.ch/mfmwr-012.mp3
-#EXTINF:-1,M Radio Nouvelle Scène
-http://mfmwr-012.ice.infomaniak.ch/mfmwr-012.mp3
-#EXTINF:-1,M Radio Séducteurs
-https://mfmwr-017.ice.infomaniak.ch/mfmwr-017.mp3
-#EXTINF:-1,M Radio Séducteurs
-http://mfmwr-017.ice.infomaniak.ch/mfmwr-017.mp3
 #EXTINF:-1,M Radio St Valentin
 http://mfm-thema.ice.infomaniak.ch/mfm-thema.mp3
 #EXTINF:-1,M Radio Sur la route
 https://voix-du-sud.ice.infomaniak.ch/voix-du-sud.mp3
-#EXTINF:-1,M Radio Talents de la Télé
-http://mfmwr-025.ice.infomaniak.ch/mfmwr-025.mp3
-#EXTINF:-1,M Radio Voix du Sud
-http://voix-du-sud.ice.infomaniak.ch/voix-du-sud.mp3
-#EXTINF:-1,M Radio Voix Féminines
-http://mfmwr-013.ice.infomaniak.ch/mfmwr-013.mp3
 #EXTINF:-1,M Radio YÉYÉ
 https://mfmwr-009.ice.infomaniak.ch/mfmwr-009.mp3
 #EXTINF:-1,M Radio Yéyé
 http://mfmwr-009.ice.infomaniak.ch/mfmwr-009.mp3
 #EXTINF:-1,M1radio Listen live
 https://sonic.portalfoxmix.cl/9836/server
+#EXTINF:-1,Madelinot Radio Web
+https://streaming.radio.co/s513d4e3ca/listen
 #EXTINF:-1,MAXI FRANCE
 https://stream.maxifrance.radio/stream?nocache=52665#
 #EXTINF:-1,Medi 1
@@ -563,6 +629,8 @@ https://stream.rcs.revma.com/96a3ac2byf9uv
 https://listen.radioking.com/radio/66448/stream/104095
 #EXTINF:-1,Mistral FM
 https://mistralfm.ice.infomaniak.ch/mistralfm-high.mp3
+#EXTINF:-1,Mistral FM - Aubagne
+http://mistralfmaubagne.ice.infomaniak.ch/mistralfmaubagne-128.mp3
 #EXTINF:-1,MRADIO FRANCE
 http://mfm.ice.infomaniak.ch/mfm-64.aac
 #EXTINF:-1,musik kurier
@@ -609,7 +677,7 @@ https://webradio0002.ice.infomaniak.ch/webradio0005-128.mp3
 https://webradio0005.ice.infomaniak.ch/webradio0005-128.mp3
 #EXTINF:-1,Orthodox Sentinel Radio
 https://s4.radio.co/s36b8a688f/listen
-#EXTINF:-1,Oto
+#EXTINF:-1,Oto Radio
 http://srv2.streaming-ingenierie.fr:8160/
 #EXTINF:-1,Oz&#x27;Ondes Radio
 https://radio2.pro-fhi.net/live/OzOndes%20FM
@@ -623,6 +691,8 @@ https://radio13.pro-fhi.net/listen-pdpyrses-stream.mp3
 https://pleincoeur.ice.infomaniak.ch/pleincoeur-128.mp3
 #EXTINF:-1,POPMUNDIAL - Pop 4
 https://streamdb4web.securenetsystems.net/cirrusencore/POP4
+#EXTINF:-1,Puisaleine
+https://radiopuisaleine.ice.infomaniak.ch/radiopuisaleine-128.mp3
 #EXTINF:-1,Radio 100 % NL Liefde
 https://22713.live.streamtheworld.com/WEB03_MP3.mp3?dist=onlineradiobox
 #EXTINF:-1,radio 100,7
@@ -643,6 +713,8 @@ http://manager8.streamradio.fr:2800/;?type=http&amp;nocache=1703080981
 https://manager8.streamradio.fr:2800/?type=http\u0026nocache=1703080981
 #EXTINF:-1,Radio Azamat
 https://listen4.myradio24.com/8162
+#EXTINF:-1,Radio Azamat - 128 - Kazakhstan - pop - russian shanson
+http://radio.radioshansonplus.com:8010/radio
 #EXTINF:-1,Radio Barbouillots
 https://stream.rcvfm.fr:8000/barbouillots-192k.mp3
 #EXTINF:-1,Radio BLC
@@ -669,6 +741,8 @@ http://carocool.ice.infomaniak.ch/carocool-128.mp3
 https://www.webchaabi.com/radiodialna.html
 #EXTINF:-1,Radio Chanson Tula
 http://chanson.hostingradio.ru:8041/chanson256.mp3
+#EXTINF:-1,Radio Chanson Tyumen 101.0
+https://chanson.hostingradio.ru:8041/chanson256.mp3
 #EXTINF:-1,Radio Chanson without Censorship
 http://chanson.hostingradio.ru:8041/chanson-uncensored128.mp3?
 #EXTINF:-1,Radio Clapas - Culture &amp; Citoyenneté - 93.5 Montpellier
@@ -733,12 +807,20 @@ https://fraenkisch-spoken.stream.laut.fm/fraenkisch-spoken?t302=2026-01-15_02-52
 http://radio-hochkelberg.stream.laut.fm/radio-hochkelberg
 #EXTINF:-1,Radio Horizon 2000
 https://serverhostingcenter.com/
+#EXTINF:-1,Radio La Vida - Voces de Francia
+http://195.154.79.204:8650/stream
+#EXTINF:-1,Radio Maritima
+https://maritima1072.ice.infomaniak.ch/maritima1072-128.mp3
 #EXTINF:-1,Radio Montmartre
 https://montmartre.ice.infomaniak.ch/montmartre.aac
+#EXTINF:-1,Radio Montmartre
+https://montmartre.ice.infomaniak.ch/montmartre.mp3
 #EXTINF:-1,Radio Music Paradise
 https://radio-paradise.de:1050/stream
 #EXTINF:-1,Radio Neige-Folle
 https://strw3.openstream.co/1144?aw_0_1st.collectionid%3D3990%26stationId%3D3990%26publisherId%3D1168%26k%3D1793010220
+#EXTINF:-1,Radio Nemo
+https://listen.radioking.com/radio/267652/stream/312961
 #EXTINF:-1,Radio Néo Paris
 https://ice.creacast.com/radio-neo-paris
 #EXTINF:-1,Radio Noel.com
@@ -773,8 +855,6 @@ https://listen.radioking.com/radio/299077/stream/345652
 https://publicsantegenerationsenior.ice.infomaniak.ch/publicsantegenerationsenior-192.mp3
 #EXTINF:-1,Radio Quartz
 http://manager2.streaming-ingenierie.fr:8026/stream
-#EXTINF:-1,Radio Rencontre
-https://listen.radioking.com/radio/153745/stream/194338
 #EXTINF:-1,Radio RMJ 90.1
 https://stream.votreradiosurlenet.eu/rmj.mp3
 #EXTINF:-1,Radio Romnia Cultural
@@ -787,6 +867,8 @@ https://radiosalamandre.ice.infomaniak.ch/radiosalamandre.aac
 http://radiosalamandre.ice.infomaniak.ch/radiosalamandre.aac
 #EXTINF:-1,Radio Scarpe Sensée
 https://radioscarpe.ice.infomaniak.ch/radioscarpe-128.mp3?_=1
+#EXTINF:-1,Radio Scarpe Sensée
+https://radioscarpe.ice.infomaniak.ch/radioscarpe-128.mp3
 #EXTINF:-1,Radio Scoop - 100% français
 https://scoopfrance.ice.infomaniak.ch/radioscoop-france-64.aac
 #EXTINF:-1,Radio Shanson Plus
@@ -811,6 +893,10 @@ http://stream12.hosterion.pl:4240/;stream.nsv
 https://stream4.vestaradio.com/RadioUnivers
 #EXTINF:-1,Radio Uylenspiegel
 https://listen.radioking.com/radio/474857/stream/531260
+#EXTINF:-1,Radio VCS
+http://s11.ssl-stream.com:8030/stream
+#EXTINF:-1,Radio WRSarthe
+http://listen.radioking.com/radio/13565/stream/25907
 #EXTINF:-1,RADIO24
 https://stream.vyshka24.ru/radio24
 #EXTINF:-1,radiofrance
@@ -833,8 +919,12 @@ https://listen7.myradio24.com/8317
 http://ecoutez.rcn-radio.org:9070/stream.mp3
 #EXTINF:-1,RDL
 https://radiobruaysis.ice.infomaniak.ch/radiobruaysis-128.mp3
+#EXTINF:-1,RDL – Artois 99.2 FM
+http://radiobruaysis.ice.infomaniak.ch/radiobruaysis-128.mp3
 #EXTINF:-1,RDMIX ITALIAN VINTAGE 70 80 90 Listen live
 https://maggie.torontocast.com:2020/stream/rdmixitalianvintage
+#EXTINF:-1,Rencontre Dunkerque
+https://listen.radioking.com/radio/153745/stream/194338
 #EXTINF:-1,RFM 100% Français
 https://rfm.lmn.fm/rfm-wr11.aac?aw_0_1st.playerid=lgrdrnwsRadiofr
 #EXTINF:-1,RFM Collector
@@ -857,12 +947,16 @@ http://chanson.hostingradio.ru:8041/chanson-romantic128.mp3
 http://rouge-suisse.ice.infomaniak.ch/rouge-suisse-128.mp3
 #EXTINF:-1,RPA - la Radio du Pays d'Arles
 https://rparadiodupaysdarles.ice.infomaniak.ch/rparadiodupaysdarles-128.mp3
+#EXTINF:-1,RTBF - La Première
+https://redbeemedia.streamabc.net/redbm-lapremiere-mp3-160-7134387?sABC=6nqqp0s9%230%23p93p65o94pn950qsn42r6686665q4nqq%23ei&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1792917753
 #EXTINF:-1,RTBF Viva+
 https://redbeemedia.streamabc.net/redbm-vivaplus-mp3-160-4904728?sABC=6nqs2o61%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1793010529
 #EXTINF:-1,RTL 100% 80
 https://hls.rtl.fr/NTkyZGJhYmRkZDJmNjY1MzZlZDg1ODc1NWQ0Y2MyZTEuMTc5MzA0MDkwMQ~~/radio/webOU6MESMYnoHzvZJe8ie5Mi/webradio/rtl-100-80/short/index.m3u8
 #EXTINF:-1,RTS - Option Musique
 http://livestreaming-node-4.srg-ssr.ch/srgssr/option-musique/mp3/128
+#EXTINF:-1,RTS - Option Musique
+http://livestreaming-node-1.srg-ssr.ch/srgssr/option-musique/mp3/128
 #EXTINF:-1,Russian! Radio
 https://www.domainname.de/sale/play.russianradio.eu
 #EXTINF:-1,RVM Bogny-sur-Meuse
@@ -887,6 +981,10 @@ https://listen.vdfm.ru:8000/shanson
 https://showtime.stream.laut.fm/showtime
 #EXTINF:-1,Sol FM
 https://www.streamakaci.com/radios/solfm.m3u
+#EXTINF:-1,Sol FM
+https://stric6.streamakaci.com/solfm64.mp3
+#EXTINF:-1,Sud Radio
+https://str0.creacast.com/sudradio
 #EXTINF:-1,Sunradio - Best international Music
 http://87.237.169.24:8000/live
 #EXTINF:-1,Super FM Brasov Listen live
@@ -895,12 +993,16 @@ https://live.superfm.ro/stream.mp3?source=radionet
 https://redbeemedia.streamabc.net/redbm-tipik-mp3-160-1909468?sABC=6nqs2o8o%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1793010571
 #EXTINF:-1,TOPschaamteloos
 https://27863.live.streamtheworld.com/TOPSCHAAMTELOZE.mp3
+#EXTINF:-1,Totem Quercy Rouergue
+https://aratotem.ice.infomaniak.ch/aveyron.mp3
 #EXTINF:-1,Toutes les couleurs du trad
 https://my2.radiolize.com/radio/8100/radio.mp3
 #EXTINF:-1,Vibration en Français
 https://vibrationenfrancais.ice.infomaniak.ch/vibrationenfrancais-128.mp3
 #EXTINF:-1,viceradiode Listen live
 https://viceradiode.stream.laut.fm/viceradiode?uuid=85bf208e-f360-43ec-b54a-97ce2cee993b&ref=radiode&t302=2026-10-26_11-24-25
+#EXTINF:-1,Voltage - En Francais
+https://voltageenfrancais.ice.infomaniak.ch/voltageenfrancais-128.mp3
 #EXTINF:-1,VTC Radio - Lactose
 https://vtcradio.com:8005/stream
 #EXTINF:-1,WDR 5
@@ -981,6 +1083,8 @@ https://stream06.pcradio.app/vyacheslav_bykov-hi
 https://stream06.pcradio.app/Leps-hi
 #EXTINF:-1,Григорий Лепс
 https://stream02.pcradio.biz/Leps-hi
+#EXTINF:-1,Дорожное радио
+https://dorognoe.hostingradio.ru:8000/dorognoe_acc
 #EXTINF:-1,Дорожное радио Санкт-Петербург 87.5 FM
 http://emgregion.hostingradio.ru:8064/spb.dorognoe.mp3
 #EXTINF:-1,Дорожное радио Санкт-Петербург 87.5 FM
@@ -1037,6 +1141,8 @@ https://1zd.su:8005/radio
 https://listen1.myradio24.com/2200
 #EXTINF:-1,Петлюра (Ю.Барабаш)
 https://stream06.pcradio.app/petlyura_yuriy_barabash-hi
+#EXTINF:-1,Радио «Русские Эмираты»
+https://a4.radioheart.ru:9041/RH32763
 #EXTINF:-1,Радио АВЕРС radio
 https://listen9.myradio24.com/8134
 #EXTINF:-1,Радио Азамат
@@ -1057,6 +1163,8 @@ https://listen1.myradio24.com/alex542888
 https://listen7.myradio24.com/22602
 #EXTINF:-1,Радио Калина Красная
 https://listen1.myradio24.com/alexx333
+#EXTINF:-1,Радио Монте-Карло - France
+https://mc-france.hostingradio.ru/france96.aacp
 #EXTINF:-1,Радио Наш Шансон
 https://listen2.myradio24.com/8144
 #EXTINF:-1,Радио Ночной звонок
@@ -1085,6 +1193,8 @@ http://chanson.hostingradio.ru:8041/chanson128.mp3?
 http://online2.gkvr.ru:8000/chanson_kaz_64.aac
 #EXTINF:-1,Радио Шансон Нижний Новгород 106.9 FM
 http://online2.gkvr.ru:8000/chanson_nno_64.aac
+#EXTINF:-1,Радио Шансон Орск
+http://icecast.ural56.cdnvideo.ru:8000/radio_shansonorsk
 #EXTINF:-1,Радио Шансон Плюс - Soulful Chanson from Ukraine
 https://radio.radioshansonplus.com:8055/radio
 #EXTINF:-1,Радио Шансон Самара 96.3 FM
@@ -1123,8 +1233,6 @@ https://stream06.pcradio.app/top_50_shanson-hi
 https://stream06.pcradio.app/shanson_hits-hi
 #EXTINF:-1,Чайная роза радио
 https://s05.volnorez.com/live-app/788219
-#EXTINF:-1,Шансон (Москва)
-https://chanson.hostingradio.ru:8041/chanson256.mp3
 #EXTINF:-1,Шансон (Орск)
 https://ural56-icecast.cdnvideo.ru/radio_shansonorsk
 #EXTINF:-1,Шансон без цензуры
@@ -1133,14 +1241,12 @@ http://chanson.hostingradio.ru:8041/chanson-uncensored256.mp3
 https://chanson.hostingradio.ru:8041/chanson-uncensored128.mp3
 #EXTINF:-1,Шансон Без цензуры
 https://chanson.hostingradio.ru:8041/chanson-uncensored256.mp3
+#EXTINF:-1,Шансон без цензуры - 256 - The Russian Federation - russia - russian - shanson - без - русский - цензуры - шансон
+http://radio.radioshansonplus.com:8000/radio
 #EXTINF:-1,Шансон Волна
 https://stream06.pcradio.app/Shanson_volna-hi
 #EXTINF:-1,Шансон онлайн
 https://stream06.pcradio.app/shanson_online-hi
-#EXTINF:-1,Шансон Плюс
-http://radio.radioshansonplus.com:8010/radio
-#EXTINF:-1,Шансон Плюс
-http://radio.radioshansonplus.com:8000/radio
 #EXTINF:-1,Шансон Портал Радио
 https://www.shanson.org/sites/default/files/inline/audio/medoff-shkola-tancev_0.mp3
 #EXTINF:-1,Шансон Портал Радио

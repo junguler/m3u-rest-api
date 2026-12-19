@@ -33,6 +33,8 @@ http://relay.sonixcast.com:80/9276/stream/1
 http://889fmnewyork.stream.laut.fm/889fmnewyork
 #EXTINF:-1,889fmworld
 http://889fmworld.stream.laut.fm/889fmworld
+#EXTINF:-1,abw radio
+http://abw-radio.stream.laut.fm/abw-radio
 #EXTINF:-1,AceRadio - The Vocal Jazz Channel
 http://bigrradio.cdnstream1.com/5127_128
 #EXTINF:-1,AceRadio.Net - The Smooth Jazz Channel
@@ -69,6 +71,8 @@ http://das-edge93-live365-dal05.cdnstream.com/a09856
 https://dance-wave-radio.stream.laut.fm/dance-wave-radio
 #EXTINF:-1,danceradio-nrw
 http://danceradio-nrw.stream.laut.fm/danceradio-nrw?t302=2026-10-25_21-37-51&uuid=740971a9-d35d-96ec-e097-072a92e04008
+#EXTINF:-1,Deep House Sounds
+https://deep-house-sounds.stream.laut.fm/deep-house-sounds?t302=2023-04-25_19-40-07&uuid=e58d859a-5c41-4cbb-a31b-2ffcc0279815
 #EXTINF:-1,deepdesire
 http://deepdesire.stream.laut.fm/deepdesire
 #EXTINF:-1,DFM - Vocal Trance
@@ -117,6 +121,8 @@ https://webradioorlando.stream.laut.fm/webradioorlando?t302=2023-04-25_20-18-47&
 https://webradioorlando.stream.laut.fm/webradioorlando?t302=2026-10-25_21-38-39&uuid=0227c522-c873-3ffb-efae-1e42e29e9779
 #EXTINF:-1,hits2k
 https://reyfm.stream37.radiohost.de/reyfm-hits2k_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzkyOTYxMDMxJmQ9YzU4MTgwMmZmZDBkMDc4MTBjN2Y
+#EXTINF:-1,hitxl1 clubsound
+http://hitxl1clubsound.stream.laut.fm/hitxl1_clubsound?uuid=80f54313-9763-e2a9-30e9-41b8a7c73251&t302=2026-08-23_18-05-30
 #EXTINF:-1,hitxl1_clubsound
 http://hitxl1clubsound.stream.laut.fm/hitxl1_clubsound?t302=2026-10-25_21-37-49&uuid=01f63d97-c54e-e6b8-ebc3-67b4deef08af
 #EXTINF:-1,hochrhein radio
@@ -137,10 +143,16 @@ http://hoerspieltalk.stream.laut.fm/hoerspieltalk
 http://s2.mexside.net/8014/stream
 #EXTINF:-1,Hörspiel-Radio
 http://hoerspiel.stream.laut.fm/hoerspiel?t302=2026-10-25_21-37-27&uuid=830dbfff-e5ac-c539-b315-384681a3a3f6
+#EXTINF:-1,house legends
+http://house-legends.stream.laut.fm/house-legends
+#EXTINF:-1,housemaxx
+http://housemaxx.stream.laut.fm/housemaxx
 #EXTINF:-1,icefm
 http://icefm.stream.laut.fm/icefm?t302=2026-10-25_21-37-51&uuid=1a43bd32-5772-4fbb-6d97-2a0de055b7a4
 #EXTINF:-1,iradiophilly - Martini Lounge Radio
 https://das-edge16-live365-dal02.cdnstream.com/a22508
+#EXTINF:-1,j nation
+http://j-nation.stream.laut.fm/j-nation
 #EXTINF:-1,jayswebradio
 http://jayswebradio.stream.laut.fm/jayswebradio?t302=2026-10-25_21-37-50&uuid=cd81868a-4b77-824c-955a-6982474ab74e
 #EXTINF:-1,Jazz Diva Radio
@@ -155,6 +167,8 @@ http://c30.radioboss.fm:8119/stream
 https://justclubbing.stream.laut.fm/justclubbing?t302=2026-10-25_21-37-29&uuid=20f74a0c-ebd1-8522-d414-c74dcf739f70
 #EXTINF:-1,Kawaii Music
 https://kawaii-music.stream.laut.fm/kawaii-music
+#EXTINF:-1,kawaii music
+http://kawaii-music.stream.laut.fm/kawaii-music
 #EXTINF:-1,KLAC-FM
 https://das-edge93-live365-dal05.cdnstream.com/a19385
 #EXTINF:-1,Klassik Radio - Chor
@@ -209,6 +223,8 @@ http://nandomania.stream.laut.fm/nandomania?t302=2026-10-25_21-37-46&uuid=9c5317
 https://pub0101.101.ru/stream/trust/mp3/128/19
 #EXTINF:-1,Orthodox Heaven Radio
 https://radio.mountathos.info/live/
+#EXTINF:-1,otaku world
+http://otaku-world.stream.laut.fm/otaku-world
 #EXTINF:-1,Oui FM - Acoustic
 http://acoustic.stream.ouifm.fr/ouifmacoustic.mp3
 #EXTINF:-1,OUI FM Girls Rock
@@ -307,8 +323,12 @@ https://stream.sunshine-live.de/vocaltrance/mp3-192/stream.sunshine-live.de/play
 https://0nlineradio.stream13.radiohost.de/technolovers-afro-house?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTYxMDcwJmQ9OTVkYTY1OWJlMzI3MjJkMjQ4YzM
 #EXTINF:-1,Technolovers DEEP HOUSE
 https://0nlineradio.stream13.radiohost.de/technolovers-deep-house?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTYxMDcxJmQ9YjJiZDdkZDkzZjQ4MzgzY2FhODQ
+#EXTINF:-1,Technolovers DEEP HOUSE
+https://0nlineradio.stream42.radiohost.de/technolovers-deep-house?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzg3NTAxNDMxJmQ9YzNlZjM3N2YwZTQ4OTkyMGJiMjU
 #EXTINF:-1,Technolovers TROPICAL HOUSE
 https://0nlineradio.stream13.radiohost.de/technolovers-tropical-house?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTYxMDcxJmQ9ZWJjYjdkNzVhNjc5N2NhYjM1MWU
+#EXTINF:-1,Technolovers TROPICAL HOUSE
+https://0nlineradio.stream42.radiohost.de/technolovers-tropical-house?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzg3NTAxNDMwJmQ9ZTY4MGI5ZjQ5YjU5MjE0M2E1Nzk
 #EXTINF:-1,Technolovers VOCAL TRANCE
 https://0nlineradio.stream39.radiohost.de/technolovers-vocal-trance?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTYxMDcxJmQ9OWE1NTgzNTU1OWMwZGY3NDk2MzY
 #EXTINF:-1,The Hiess Experience

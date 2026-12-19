@@ -11,6 +11,14 @@ https://tower.hayva.ru/ogw9l-96
 http://162.244.80.106:11075/
 #EXTINF:-1,2fm
 http://icecast2.rte.ie:80/ie2fm
+#EXTINF:-1,80's Bylgjan
+http://icecast.365net.is:8000/orb80s.aac.m3u
+#EXTINF:-1,80&#039;s Bylgjan
+http://icecast.365net.is:8000/orb80s.aac
+#EXTINF:-1,80s Bylgjan
+https://live.visir.is/hls-radio/80s/chunklist_DVR.m3u8
+#EXTINF:-1,80s BYLGJAN – Reykjavik – Capital Region – IS
+https://icecast.visir.is/orb80s.aac
 #EXTINF:-1,80s Party
 https://tower.hayva.ru/efjql-96
 #EXTINF:-1,80s Rewind
@@ -37,8 +45,6 @@ https://edgex.audioxi.com/98?aw_0_1st.playerId=BMIE_VTuner
 https://edgex.audioxi.com/98?listenerid=1ef2f59fd9d819ab7ecf2edab346acf1&awparams=companionAds%3Atrue
 #EXTINF:-1,98FM Throwback
 https://live-bauerie.sharp-stream.com/98
-#EXTINF:-1,ABC Hits Europe
-https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,adk-radio
 https://radio.torchwoodhosting.com/8016/stream
 #EXTINF:-1,AfterHours FM on MixLiveie
@@ -53,6 +59,14 @@ http://all80s.radioca.st/stream/1/
 https://all80s.radioca.st/
 #EXTINF:-1,Ambition Radio
 https://s30.radiolize.com/radio/8060/radio.mp3
+#EXTINF:-1,Antenna Web Akureyri
+https://halo.streamerr.co/listen/italiavera/stream.mp3
+#EXTINF:-1,Apparatið
+https://live.visir.is/hls-radio/apparatid/chunklist_DVR.m3u8
+#EXTINF:-1,Apparatid
+http://icecast.365net.is:8000/orbApparatid.aac
+#EXTINF:-1,Apparatid Radio
+https://live.visir.is/hls-radio/apparatid/playlist.m3u8
 #EXTINF:-1,Atlantic Christmas - Ireland - Galway
 https://broadcast.shoutstream.co.uk/stream/8014
 #EXTINF:-1,Atlantic Gold - Ireland - Galway
@@ -65,12 +79,16 @@ https://streamer.radio.co/s776d00065/listen
 https://das-edge13-live365-dal02.cdnstream.com/a89412
 #EXTINF:-1,Ballina Killaloe Radio (BKLR)
 https://streamer.radio.co/s776d00065/low
+#EXTINF:-1,BB RADIO - Soft Listen live
+https://irmedia.streamabc.net/irm-bbrrelax-mp3-192-3410008?sABC=6nqr473p%230%237s00sr71s506532pp64o899956o6326q%23jro&aw_0_1st.playerid=web&amsparams=playerid:web;skey:1792952124
 #EXTINF:-1,BCRFM radio
 https://radio.securenetsystems.net/cwa/index.cfm?stationCallSign=SPIRITIE
 #EXTINF:-1,Beachball Radio
 http://ec1.yesstreaming.net:2210/stream
 #EXTINF:-1,Beat 102 - Your Music Now FM
 https://edgex.audioxi.com/BEATAAC
+#EXTINF:-1,Beatles, Rock'n'Roll, Italian Best Music
+https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,Belfield FM – Dublin – Leinster – IE
 https://live.heanet.ie/73b725db6e62550832232116ac7202e8%20/ngrp:720p_all/playlist.m3u8
 #EXTINF:-1,BFBS Northern Ireland
@@ -89,6 +107,14 @@ https://s5.radio.co/s823d25743/low
 https://w42pfn4y.hostingenergy.com/
 #EXTINF:-1,BRIAN DALY
 https://uksoutha.streaming.broadcast.radio:28140/lifefm
+#EXTINF:-1,Bylgjan
+https://live.visir.is/hls-radio/bylgjan/playlist.m3u8
+#EXTINF:-1,Bylgjan 80s Radio
+https://live.visir.is/hls-radio/80s/playlist.m3u8
+#EXTINF:-1,Bylgjan 98.9 Reykjavik
+http://icecast.365net.is:8000/orbbylgjan.aac
+#EXTINF:-1,Bylgjan Islenska
+https://live.visir.is/hls-radio/lettbylgjan/playlist.m3u8
 #EXTINF:-1,C103 (North)
 http://live-bauerie.sharp-stream.com/KCLRCAR
 #EXTINF:-1,Cafe Del Mar
@@ -169,12 +195,16 @@ https://streamer.radio.co/s1a04f8902/listen
 https://talksport.live.stream.broadcasting.news/stream
 #EXTINF:-1,Cork's Red FM - Red Hot
 https://edgex.audioxi.com/RED
+#EXTINF:-1,Country Bylgjan
+http://icecast.365net.is:8000/orbLettBylgjan.aac
 #EXTINF:-1,CRC FM (Castlebar)
 http://ca.rcast.net:8012/stream/1/
 #EXTINF:-1,Cruize Radio Online
 http://centauri.shoutca.st:8965/;stream.nsv
 #EXTINF:-1,CUH FM Hospital Radio
 http://radio.dnw.ie:8003/stream
+#EXTINF:-1,Dance Family Radio Listen live
+https://dance-family-radio.stream.laut.fm/dance-family-radio?t302=2026-10-25_19-15-24&uuid=5be2a80a-6c8b-b4b2-adee-4ed8879c9c4c
 #EXTINF:-1,Dance Nation Radio
 https://uksoutha.streaming.broadcast.radio/dancenationradio
 #EXTINF:-1,Decades Radio
@@ -251,12 +281,28 @@ http://visual.shoutca.st:8000/
 http://visual.shoutca.st/stream/finnvalleyfm
 #EXTINF:-1,Finn Valley FM Live
 https://visual.shoutca.st/stream/finnvalleyfm
+#EXTINF:-1,FlashBack
+http://live.visir.is/hls-radio/lettbylgjan/playlist.m3u8
+#EXTINF:-1,Flass X-Tra FM 101.5
+http://icecast.365net.is:8000/orbFm957.aac
 #EXTINF:-1,Flirt FM 101.3
 http://audio-edge-vqwx4.yyz.g.radiomast.io/89e24041-fdab-4b2d-95bd-830f5bfda900
 #EXTINF:-1,Flirt FM 101.3 - Ireland - Galway
 https://audio-edge-cmc51.fra.h.radiomast.io/89e24041-fdab-4b2d-95bd-830f5bfda900
 #EXTINF:-1,Flirt FM radio
 https://audio-edge-3mayu.fra.h.radiomast.io/89e24041-fdab-4b2d-95bd-830f5bfda900
+#EXTINF:-1,FM 957
+https://live.visir.is/hls-radio/fm957/chunklist_DVR.m3u8
+#EXTINF:-1,FM 957 – 957 AM – Reykjavik – Capital Region – IS
+https://icecast.visir.is/orbFm957.aac
+#EXTINF:-1,FM Extra
+https://audio.social3.hr/listen/extra_aac/stream
+#EXTINF:-1,FM Trölli
+https://hb.trolli.is/
+#EXTINF:-1,FMX
+http://icecast.365net.is:8000/orbFMX.aac
+#EXTINF:-1,FMX Klassík
+https://live.visir.is/hls-radio/fmx/chunklist_DVR.m3u8
 #EXTINF:-1,Free FM 80s
 https://freefm80.radioca.st/stream?sid=1
 #EXTINF:-1,Free FM Classics
@@ -265,6 +311,8 @@ https://xxdelgado.radioca.st/stream
 https://gaita.radioca.st/stream
 #EXTINF:-1,Free FM Rock
 https://freefmrock.radioca.st/stream
+#EXTINF:-1,Free FM World
+https://rocafmadrid.radioca.st/stream
 #EXTINF:-1,Freedom FM – 92.0 FM – Dublin – Leinster – IE
 https://edge3.audioxi.com/FREEDOMFMAAC
 #EXTINF:-1,Freedom FM 92.0 radio
@@ -295,12 +343,24 @@ https://gemradionw.radioca.st
 https://freedom.btsstream.com/stream/freedomfm
 #EXTINF:-1,Global Irish Radio
 https://s3.radio.co/s05b500bb8/listen
+#EXTINF:-1,Goa-Channel-One Listen live
+https://goa-channel-one.stream.laut.fm/goa-channel-one?t302=2026-10-25_19-15-24&uuid=3d9ddeaa-c213-abc6-e810-78f05a372b61
 #EXTINF:-1,Graceministry radio Listen live
 https://graceministryradio.stream.laut.fm/graceministryradio
 #EXTINF:-1,Gravity Hits
 https://live.btsstream.com/stream/gravityhits
 #EXTINF:-1,Greatest Hits Ireland
 http://c16.radioboss.fm:8267/stream
+#EXTINF:-1,Gull Bylgjan
+https://live.visir.is/hls-radio/gullbylgjan/chunklist_DVR.m3u8
+#EXTINF:-1,Gull Bylgjan – 90.9 FM – Reykjavik – Capital Region – IS
+https://icecast.visir.is/orbGullBylgjan.aac
+#EXTINF:-1,Gull Bylgjan 90.9 Reykjavik
+http://icecast.365net.is:8000/orbGullBylgjan.aac.m3u
+#EXTINF:-1,Gull Bylgjan Radio
+https://live.visir.is/hls-radio/gullbylgjan/playlist.m3u8
+#EXTINF:-1,handmade-music Listen live
+https://handmade-music.stream.laut.fm/handmade-music?ref=radiode&uuid=c787347a-e7de-900b-ffd3-735682174bd7&t302=2026-10-25_19-15-24
 #EXTINF:-1,Harmony – Kilkenny – Leinster – IE
 https://totalbroadcast.net/streams/harmony32.pls
 #EXTINF:-1,Harmony Beautiful Music
@@ -327,10 +387,16 @@ http://s3.radio.co/s5e2a9c54b/listen
 https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fi1052social%3Fref%3Dhl
 #EXTINF:-1,i96.ie
 http://centauri.shoutca.st:8086/
+#EXTINF:-1,Ice FM
+http://falcon.shoutca.st:8516/stream
+#EXTINF:-1,Ice FM – Reykjavik – Capital Region – IS
+http://falcon.shoutca.st:8516
 #EXTINF:-1,IFusion
 https://gemradio.radioca.st/stream.nsv
 #EXTINF:-1,Ignoreradio Shoegaze
 https://sp1.autopo.st/8026/stream
+#EXTINF:-1,illerpower Listen live
+https://illerpower.stream.laut.fm/illerpower?ref=radiode&uuid=f70b941f-a36a-a78a-6605-97aeda3dada2&t302=2026-10-25_19-15-25
 #EXTINF:-1,iLove Irish
 https://stream.audioxi.com/iirish
 #EXTINF:-1,iRadio
@@ -345,6 +411,8 @@ https://stream.audioxi.com/IROSkool
 http://listen-midwest.sharp-stream.com/midwestfmie2.aac
 #EXTINF:-1,Ireland’s Classic Hits FM
 https://live-bauerie.sharp-stream.com/CLASSIC
+#EXTINF:-1,Íslenska Bylgjan
+https://live.visir.is/hls-radio/fmx/playlist.m3u8
 #EXTINF:-1,It's All Mixed Up! radio
 https://a4.asurahosting.com:6630/radio.mp3
 #EXTINF:-1,Jazz Radio Ireland - Ireland - Waterford
@@ -367,14 +435,22 @@ https://s5.radio.co/s32c4acfbb/listen
 http://sirius.shoutca.st:9307/stream
 #EXTINF:-1,Kfm Radio Kildare
 http://sirius.shoutca.st:9307/stream/1/
+#EXTINF:-1,KissFM 104,5
+https://live.visir.is/hls-radio/fmextra/playlist.m3u8
 #EXTINF:-1,Laser FM Ireland
 https://fastcast4u.com/player/ljohns02/
+#EXTINF:-1,Létt Bylgjan
+https://live.visir.is/hls-radio/lettbylgjan/chunklist_DVR.m3u8
+#EXTINF:-1,Létt Bylgjan – 96.7 FM – Reykjavik – Capital Region – IS
+https://icecast.visir.is/orbLettBylgjan.aac
 #EXTINF:-1,Liffey Sound 96.4 FM
 http://stream.liffeysoundfm.ie:8000/
 #EXTINF:-1,Liffey Sound FM
 http://stream.liffeysoundfm.ie:8000/listen.pls.mp3
 #EXTINF:-1,Liffey Sound FM (Lucan)
 http://stream.liffeysoundfm.ie:8000/stream/1/
+#EXTINF:-1,Lindin Christian Radio
+https://generationfm-underground.ice.infomaniak.ch/generationfm-underground-high.mp3
 #EXTINF:-1,Live 95 FM
 https://www.google.com/search?q=Live95+stream
 #EXTINF:-1,Live Ireland 2
@@ -483,6 +559,8 @@ http://fast.citrus3.com:8302/stream
 https://fast.citrus3.com:8302/stream
 #EXTINF:-1,OYMRADIO.COM
 http://cassini.shoutca.st:9007/stream
+#EXTINF:-1,partyhouse Listen live
+https://partyhouse.stream.laut.fm/partyhouse?ref=radiode&uuid=2b2f0bc5-8660-be32-1487-bd0b4a86de30&t302=2026-10-25_19-15-25
 #EXTINF:-1,Phoenix FM 92.5 - Ireland - Dublin
 https://audio-edge-cmc51.fra.h.radiomast.io/cfee4afe-9f7e-4902-84bd-807f6b5d1c02
 #EXTINF:-1,Pirate FM – Dublin – Leinster – IE
@@ -515,10 +593,14 @@ http://178.33.135.245:3074/stream?1586883419361
 http://icy-e-03-boh.sharp-stream.com/qr967.mp3
 #EXTINF:-1,Q101 - Omagh
 https://edge-audio-03-gos2.sharp-stream.com/qr967.mp3
+#EXTINF:-1,Radio 3ABN
+http://war.str3am.com:7180/live
 #EXTINF:-1,Radio Active (Dublin)
 http://radioactiveinternational.org:8000/stream/1/
 #EXTINF:-1,Radio Ajay
 https://ajayradio.com/stream/radioajay.m3u8
+#EXTINF:-1,Radio Bodun 105.5 Reykjavik
+http://radio.bodun.is:8000/stream
 #EXTINF:-1,Radio Cenzura
 https://live.radiocenzura.pl:8000/radio.mp3
 #EXTINF:-1,Radio Cenzura
@@ -571,10 +653,22 @@ https://www.rte.ie/radio/lyricfm/
 https://www.rte.ie/radio/pulse/shows/?sort=ranked
 #EXTINF:-1,Radio RTÉ Raidió na Gaeltachta
 https://www.rte.ie/radio/rnag/
+#EXTINF:-1,Radio RÚV  Rás 1
+https://ruv-radio-live.akamaized.net/streymi/ras1/ras1.m3u8
 #EXTINF:-1,Radio Siamsa
 https://cast02.siamsa.ie/radio/8000/radio.mp3
+#EXTINF:-1,Radio STIL EX YU POP
+https://a2.asurahosting.com/listen/stil_radio/stilradioexyupop
+#EXTINF:-1,Radio STIL EX YU TRAP
+https://a2.asurahosting.com/listen/stil_radio/stilexyutrap
+#EXTINF:-1,Radio Sudurland FM 96.3
+http://www.sudurlandfm.is/hlusta/
 #EXTINF:-1,Radio Teddyboys 1983
 http://radio-teddyboys-1983.stream.laut.fm/radio-teddyboys-1983?t302=2026-10-26_20-19-41&uuid=995fee2a-15a1-db55-c5ba-dc14d68a4ce0
+#EXTINF:-1,Radio Trölli FM
+http://live.trolli.is:8200/;
+#EXTINF:-1,Radio X977
+https://live.visir.is/hls-radio/x977/playlist.m3u8
 #EXTINF:-1,Radio Zodiac - Ireland
 https://listen.radioking.com/radio/124966/stream/164656
 #EXTINF:-1,Radio Zodiac Ireland
@@ -609,8 +703,12 @@ https://totalbroadcast.net/streams/rebel64.pls
 http://retronow.radioca.st/stream
 #EXTINF:-1,RetroNow – Dublin – Leinster – IE
 http://cassini.shoutca.st:9007/
+#EXTINF:-1,RETROWELLE  Listen live
+https://retrowelle.stream.laut.fm/retrowelle?ref=radiode&uuid=19ed2e70-50fd-e92e-553b-ce7b23480a82&t302=2026-10-25_19-15-24
 #EXTINF:-1,Rewind
 https://visual.shoutca.st:8092/stream
+#EXTINF:-1,Rondó Radio
+https://ruv-radio-live.akamaized.net/streymi/rondo/rondo.m3u8
 #EXTINF:-1,RosFm
 https://fra-ranger01.dedicateware.com:2020/stream/rosfm946/stream
 #EXTINF:-1,RT Radio 1
@@ -661,16 +759,24 @@ http://s30.radiolize.com/radio/8040/radio.mp3
 http://25553.live.streamtheworld.com/RTE_RAIDIO_NA_GAELTACHTA.mp3?tdsdk=rte
 #EXTINF:-1,RTÉjr Radio
 https://www.rte.ie/radio/rtejrradio/shows/?sort=ranked
+#EXTINF:-1,RÚV Rás 2
+https://ruv-radio-live.akamaized.net/streymi/ras2/ras2/ras2.m3u8
+#EXTINF:-1,RÚV Rondó
+https://ruv-radio-live.akamaized.net/streymi/rondo/rondo/rondo.m3u8
 #EXTINF:-1,Saint Ita's Hospital Radio (Donabate)
 http://uk2.streamingpulse.com:8042/stream/1/
 #EXTINF:-1,Scariff Bay Community Radio
 https://s4.radio.co/s87ac5cf5a/listen
+#EXTINF:-1,Seyðisfjörður Community Radio
+https://seyisfjorur-community-radio.radiocult.fm/stream
 #EXTINF:-1,Slice Audio
 https://sliceaudio.radioca.st/listen.html?sid=1
 #EXTINF:-1,SMOOTH GOLD HITS RADIO IRELAND
 https://az10.yesstreaming.net:8270/radio.mp3
 #EXTINF:-1,SMOOTH GOLD RADIO IRELAND
 https://s46.radiolize.com/radio/8070/radio.mp3
+#EXTINF:-1,Snow Radio Network
+https://24293.live.streamtheworld.com/SAM02AAC45_SC
 #EXTINF:-1,SOLID GOLD RADIO IRELAND
 https://az10.yesstreaming.net:8150/radio.mp3
 #EXTINF:-1,SOLID GOLD RADIO iRELAND
@@ -721,6 +827,8 @@ http://uk2.streamingpulse.com:8042/stream
 http://uk1.streamingpulse.com:7022/stream
 #EXTINF:-1,St. Itas’s Hospital Radio – Dublin – Leinster – IE
 http://uk2.streamingpulse.com:8042/listen.pls
+#EXTINF:-1,STIL EX YU POP
+https://live.visir.is/hls-radio/fm957/playlist.m3u8
 #EXTINF:-1,STORM FM Cork
 http://c22.radioboss.fm:8478/stream
 #EXTINF:-1,STORM Irl
@@ -731,6 +839,8 @@ https://c22.radioboss.fm/stream/478
 http://80.249.249.243:8050/
 #EXTINF:-1,Student Radio NLN
 https://s47.radiolize.com/radio/8240/radio.mp3
+#EXTINF:-1,Sudurland FM 963
+http://178.19.58.119:1818/
 #EXTINF:-1,Sunshine Soul – Dublin – Leinster – IE
 https://live-bauerie.sharp-stream.com/SSOULAAC
 #EXTINF:-1,Symphony Radio
@@ -785,6 +895,10 @@ https://stream.trance.ie/stream
 https://stream.trance.ie/tpmixes
 #EXTINF:-1,Triplag Dark Psy
 http://8.43.48.6:8130/
+#EXTINF:-1,Trölli FM
+http://live.trolli.is:8200/
+#EXTINF:-1,Trolli FM 103.7 Siglufjordu
+http://icecast.365net.is:8000/orbXid.aac
 #EXTINF:-1,Turbo80s.com radio
 https://29093.live.streamtheworld.com/RTE_1_INTAACLC/HLS/playlist.m3u8?tdsdk=rte
 #EXTINF:-1,UCC 98.3FM
@@ -795,10 +909,22 @@ https://stream.btsstream.com:8060/ucc.mp3
 http://ice31.securenetsystems.net/UPLIFTFM
 #EXTINF:-1,Uplift Radio - Ireland - Kincasslagh
 https://ice31.securenetsystems.net/UPLIFTFM
+#EXTINF:-1,Utvarp Bodun
+http://bodun.is:8000/stream
+#EXTINF:-1,Útvarp Reykjavíkur í beinni
+https://stream2.svrdedicado.org:7127/stream
 #EXTINF:-1,Vibe FM
 https://chris201912.radioca.st/stream
 #EXTINF:-1,Vibe FM 87.7
 http://s3.viastreaming.net:8590/
+#EXTINF:-1,Visir "FM 957 Extra" Reykjavik
+http://icecast.365net.is:8000/orbFmExtra.aac
+#EXTINF:-1,Visir "FM957" 95.7 Reykjavik
+http://icecast.365net.is:8000/orbFm957.aac.m3u
+#EXTINF:-1,Visir &quot;FM 957 Extra&quot; Reykjavik
+http://icecast.365net.is:8000/orbGullBylgjan.aac
+#EXTINF:-1,welle-nord Listen live
+https://welle-nord.stream.laut.fm/welle-nord?ref=radiode&uuid=5c3fc4e7-51bc-9d3e-17d5-ed2d7ac23431&t302=2026-10-25_19-15-25
 #EXTINF:-1,Wire FM
 http://s2.radio.co/sf0986595a/listen
 #EXTINF:-1,Wired 99.9FM radio
@@ -809,6 +935,12 @@ https://s2.radio.co/sf0986595a/listen
 https://c2.radioboss.fm:18291/stream
 #EXTINF:-1,WMR Radio Online
 http://c2.radioboss.fm:8291/autodj
+#EXTINF:-1,X-id 97.7 FM
+https://live.visir.is/hls-radio/x977/chunklist_DVR.m3u8
+#EXTINF:-1,X-id 97.7 FM – 97.7 FM – Reykjavik – Capital Region – IS
+https://icecast.visir.is/orbXid.aac
+#EXTINF:-1,X977
+http://icecast.365net.is:8000/orbXid.aac.m3u
 #EXTINF:-1,XT independent alternate
 http://635.cloudrad.io:8092/;stream
 #EXTINF:-1,Youth Fm Ireland

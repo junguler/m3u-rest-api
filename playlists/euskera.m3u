@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1,EiTB Euskal Kantak
+https://multimedia.eitb.eus/live-content/eitbeuskalkantak-hls/master.m3u8
 #EXTINF:-1,EITB Irratia
 http://mp3-eitb.stream.flumotion.com/eitb/eitbmusika.mp3
 #EXTINF:-1,EITB Radio Euskadi
@@ -11,6 +13,8 @@ https://xxdelgado.radioca.st/stream
 https://freefmrock.radioca.st/stream
 #EXTINF:-1,Free FM World
 https://rocafmadrid.radioca.st/stream
+#EXTINF:-1,Gure Irratia
+https://hosting.studioradiomedia.fr:1345/stream
 #EXTINF:-1,Irati Irratia
 http://188.93.73.7:8102/stream
 #EXTINF:-1,Irulegiko Irratia

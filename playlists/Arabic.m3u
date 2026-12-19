@@ -249,6 +249,8 @@ http://185.105.4.106:1935/live/radio-93-3/playlist.m3u8
 https://5c7b683162943.streamlock.net/live/ngrp:radio-106-1_all/playlist.m3u8
 #EXTINF:-1,Bahrain Radio 102.3
 http://185.105.4.106:1935/live/radio-102-3/playlist.m3u8
+#EXTINF:-1,balkan orient deluxe
+http://balkan-orient-deluxe.stream.laut.fm/balkan-orient-deluxe
 #EXTINF:-1,Bati Radyo
 https://sslyayin.netyayin.net:10902/
 #EXTINF:-1,BBC Arabic Radio
@@ -2007,6 +2009,8 @@ https://pagead2.googlesyndication.com/pcs/activeview
 https://carina.streamerr.co:2020/stream/OnSportFM
 #EXTINF:-1,OpenLab
 http://ice04.fluidstream.net/openlab.mp3
+#EXTINF:-1,oriental gay radio
+http://oriental-gay-radio.stream.laut.fm/oriental-gay-radio
 #EXTINF:-1,Orman Radio Jabal Alarab
 http://ormanland.no-ip.info:8200/stream/1/
 #EXTINF:-1,Orthodoxiya Radio Station
@@ -2771,6 +2775,8 @@ http://curiosity.shoutca.st:6035/stream
 https://stream3.svrdedicado.org/8180/stream
 #EXTINF:-1,Rotana Radio
 http://curiosity.shoutca.st:6035/
+#EXTINF:-1,rpi world music radio
+http://rpi-world-music-radio.stream.laut.fm/rpi-world-music-radio
 #EXTINF:-1,Sabra FM - 98.8 FM
 https://manager5.streamradio.fr:1905/stream
 #EXTINF:-1,SABROZA 98.7
@@ -2829,6 +2835,8 @@ https://sawtelrab.radioca.st/
 https://live.kwikmotion.com/sbrksajeddahradiolive/ksajeddahradio/chunks.m3u8
 #EXTINF:-1,SBA Radio Call Of Islam 107.5 FM
 http://104.7.66.64:8010/;?icy=http
+#EXTINF:-1,sbc radio
+http://sbc-radio.stream.laut.fm/sbc-radio
 #EXTINF:-1,SBS PopAraby
 https://sbs-ice.streamguys1.com/sbs-arabic
 #EXTINF:-1,SBS Radio - Arabic24
@@ -2857,6 +2865,8 @@ http://yayin1.canliyayin.org:8180/;
 http://yayin1.canliyayin.org:8180/
 #EXTINF:-1,Sky Arabia News TV
 https://stream.skynewsarabia.com/hls/sna_720.m3u8
+#EXTINF:-1,sky news arabia radio - 500 - The United Arab Emirates - country
+https://stream.skynewsarabia.com/hls/sna.m3u8
 #EXTINF:-1,Skyrock Alger
 https://icecast.skyrock.net/s/alger_aac_64k
 #EXTINF:-1,Skyrock Casablanca
@@ -3005,6 +3015,8 @@ https://p.scdn.co/mp3-preview/0d91999e92764983d3ee9cf99ea36c1d04c1a0f0?cid=a46f5
 https://securestreams2.autopo.st:1243/live
 #EXTINF:-1,Waves Radio
 http://46.105.124.120:8260/stream
+#EXTINF:-1,weltweit
+http://weltweit.stream.laut.fm/weltweit
 #EXTINF:-1,World FM
 http://www.worldfm.co.nz:8882/worldfm.aac
 #EXTINF:-1,World Fusion Radio - Global Chillout
