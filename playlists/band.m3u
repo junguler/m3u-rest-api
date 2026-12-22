@@ -86,9 +86,9 @@ http://streamer.radio.co/s2c3cc784b/listen
 #EXTINF:-1,envivoTVenvivoRADIO
 https://sonic.cloudstreaming.eu/8036/stream
 #EXTINF:-1,Exclusively Frank Sinatra
-https://streaming.exclusive.radio/er/franksinatra/icecast.audio
-#EXTINF:-1,Exclusively Frank Sinatra
 https://2.mystreaming.net/er/franksinatra/icecast.audio
+#EXTINF:-1,Exclusively Frank Sinatra
+https://streaming.exclusive.radio/er/franksinatra/icecast.audio
 #EXTINF:-1,Exclusively Glenn Miller
 https://streaming.exclusive.radio/er/glennmiller/icecast.audio
 #EXTINF:-1,Exclusively Louis Armstrong - 0 - The United Arab Emirates - big band - dixieland - jazz - standards - swing
@@ -118,9 +118,9 @@ http://quincy.torontocast.com:1910/stream
 #EXTINF:-1,Instrumentals forever (64kbp)
 http://quincy.torontocast.com:1920/stream
 #EXTINF:-1,J-Club Bandstand Radio
-https://cast1.torontocast.com:2060/;
-#EXTINF:-1,J-Club Bandstand Radio
 https://cast1.torontocast.com:2060/
+#EXTINF:-1,J-Club Bandstand Radio
+https://cast1.torontocast.com:2060/;
 #EXTINF:-1,Jam 88 9 Your Choice Your Music
 https://mixlr.com/jam-889-your-choice-your-music
 #EXTINF:-1,Jazz Club Bandstand
@@ -341,8 +341,6 @@ http://149.202.22.75:8284/live/
 https://www.sonoragrupera.mx/envivo
 #EXTINF:-1,Sounds of Brass
 http://stream4.hippynet.co.uk:8010/stream
-#EXTINF:-1,Sounds Of Brass
-https://stream4.hippynet.co.uk:8010/stream
 #EXTINF:-1,Spinning WHAX Radio (Old Time Radio Shows & Legendary Standards)
 https://buxmont.streamguys1.com/Live
 #EXTINF:-1,Star Music
@@ -385,8 +383,6 @@ https://radio.torchwoodhosting.com/8008/stream
 http://usa6.fastcast4u.com:5886/stream
 #EXTINF:-1,WEBR Radio
 https://s3.radio.co/s99c3ad220/listen
-#EXTINF:-1,WKHR
-https://ice64.securenetsystems.net/WKHR
 #EXTINF:-1,WKHR 91.5 FM
 http://ice64.securenetsystems.net/WKHR
 #EXTINF:-1,WMKV 89.3 FM Reading, OH

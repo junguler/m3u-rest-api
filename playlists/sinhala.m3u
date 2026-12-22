@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1,ABC - Hiru FM
+https://radio.lotustechnologieslk.net:2020/stream/hirufmgarden
 #EXTINF:-1,ABC Shaa
 https://radio.lotustechnologieslk.net:2020/stream/shaafmgarden
 #EXTINF:-1,Aus Lanka Radio
@@ -9,8 +11,18 @@ https://streams.radio.co/sea5dddd6b/listen
 http://us1.internet-radio.com:8156/
 #EXTINF:-1,CMS Radio
 https://c13.radioboss.fm:18190/stream
-#EXTINF:-1,Hiru FM
-https://radio.lotustechnologieslk.net:2020/stream/hirufmgarden
+#EXTINF:-1,Free FM 80s
+https://freefm80.radioca.st/stream?sid=1
+#EXTINF:-1,Free FM Classics
+https://xxdelgado.radioca.st/stream
+#EXTINF:-1,Free FM Gaita Venezuela
+https://gaita.radioca.st/stream
+#EXTINF:-1,Free FM Rock
+https://freefmrock.radioca.st/stream
+#EXTINF:-1,Free FM World
+https://rocafmadrid.radioca.st/stream
+#EXTINF:-1,Isira FM
+https://music.accesshost.net/radio/8050/radio.mp3
 #EXTINF:-1,Jesus Coming FM - Sinhala
 http://live.jesuscomingfm.com:8224/
 #EXTINF:-1,Laksara Radio
@@ -19,10 +31,18 @@ https://dc2.serverse.com:8046/stream
 http://live.trusl.com:1190/?
 #EXTINF:-1,Lord Radio
 https://lordsradio.radioca.st/;
+#EXTINF:-1,M Radio - 100% Céline Dion
+https://mfmwr-023.ice.infomaniak.ch/mfmwr-023.mp3
 #EXTINF:-1,Mint FM
 https://mint.ice.infomaniak.ch/mint-mp3-128.mp3
+#EXTINF:-1,Muslim Vanoli
+https://stream.muslimvanoli.com:1035/stream
 #EXTINF:-1,Parani Gee Radio (Channel 2) 40's to 80's
 http://nws.ninewire.com.au:1040/;stream.nsv
+#EXTINF:-1,Plenty Valley FM - Mill Park, Melbourne - 88.6 FM (AAC+)
+http://28803.live.streamtheworld.com/3PVRAAC.aac
+#EXTINF:-1,Plenty Valley FM - Mill Park, Melbourne - 88.6 FM (MP3)
+http://14533.live.streamtheworld.com/3PVR.mp3
 #EXTINF:-1,Radio Legends 96.6 FM
 https://mbc.thestreamtech.com:8585/
 #EXTINF:-1,Radio Plus Sri Lanka ජාත්‍යන්තර සිංහල නාලිකාව
@@ -49,5 +69,7 @@ http://shaincast.caster.fm:48148/listen.mp3
 https://generationfm-underground.ice.infomaniak.ch/generationfm-underground-high.mp3
 #EXTINF:-1,Y FM
 http://live.trusl.com:1180/
+#EXTINF:-1,Yes FM
+https://mbc.thestreamtech.com:7056/index.html/stream
 #EXTINF:-1,ගෝල්ඩන් මේපල් වෙබ් රේඩියෝ
 http://s46.myradiostream.com:11156/listen.mp3

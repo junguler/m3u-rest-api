@@ -8,9 +8,9 @@ https://0nlineradio.stream13.radiohost.de/0r-50s?ref=radiode&upd-meta&upd-scheme
 #EXTINF:-1,0nlineradio 60s
 https://0nlineradio.stream39.radiohost.de/0r-60s?ref=radiode&upd-meta&upd-scheme=https&_art=dD0xNzkyOTU4Nzc2JmQ9MDU5ZDdkYWFlN2NlY2NiYjVjNjc
 #EXTINF:-1,1.FM - 50s and 60s
-https://strm112.1.fm/60s_70s_mobile_mp3
-#EXTINF:-1,1.FM - 50s and 60s
 https://strm112.1.fm/60s_70s_mobile_aac
+#EXTINF:-1,1.FM - 50s and 60s
+https://strm112.1.fm/60s_70s_mobile_mp3
 #EXTINF:-1,100.6 Kiss FM
 https://listen-kissfm1006.sharp-stream.com/kissfm1006hqprem.mp3
 #EXTINF:-1,100hitz - Hot AC Hitz
@@ -128,9 +128,9 @@ https://dfm-popgold10.hostingradio.ru/popgold2096.aacp
 #EXTINF:-1,DFM POP GOLD 2020s
 https://dfm-popgold20.hostingradio.ru/popgold2096.aacp?n=32473d8ded51f6624276
 #EXTINF:-1,DGT Sender
-http://dgt-sender.stream.laut.fm/dgt-sender?t302=2023-04-25_19-39-35&uuid=9f40d1e1-a2fe-4c26-98ad-8cb14f0450b8
-#EXTINF:-1,DGT Sender
 http://dgt-sender.stream.laut.fm/dgt-sender?n=b8e655d85849f1670e31&uuid=35ca5635-4318-c1a9-22c8-0624b3457c11&t302=2026-10-25_18-23-00
+#EXTINF:-1,DGT Sender
+http://dgt-sender.stream.laut.fm/dgt-sender?t302=2023-04-25_19-39-35&uuid=9f40d1e1-a2fe-4c26-98ad-8cb14f0450b8
 #EXTINF:-1,DH Two
 https://digitalhits.co.uk/radio/8020/DH2
 #EXTINF:-1,Digitally Imported - Electro Swing
@@ -280,11 +280,11 @@ http://streamingcwsradio30.com:8262/stream
 #EXTINF:-1,Megaton Cafe Radio
 http://us2.internet-radio.com:8443/;stream
 #EXTINF:-1,memoryradio 2
+http://www.memoryradio.de:5000/
+#EXTINF:-1,memoryradio 2
 http://www.memoryradio.de:5000/;
 #EXTINF:-1,memoryradio 2
 http://www.memoryradio.de:5000/?n=d879dd2f57b666dea66f
-#EXTINF:-1,memoryradio 2
-http://www.memoryradio.de:5000/
 #EXTINF:-1,Mixato
 https://radiolinksmedia.store:8160/radio.mp3
 #EXTINF:-1,More 96.1 radio
@@ -336,9 +336,9 @@ http://mscp3.live-streams.nl:8330/radio
 #EXTINF:-1,popradio anhalt
 http://popradio-anhalt.stream.laut.fm/popradio-anhalt
 #EXTINF:-1,Positively 1920s
-https://streaming.positivity.radio/pr/1920/icecast.audio?n=f82b293afc84ca8db8a1
-#EXTINF:-1,Positively 1920s
 https://streaming.positivity.radio/pr/1920/icecast.audio
+#EXTINF:-1,Positively 1920s
+https://streaming.positivity.radio/pr/1920/icecast.audio?n=f82b293afc84ca8db8a1
 #EXTINF:-1,Positively 30s
 https://streaming.positivity.radio/pr/1930/icecast.audio
 #EXTINF:-1,Positively 40s
@@ -376,9 +376,9 @@ https://regiocast.streamabc.net/regc-radiobobblues6003375-mp3-192-4052902?sABC=6
 #EXTINF:-1,Radio Carpati
 https://media.redcircle.com/2022/3/3/16/c5384a35-cd28-408d-9e25-3f87f3248265_folclor_romanesc-_editie__2019.mp3
 #EXTINF:-1,Radio Dismuke
-http://stream1.radiodismuke.com:8078/;stream.mp3
-#EXTINF:-1,Radio Dismuke
 http://stream1.early1900s.org:8080
+#EXTINF:-1,Radio Dismuke
+http://stream1.radiodismuke.com:8078/;stream.mp3
 #EXTINF:-1,Radio Expansie
 https://radio-expansie.nl/interessante-websites/
 #EXTINF:-1,Radio Fm Dance
@@ -396,9 +396,9 @@ https://conectperu.com/8252/stream
 #EXTINF:-1,Radio Montmartre
 https://montmartre.ice.infomaniak.ch/montmartre.aac
 #EXTINF:-1,Radio MusicStar
-https://radiofunandmore.spcast.eu/?time=1792920661
-#EXTINF:-1,Radio MusicStar
 https://gartenheimradio.spcast.eu/?time=1792948971
+#EXTINF:-1,Radio MusicStar
+https://radiofunandmore.spcast.eu/?time=1792920661
 #EXTINF:-1,radio nordpfalz
 http://radio-nordpfalz.stream.laut.fm/radio-nordpfalz
 #EXTINF:-1,Radio Panamby Online
@@ -423,8 +423,6 @@ https://c18.radioboss.fm:8403/stream
 https://server.radiogs.net:7103/
 #EXTINF:-1,RADIO YSUCA 91.7FM
 https://fast.citrus3.com:8314/stream
-#EXTINF:-1,radio0451
-http://radio0451.stream.laut.fm/radio0451
 #EXTINF:-1,Radio1920
 http://radio1920.stream.laut.fm/radio1920?n=bfd19eb302ecf0de74b5&uuid=83b691b6-4cb3-56bd-6fe5-9111cc90a0db&t302=2026-10-25_18-23-01
 #EXTINF:-1,radio500
@@ -500,9 +498,9 @@ http://radyo.turkuradyo.net:4591/
 #EXTINF:-1,twentyone
 http://twentyone.stream.laut.fm/twentyone
 #EXTINF:-1,Twentysound
-https://twentysound.stream.laut.fm/twentysound
-#EXTINF:-1,Twentysound
 http://stream.laut.fm/twentysound.m3u?n=be83c3d9ebb2a75e74da
+#EXTINF:-1,Twentysound
+https://twentysound.stream.laut.fm/twentysound
 #EXTINF:-1,twentytenradio
 http://twentytenradio.stream.laut.fm/twentytenradio
 #EXTINF:-1,ultrawelle

@@ -37,16 +37,12 @@ https://flatlines.stream.laut.fm/flatlines?t302=2023-04-25_19-33-54&uuid=3163e81
 http://francemaghreb2.ice.infomaniak.ch/francemaghreb2-high.mp3
 #EXTINF:-1,Galatz גל"צ
 https://glzwizzlv.bynetcdn.com/glz_mp3
-#EXTINF:-1,Galatz גל”צ
-http://streaming.radio.co:80/sb64369622/listen
 #EXTINF:-1,Hairenik Armenian Radio
 https://streaming.radio.co/sb64369622/listen
 #EXTINF:-1,Hala FM 102.7
 http://listen-halafm.sharp-stream.com/halafmmid.mp3
 #EXTINF:-1,Hit Radio - 100% Mgharba
 https://mgharba.ice.infomaniak.ch/mgharba-128.mp3
-#EXTINF:-1,Hit Radio – 100% Mgharba
-http://mgharba.ice.infomaniak.ch/mgharba-128.mp3
 #EXTINF:-1,JBC Radio
 http://stream.arabiacell.biz:1935/JBCLive/audio/playlist.m3u8
 #EXTINF:-1,Jewish Music Stream
@@ -150,9 +146,9 @@ http://vps1.osina.cloud:9320/
 #EXTINF:-1,Sawt Sydney
 http://usa10.fastcast4u.com/nada22
 #EXTINF:-1,Sawtelghad Australia - Radio 2moro
-https://usa10.fastcast4u.com:2270/?type=http&ampnocache=1588699177
-#EXTINF:-1,Sawtelghad Australia - Radio 2moro
 https://usa10.fastcast4u.com:2270/
+#EXTINF:-1,Sawtelghad Australia - Radio 2moro
+https://usa10.fastcast4u.com:2270/?type=http&ampnocache=1588699177
 #EXTINF:-1,SBA Saudia Radio 103.6 FM
 https://eu10.fastcast4u.com:6300/;?type=http
 #EXTINF:-1,SBS PopAraby
@@ -169,8 +165,6 @@ http://ice31.securenetsystems.net/media/TFM1025/ondemand/(Top%20Hits)%20J.%20Col
 http://zamanalwaslradio.out.airtime.pro/zamanalwaslradio_a
 #EXTINF:-1,רדיו ב.ב. ווסטוק - הרדיו הבוכרי
 http://liveradio.co.il:1100/
-#EXTINF:-1,רדיו לב המדינה
-https://cdn.cybercdn.live/Lev_Hamedina/Audio/icecast.audio
 #EXTINF:-1,רדיו נושמים מזרחית
 https://rs.mizrahit.fm/
 #EXTINF:-1,الاذاعة اللبنانية الدولية

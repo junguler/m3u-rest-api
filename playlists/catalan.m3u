@@ -3,11 +3,13 @@
 https://19273.live.streamtheworld.com/KOFXFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Alcudia Radio
 http://streaming.enantena.com:8000/alcudiaradio56.mp3
+#EXTINF:-1,Altafulla Ràdio 107.4 FM
+http://streaming.enantena.com:8000/altafulla128.mp3
 #EXTINF:-1,Alzira Radio
 https://alziraradiomob.streaming-pro.com:6172/alziraradio.mp3
 #EXTINF:-1,Alzira ràdio 107.9 FM
 https://streaming.enacast.com/radiolaseu128.mp3
-#EXTINF:-1,Antena Caro
+#EXTINF:-1,Antena Caro 96 FM
 http://streaming.enantena.com:8000/antenacaro128.mp3
 #EXTINF:-1,Cadena SER
 http://29333.live.streamtheworld.com/CADENASERAAC.aac
@@ -19,6 +21,10 @@ http://streaming.enantena.com:8000/taronjadigital-bages128.mp3
 http://sermoradebre.streaming-pro.com:8043/
 #EXTINF:-1,Cadena SER Mallorca
 https://provisioning.streamtheworld.com/pls/SER_MALLORCA.pls
+#EXTINF:-1,Cadena SER Ràdio Manresa 95.8
+http://streaming.enantena.com:8000/taronjadigital-bages56.mp3
+#EXTINF:-1,Calafell Radio
+http://streaming.enantena.com:8000/calafellradio128.mp3
 #EXTINF:-1,Calafell Ràdio
 http://streaming.enantena.com:8000/calafellradio128.mp3?_=1
 #EXTINF:-1,Calamarrradio
@@ -35,6 +41,8 @@ https://shoutcast.ccma.cat/ccma/catalunyaradioHD.mp3
 https://stream.emisorasmusicales.net/listen/comboi/comboi.mp3
 #EXTINF:-1,Cooltura FM
 https://server9.emitironline.com:19244/stream
+#EXTINF:-1,DJtomy laut.fm
+http://djtomy.stream.laut.fm/djtomy?ref=vtuner
 #EXTINF:-1,ELS40
 http://27913.live.streamtheworld.com/LOS40_CATAAC.aac
 #EXTINF:-1,FLAIX FM AND
@@ -51,26 +59,32 @@ https://gaita.radioca.st/stream
 https://freefmrock.radioca.st/stream
 #EXTINF:-1,Free FM World
 https://rocafmadrid.radioca.st/stream
-#EXTINF:-1,iCat
-https://shoutcast.ccma.cat/ccma/icatHD.mp3
+#EXTINF:-1,iCat.cat
+http://shoutcast.ccma.cat/ccma/icatHD.mp3
 #EXTINF:-1,IdòFM
 https://ido.omedia.cat/listen/idofm/idofm.mp3
 #EXTINF:-1,La Plana Ràdio
 https://streaming.enacast.com/laplanaradio128.mp3
-#EXTINF:-1,La Veu
+#EXTINF:-1,La Veu de Sant Joan 107.4 FM
 http://streaming.enantena.com:8000/laveu128.mp3
 #EXTINF:-1,Live FM
 http://streaming.enantena.com:8000/livefm128.mp3
 #EXTINF:-1,Los 40 Catalunya
 http://27943.live.streamtheworld.com/LOS40_CAT_SC
+#EXTINF:-1,Mambo Radio
+http://streamer.radio.co/sd7b28e5f3/listen
 #EXTINF:-1,Mataró Ràdio
 https://relay.stream.enacast-cloud.com:30049/mataroradioHD.mp3
-#EXTINF:-1,NouCinc.2
-http://streaming.enantena.com:8000/onamediterrania128.mp3
+#EXTINF:-1,Menorca SER Radio 95.7 FM
+http://server7.20comunicacion.com:8040/
 #EXTINF:-1,Ona Cat Ràdio
 https://server8.emitironline.com:10824/
 #EXTINF:-1,Ona Malgrat
 http://streaming.enantena.com:8000/onamalgrat128.mp3
+#EXTINF:-1,Ona Mar FM
+http://streaming.enantena.com:8000/onamar128.mp3
+#EXTINF:-1,Ona Mediterrania
+http://streaming.enantena.com:8000/onamediterrania128.mp3
 #EXTINF:-1,Ona Mediterrània
 https://streaming.enacast.com/onamediterrania128.mp3
 #EXTINF:-1,Proxima FM 94.6 Andorra la Vella
@@ -83,22 +97,26 @@ https://20073.live.streamtheworld.com:443/RAC105.mp3?type=.mp3
 http://hyades.shoutca.st:8544/?_=1#.mp3
 #EXTINF:-1,Ràdio 24 Andorra
 https://endirecte.radio24andorra.com:8020/
-#EXTINF:-1,Ràdio Abrera
+#EXTINF:-1,Radio Abrera 107.9 FM
 http://streaming.enantena.com:8000/radioabrera128.mp3
-#EXTINF:-1,Ràdio Altea
-https://streaming.enacast.com/radioaltea128.mp3
 #EXTINF:-1,Radio Altea
 http://streaming.enantena.com:8000/radioaltea128.mp3
+#EXTINF:-1,Ràdio Altea
+https://streaming.enacast.com/radioaltea128.mp3
 #EXTINF:-1,Ràdio Arenys
 http://streaming.enantena.com:8000/radioarenysdemar128.mp3
 #EXTINF:-1,Ràdio Arenys de Munt
 https://streaming.enacast.com/radioarenysmunt128.mp3
+#EXTINF:-1,Radio Arenys de Munt 107 FM
+http://streaming.enantena.com:8000/radioarenysdemunt56.mp3
 #EXTINF:-1,Radio Arrels
 http://relay.stream.enacast-cloud.com:8000/radioarenysdemar128.mp3
-#EXTINF:-1,Ràdio Balaguer
-http://79.148.125.91:8020/stream.nsv
 #EXTINF:-1,Radio Balaguer
 http://79.148.125.91:8020/;
+#EXTINF:-1,Ràdio Balaguer
+http://79.148.125.91:8020/stream.nsv
+#EXTINF:-1,Radio Balaguer 107.4 FM
+http://79.148.125.91:8020/
 #EXTINF:-1,Radio Balear 101.4 FM
 https://server10.emitironline.com:8076/stream
 #EXTINF:-1,Radio Balear 99.9 Palma de Mallorca
@@ -107,14 +125,16 @@ http://server6.20comunicacion.com:8076/
 http://streaming.enacast.com:8000/radiobegurHD.mp3
 #EXTINF:-1,Ràdio Blanes
 http://streaming.enantena.com:8000/radioblanes128.mp3
+#EXTINF:-1,Radio Blanes
+http://streaming.enantena.com:8000/radioblanes56.mp3
 #EXTINF:-1,Ràdio Caldes
 http://streaming.enantena.com:8000/radiocaldes128.mp3
 #EXTINF:-1,Ràdio Celrà
 http://streaming.enantena.com:8000/radiocelra128.mp3
-#EXTINF:-1,Ràdio Ciutat de Badalona
-https://relay.stream.enacast-cloud.com:40039/radiob128.mp3
 #EXTINF:-1,Radio Ciutat de Badalona
 http://streaming.enantena.com:8000/radiob128.mp3
+#EXTINF:-1,Ràdio Ciutat de Badalona
+https://relay.stream.enacast-cloud.com:40039/radiob128.mp3
 #EXTINF:-1,Ràdio Ciutat de Vic
 http://streaming.enantena.com:8000/rcvic128.mp3
 #EXTINF:-1,Ràdio Corbera
@@ -127,16 +147,20 @@ http://streaming.enantena.com:8000/cubelles128.mp3
 http://streaming.enantena.com:8000/radiodesvern128.mp3
 #EXTINF:-1,Radio DOS 84
 http://188.93.73.7:8064/
+#EXTINF:-1,Radio DOS 84
+http://188.93.73.7:8064/stream
 #EXTINF:-1,Ràdio el Vendrell
 https://streaming.enacast.com/rtvelvendrell56.mp3
 #EXTINF:-1,Ràdio Gavà
 https://streaming.enacast.com/radiogava56.mp3
-#EXTINF:-1,Ràdio Hostafrancs
-https://relay.stream.enacast-cloud.com:30276/radiohostafrancsHD.mp3
 #EXTINF:-1,Radio Hostafrancs
 https://directes-radio-int.3catdirectes.cat/live-content/catalunya-musica-hls/bitrate_1.m3u8
+#EXTINF:-1,Ràdio Hostafrancs
+https://relay.stream.enacast-cloud.com:30276/radiohostafrancsHD.mp3
 #EXTINF:-1,Ràdio Klara (HQ)
 https://www.radioklara.org/emision2.m3u
+#EXTINF:-1,Ràdio L'Escala
+http://escala-garden.frilab.com:8000/escala
 #EXTINF:-1,Ràdio l'Hospitalet de l'Infant
 https://streaming.enacast.com/radiohospitalet56.mp3
 #EXTINF:-1,Ràdio l'Om
@@ -155,12 +179,16 @@ https://streaming.enacast.com/radiomanlleu128.mp3
 https://radiomarcabcnmedia.dns-lcinternet.com:9000/stream
 #EXTINF:-1,Ràdio Marina
 http://streaming.enantena.com:8000/radiomarina128.mp3
+#EXTINF:-1,Ràdio Martorell 91.2 FM
+http://radiomartorell.streaming-pro.com:8061/
 #EXTINF:-1,Ràdio Molins de Rei
 http://streaming.enantena.com:8000/radiomolins.mp3
 #EXTINF:-1,Ràdio Mollet
 http://streaming.enantena.com:8000/radiomollet56.mp3
 #EXTINF:-1,Ràdio Móra d'Ebre
 http://sermoradebre.streaming-pro.com:8043/stream
+#EXTINF:-1,Ràdio Nissa Pantai
+http://listen.radioking.com/radio/79270/stream/117373
 #EXTINF:-1,Ràdio Nova
 http://radio.08-produccions.cat:8000/rvilanova.mp3
 #EXTINF:-1,Ràdio Olot
@@ -169,20 +197,26 @@ http://chrome.frilab.com:8000/radiolot
 https://radio.martiproduccions.com/radiopalafrugell
 #EXTINF:-1,Ràdio Pineda
 http://streaming.enantena.com:8000/radiopineda56.mp3
+#EXTINF:-1,Ràdio Pineda 94.6 FM
+http://streaming.enantena.com:8000/radiopineda128.mp3
 #EXTINF:-1,Ràdio Pista
 http://streaming.enantena.com:8000/radiopista128.mp3
 #EXTINF:-1,Ràdio Platja d'Aro
 http://stream.internetgirona.com:8008/onair
+#EXTINF:-1,Ràdio Pomar 101.2 FM
+http://streaming.enantena.com:8000/radiopomar56.mp3
 #EXTINF:-1,Ràdio Ponts
 https://streaming.enacast.com/radioponts128.mp3
+#EXTINF:-1,Radio Popular - Bilbo Herri Irratia
+http://79.137.33.224:8000/radiopopular1
 #EXTINF:-1,Ràdio Premià de Mar
 http://streaming.enantena.com:8000/radiopremiademar128.mp3
 #EXTINF:-1,Ràdio Puig-reig
 https://streaming.enacast.com/radiopuigreig56.mp3
-#EXTINF:-1,Ràdio Ràpita
-https://streaming.enacast.com/radiorapita56.mp3
 #EXTINF:-1,Radio Rapita
 http://streaming.enantena.com:8000/radiorapita128.mp3
+#EXTINF:-1,Ràdio Ràpita
+https://streaming.enacast.com/radiorapita56.mp3
 #EXTINF:-1,Ràdio Rubí
 http://streaming.enantena.com:8000/radiorubi128.mp3
 #EXTINF:-1,Radio Sant Boi
@@ -201,24 +235,36 @@ https://streaming.enacast.com/radiosentmenat96.mp3
 https://s2.radio.co/s8e5dffe5e/listen
 #EXTINF:-1,Radio Taradell 107.7 FM radio
 https://relay.stream.enacast-cloud.com:40314/radiotaradellHD.mp3
+#EXTINF:-1,Radio Tarrega
+http://streaming.enantena.com:8000/radiotarrega128.mp3
 #EXTINF:-1,Ràdio Tàrrega
 https://streaming.enacast.com/radiotarrega128.mp3
-#EXTINF:-1,Ràdio Ulldecona
-https://streaming.enacast.com/radioulldecona128.mp3
+#EXTINF:-1,Radio Trinijove 91.6 FM
+http://server1.emitironline.com:11566/radio.mp3
 #EXTINF:-1,Radio Ulldecona
 http://streaming.enantena.com:8000/radioulldecona128.mp3
+#EXTINF:-1,Radio Ulldecona
+http://streaming.enantena.com:8000/radioulldecona56.mp3
+#EXTINF:-1,Ràdio Ulldecona
+https://streaming.enacast.com/radioulldecona128.mp3
 #EXTINF:-1,Ràdio Valira
 http://91.187.93.115:8020/stream
-#EXTINF:-1,Ràdio Vic
+#EXTINF:-1,Ràdio Valira 93.3 FM
+http://91.187.93.115:8020/
+#EXTINF:-1,Radio Vic 90.3 FM
 http://streaming.enantena.com:8000/radiovic56.mp3
 #EXTINF:-1,Ràdio Vila
 https://streaming.enacast.com/radiovila128.mp3
+#EXTINF:-1,Ràdio Vilablareix
+http://streaming.enantena.com:8000/radiovilablareix56.mp3
 #EXTINF:-1,Ràdio Vilablareix
 https://streaming.enacast.com/radiovilablareix56.mp3
 #EXTINF:-1,Ràdio Vilafranca
 http://194.32.133.102:8000/
 #EXTINF:-1,Ràdio Voltregà
 http://streaming.enantena.com:8000/radiovoltrega128.mp3
+#EXTINF:-1,Rap 107
+http://streaming.enantena.com:8000/rapradio128.mp3
 #EXTINF:-1,RAP 107 FM
 http://streaming.enantena.com:8000/rap56.mp3
 #EXTINF:-1,Remember Ràdio Joventut
@@ -235,14 +281,16 @@ https://eu10.fastcast4u.com/scannerfm
 https://25553.live.streamtheworld.com/SER_CATAAC.aac
 #EXTINF:-1,staronlineradio
 https://strcdn.klm99.com/8100/stream
+#EXTINF:-1,Taal Radio
+http://radio.punjabrocks.com:9998
 #EXTINF:-1,Taronja ràdio Girona
 https://radio.martiproduccions.com/listen/taronjagirona/taronjagirona
-#EXTINF:-1,Tarragona Ràdio
-https://relay.stream.enacast-cloud.com:40007/tarragona56.mp3
+#EXTINF:-1,Tarragona 96.7 FM
+http://streaming.enantena.com:8000/tarragona128.mp3
 #EXTINF:-1,Tarragona Radio
 http://streaming.enantena.com:8000/tarragona56.mp3
-#EXTINF:-1,TotRàdio
-http://www.totradio.com:8000/128kbps
+#EXTINF:-1,Tarragona Ràdio
+https://relay.stream.enacast-cloud.com:40007/tarragona56.mp3
 #EXTINF:-1,TotRadio 104.1 FM & 106.9 FM
 https://www.totradio.com:8000/128kbps
 #EXTINF:-1,Vilassar Ràdio

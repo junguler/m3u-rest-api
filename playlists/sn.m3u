@@ -6,9 +6,9 @@ http://listen.senemultimedia.net:5266/1/
 #EXTINF:-1,Dakar Musique
 https://listen.senemultimedia.net:8092/stream
 #EXTINF:-1,Faydatidianiya
-http://listen.senemultimedia.net:5526/listen/1/?n=ca4c7e172e2e43e2a553
-#EXTINF:-1,Faydatidianiya
 http://listen.senemultimedia.net:5526/
+#EXTINF:-1,Faydatidianiya
+http://listen.senemultimedia.net:5526/listen/1/?n=ca4c7e172e2e43e2a553
 #EXTINF:-1,GMS FM 89.3 Ziguinchor
 https://myfm.acan.group/radio/8140/radio.mp3?1690707378?n=46d03221c9682a5c2b2e
 #EXTINF:-1,Grace FM
@@ -24,9 +24,9 @@ https://14833.live.streamtheworld.com/SP_R3644495_SC?pname=TDSdk
 #EXTINF:-1,Radio Dakar 24
 https://mytuner-radio.com/radio/country/senegal-stations
 #EXTINF:-1,Radio Dakar City
-https://listen.senemultimedia.net:8002/stream?n=b7137dffb15d18ec7bdd
-#EXTINF:-1,Radio Dakar City
 https://listen.senemultimedia.net:8002/stream
+#EXTINF:-1,Radio Dakar City
+https://listen.senemultimedia.net:8002/stream?n=b7137dffb15d18ec7bdd
 #EXTINF:-1,Radio Keur Massar
 https://listen.senemultimedia.net:8142/stream
 #EXTINF:-1,Radio Moussa
@@ -36,15 +36,13 @@ https://27943.live.streamtheworld.com/RADIO_NOVAAAC_L.aac?dist=DESKTOP
 #EXTINF:-1,Radio PAKAO FM
 http://192.95.39.65:5144/stream.nsv
 #EXTINF:-1,Radio Thiossane
-https://listen.senemultimedia.net:8112/stream?n=5dbb7b78234b26251425
-#EXTINF:-1,Radio Thiossane
 https://listen.senemultimedia.net:8112/stream
+#EXTINF:-1,Radio Thiossane
+https://listen.senemultimedia.net:8112/stream?n=5dbb7b78234b26251425
 #EXTINF:-1,Radio Urum-Bi
 https://listen.radioking.com/radio/4735/stream/12887
 #EXTINF:-1,WADR FM
 http://westafricademocracyradio.ice.infomaniak.ch/westafricademocracyradio.mp3
-#EXTINF:-1,WADR FM
-https://westafricademocracyradio.ice.infomaniak.ch/westafricademocracyradio.mp3
 #EXTINF:-1,Walf FM
 https://s3-ap-southeast-1.amazonaws.com/onedirect/messaging/web-sdk/production/Turn.mp3
 #EXTINF:-1,West Africa Democracy Radio

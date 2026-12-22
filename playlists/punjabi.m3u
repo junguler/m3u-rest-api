@@ -9,14 +9,12 @@ https://19273.live.streamtheworld.com/KOFXFMAAC.aac?dist=onlineradiobox
 http://c2.radioboss.fm:8276/stream
 #EXTINF:-1,Akash Radio (London)
 http://radio.canstream.co.uk:8161/stream
-#EXTINF:-1,Akash Radio leeds
-https://c2.radioboss.fm:8276/stream
 #EXTINF:-1,Akhand Path Radio
 http://punjabrocks.com:9968/;.mp3
+#EXTINF:-1,Akhand Path Radio
+http://radio.punjabrocks.com:9968
 #EXTINF:-1,All India Radio - AIR Punjabi
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/playlist.m3u8
-#EXTINF:-1,All India Radio – AIR Punjabi
-http://air.pc.cdn.bitgravity.com/air/live/pbaudio138/playlist.m3u8
 #EXTINF:-1,All India Radio AIR Punjabi
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/chunklist.m3u8
 #EXTINF:-1,Ambur Radio
@@ -48,17 +46,17 @@ https://casper.radioca.st/;
 #EXTINF:-1,CKYR-FM 106.7 "Red FM" Calgary, AB
 https://ice10.securenetsystems.net/CKYR
 #EXTINF:-1,Connect FM 91.5
-https://stream.rcs.revma.com/ygxn9vgennruv
-#EXTINF:-1,Connect FM 91.5
-https://n11.rcs.revma.com/ygxn9vgennruv?rj-ttl=5&rj-tok=AAABepqyhAoAYiNOhInEGbR6Vw
-#EXTINF:-1,Connect FM 91.5
 https://n04a-eu.rcs.revma.com/ygxn9vgennruv?rj-ttl=5&rj-tok=AAABiLQRuqQAw9ESKEktRF5OMw
 #EXTINF:-1,Connect FM 91.5
 https://n10.rcs.revma.com/ygxn9vgennruv
+#EXTINF:-1,Connect FM 91.5
+https://n11.rcs.revma.com/ygxn9vgennruv?rj-ttl=5&rj-tok=AAABepqyhAoAYiNOhInEGbR6Vw
 #EXTINF:-1,Connect FM Edmonton
 https://stream.rcs.revma.com/f6tn0q3t2f8uv
 #EXTINF:-1,Desi Radio
 http://desi.canstream.co.uk:8001/live.mp3.m3u
+#EXTINF:-1,Desi Radio 1602 AM
+http://desi.canstream.co.uk:8001/live.mp3
 #EXTINF:-1,Desi World Radio (HQ)
 https://desiworldradio.com/stream.m3u
 #EXTINF:-1,Dhol Radio, Chandigarh
@@ -87,8 +85,6 @@ https://rocafmadrid.radioca.st/stream
 https://live.sgpc.net:8443/;nocache=889869
 #EXTINF:-1,Gurbani Kirtan 24x7
 https://gurbanikirtan.radioca.st/start.mp3
-#EXTINF:-1,Gurbani Kirtan 24x7
-https://gurbanikirtan.radioca.st/start.mp3#
 #EXTINF:-1,Gurdwara Dukh Nivaran Sahib
 http://162.244.80.52:5294/stream
 #EXTINF:-1,Hamdosana radio
@@ -113,6 +109,8 @@ http://live.jesuscomingfm.com:8212/
 https://18253.live.streamtheworld.com/KRPIAM_SC
 #EXTINF:-1,KRPI Radio
 https://18543.live.streamtheworld.com/KRPIAMAAC.aac?dist=onlineradiobox
+#EXTINF:-1,KRPI Sher E Punjab Radio 1550 AM
+http://18543.live.streamtheworld.com/KRPIAM_SC
 #EXTINF:-1,Live Gurbani - Sri Darbar Sahib (SGPC)
 https://live.sgpc.net:8443/;stream.mp3
 #EXTINF:-1,Live Kirtan Sri Harmandir Sahib
@@ -125,8 +123,6 @@ http://usa10.fastcast4u.com:7070/
 https://samaalhr107-itelservices.radioca.st/stream
 #EXTINF:-1,My Radio 580 AM
 https://ais-sa1.streamon.fm/7681_48k.aac
-#EXTINF:-1,MyRadio 580am
-http://ais-sa1.streamon.fm/7681_64k.mp3
 #EXTINF:-1,Parwaaz Radio (US)
 http://192.99.8.192:3404/
 #EXTINF:-1,Plenty Valley FM - Mill Park, Melbourne - 88.6 FM (AAC+)
@@ -155,8 +151,6 @@ http://philae.shoutca.st:8459/
 http://ice.mehramedia.com:8763/live
 #EXTINF:-1,Radio Dhool - US/Canada Central
 http://audio-edge-qse4n.yyz.g.radiomast.io/19571931-e4a1-435d-88be-dc1756362ed3
-#EXTINF:-1,Radio Humsafar - CIRF
-http://ice66.securenetsystems.net/CIRF
 #EXTINF:-1,Radio Humsafar 1350 AM
 https://ice66.securenetsystems.net/CIRF
 #EXTINF:-1,Radio Pak Filmi
@@ -179,7 +173,7 @@ https://ice24.securenetsystems.net/CKYE
 http://radio.canstream.co.uk:8025/live.mp3
 #EXTINF:-1,Sadeaala Radio
 https://shoutcast2.wirelessbelgie.be/christina
-#EXTINF:-1,Sanjhi Awaaz
+#EXTINF:-1,Sanjhi Awaaz Radio
 http://streamer.radio.co/sdea88e226/listen
 #EXTINF:-1,SHER E PUNJAB AM 600
 https://ais-sa1.streamon.fm/7676_48k.aac
@@ -191,6 +185,8 @@ http://ais-sa1.streamon.fm/7676_48k.aac/playlist.m3u8
 https://15233.live.streamtheworld.com/KRPIAMAAC.aac
 #EXTINF:-1,Sher-E-Punjab Radio
 https://player.listenlive.co/37931
+#EXTINF:-1,Sikh Katha Radio
+http://radio.punjabrocks.com:9978
 #EXTINF:-1,Sikh Katha Radio
 http://radio.punjabrocks.com:9978/;.mp3
 #EXTINF:-1,Sikh Kirtan Radio

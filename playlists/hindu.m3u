@@ -38,9 +38,9 @@ https://maximacenterdata.com/8104/stream
 #EXTINF:-1,Connect FM 101.7 Radio
 https://stream.rcs.revma.com/f6tn0q3t2f8uv
 #EXTINF:-1,Connect FM 91.5
-https://stream.rcs.revma.com/ygxn9vgennruv
-#EXTINF:-1,Connect FM 91.5
 https://n04a-eu.rcs.revma.com/ygxn9vgennruv?rj-ttl=5&rj-tok=AAABiLQRuqQAw9ESKEktRF5OMw
+#EXTINF:-1,Connect FM 91.5
+https://stream.rcs.revma.com/ygxn9vgennruv
 #EXTINF:-1,DiscourseStream - Radio Sai Global Harmony
 http://stream.radiosai.net:8008/
 #EXTINF:-1,DreamZZ Radio BBC
@@ -70,11 +70,11 @@ https://azuracast.vibesounds.in:8010/radio.mp3
 #EXTINF:-1,Indian Classical Caprice
 http://79.111.14.76:8002/indianfolk
 #EXTINF:-1,Indifun Radio
-http://indifun.net:7000/stream.nsv
+http://indifun.net:7000/;stream.nsv
 #EXTINF:-1,Indifun Radio
 http://indifun.net:7000/stream
 #EXTINF:-1,Indifun Radio
-http://indifun.net:7000/;stream.nsv
+http://indifun.net:7000/stream.nsv
 #EXTINF:-1,ISKCON - Los Angeles Temple Live
 https://585a4aa0150cc.streamlock.net/allTemples/LosAngeles/Los%20Angeles/playlist.m3u8
 #EXTINF:-1,Kripalu Bhakti Dhara Radio
@@ -133,14 +133,12 @@ https://mystation.micast.media/radio/8090/radio.mp3
 https://sandeshradio2017.radioca.st/stream
 #EXTINF:-1,Sanskar Radio
 http://radio.canstream.co.uk:8024/live.mp3
-#EXTINF:-1,Sanskar Radio
-https://radio.canstream.co.uk:8024/live.mp3
 #EXTINF:-1,Shaivam
 https://15113.live.streamtheworld.com/SP_R2925215_SC
 #EXTINF:-1,Shaivam Radio
-https://26343.live.streamtheworld.com/SP_R2925215_SC?dist=onlineradiobox
-#EXTINF:-1,Shaivam Radio
 https://24293.live.streamtheworld.com/SP_R2923580_SC
+#EXTINF:-1,Shaivam Radio
+https://26343.live.streamtheworld.com/SP_R2925215_SC?dist=onlineradiobox
 #EXTINF:-1,SomaFM Suburbs of Goa (64k AAC)
 https://ice5.somafm.com/suburbsofgoa-64-aac
 #EXTINF:-1,StArtFM Madina
@@ -150,6 +148,6 @@ https://ssg.streamingmurah.com:9944/stream.nsv
 #EXTINF:-1,Tune India Radio
 https://s2.radio.co/se5e166e2f/listen
 #EXTINF:-1,VDesi Radio
-https://streamdb6web.securenetsystems.net/v5/index.cfm?stationCallSign=WVDESI
-#EXTINF:-1,VDesi Radio
 https://ice66.securenetsystems.net/WVDESI
+#EXTINF:-1,VDesi Radio
+https://streamdb6web.securenetsystems.net/v5/index.cfm?stationCallSign=WVDESI

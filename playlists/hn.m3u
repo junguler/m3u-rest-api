@@ -1,10 +1,20 @@
 #EXTM3U
+#EXTINF:-1,00's Hits Listen live
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP07.aac
 #EXTINF:-1,1000 Techno - 128 - Germany - deep techno - hard techno - techno
 https://stream.laut.fm/1000techno.m3u
 #EXTINF:-1,1000 Weihnachten - 128 - Germany - christmas - christmas music - klassik weihnachten christmas - weihnachten
 https://1000weihnachten.stream.laut.fm/1000weihnachten?t302=2026-10-25_21-55-04&uuid=0e7e9789-ab23-72f9-9472-42d56b4f63c5
+#EXTINF:-1,101FM - 90er Listen live
+https://0-2490erpoprock.stream.laut.fm/0-24_90er_pop_rock?t302=2026-10-27_00-09-46&uuid=b9ecc523-fd53-da44-429a-d4bf45a7c0e1
 #EXTINF:-1,181.FM - Techno Club - 128 - The United States Of America - techno - waynesboro
 http://www.181.fm/stream/pls/181-technoclub.pls
+#EXTINF:-1,1FM Hits
+https://streamingp.shoutcast.com/JamendoLounge
+#EXTINF:-1,33 HF Stereo Digital
+https://33hfstereo-zikoxweb.radioca.st/stream
+#EXTINF:-1,60s Forever Listen live
+https://60s-forever.stream.laut.fm/60s-forever?t302=2026-10-27_00-09-46&uuid=a1105381-cc56-b891-1131-c05a94afbbcc
 #EXTINF:-1,80s80s Techno - 0 - Germany - 1980s - 80's - 80er - 80s - electronic - pop - techno
 https://streams.80s80s.de/techno/mp3-192/streams.80s80s.de/play.m3u
 #EXTINF:-1,80s80s Techno - 0 - Germany - 80s
@@ -15,28 +25,58 @@ https://rr5100.globalhost1.com:7329/stream?n=80c6363b549bcf0bd0a8
 http://regiocast.streamabc.net/regc-90s90stechno2195701-mp3-128-2406006?sABC=6nqr6pn8%230%23p177788soq53oq7osnp7n360r7o0r560%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1792961704
 #EXTINF:-1,90s90s Techno HQ - 0 - Germany - 90s - techno
 http://regiocast.streamabc.net/regc-90s90stechno2195701-mp3-192-2408420?sABC=6nqr6pn8%230%23p177788soq53oq7osnp7n360r7o0r560%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1792961704
-#EXTINF:-1,94 Su FM
-https://ice42.securenetsystems.net/94SUFM
+#EXTINF:-1,94 su FM
+https://ice42.securenetsystems.net/94SUFM?playSessionID=4AD5FA84-A285-6B53-B24AD6F3FF36F32C
 #EXTINF:-1,94 SU FM 94.1 Tegucigalpa
 http://ice42.securenetsystems.net/94SUFM?n=b2c3b14ccbe226572a3f
+#EXTINF:-1,94sufm radio
+https://streamdb3web.securenetsystems.net/cirrusencore/index.cfm?stationCallSign=94SUFM
 #EXTINF:-1,98.5 Radio John Binalbagan - 64 - The Philippines -
 https://us1.amfmph.com:2199/tunein/radiojohn-stream.pls
 #EXTINF:-1,ABC Radio
+http://137.184.101.169:8000/radio.mp3
+#EXTINF:-1,ABC Radio
 https://mytuner-radio.com/radio/country/honduras-stations
+#EXTINF:-1,ABC Radio 550
+https://cloudstream2030.conectarhosting.com/9966/stream
 #EXTINF:-1,ABC Radio AM 550 FM 89.7
 http://137.184.101.169:8000/radio.mp3?n=5d09fcb20795ffef7efd
+#EXTINF:-1,ABC Radio AM 550 FM 89.7
+http://24373.live.streamtheworld.com/SUPER100_SC
+#EXTINF:-1,Abdulbasit Abdulsamad
+https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
+#EXTINF:-1,Advent Hope Radio
+http://cloudstream2030.conectarhosting.com:9966/stream/
 #EXTINF:-1,Akustik Weihnachten - 0 - Germany - pop - rock
 http://regiocast.streamabc.net/wmu-akustik-mp3-192-5827226?sABC=6nqr6pn8%230%23p177788soq53oq7osnp7n360r7o0r560%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792961704
 #EXTINF:-1,Alfa y Omega Radio
 https://sonicpanel.streamsolutions.us/8046/stream?n=e379d40f03b50b0b24cb
+#EXTINF:-1,Alive Radio Listen live
+https://alive.stream.laut.fm/alive?uuid=e455b852-f589-592e-d7ae-e273049497cf&t302=2026-10-27_00-09-46
 #EXTINF:-1,Alpenweihnacht - 128 - Germany - alpen - volksmusik - weihnachten
 https://alpenweihnacht.stream.laut.fm/alpenweihnacht?t302=2026-10-25_21-55-04&uuid=d07cc0ba-2941-18cf-98ef-41fb670a53f9
+#EXTINF:-1,Altar Hn
+https://sp.dattavolt.com:7029/;stream.nsv
+#EXTINF:-1,Altar HN – San Pedro Sula – HN-CR
+https://sp.dattavolt.com:7029
+#EXTINF:-1,Altar Hn Radio
+https://sp.dattavolt.com/8060/stream
+#EXTINF:-1,Alternativa Rock Radio
+https://a9.asurahosting.com:8280/radio.mp3
+#EXTINF:-1,Alternativa Rock Radio
+https://a9.asurahosting.com/listen/alternativa_rock_radio/radio.mp3
+#EXTINF:-1,América
+https://27443.live.streamtheworld.com/AMERICAAAC.aac
 #EXTINF:-1,Anima Amoris DT - 256 - The Russian Federation - dub techno - electronica
 https://amoris.sknt.ru/dubtechno.mp3
 #EXTINF:-1,Anima Amoris Dub Techno Mix - 256 - The Russian Federation - dub - mix - techno
 http://amoris.sknt.ru/dubtechnomix.mp3
 #EXTINF:-1,Anima Amoris Techno - 160 -  -
 http://amoris.sknt.ru/techno.mp3
+#EXTINF:-1,Antenna Web Tegucigalpa
+https://halo.streamerr.co/listen/italiavera/stream.mp3
+#EXTINF:-1,Antenna Web Tegucigalpa
+https://italiavera.radioca.st/stream
 #EXTINF:-1,Antenne Bayern - Bayerische Weihnacht - 128 - Germany - christmas - classical
 https://s5-webradio.antenne.de/bayerische-weihnacht/stream/mp3
 #EXTINF:-1,Antenne Bayern - Weihnachtshits - 128 - Germany - christmas music
@@ -49,22 +89,40 @@ https://radiogroup.stream09.radiohost.de/radiogroup-weihnachts-hits_mp3-192?upd-
 https://shoutcast.aplus.fm/aplus progressive-techno 128.m3u
 #EXTINF:-1,Armagedon HN Radio
 https://radio.armagedonhn.com/radio/8020/radio.mp3
+#EXTINF:-1,Artica Radio
+http://62.210.24.124:8894/stream
 #EXTINF:-1,BB Radio Weihnachts Hits - 0 -  -
 http://irmedia.streamabc.net/irm-bbweihnachtshits-mp3-128-9371142?sABC=6nqr6pnr%230%23p177788soq53oq7osnp7n360r7o0r560%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792961710
 #EXTINF:-1,BBN
 https://audio-edge-sb7rk.ams.i.radiomast.io/475ebed1-595e-4717-b888-64fe8fc6b09f
+#EXTINF:-1,BBN – 93.7 FM – San Pedro Sula – HN-CR
+https://audio-edge-ey5nr.ams.s.radiomast.io/475ebed1-595e-4717-b888-64fe8fc6b09f
+#EXTINF:-1,BBN Honduras
+https://audio-edge-5bkfj.fra.h.radiomast.io/475ebed1-595e-4717-b888-64fe8fc6b09f
+#EXTINF:-1,BBN Radio
+https://audio-edge-vqwx4.yyz.g.radiomast.io/475ebed1-595e-4717-b888-64fe8fc6b09f
+#EXTINF:-1,Beat Radio HD
+https://stream2.mcvhost.com/beatradiohd/
+#EXTINF:-1,Bendicion FM radio
+https://ssl.hostingtico.com:9934/stream
+#EXTINF:-1,Bendición RadioHN Listen live
+https://bendicionradiohn.stream.laut.fm/bendicionradiohn
 #EXTINF:-1,Bésame FM
 https://27343.live.streamtheworld.com/BESAME_MEDELLINAAC_SC?csegid=12000&dist=besame_co-web-live_streaming_play&pname=TDSdk
 #EXTINF:-1,Best Of Techno - 128 - Germany - 2000er - 2000s - classic - deep techno - dub techno - electro - electronic - electronica - minimal - minimal techno - techno
 http://best-of-techno.stream.laut.fm/best-of-techno?t302=2026-10-25_21-55-11&uuid=d4b79cd4-ec9a-dd91-6961-5fbb4a2d724a
 #EXTINF:-1,Bolsa De Empleos Honduras
 https://live.bolsadeempleos.info/8032/stream
-#EXTINF:-1,C.R. - John Williams  - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crjohnwilliams/icecast.audio
-#EXTINF:-1,C.R. - John Williams  (Guitarist) - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crjohnwilliamsguitarist/icecast.audio
+#EXTINF:-1,CaboRadio Listen live
+https://listen.radioking.com/radio/281506/stream/327253
+#EXTINF:-1,Cadena Radial del Centro 89.7 FM
+https://sonic.portalfoxmix.cl/8442/stream
+#EXTINF:-1,Camino a la Conversión Radio
+https://stream1.mcvhost.com/caminoalaconversionradio/
 #EXTINF:-1,CHHA 1610 "Voces Latinas" Toronto -  ON - 0 - Canada - community radio - ethnic programming - multicultural - toronto
 https://radio.entertainmenttechnologies.co.uk:8020/chilternvoice.mp3
+#EXTINF:-1,Cholutecanet Radio - Honduras - Choluteca
+https://vivo.miradio.in/8126/stream
 #EXTINF:-1,CIRV 88.9 Toronto -  ON - 32 - Canada - ethnic programming - multicultural - multilingual - toronto
 https://stream.radiotechnikum.at/CITYJAZZ
 #EXTINF:-1,Clasica FM
@@ -73,6 +131,20 @@ https://live.turadiotv.com/9976/stream
 https://drive.uber.radio/uber/crjohnwilliams/icecast.audio
 #EXTINF:-1,Classical Radio - John Williams (guitarist) - 0 - The United Arab Emirates - classical guitar
 https://drive.uber.radio/uber/crjohnwilliamsguitarist/icecast.audio
+#EXTINF:-1,Club - Radio Record Listen live
+https://radiorecord.hostingradio.ru/club96.aacp
+#EXTINF:-1,Copan Stereo
+http://sonicpanel.tmcreativos.com:8024/stream/1/
+#EXTINF:-1,D.C.R.
+https://sonicpanel.streamsolutions.us/8046/stream
+#EXTINF:-1,D.C.R. 103.9 FM
+http://stream.playerlive.info:8083/stream
+#EXTINF:-1,DCR 103.1
+http://stream.playerlive.info:8165/stream
+#EXTINF:-1,DCR Difusora Cristiana de Radio 103.1 FM
+http://stream.playerlive.info:8165/
+#EXTINF:-1,Dee Jay
+https://24253.live.streamtheworld.com/VALLEAAC_SC
 #EXTINF:-1,delta radio Föhnfrisur - 0 - Germany - hard rock - heavy metal
 http://deltaradio.streamabc.net/regc-deltahardheavy-mp3-192-1449782?sABC=6nqr6po4%230%23p177788soq53oq7osnp7n360r7o0r560%23zrqvncynlreqrygnenqvb&aw_0_1st.playerid=mediaplayerdeltaradio&amsparams=playerid:mediaplayerdeltaradio;skey:1792961716
 #EXTINF:-1,di detroit house techno - 128 -  -
@@ -81,24 +153,46 @@ http://prem2.di.fm/detroithousentechno?df147c070a6e65c367db8d6b
 https://ssl.xcast.com.br:9666/index.html?sid=1
 #EXTINF:-1,DrGnu - X-Mas Rock - 0 - Germany - christmas - christmas rock - classic rock - drgnu - festtagsmusik - frohe weihnachten - heavy christmas - internetradio - livestream - merry christmas - weihnachten - weihnachtsmusik - weihnachtsradio - weihnachtsrock
 https://0nlineradio.stream13.radiohost.de/technolovers-edm?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTYyMDE3JmQ9YmVjZWI0ZDI4YWRkMzNhYjJmODc
+#EXTINF:-1,El Reportero HN - Honduras - Tegucigalpa
+https://servidor24-4.brlogic.com:7040/live
+#EXTINF:-1,El Reporterohn Radio
+https://servidor24.brlogic.com:7040/live
 #EXTINF:-1,Electro Techno - 320 - The Russian Federation -
 http://213.141.131.10:8000/electrotechno
+#EXTINF:-1,Energy 22 Listen live
+https://energy22.stream.laut.fm/energy22?t302=2026-10-27_00-09-42&uuid=408c8df3-922f-6c3e-82cd-3202848c5276
 #EXTINF:-1,Erzgebirgs Weihnacht - 128 - Germany - erzgebirge - volksmusik - weihnachten - weihnachtslieder
 http://erzgebirgs-weihnacht.stream.laut.fm/erzgebirgs-weihnacht?t302=2026-10-25_21-55-18&uuid=8ba39802-2db2-1f1a-a82a-edad665c3db7
 #EXTINF:-1,Erzgebirgs-Weihnacht - 128 - Germany - erzgebirge - heimat - mundart - sachsen - volksmusik - weihnachten - weihnachtslieder
 http://stream.laut.fm/erzgebirgs-weihnacht.m3u
 #EXTINF:-1,Estereo Centro - 91.3 FM
 http://96.31.83.86:8041/stream/1/
-#EXTINF:-1,Estéreo Clásica
-https://streaming.radio.co/s0c06b7076/listen
+#EXTINF:-1,Estéreo Clásica (Tegucigalpa)
+https://streaming.radio.co:80/s0c06b7076/listen
+#EXTINF:-1,Estéreo Clásica FM 99.9 - Honduras - Copan Ruinas
+https://streaming.radio.co/s0c06b7076/low
+#EXTINF:-1,Estereo Genesis
+https://sp3.servidorrprivado.com:10930/;stream.mp3
+#EXTINF:-1,Estereo Genesis Radio
+https://sp3.servidorrprivado.com:10930/stream.mp3
+#EXTINF:-1,Estereo McIntosh Radio
+https://cdn2.castx.live:8018/stream
+#EXTINF:-1,Estéreo Metrópolis
+http://radio.worldkast.com:8016/stream/1/
 #EXTINF:-1,Estereo Metropolis 97.5 FM
 http://radio.worldkast.com:8016/stream
+#EXTINF:-1,Estereo Sula
+http://96.31.83.86:8068/stream/
 #EXTINF:-1,Estereo Sula 100.1 FM
 http://96.31.83.86:8068/
 #EXTINF:-1,Estereo Sula 100.1 FM
 http://96.31.90.115:8230/
+#EXTINF:-1,Estereo Sula 100.1 FM – 100.3 FM – San Pedro Sula – HN-CR
+http://96.31.83.86:8068/?DIST=TuneIn&TGT=TuneIn&maxServers=2&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzODI3MTAxMSwiaXNzIjoidGlzcnYifQ.Kn2lGVme6vIx79_TWIHCWoXB63nHzKvgLTEMhAJ2fDI
 #EXTINF:-1,EXA FM: Música Pop en Español e Inglés
 https://26283.live.streamtheworld.com/XHPSFMAAC.aac?n=6e006bf2de1054437633
+#EXTINF:-1,EXA FM: Música Pop en Español e Inglés
+https://27063.live.streamtheworld.com/XHPSFMAAC.aac
 #EXTINF:-1,Exclusively  Elton John  - 0 - The United Arab Emirates - classic rock - pop - pop rock - soft rock
 https://2.mystreaming.net/er/eltonjohn/icecast.audio
 #EXTINF:-1,Exclusively Elton John - 0 -  -
@@ -111,6 +205,14 @@ https://streaming.exclusive.radio/er/johndenver/icecast.audio
 https://streaming.exclusive.radio/er/johnleehooker/icecast.audio
 #EXTINF:-1,Exclusively Johnny Cash - 0 - The United Arab Emirates - country - country folk - country gospel - country pop - cowboy - gospel - rock n roll - rockabilly - traditional country
 https://streaming.exclusive.radio/er/johnnycash/icecast.audio
+#EXTINF:-1,Exclusively Nirvana Listen live
+https://streaming.exclusive.radio/er/nirvana/icecast.audio
+#EXTINF:-1,Expandiendo El Reyno De Dios Radio
+https://fps4.listen2myradio.com:2199/listen.php?ip=109.169.23.123\u0026port=10337\u0026type=s1
+#EXTINF:-1,Expandiendo El Reyno De Dios Radio
+https://fps4.listen2myradio.com:2199/listen.php?ip=109.169.23.123&ampampport=10337&ampamptype=s1
+#EXTINF:-1,Expandiendo El Reyno De Dios Radio
+https://fps4.listen2myradio.com:2199/listen.php?ip=109.169.23.123u0026port=10337u0026type=s1
 #EXTINF:-1,FLUX FM John Reed Radio - 0 -  -
 http://fluxfm.streamabc.net/flx-johnreedradio-mp3-320-7051829?sABC=6nqr6po9%230%23p177788soq53oq7osnp7n360r7o0r560%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792961721
 #EXTINF:-1,FLUX FM-Techno Underground - 0 -  -
@@ -121,35 +223,75 @@ http://streams.fluxfm.de/john-reed/mp3-128/audio/play.m3u
 http://streams.fluxfm.de/technoug/mp3-128/audio/play.m3u
 #EXTINF:-1,FM Fama - 97.9 FM
 https://s9.myradiostream.com/:46498/listen.mp3
-#EXTINF:-1,GCRadio
-https://vivo.miradio.in:7056/stream?type=http&nocache=83
+#EXTINF:-1,FM Fama 97.7 – 97.7 FM – San Pedro Sula – HN-CR
+https://s9.myradiostream.com/:46498/listen.mp3?nocache=1793056592
+#EXTINF:-1,Free FM 80s
+https://freefm80.radioca.st/stream?sid=1
+#EXTINF:-1,Free FM Classics
+https://xxdelgado.radioca.st/stream
+#EXTINF:-1,Free FM Gaita Venezuela
+https://gaita.radioca.st/stream
+#EXTINF:-1,Free FM Rock
+https://freefmrock.radioca.st/stream
+#EXTINF:-1,Free FM World
+https://rocafmadrid.radioca.st/stream
+#EXTINF:-1,Freedom 96.1 - Honduras - San Pedro Sula
+https://sonicpanel.us/8142/stream
+#EXTINF:-1,Galaxia Digital
+https://sonicpanelpro.com:8040/stream
+#EXTINF:-1,Galaxia Digital radio
+https://sonicpanelpro.com/8020/stream
 #EXTINF:-1,GCRadio
 https://vivo.miradio.in:7056/stream
+#EXTINF:-1,GCRadio
+https://vivo.miradio.in:7056/stream?type=http&nocache=83
+#EXTINF:-1,GCRadio – Tegucigalpa – HN-FM
+https://vivo.miradio.in:7056
+#EXTINF:-1,GD Dubai
+https://streaming.exclusive.radio/er/gratefuldead/icecast.audio
 #EXTINF:-1,GD Dubai
 https://streaming.exclusive.radio/er/gratefuldead/icecast.audio?n=4cc1c067dacd75ccecc8
+#EXTINF:-1,Getsemani Radio
+https://guri.tepuyserver.net/8082/stream
+#EXTINF:-1,Groove in Radio
+https://streams.radio.co/s14193ab17/listen
 #EXTINF:-1,Hi On Line World Radio - 320 - The Netherlands - 320kbps - african - ethnic - latin - latino - reggae - world music
 https://radio.lotustechnologieslk.net:2020/stream/hirufmgarden
 #EXTINF:-1,Hit Radio FFH - Weihnachtsradio - 47 -  -
 https://edge70.streamonkey.net/fhn-hitradion1
 #EXTINF:-1,Hit Radio N1 - Weihnachtsradio - 128 - Germany - christmas - nürnberg
 https://edge70.streamonkey.net/fhn-hitradion1weihnachten/stream/mp3
+#EXTINF:-1,Hits 1 Radio Listen live
+https://str3.openstream.co/1182?aw_0_1st.collectionid%3D4339%26stationId%3D4339%26publisherId%3D1206%26k%3D1793056181
 #EXTINF:-1,HouseBeats.fm - 192 - The Netherlands - club house - deep house - funky house - progressive house - soulful house - tech house - techno
 http://online.radiodifusion.net:1935/panam-hn/panam.stream/master.m3u8
+#EXTINF:-1,HRN
+https://streamdb8web.securenetsystems.net/cirrusencore/HRN
+#EXTINF:-1,HRNB SONAGUERA
+http://s3.myradiostream.com:12906/
 #EXTINF:-1,HRVC Radio
 http://stream.playerlive.info:8035/stream
-#EXTINF:-1,HRYW - Radio Panamericana 95.9 FM
-http://online.radiodifusion.net:8024
+#EXTINF:-1,HRVC Radio
+https://stream.playerlive.info:10978/HRVC.aac
+#EXTINF:-1,HRVC Radio Listen live
+https://stream.playerlive.info:8021/HRVC.aac
 #EXTINF:-1,HRYW 95.9 Radio Panamericana - Tegucigalpa
 http://online.radiodifusion.net:1935/panam-hn/panam.stream/master.m3u8?n=80743f2f55fbc2b3610b
+#EXTINF:-1,Ideal Fm 104.7
+https://www.idealfm104-7.com/hls/0/stream.m3u8
 #EXTINF:-1,Industrial Techno - 320 - The Russian Federation -
 http://79.120.12.130:8000/industrialtechno
 #EXTINF:-1,Inedital
 http://inedital.stream.laut.fm/inedital?t302=2026-10-25_21-54-55&uuid=7189c623-9441-eb12-e8ec-6e261cae625e
+#EXTINF:-1,inedital
+https://inedital.stream.laut.fm/inedital?t302=2026-10-27_00-19-23&uuid=b659dc52-dcc4-d8f9-a58c-9d47d79126d9
 #EXTINF:-1,Johnny Mathis - 0 - The United States Of America -
 https://2.mystreaming.net/er/johnnymathis/icecast.audio
 #EXTINF:-1,Joya FM
 https://radiojoya.stream.laut.fm/radiojoya
-#EXTINF:-1,Kairos 90.9 FM
+#EXTINF:-1,KAIROS FM
+http://c7.radioboss.fm:8255/KAIROSFM
+#EXTINF:-1,Kairos FM Listen live
 https://c7.radioboss.fm:18255/KAIROSFM
 #EXTINF:-1,Kapitał - 192 - Poland - ambient - comunity - techno
 https://khns.streamguys1.com/live
@@ -157,62 +299,146 @@ https://khns.streamguys1.com/live
 http://kinderweihnachtsradio.stream.laut.fm/kinderweihnachtsradio?t302=2026-10-25_21-55-31&uuid=fa6bcc10-31f5-14c3-a520-5ca862f2b840
 #EXTINF:-1,KIRN 670 AM - 0 - The United States Of America - ethnic
 https://edge07.streamonkey.net/fhn-gong971/stream/mp3
+#EXTINF:-1,KLOS-FM Listen live
+https://18373.live.streamtheworld.com/KLOSFMAAC.aac
+#EXTINF:-1,KpopHits Listen live
+https://kpophits.stream.laut.fm/kpophits?t302=2026-10-27_00-09-43&uuid=3e86a270-9ce0-8346-3c5b-e74939956b1c
 #EXTINF:-1,KRASSE WEIHNACHTEN   by rautemusik (rm.fm) - 192 - Germany - baladas - christmas - christmas music - classic hits - hits - klassik weihnachten christmas - pop - weihnachten
 https://rautemusik.stream25.radiohost.de/weihnachten?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTYyMDAzJmQ9MzJiY2M5ZWJmN2FkODk2NjVlNzA
-#EXTINF:-1,La Metro 99.5 FM
-https://s.emisoras.tv:2020/stream/metro
+#EXTINF:-1,La Ceiba en linea
+https://stream1.svrdedicado.org:7169/stream
+#EXTINF:-1,La Centro Radial
+https://26653.live.streamtheworld.com/MODERNA_SC
 #EXTINF:-1,La Nueva 91.3FM
 http://radioenhd.com:8042/
-#EXTINF:-1,La Voz de Suyapa
+#EXTINF:-1,LA RADIO GLOBAL
+https://sonicpanel.us/8022/stream
+#EXTINF:-1,La RED Radio
+https://servidor31.brlogic.com:7032/live
+#EXTINF:-1,La Top 102.9 Radio
+https://59d39900ebfb8.streamlock.net/top102/top102/playlist.m3u8
+#EXTINF:-1,La Top 107.7 radio
+https://59d39900ebfb8.streamlock.net/top107/top107/playlist.m3u8
+#EXTINF:-1,La Torre del Evangelio - Honduras - San Pedro Sula
+https://app.sonicpanelradio.com:8090/stream
+#EXTINF:-1,La Voz de Occidente radio
+http://s43.myradiostream.com:18530/
+#EXTINF:-1,la Voz de Suyapa 910 Radio
 https://streamingcwsradio30.com/8074/stream
+#EXTINF:-1,La Voz del Lago
+https://servidor35.brlogic.com:7002/live
 #EXTINF:-1,LandesWelle WeihnachtsWelle - 0 - Germany - christmas - christmas music - pop - rock
 https://rbx2.hnux.com/http://5984.cloudrad.io:8032/;stream.mp3
 #EXTINF:-1,laut.fm Radio-Weihnacht - 128 - Germany -
 https://radio-weihnacht.stream.laut.fm/radio-weihnacht?t302=2018-12-13 20-18-51&uuid=eb287bfb-fed0-4200-8702-c70ca537756b
 #EXTINF:-1,laut.fm SchneeweissFM - 128 - Germany - indie - pop
 http://schneeweissfm.stream.laut.fm/schneeweissfm?t302=2026-10-25_21-55-33&uuid=b65956af-e916-3c8e-49a3-a25673ccd95c
-#EXTINF:-1,Logos FM
+#EXTINF:-1,LHT FM 104.1
+https://ice26.securenetsystems.net/LHTFM
+#EXTINF:-1,Logos FM – 104.9 FM – San Pedro Sula – HN-CR
+http://stream.playerlive.info:8023/
+#EXTINF:-1,Logos FM 104.9 - Honduras - San Pedro Sula
 https://stream.playerlive.info:8023/stream
-#EXTINF:-1,Logos FM - 104.9 FM
-http://stream.playerlive.info:8023/stream
+#EXTINF:-1,LOGOS FM 1049
+https://stream.playerlive.info:8016/logosfm.aac
+#EXTINF:-1,Los Katrachos Radio – San Pedro Sula – HN-CR
+https://sonicpanel.us/8086/stream
+#EXTINF:-1,Magic 107.5 FM Radio
+https://dattavolt.com/8290/stream
 #EXTINF:-1,MAGIC CHRISTMAS - 128 - Germany - christmas - kerstliedjes - noel-music - weihnachtslieder - xmas
 https://radio.guventechnology.com:7003//stream/radyomarin
+#EXTINF:-1,Maxstreme Radio
+http://www.listen2myradio.com/
+#EXTINF:-1,Mazaya FM radio
+https://streema.com/radios/play/70903
+#EXTINF:-1,Mc Stereo San Francisco Olanchito Radio
+https://radios0790.vegamultimedioshn.com:8456/stream
+#EXTINF:-1,mega-live
+https://mega-live.net:2053/live.mp3
 #EXTINF:-1,Melodic House & Techno @ Technolovers.FM (Chillout -  Beach -  Festival -  Sundowner -  Relax -  Ibiza -  Sea -  Ocean Music -   126 -  128 -  124 Beats per Minute  -  BPM) - 192 - Germany -
 https://0nlineradio.stream13.radiohost.de/technolovers-melodic-house-techno?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTYyMDM1JmQ9ZDMwMzZlOGIxMTJlZTIxMmIxNDU
 #EXTINF:-1,Melodic House & Techno @ Technolovers.FM (Chillout -  Beach -  Festival -  Sundowner -  Relax -  Ibiza -  Sea -  Ocean Music -  Beachclub -  Cocktailbar -  2024 -  2025 -  2026 Future Rave 126 -  128 -  124 Beats per Minute  -  BPM) - 192 - Germany - # - beach - beachclub - chill - chillout - chillout+lounge - dj remix - electro - electro techno - electronic - festival - lounge - melodic house - melodic house & techno - melodic techno - pool beach bar - rave - relax - sea sounds - techno
 https://0nlineradio.stream13.radiohost.de/technolovers-melodic-house-techno?ref=radiobrowser-2&upd-meta&upd-scheme=https&_art=dD0xNzkyOTYyMDM1JmQ9ZDMwMzZlOGIxMTJlZTIxMmIxNDU
 #EXTINF:-1,MESÍAS RADIO HONDURAS
 http://stm1.ifantasy.com.br:7454
+#EXTINF:-1,Mi Dios Es Real FM 99.5 - Honduras - Sonaguera
+https://strcdn.klm99.com/8078/stream
 #EXTINF:-1,Mi Restauración Radio
 https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcStY4BECIDVN3_eD8wzjPP60U8ig1DkZ06LUw
+#EXTINF:-1,Momentos
+https://26563.live.streamtheworld.com/MOMENTOS_SC
+#EXTINF:-1,Momentos radio
+https://27403.live.streamtheworld.com/MOMENTOS_SC?dist=onlineradiobox
+#EXTINF:-1,Música504 Radio
+http://perseus.shoutca.st:8265/
+#EXTINF:-1,Musicon FM
+http://stream.playerlive.info:8083/
 #EXTINF:-1,MyNoise Space Odyssey - 160 - Belgium - ambient - ambient and relaxation music - ambient techno
 https://edge17.streamonkey.net/fhn-n904beat/stream/mp3
 #EXTINF:-1,Newtown Radio - 192 - The United States Of America - dance - disco - electronic - experimental - hip-hop - house - metal - pop - techno - world
 https://a1.cdn.jetstre.am/sz/VDO-X-404.mp3
+#EXTINF:-1,NUEVA VISIÓN 88.3 FM
+http://159.69.43.96:9304/
+#EXTINF:-1,NUEVA VISIÓN 88.3 FM
+http://159.69.43.96:9304/;
+#EXTINF:-1,Omega Stereo 100.3 FM
+https://5caf24a595d94.streamlock.net:1937/8142/8142/playlist.m3u8
+#EXTINF:-1,Omega Stereo 100.3 FM – 100.3 FM – Tegucigalpa – HN-FM
+http://cast4.my-control-panel.com:8130/stream?type=http&nocache=17
 #EXTINF:-1,Ostseewelle - Weihnachts Hits - 0 -  -
 http://irmedia.streamabc.net/irm-oswweihnachtshits-mp3-128-1406873?sABC=6nqr6ppn%230%23p177788soq53oq7osnp7n360r7o0r560%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792961738
+#EXTINF:-1,Otoro Radio (Intibucá)
+http://stream.playerlive.info:8089/live.aac
 #EXTINF:-1,Phever Dublin - 192 - Ireland - dance - house - techno
 https://edge17.streamonkey.net/fhn-pirateradio/stream/mp3
 #EXTINF:-1,Pobre Johnny - 64 - Argentina - rock argentino - rock en español
 https://stream4.suenas.net/pobrejohnny
+#EXTINF:-1,Positively Rock Listen live
+https://streaming.positivity.radio/pr/rock/icecast.audio
 #EXTINF:-1,PURINGLA RADIO
 https://stm1.srvif.com:7166/listen.m3u?sid=1
+#EXTINF:-1,Puringla Radio - Honduras - Santiago de Puringla
+https://stm1.srvif.com:7166/;
 #EXTINF:-1,Queens of Techno - 0 - Germany -
 https://sunsl.streamabc.net/sunsl-technoqueens-mp3-128-5953511?sABC=6nqr6ppn%230%237s00sr71s506532pp64o899956o6326q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792961738
 #EXTINF:-1,R.SA - Das Schnarchnasenradio - 0 - Germany - calm
 http://rsa.streamabc.net/regc-rsasachsen60erold5866133-mp3-192-1592541?sABC=6nqr6ppo%230%23p177788soq53oq7osnp7n360r7o0r560%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1792961739
 #EXTINF:-1,R.SA Das Schnarchnasenradio - 0 - Germany - greatest hits - r.sa - relax - relaxing - variety - waving
 http://streams.rsa-sachsen.de/rsa-schnarchnase/mp3-192/streams.rsa-sachsen.de/play.m3u
+#EXTINF:-1,Radio 504 HN
+https://app.sonicpanelradio.com/8070/stream
+#EXTINF:-1,Radio 504 HN radio
+https://sonicpanel.us/8054/stream
+#EXTINF:-1,Radio 94 Su (Tegucigalpa)
+https://ice42.securenetsystems.net:80/94SUFM
+#EXTINF:-1,Radio Activa (San Pedro Sula)
+https://www.radiojar.com/g/404/
 #EXTINF:-1,Radio Actualidad
 https://sp3.servidorrprivado.com/8042/stream
+#EXTINF:-1,Radio America
+http://26563.live.streamtheworld.com/AMERICA_SC
 #EXTINF:-1,Radio América
 https://27443.live.streamtheworld.com/AMERICAAAC_SC
 #EXTINF:-1,Radio America  94.7 Tegucigalpa
+https://provisioning.streamtheworld.com/pls/AMERICA.pls
+#EXTINF:-1,Radio America  94.7 Tegucigalpa
 https://provisioning.streamtheworld.com/pls/AMERICA.pls?n=c161cb494e40f8c53edf
+#EXTINF:-1,Radio América – Puerto Cortez – HN-CR
+https://24273.live.streamtheworld.com/AMERICAAAC_SC?pname=StandardPlayerV4&dist=triton-web
+#EXTINF:-1,Radio América (San Pedro Sula)
+https://24233.live.streamtheworld.com/AMERICA_SC
+#EXTINF:-1,Radio América 94.7 FM radio
+https://27403.live.streamtheworld.com/AMERICAAAC.aac?dist=onlineradiobox
+#EXTINF:-1,Radio America 94.7 Tegucigalpa
+http://24493.live.streamtheworld.com/AMERICA_SC
+#EXTINF:-1,Radio Amor De Cristo – HN
+https://dattavolt.com:7106
 #EXTINF:-1,Radio Auerhahn - 128 - Germany -
 https://stream.laut.fm/radio-auerhahn.m3u
 #EXTINF:-1,Radio Aurora 104.5 FM Siguatepeque
 https://streaming.brol.tech/rtfmlounge
+#EXTINF:-1,Radio Baluarte
+http://shaincast.caster.fm:46180/listen.mp3
 #EXTINF:-1,Radio Becerra FM
 https://cloudstream2036.conectarhosting.com/8222/stream
 #EXTINF:-1,Radio Brocken - Weihnachtsradio - 0 -  -
@@ -235,144 +461,394 @@ http://79.120.39.202:8002/mintechno
 http://79.120.77.11:8000/techno
 #EXTINF:-1,radio caprice dark Techno HQ - 320 - The Russian Federation - dark techno - techno
 http://79.111.14.76:8000/darktechno
+#EXTINF:-1,Radio Caribe radio
+https://radio.securenetsystems.net/cwa/CARIBE
 #EXTINF:-1,Radio Centro 640 AM
 https://ice42.securenetsystems.net/CENTRO
 #EXTINF:-1,Radio Choluteca
 https://ice42.securenetsystems.net/CHOLUTEC
+#EXTINF:-1,Radio Conquistadores Para Cristo Honduras
+https://castlive.stream/8062/stream
+#EXTINF:-1,Radio Cortes
+https://cortesfm-zikoxweb.radioca.st/stream/1/
+#EXTINF:-1,Radio Cristiana Internacional
+https://bendicionradio.stream.laut.fm/bendicionradio
 #EXTINF:-1,Radio Cristiana Rio de Dios
 http://104.247.73.128:8004/stream
 #EXTINF:-1,Radio Destellos de Luz
 http://www.radiodestellosdeluz.com/web/
+#EXTINF:-1,Radio Digitalia MUSICA ITALIANA Listen live
+https://radiodigitalia-musicaitaliana.stream.laut.fm/radiodigitalia-musicaitaliana?t302=2026-10-27_00-09-44&ref=radiode&uuid=bbaf655c-67f9-1513-02b9-4ceddb5667e8
+#EXTINF:-1,Radio Dios Te Ve – HN-SB
+https://s.emisoras.tv:2020/stream/diosteve
+#EXTINF:-1,Radio Dios Te Ve radio
+https://s.emisoras.tv:8081/diostevetv/index.m3u8
 #EXTINF:-1,Radio Dresden - Weihnachtsradio - 128 - Germany - christmas
 https://edge17.radio.radiodresden.de/radiodresden-weihnachten/stream/mp3
 #EXTINF:-1,Radio EDC
+http://stm1.mediospro.com:7458/;
+#EXTINF:-1,Radio EDC – Ciudad Choluteca – HN-CH
 http://stm1.mediospro.com:7458/
+#EXTINF:-1,Radio El Mundo 90.5 FM – 90.5 FM – San Pedro Sula – HN-CR
+https://sonicpanel.us/8028/stream
 #EXTINF:-1,Radio Estacion Techno - 0 - Peru - dance - electronica - techno
 https://edge17.streamonkey.net/fhn-radiof945
+#EXTINF:-1,Radio Estereo Sula
+http://96.31.90.115:8230/stream.mp3
 #EXTINF:-1,Radio Estereo Sula 100.1 FM
 http://96.31.83.86:8068/?n=dd88c4dc1b1801240ed1
+#EXTINF:-1,Radio Estereo Sula 100.1 FM
+http://96.31.90.115:8230/;
+#EXTINF:-1,Radio Fabulosa 1021
+http://aliasdns.info:6009/live
+#EXTINF:-1,RADIO FÉNIX INTERNACIONAL
+http://listen.usuarios.space:8036/live
+#EXTINF:-1,Radio Fenix Internacional
+https://listen.usuarios.space/radiofenix/
 #EXTINF:-1,Radio Fraternidad
 https://sh1.radioonlinehd.com:8029/stream?_=1&_mp3=
 #EXTINF:-1,Radio Free Dishnuts (RFD) - 320 - The United States Of America - comedy - otr - satellite - talk - technology - w0kie
 http://uddle.com/dishnuts/rfd2.m3u
+#EXTINF:-1,Radio Freedom 96.1
+https://sonicpanel.us/8142/;
+#EXTINF:-1,Radio Girasol
+https://stream.playerlive.info:8037/live.aac
+#EXTINF:-1,Radio Globo (Tegucigalpa)
+http://aliasdns.info:8016/
 #EXTINF:-1,Radio Globo Honduras
 http://192.99.99.1:8016/
 #EXTINF:-1,Radio HRN - 92.9 FM
 https://ice42.securenetsystems.net/HRN?playSessionID=D3642942-E877-F9EB-B55F524F76935FE0
-#EXTINF:-1,Radio HRN 92.9 FM
-https://ice42.securenetsystems.net/HRN
+#EXTINF:-1,Radio HRN (Tegucigalpa)
+https://ice42.securenetsystems.net:80/HRN
 #EXTINF:-1,Radio HRN La Voz de Honduras
 https://ice42.securenetsystems.net/HRN?n=33bcdf7614145429110f
+#EXTINF:-1,Radio Ilusion Choluteca 107.5
+http://s.emisoras.tv:8050/stream/
+#EXTINF:-1,Radio Infinita FM
+https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/639b791cea22540890cd1d8b/playlist.m3u8?aid=53bc2bcae41e2d9c662e1ba7&pid=7ZbOJbwd852RLG3C7uAGmf0N5mwrWFbo&sid=DmH6TMQFG1wNl8vYLPIl6Nlygwi8x8mz&uid=uZK2crER36ggi4lvTNI6y4T6qf3Bpmi6&es=us-b4-p-e-zs14-audio.cdn.mdstrm.com&ote=1793143178956&ot=BeB7LkHpxG8g9Mx5b-GZcQ&proto=https&pz=us&cP=128000&awCollectionId=53bc2bcae41e2d9c662e1ba7&liveId=639b791cea22540890cd1d8b&listenerId=uZK2crER36ggi4lvTNI6y4T6qf3Bpmi6
+#EXTINF:-1,Radio Infinita Honduras
+https://streams.radio.co/see730c7ab/listen
+#EXTINF:-1,Radio Internacional La Hondureña
+http://rih.usuarios.space:8001/live
+#EXTINF:-1,Radio Internacional La Hondureña
+https://stream2.mcvhost.com/rih/
+#EXTINF:-1,Radio Jehova es mi Pastor – Cololaca – HN-LE
+https://server.streamingradios.net:7011
+#EXTINF:-1,Radio La Kalle
+https://sonicpanelpro.com/8032/stream/
+#EXTINF:-1,Radio La Respuesta es Jesucristo
+http://stream.playerlive.info:8011/live.aac
+#EXTINF:-1,Radio La Torre del Evangelio
+https://app.sonicpanelradio.com/8090/stream
+#EXTINF:-1,Radio La Torre del Evangelio
+https://app.sonicpanelradio.com/8352/stream
+#EXTINF:-1,Radio La Torre del Evangelio radio
+https://sonicpanel.us/8056/stream
+#EXTINF:-1,Radio La Voz De Occidente 92.3 FM Listen live
+https://s43.myradiostream.com/:18530/stream/1/
+#EXTINF:-1,Radio Mahanaim
+https://app.sonicpanelradio.com/8052/stream
 #EXTINF:-1,Radio Mahanaim
 https://listen.radioking.com/radio/477005/stream/533312
+#EXTINF:-1,Radio Mahanaim radio
+https://radiohd.us/8014/stream
+#EXTINF:-1,Radio Maná del Cielo Olanchito
+https://27403.live.streamtheworld.com/SUPER100AAC.aac
+#EXTINF:-1,Radio Maná del Cielo Olanchito
+https://radios0790.vegamultimedioshn.com:8122/;stream.nsv
+#EXTINF:-1,Radio Maná del Cielo Olanchito
+https://radios0790.vegamultimedioshn.com:8122/stream
+#EXTINF:-1,Radio Maná del Cielo Olanchito – 104.7 FM – Olanchito – HN-YO
+https://dattavolt.com:7048
+#EXTINF:-1,Radio Maria Honduras
+http://dreamsiteradiocp2.com:8012/stream/
 #EXTINF:-1,Radio Marzahn - 128 - Germany - local news - local radio - mainstream - news - pop
 http://radio-marzahn.stream.laut.fm/radio-marzahn?t302=2026-10-25_21-55-41&uuid=f8f67f7b-88fe-8091-b3f1-49010763e228
 #EXTINF:-1,Radio Marzahn - 128 - Germany - mainstream - news - oldies - pop - sir.robo media
 https://radio-marzahn.stream.laut.fm/radio-marzahn?t302=2026-10-25_21-55-40&uuid=a641863d-d3cc-cdb0-f3d8-6b26fc10cf1b
+#EXTINF:-1,Radio Mass
+http://radio.worldkast.com:8432/stream;
+#EXTINF:-1,Radio Metro 99.5 FM - Honduras - Choluteca
+https://s.emisoras.tv:2020/stream/metro
 #EXTINF:-1,Radio Mi Restauración
 https://ssl.voxservidor.com:7048/index.html?sid=1
 #EXTINF:-1,Radio Moderna
 http://27443.live.streamtheworld.com/MODERNA.mp3
+#EXTINF:-1,Radio Moderna
+https://27583.live.streamtheworld.com/MODERNAAAC.aac
+#EXTINF:-1,Radio Moderna
+https://provisioning.streamtheworld.com/pls/MODERNAAAC.pls
+#EXTINF:-1,Radio Moderna – 800 AM – San Pedro Sula – HN-CR
+https://26563.live.streamtheworld.com/MODERNAAAC_SC?pname=StandardPlayerV4&dist=triton-web
+#EXTINF:-1,Radio Moderna 820 AM radio
+https://24273.live.streamtheworld.com/MODERNAAAC.aac?dist=onlineradiobox
+#EXTINF:-1,Radio Moderna Honduras
+https://player.listenlive.co/28611
+#EXTINF:-1,Radio Momentos Online
+https://player.listenlive.co/49391
 #EXTINF:-1,Radio Norte 104.1 FM
 https://ice42.securenetsystems.net/NORTE
+#EXTINF:-1,Radio Olanchito 92.9
+http://stream.playerlive.info:8207/stream
 #EXTINF:-1,RADIO ONDAS DEL ULUA
 http://stream.playerlive.info:8287/ondas.aac
+#EXTINF:-1,RADIO ONDAS DEL ULUA
+https://5cefcbf58ba2e.streamlock.net:543/panam-hn/panam.stream/playlist.m3u8
+#EXTINF:-1,Radio Oro Stereo radio
+http://orostereofm.com/
+#EXTINF:-1,Radio País radio
+https://rad-net.com/Pais/123/icecast.audio
+#EXTINF:-1,Radio Panamericana – Tegucigalpa – HN-FM
+http://online.radiodifusion.net:8024
+#EXTINF:-1,Radio Panamericana (Tegucigalpa)
+http://online.radiodifusion.net:8024/stream/1/
+#EXTINF:-1,Radio Paraiso
+https://stream.playerlive.info:8122/paraiso.aac
+#EXTINF:-1,Radio Progreso
+https://streamingcwsradio30.com:7045/stream?type=http&ampnocache=102
+#EXTINF:-1,Radio Progreso
+https://streamingcwsradio30.com:7045/stream?type=http&nocache=102
+#EXTINF:-1,Radio Progreso
+https://streamingcwsradio30.com:7045/stream?type=httpu0026nocache=102u00261600459029128
+#EXTINF:-1,Radio Progreso - Honduras - El Progreso
+https://streamingcwsradio30.com:7045/stream/;
 #EXTINF:-1,Radio Progreso (Honduras)103.3 FM
 https://streamingcwsradio30.com:7045/stream
+#EXTINF:-1,Radio Progreso 103.3 FM radio
+https://streamingcwsradio30.com:7045/stream?type=http\u0026nocache=102\u00261600459029128
+#EXTINF:-1,Radio Progreso, 103.3 FM Listen live
+https://streamingcwsradio30.com:7045/stream?type=http&nocache=102&1600459029128
+#EXTINF:-1,Radio Progreso, Yoro
+https://streamingcwsradio30.com:7045/stream?type=http&ampampnocache=102&ampamp1600459029128
 #EXTINF:-1,Radio Québec International -- RQI2 : The Pioneers - 128 - Canada - ethnic - folk - pop
 https://s35.derstream.net/reeperbahn.mp3
+#EXTINF:-1,Radio Ranchera 102.5 FM - Honduras - Tocoa
+https://stream.playerlive.info:8051/live.aac
+#EXTINF:-1,Radio Ranchera FM 102.9 - Honduras - Olanchito
+https://stream.playerlive.info:8140/ranchera.aac
+#EXTINF:-1,Radio Rebaño De Jesucristo
+http://app.sonicpanelradio.com/8246/stream
 #EXTINF:-1,RADIO Reeperbahn - 192 - Germany - hits - top 40
 http://mp3.radio-reeperbahn.de/reeperbahn.mp3
 #EXTINF:-1,RADIO Reeperbahn Weihnachten - 192 - Germany - weihnachten - xmas
 https://s35.derstream.net/reeperbahn-ch3.mp3
+#EXTINF:-1,Radio Rhema 980 AM radio
+https://5e85d90130e77.streamlock.net/6010/ngrp:6010_all/playlist.m3u8
+#EXTINF:-1,Radio Rock N Pop
+https://streamdb3web.securenetsystems.net/v5/index.cfm?stationCallSign=ROCKNPOP
+#EXTINF:-1,Radio Roland Listen live
+https://ffn.stream15.radiohost.de/radioroland_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzkzMDU2NDgzJmQ9Zjk5ZDFmMDczNDIyYWRjMTE2ZjU
 #EXTINF:-1,Radio san Miguel
 http://stm1.ifantasy.com.br:7020
 #EXTINF:-1,Radio San Pedro
-https://27403.live.streamtheworld.com/SANPEDRO_SC
-#EXTINF:-1,Radio San Pedro
 https://24273.live.streamtheworld.com/SANPEDRO_SC
+#EXTINF:-1,Radio San Pedro
+https://27403.live.streamtheworld.com/SANPEDRO_SC
+#EXTINF:-1,Radio San Pedro – 1360 AM – Tegucigalpa – HN-FM
+https://24233.live.streamtheworld.com/SANPEDROAAC_SC?pname=StandardPlayerV4&dist=triton-web
+#EXTINF:-1,Radio San Pedro (RSP)
+http://27403.live.streamtheworld.com/SANPEDRO.mp3
 #EXTINF:-1,Radio San Pedro 88.9 FM
 http://27323.live.streamtheworld.com/SANPEDRO.mp3
+#EXTINF:-1,Radio San Pedro 88.9 FM radio
+https://26653.live.streamtheworld.com/SANPEDROAAC.aac?dist=onlineradiobox
+#EXTINF:-1,Radio San Pedro evangelio
+https://stream1.svrdedicado.org:7169/
+#EXTINF:-1,Radio San Pedro evangelio
+https://stream1.svrdedicado.org:7169/;
+#EXTINF:-1,Radio San Pedro Honduras
+https://player.listenlive.co/28621
+#EXTINF:-1,Radio San Pedro Listen live
+https://24273.live.streamtheworld.com/SANPEDROAAC.aac
 #EXTINF:-1,Radio Santa Barbara (sbstereo)
 http://stream.playerlive.info:8285/sb.aac
-#EXTINF:-1,Radio Satélite
-https://ice42.securenetsystems.net/SATELITE
+#EXTINF:-1,Rádio Santa Bárbara FM 95,9 Listen live
+https://servidor36-4.brlogic.com:8474/live
+#EXTINF:-1,Radio Sapientia 94.4 FM Listen live
+https://www.radiosapientia.com/live
+#EXTINF:-1,Radio Satélit 104.5 FM
+https://azuracast.dataserv.cc/listen/hallel_radio/radio.mp3
+#EXTINF:-1,Radio Satélite – La Ceiba – HN-AT
+https://ice42.securenetsystems.net/SATELITE?playSessionID=605897C4-9D09-FAAF-3A2030E1F991CFC0
+#EXTINF:-1,Radio Satelite 104.1FM
+https://streamdb3web.securenetsystems.net/v5/index.cfm?stationCallSign=SATELITE
+#EXTINF:-1,Radio Satélite 104.5 FM
+http://ice42.securenetsystems.net/SATELITE
 #EXTINF:-1,Radio Satélite en directo
 https://ice42.securenetsystems.net/SATELITE?
+#EXTINF:-1,Radio Satélite radio
+https://streamdb3web.securenetsystems.net/cirrusencore/SATELITE
 #EXTINF:-1,radio SAW-Weihnachten - 0 - Germany - christmas - christmas music - weihnachten - x-mas
 https://vmg.streamabc.net/117-weihnachten-mp3-192-2256008?sABC=6nqr6ppr%230%237s00sr71s506532pp64o899956o6326q%23enqvb-oebjfre&aw_0_1st.playerid=radio-browser&amsparams=playerid:radio-browser;skey:1792961742
+#EXTINF:-1,Radio SCAN 106.7 FM
+http://aliasdns.info:8750/;
+#EXTINF:-1,Radio Scan Fm
+http://aliasdns.info:8750/stream.mp3
+#EXTINF:-1,Radio Solo Exitos radio
+https://sonicpanel.us/8150/stream
+#EXTINF:-1,Radio Stereo Ceiba
+https://player.listenlive.co/44181
+#EXTINF:-1,Radio Stereo El Agua Cristalina Olanchito
+https://radios0790.vegamultimedioshn.com:8112/;stream.nsv
+#EXTINF:-1,Radio Stereo El Agua Cristalina Olanchito
+https://radios0790.vegamultimedioshn.com:8112/stream
+#EXTINF:-1,Radio Stereo Luz Descombros Jutiapa
+https://radios0790.vegamultimedioshn.com:8126/;stream.nsv
+#EXTINF:-1,Radio Stereo Vision FM
+http://radio.worldkast.com:8034/stream
+#EXTINF:-1,Radio Suave FM
+https://streamdb3web.securenetsystems.net/v5/index.cfm?stationCallSign=SUAVE
 #EXTINF:-1,Radio Technis - 192 - Greece -
 https://www.radiotechnis.gr/player-v2/?pl=vlc&c=%CF%81%CE%B1%CE%B4%CE%B9%CF%8C%CF%86%CF%89%CE%BD%CE%BF%20%CF%84%CE%AD%CF%87%CE%BD%CE%B7%CF%82
 #EXTINF:-1,Radio Teddy - Weihnachtslieder - 0 - Germany - children - christmas music - kids
 http://irmedia.streamabc.net/irm-rtweihnachtslieder-mp3-128-1989390?sABC=6nqr6ppr%231%23cynl.zc3%23jro&aw_0_1st.playerid=web&amsparams=playerid:web;skey:1792961742
+#EXTINF:-1,Radio Tiempo
+https://27443.live.streamtheworld.com/VALLEAAC.aac
 #EXTINF:-1,Radio todamax - 128 - Germany - covers - electronic - guitar - heavy metal - metal - ndw - pop - punk - techno - thrash metal
 http://radioton.stream24.radiohost.de/radioton-hn_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkyOTYyMDQzJmQ9NGYyN2MyNDI3NWU3NjY1ZjFlZWU
-#EXTINF:-1,Radioactiva 99.7 FM
-https://www.radiojar.com/g/404/
+#EXTINF:-1,Radio Universal
+http://27443.live.streamtheworld.com/UNIVERSAL.mp3
+#EXTINF:-1,Radio Valle (Choluteca)
+https://26573.live.streamtheworld.com/VALLE_SC
+#EXTINF:-1,Radio Valle radio
+https://26653.live.streamtheworld.com/VALLEAAC.aac?dist=onlineradiobox
+#EXTINF:-1,Radio Visión Cristiana
+http://server1.streamingradio.online:7180/stream/
+#EXTINF:-1,Radio W105
+https://sonicpanel.us/8140/stream
+#EXTINF:-1,Radio XY (San Pedro Sula)
+https://ice42.securenetsystems.net:80/XY905
+#EXTINF:-1,Radio XY 107.3
+http://ice42.securenetsystems.net/XY1073
+#EXTINF:-1,Radio XY 90.5
+https://ice42.securenetsystems.net/XY905?playSessionID=DA71664A-E805-236D-13D7A580498D3DE1
+#EXTINF:-1,Radio XY 90.5
+https://streamdb3web.securenetsystems.net/v5/index.cfm?stationCallSign=XY905
+#EXTINF:-1,radio-skala Listen live
+https://radio-skala.stream.laut.fm/radio-skala?t302=2026-10-27_00-09-44&ref=radiode&uuid=7d0a859a-10da-4120-d169-e27c9c66724a
 #EXTINF:-1,RadioMix AQP (Dj Ethamx) - 0 - Peru - 12" - alternative pop - dj mixes - pop dance - pop rock - techno
 http://stream.laut.fm/radioohnenamen.m3u
 #EXTINF:-1,Radiorecord.RU /techno - 0 - The Russian Federation - techno
 https://radiorecord.hostingradio.ru/techno96.aacp
+#EXTINF:-1,RadioTegucigalpa live brazil
+https://stream2.svrdedicado.org/8182/stream
+#EXTINF:-1,Rama
+https://streamdb3web.securenetsystems.net/ce/ROCKNPOP
+#EXTINF:-1,RauteMusik - Oriental Listen live
+https://rautemusik.stream48.radiohost.de/oriental?upd-meta&upd-scheme=https&_art=dD0xNzkzMDU2NDg0JmQ9NDBjN2EzYjZjZTJmNzM5YzY1MTA
 #EXTINF:-1,RauteMusik - TECHNO - 192 - Germany - acid - acidcore - dark techno - electro - electronic - hard techno - melodic house - melodic house & techno - techno
 https://rautemusik.stream37.radiohost.de/rautemusik-techno_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTYyMDQ0JmQ9ZmZlNDg5ZTEyMDZmYjlmNGYyNTI
+#EXTINF:-1,rdg line news
+https://stream2.svrdedicado.org:7160/
+#EXTINF:-1,rdg line news
+https://stream2.svrdedicado.org:7160/;
 #EXTINF:-1,RDS Radio 88.9 FM
 https://stream.playerlive.info:8058/rds.aac
 #EXTINF:-1,Record Minimal - 0 - The Russian Federation - minimal - minimal tech house - minimal techno - tech house
 http://31.132.209.82:8000/TechnoRed
-#EXTINF:-1,Rock and Pop
-https://ice42.securenetsystems.net/ROCKNPOP
+#EXTINF:-1,RHC 96.7 FM
+https://sonicpanelpro.com:8048/
+#EXTINF:-1,roadfmdominusventus112233 Listen live
+https://roadfmdominusventus112233.stream.laut.fm/roadfmdominusventus112233?t302=2026-10-27_00-09-41&ref=radiode&uuid=86e15e51-d6f6-c24b-bbc6-e41c596b6238
+#EXTINF:-1,Rock and Pop – La Ceiba – HN-AT
+https://ice42.securenetsystems.net/ROCKNPOP?playSessionID=62F450D1-A4C2-E843-D29D2652A639FC9E
 #EXTINF:-1,ROCK N POP
 https://ice42.securenetsystems.net/ROCKNPOP?n=d00f7049ec3942072778
 #EXTINF:-1,Rock N Pop - 92.3 FM
 http://ice42.securenetsystems.net/ROCKNPOP
 #EXTINF:-1,Rock n PoP 92.3 FM Tegucigalpa
 https://ice42.securenetsystems.net/ROCKNPOP?playSessionID=3536D3E3-0240-89D5-ED2D45F92B5A4D00
+#EXTINF:-1,Rockboga Alternative Indie Radio
+https://a6.asurahosting.com:8160/radio.mp3
 #EXTINF:-1,Rockhuhn - 128 - Austria -
 http://rockhuhn.stream.laut.fm/rockhuhn?t302=2026-10-25_21-55-44&uuid=20d30fd2-57da-2363-ee7a-caeceaa22028
+#EXTINF:-1,Roka FM – Santa Rosa de Copán – HN-CP
+http://stream.playerlive.info:8075/
 #EXTINF:-1,RPR1. Weihnachtslieder - 0 - Germany - christmas - weihnachten - weihnachtslieder
 https://audiotainment-sw.streamabc.net/atsw-weihnachten-mp3-128-8467879?sABC=6nqr6pq0%230%237s00sr71s506532pp64o899956o6326q%23enqvboebjfre&aw_0_1st.playerid=radiobrowser&amsparams=playerid:radiobrowser;skey:1792961744
 #EXTINF:-1,RPR1.Weihnachtslieder - 0 -  -
 http://audiotainment-sw.streamabc.net/atsw-weihnachten-aacplus-64-8251328?sABC=6nqr6pq1%230%23p177788soq53oq7osnp7n360r7o0r560%23gjy&aw_0_1st.playerid=twl&amsparams=playerid:twl;skey:1792961745
+#EXTINF:-1,San Pedro
+https://27443.live.streamtheworld.com/SANPEDRO.mp3
+#EXTINF:-1,SCAN
+http://aliasdns.info:8750/
 #EXTINF:-1,SchlagerPlanet Radio - 100% Weihnachtsschlager - 0 -  -
 http://regiocast.streamabc.net/regc-schlagerplanetevent018872124-mp3-192-6303994?sABC=6nqr6pq0%230%23p177788soq53oq7osnp7n360r7o0r560%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792961744
 #EXTINF:-1,Schwany Weihnacht - 320 - Germany - volksmusik - weihnachten
 https://weihnachtsradio.spcast.eu/stream?time=1792961746
 #EXTINF:-1,Schwany Weihnacht http - 320 - Germany - weihnachten
 https://weihnachtsradio.spcast.eu/stream?time=1700396054
-#EXTINF:-1,Stereo Azul FM
-https://18533.live.streamtheworld.com/ESTEREOAZULAAC_SC
+#EXTINF:-1,Stereo Amor
+https://sonic.globalstream.pro/8074/stream
 #EXTINF:-1,Stereo Azul FM
 https://16603.live.streamtheworld.com/ESTEREOAZULAAC_SC
+#EXTINF:-1,Stereo Azul FM
+https://18533.live.streamtheworld.com/ESTEREOAZULAAC_SC
+#EXTINF:-1,Stereo Azul FM – Tegucigalpa – HN-FM
+https://14103.live.streamtheworld.com/ESTEREOAZULAAC_SC?pname=StandardPlayerV4&dist=triton-web
+#EXTINF:-1,Stereo Ceiba
+https://27403.live.streamtheworld.com/RADIO_CEIBAAAC.aac
+#EXTINF:-1,Stereo Ceiba 99.9 - La Ceiba
+https://provisioning.streamtheworld.com/pls/RADIO_CEIBAAAC.pls
 #EXTINF:-1,Stereo Ceiba 99.9 - La Ceiba
 https://provisioning.streamtheworld.com/pls/RADIO_CEIBAAAC.pls?n=29479b888d9510467856
+#EXTINF:-1,Stereo Dimensión - La 96
+https://rr5100.globalhost1.com:7328/stream
+#EXTINF:-1,Stereo Exitos
+https://ice42.securenetsystems.net/EXITOS?playSessionID=DE4AB55C-3E6E-441E-9B34F2EEA7C50981
 #EXTINF:-1,Stereo Exitos 88.1 FM
-https://ice42.securenetsystems.net/EXITOS
+https://stream.playerlive.info:8060/envivo.aac
+#EXTINF:-1,Stereo Exitos 88.1 FM – 88.1 FM – Tegucigalpa – HN-FM
+https://ice42.securenetsystems.net/EXITOS?playSessionID=DCB2F414-0416-1D93-2549CA2537F8A08C
+#EXTINF:-1,Stereo Exitos 88.1 Tegucigalpa
+http://ice42.securenetsystems.net/EXITOS
 #EXTINF:-1,Stereo Exitos 88.1 Tegucigalpa
 http://ice42.securenetsystems.net/EXITOS?n=db60e6e8e8a315cd6a20
+#EXTINF:-1,Stereo Exitos radio
+https://streamdb3web.securenetsystems.net/ce/EXITOS
 #EXTINF:-1,Stereo Fama
 https://s9.myradiostream.com/:46498/listen.mp3?nocache=1671094650
+#EXTINF:-1,Stereo Fiel Radio
+https://stream.playerlive.info:8091/fiel.aac
+#EXTINF:-1,Stereo Hits
+https://laradiossl.online:10736/stream
+#EXTINF:-1,Stereo Hits Listen live
+https://laradiossl.online:10736/stream.nsv
 #EXTINF:-1,Stereo Jenny
 https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSkIeH5gULbCTZUNWcExLXiqVZddTvWqntIDg
 #EXTINF:-1,Stereo Luz
-https://stream.playerlive.info:8060/envivo.aac
+https://stream.playerlive.info:8081/
 #EXTINF:-1,Stereo Luz - 103.7 FM
 http://stream.playerlive.info:8081/stream
+#EXTINF:-1,Stereo Luz Descombros – Jutiapa – HN-AT
+https://dattavolt.com:7055/
+#EXTINF:-1,Stereo Luz Descombros Jutiapa Radio
+https://radios0790.vegamultimedioshn.com:8126/stream
 #EXTINF:-1,Stereo Mass
 http://radio.worldkast.com:8432/stream
 #EXTINF:-1,Stereo Mass
 http://shout.worldkast.com:8432/
 #EXTINF:-1,Stereo Mass - 98.5 FM
 http://shout.worldkast.com:8432/stereomassradio
+#EXTINF:-1,Stereo Palma - Honduras - Tocoa
+https://empresarialgt.com:8006/;
+#EXTINF:-1,Stereo Palmeras
+https://stream.playerlive.info:8003/live
 #EXTINF:-1,Stereo Radio 2000
 https://5e5ec7a8b11e5.streamlock.net/victory/victory_he_aac_v2_112k/chunklist_w1128409209.m3u8
-#EXTINF:-1,Suave 102.5 FM
-https://ice42.securenetsystems.net/SUAVE
-#EXTINF:-1,Suave FM - 102.5 FM
+#EXTINF:-1,Suave 102.5 FM – 102.5 FM – San Pedro Sula – HN-CR
+https://ice42.securenetsystems.net/SUAVE?playSessionID=60A197B7-9039-931A-2129976781DFD664
+#EXTINF:-1,Suave FM 102.5 Tegucigalpa
 http://ice42.securenetsystems.net/SUAVE
 #EXTINF:-1,Suave FM 102.5 Tegucigalpa
 http://ice42.securenetsystems.net/SUAVE?n=b64984bdbe5b3558f3cb
 #EXTINF:-1,SUEDSTADT TECHNO - 128 - Germany - deep house - house - minimal - tech house - techno
 https://suedstadt-techno.stream.laut.fm/suedstadt-techno?t302=2026-10-25_21-55-47&uuid=7349710c-794a-8d20-6b67-f765856a147a
+#EXTINF:-1,Sun 107 FM (Roatán)
+https://rr5100.globalhost1.com/8358/stream
+#EXTINF:-1,Sun Radio 107.1 FM - Honduras - Los Fuertes
+https://dattavolt.com/8294/stream
 #EXTINF:-1,Sunshine Live - Bunker - 0 - Germany - beats - dark techno - deep
 https://sunsl.streamabc.net/sunsl-technoqueens-mp3-192-5480812
 #EXTINF:-1,sunshine live - Melodic Techno - 0 - Germany -
@@ -388,17 +864,33 @@ https://f121.rndfnk.com/ard/swr/swr4/hn/mp3/128/stream.mp3?aggregator=web&cid=01
 #EXTINF:-1,Super 100
 http://27403.live.streamtheworld.com/SUPER100.mp3
 #EXTINF:-1,Super 100
-https://27403.live.streamtheworld.com/SUPER100AAC_SC?dist=Radioly
+https://26653.live.streamtheworld.com/SUPER100AAC_SC
 #EXTINF:-1,Super 100
 https://27403.live.streamtheworld.com/SUPER100AAC_SC
 #EXTINF:-1,Super 100
-https://26653.live.streamtheworld.com/SUPER100AAC_SC
+https://27403.live.streamtheworld.com/SUPER100AAC_SC?dist=Radioly
+#EXTINF:-1,Super 100 – 100.1 FM – Tegucigalpa – HN-FM
+https://24273.live.streamtheworld.com/SUPER100AAC_SC?pname=StandardPlayerV4&dist=triton-web
+#EXTINF:-1,Super 100 radio
+https://27403.live.streamtheworld.com/SUPER100AAC.aac?dist=onlineradiobox
+#EXTINF:-1,Super 100 Tegucigalpa 100.1
+https://provisioning.streamtheworld.com/pls/SUPER100.pls
 #EXTINF:-1,Super 100 Tegucigalpa 100.1
 https://provisioning.streamtheworld.com/pls/SUPER100.pls?n=8a41b8cafe30e0129412
-#EXTINF:-1,Technikum City - 128 - Austria - dab+ - easy listening
-https://stream.radiotechnikum.at/TECHCITY
+#EXTINF:-1,Super FM
+https://27413.live.streamtheworld.com/SUPER100.mp3
+#EXTINF:-1,Super Z Honduras
+https://radio014.gt.gt/radio/8060/radio.mp3
+#EXTINF:-1,Suprema FM Radio
+https://stream.playerlive.info:8093/live.aac
+#EXTINF:-1,Suyapa FM Radio
+https://streamingcwsradio30.com/8026/stream
+#EXTINF:-1,Talanga Estereo 909 FM
+http://stream.playerlive.info:8272/
 #EXTINF:-1,Technikum CITY - 128 - Austria - dab+ - easy listening
 http://technikumsmoothjazz.macjingle.at:8206/;stream/1
+#EXTINF:-1,Technikum City - 128 - Austria - dab+ - easy listening
+https://stream.radiotechnikum.at/TECHCITY
 #EXTINF:-1,Technikum Gold - 128 - Austria - goldies - oldies
 https://stream.radiotechnikum.at/TECHGOLD
 #EXTINF:-1,Technikum ONE - 128 - Austria - dab+ - pop - rock
@@ -419,8 +911,6 @@ https://0nlineradio.stream13.radiohost.de/technolovers-vocal-trance?upd-meta&upd
 https://techno-paradize.stream.laut.fm/techno-paradize?t302=2021-12-12 09-00-32&uuid=8fb20a49-0aa6-427a-b0ff-2f65e43898b4
 #EXTINF:-1,Techno Revival - 128 - Germany - 90er - techno
 http://techno-revival.stream.laut.fm/techno-revival?uuid=4f486661-8fea-fd1a-53ac-6608e6c07231&t302=2026-10-25_21-55-51
-#EXTINF:-1,TechnoBase.FM - 192 - Germany -
-https://listener3.mp3.tb-group.fm/tb.mp3
 #EXTINF:-1,TechnoBase.FM - AACplus 40k - 48 - Germany - handsup
 http://listen.technobase.fm/aacisdn.pls
 #EXTINF:-1,TechnoBase.FM - AACplus 96k - 96 - Denmark - electronic
@@ -507,18 +997,44 @@ http://stream.laut.fm/technoszene.m3u
 https://technothorium.stream.laut.fm/technothorium?t302=2026-10-25_21-55-57&uuid=ce1f8802-00fe-8aa9-fa48-6846b1b9d848
 #EXTINF:-1,Technotune - 128 - Germany - house - minimal - techno - trance
 http://technotune.stream.laut.fm/technotune?t302=2026-10-25_21-55-57&uuid=da572750-a014-4d4a-2e1c-10ea9ece91cb
+#EXTINF:-1,Tu Familia HN Radio
+https://cast20.plugstreaming.com:2020/stream/famhonduras
+#EXTINF:-1,Ultra FM – 104.1 FM – Tegucigalpa – HN-FM
+https://24273.live.streamtheworld.com/ULTRA_SC?dist=onlineradiobox
+#EXTINF:-1,Ultra FM HN
+https://27363.live.streamtheworld.com/ULTRAAAC_SC
+#EXTINF:-1,UltraFM
+http://27323.live.streamtheworld.com/ULTRA.mp3
+#EXTINF:-1,UltraFM
+https://24493.live.streamtheworld.com/ULTRA.mp3
+#EXTINF:-1,UltraFM radio
+https://27403.live.streamtheworld.com/ULTRA.mp3?dist=onlineradiobox
 #EXTINF:-1,Underground Techno - 320 - The Russian Federation -
 http://213.141.131.10:8000/undergroundtechno
+#EXTINF:-1,Universal
+https://27323.live.streamtheworld.com/UNIVERSAL.mp3
+#EXTINF:-1,VIRTUD STEREO
+http://stream.playerlive.info:8114/stream
+#EXTINF:-1,Vision Misionera HN FM
+http://srv.voxservidor.com:7038/
 #EXTINF:-1,Vorterix 2025 - 56 - Argentina - classic rock - news talk music - rock - technology
 https://play.vovgiaothong.vn/live/gthn/playlist.m3u8
-#EXTINF:-1,VOX FM
-https://ice42.securenetsystems.net/VOXFM
+#EXTINF:-1,Vox (Tegucigalpa)
+https://ice42.securenetsystems.net:80/VOXFM
 #EXTINF:-1,Vox FM Honduras
 https://ice42.securenetsystems.net/VOXFM?n=9e00812dcde78dc3025c
 #EXTINF:-1,Vox FM Honduras - Tegucigalpa 101.7 FM - San Pedro Sula 106.1 FM
 https://ice42.securenetsystems.net/VOXFM?n=13914fd455ae3aa8221f
 #EXTINF:-1,VOX FM live
 https://ice42.securenetsystems.net/VOXFM?playSessionID=60B9F522-F7EA-7002-C705CCA75DB823C3
+#EXTINF:-1,Vox FM radio
+https://streamdb3web.securenetsystems.net/v5/index.cfm?stationCallSign=VOXFM
+#EXTINF:-1,W Radio
+http://s3.myradiostream.com:12906/stream/1/
+#EXTINF:-1,W107
+http://aliasdns.info:8016/.mp3
+#EXTINF:-1,W107 radio
+https://sonicpanel.us/8138/stream
 #EXTINF:-1,Weihnachten mit ANTENNE BAYERN - 0 - Germany -
 https://s1-webradio.antenne.de/weihnachts-hits/stream/aacp
 #EXTINF:-1,Weihnachtsmusik.fm Akustik - 0 - Germany -
@@ -535,14 +1051,18 @@ http://regiocast.streamabc.net/wmu-lounge-mp3-192-5152722?sABC=6nqr6pr3%230%23p1
 http://regiocast.streamabc.net/wmu-aktuelle-mp3-192-9324904?sABC=6nqr6pr3%230%23p177788soq53oq7osnp7n360r7o0r560%23fgernzf.jrvuanpugfzhfvx.sz&aw_0_1st.playerid=streams.weihnachtsmusik.fm&amsparams=playerid:streams.weihnachtsmusik.fm;skey:1792961763
 #EXTINF:-1,WUNR 1600 AM - 56 - The United States Of America - ethnic
 https://26423.live.streamtheworld.com/WUTCFM.mp3?uuid=ckyqhne4h
-#EXTINF:-1,XY 90.5 FM
-https://ice42.securenetsystems.net/XY905
+#EXTINF:-1,XY
+https://sonic.globalstreaming.net/8062/stream
 #EXTINF:-1,XY 90.5 FM - Tegucigalpa, Honduras
 http://ice42.securenetsystems.net/XY905?n=c3b391dc02121df34614
-#EXTINF:-1,XY 90.5 FM Tegucigalpa
-https://ice42.securenetsystems.net/XY905?playSessionID=FB2B1746-B1C3-3DD3-CF5D3A9A01A962D4
+#EXTINF:-1,XY 90.5 FM – 90.5 FM – Tegucigalpa – HN-FM
+https://ice42.securenetsystems.net/XY905?playSessionID=606E3EF9-D5B6-015D-C64B7CF6203AAD48
+#EXTINF:-1,XY 90.5 FM radio
+https://streamdb3web.securenetsystems.net/cirrusencore/XY905
 #EXTINF:-1,XY 90.5 FM Tegucigalpa
 http://ice42.securenetsystems.net/XY905?n=1d96e83d84767767d7f2
+#EXTINF:-1,XY 90.5 FM Tegucigalpa
+https://ice42.securenetsystems.net/XY905?playSessionID=FB2B1746-B1C3-3DD3-CF5D3A9A01A962D4
 #EXTINF:-1,Yourbase-Radio - Yourbase-Radio - 320 - Germany - country - discofox - hands up - other - rock - schlager - techno - trance und pop
 https://stream.radiotechnikum.at:80/YURADIO
 #EXTINF:-1,Новое радио Нижний Новгород 96.0 FM - 128 - The Russian Federation - music - nizhniy novgorod - novoe radio - pop

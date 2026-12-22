@@ -51,8 +51,6 @@ http://ca9.rcast.net:8014/stream.mp3
 https://25693.live.streamtheworld.com/5FM.mp3
 #EXTINF:-1,6Pazzi Radio
 https://stream.radio.co/s51967244c/listen
-#EXTINF:-1,6Pazzi Radio
-http://stream.radio.co/s51967244c/listen
 #EXTINF:-1,70 80 90 Italia D'autore Listen live
 https://maggie.torontocast.com:2020/stream/708090italiadautore
 #EXTINF:-1,702
@@ -96,15 +94,15 @@ http://playerservices.streamtheworld.com/pls/FM947AAC.pls
 #EXTINF:-1,94.7 FM Highveld Stereo (Johannesburg)
 https://25653.live.streamtheworld.com/FM947_SC
 #EXTINF:-1,94.7 Highveld Stereo
-https://edge.iono.fm/xice/ofm_live_medium.mp3
-#EXTINF:-1,94.7 Highveld Stereo
 https://29335.live.streamtheworld.com/FM947_SC?dist=streamitter
+#EXTINF:-1,94.7 Highveld Stereo
+https://edge.iono.fm/xice/ofm_live_medium.mp3
 #EXTINF:-1,945 KFM Radio
 https://22653.live.streamtheworld.com/KFM_SC
 #EXTINF:-1,947
-https://22183.live.streamtheworld.com:443/FM947_SC
-#EXTINF:-1,947
 http://29053.live.streamtheworld.com/FM947_SC
+#EXTINF:-1,947
+https://22183.live.streamtheworld.com:443/FM947_SC
 #EXTINF:-1,947 – 94.7 FM – Johannesburg – ZA-GT
 https://29093.live.streamtheworld.com/FM947AAC_SC?pname=TDSdk&dist=947Web
 #EXTINF:-1,947 80s
@@ -128,9 +126,9 @@ http://198.7.62.157:10056/stream
 #EXTINF:-1,A.FM 92.9 Kuwa Tofauti
 http://us2new.listen2myradio.com:2199/tunein/ggbattrv.pls
 #EXTINF:-1,A1 Radio
-http://s16.myradiostream.com:15482/;
-#EXTINF:-1,A1 Radio
 http://s16.myradiostream.com:15482/
+#EXTINF:-1,A1 Radio
+http://s16.myradiostream.com:15482/;
 #EXTINF:-1,A9Radio - New hits Listen live
 https://a9newhits-a9media.radioca.st/server
 #EXTINF:-1,Abdulbasit Abdulsamad
@@ -143,8 +141,6 @@ https://strl1.openstream.co/1200?aw_0_1st.collectionid%3D4357%26stationId%3D4357
 https://strw3.openstream.co/400?aw_0_1st.collectionid%3D7453%26stationId%3D7453%26publisherId%3D220%26k%3D1793058995
 #EXTINF:-1,Abinibi FM
 http://listen.radioking.com/radio/275539/stream/321142
-#EXTINF:-1,AbinibiFM
-https://listen.radioking.com/radio/275539/stream/321142
 #EXTINF:-1,Abusia Radio
 https://ice66.securenetsystems.net/ABUSIA
 #EXTINF:-1,Accra 100.5 FM
@@ -167,14 +163,10 @@ https://edge.iono.fm/xice/187_medium.aac
 https://afradio.es/listen/afradio/radio.mp3
 #EXTINF:-1,Africa All Stars - 0 - Colombia - africa - african - african music - music
 http://african1paris.ice.infomaniak.ch/african1paris-64.mp3
-#EXTINF:-1,Africa N°1 Libreville
-https://african1libreville.ice.infomaniak.ch/african1libreville-128.mp3
 #EXTINF:-1,Africa n°1 Paris
 https://african1paris.ice.infomaniak.ch/african1paris-128.mp3?
 #EXTINF:-1,Africa No. 1
 http://african1paris.ice.infomaniak.ch/african1paris-128.mp3
-#EXTINF:-1,Africa Radio
-https://african1paris.ice.infomaniak.ch/african1paris-128.mp3
 #EXTINF:-1,Africa Radio Abidjan
 https://africaradio.ice.infomaniak.ch/abidjan128.mp3
 #EXTINF:-1,Africa Radio Africa Club Webradio
@@ -223,24 +215,20 @@ http://usa6.fastcast4u.com:5470/;
 http://das-edge93-live365-dal05.cdnstream.com/a45608
 #EXTINF:-1,Afrobeat international
 http://listen.radioking.com/radio/397789/stream/449770
-#EXTINF:-1,Afrobeat international
-https://listen.radioking.com/radio/397789/stream/449770
 #EXTINF:-1,Afrobeat N1 FM
 https://streamer.radio.co/s919e54210/listen
 #EXTINF:-1,afrobeat radio
 https://broadcast.icast.world/listen/afrobeatradio/radio.mp3
-#EXTINF:-1,AFROBEATS FM
-https://audio.afrobeatsfm.com:8443/;
 #EXTINF:-1,AfroBeats FM
 http://152.228.170.37:8000/
+#EXTINF:-1,AFROBEATS FM
+https://audio.afrobeatsfm.com:8443/;
 #EXTINF:-1,Afropulse FM Radio
 http://168.119.10.136:7259/live
-#EXTINF:-1,Afrosurge Radio
-https://afrosurge.radioca.st/stream
 #EXTINF:-1,AfroSurge Radio
 http://afrosurge.radioca.st:8194/stream/
-#EXTINF:-1,AfroVibes Radio
-https://stream.radio.co/sc3d0c963e/listen
+#EXTINF:-1,Afrosurge Radio
+https://afrosurge.radioca.st/stream
 #EXTINF:-1,Afrovibes Radio Houston
 http://stream.radio.co/sc3d0c963e/listen
 #EXTINF:-1,After5radio
@@ -275,16 +263,12 @@ http://uk7.internet-radio.com:8067/stream/stream/1
 http://alaskapublic-live.streamguys1.com/aac-web
 #EXTINF:-1,Alefa Music WebRadio
 https://listen.radioking.com/radio/20/stream/635
-#EXTINF:-1,Alefamusic
-http://listen.radioking.com/radio/20/stream/635
 #EXTINF:-1,Alfa 98.6 FM Paris
 https://stream.rcs.revma.com/amrbkhqtkm0uv
 #EXTINF:-1,Algoa FM
-https://edge.iono.fm/xice/54_medium.aac?p=embed
-#EXTINF:-1,Algoa FM
 https://ads.iono.fm/324/324.aac
 #EXTINF:-1,Algoa FM
-http://edge.iono.fm/xice/54_high.mp3
+https://edge.iono.fm/xice/54_medium.aac?p=embed
 #EXTINF:-1,Algoa FM - South Africa - Port Elizabeth
 https://edge.iono.fm/xice/54_high.mp3
 #EXTINF:-1,Algoa FM – Knysna – Western Cape – ZA
@@ -296,19 +280,15 @@ http://sonic.radiostream.ca:9996/stream
 #EXTINF:-1,All Saints Radio
 https://s20.reliastream.com/stream/8030
 #EXTINF:-1,AlloDakar Radio TamTam
-https://14833.live.streamtheworld.com/SP_R3644495.aac?dist=onlineradiobox
-#EXTINF:-1,AlloDakar Radio TamTam
 https://14833.live.streamtheworld.com/SP_R3644495.aac
-#EXTINF:-1,Allzic Africa
-http://allzic49.ice.infomaniak.ch/allzic51.mp3
+#EXTINF:-1,AlloDakar Radio TamTam
+https://14833.live.streamtheworld.com/SP_R3644495.aac?dist=onlineradiobox
 #EXTINF:-1,Allzic Radio – Africa
 https://allzic49.ice.infomaniak.ch/allzic51.aac
 #EXTINF:-1,Allzic Radio Africa
 https://allzic49.ice.infomaniak.ch/allzic51.mp3
 #EXTINF:-1,Allzic Zouk
 https://allzic28.ice.infomaniak.ch/allzic28.mp3
-#EXTINF:-1,Alpha Blondy FM
-http://listen.radioking.com/radio/364633/stream/414370
 #EXTINF:-1,Alpha Radio 104.9 FM
 https://shoutcast.k-planet.eu/9336/stream
 #EXTINF:-1,Alphaetomega
@@ -376,9 +356,9 @@ https://fps5.listen2myradio.com:2199/listen.php?ip=78.129.139.48&port=9880&type=
 #EXTINF:-1,Banana FM
 https://bananafm.radioca.st/stream
 #EXTINF:-1,Baraka FM
-http://s2.myradiostream.com:5788/;stream.nsv
-#EXTINF:-1,Baraka FM
 http://s2.myradiostream.com:5788/
+#EXTINF:-1,Baraka FM
+http://s2.myradiostream.com:5788/;stream.nsv
 #EXTINF:-1,Batimu FM
 http://s2.radio.co/sdd8021dac/listen
 #EXTINF:-1,Battle Axe Radio
@@ -397,10 +377,10 @@ http://5230.cloudrad.io:8354/;
 http://5230.cloudrad.io:8354/live
 #EXTINF:-1,BeatGo
 https://beatgo.stream.laut.fm/beatgo?t302=2023-04-25_19-39-22&uuid=60c85486-f779-4e98-a744-f4998b0c966e
-#EXTINF:-1,Befonk in Stereo
-https://c42.radioboss.fm:8073/stream
 #EXTINF:-1,Befonk in stereo
 https://25453.live.streamtheworld.com/GOODHOPEFMAAC
+#EXTINF:-1,Befonk in Stereo
+https://c42.radioboss.fm:8073/stream
 #EXTINF:-1,BELIEVERS BROADCASTING NETWORK SL
 http://45.79.181.148:8008/;
 #EXTINF:-1,Berur FM
@@ -412,9 +392,9 @@ https://radio.securenetsystems.net/v5/index.cfm?CFID=cec76cce-7afe-4105-969b-6f7
 #EXTINF:-1,Bharat FM 94.9 HD3
 https://s2.radio.co/s44bb88930/listen
 #EXTINF:-1,Bible Life Radio
-https://s56.radiolize.com/radio/8010/radio.mp3
-#EXTINF:-1,Bible Life Radio
 https://ice3.securenetsystems.net/CLR1
+#EXTINF:-1,Bible Life Radio
+https://s56.radiolize.com/radio/8010/radio.mp3
 #EXTINF:-1,Big Chune
 http://s4.myradiostream.com:15414/
 #EXTINF:-1,Big Chune Radio
@@ -433,10 +413,10 @@ https://edge.iono.fm/xice/158_medium.aac
 https://ice.creacast.com/bipradio
 #EXTINF:-1,BlackStarRadio
 https://listen.radioking.com/radio/106369/stream/145312
-#EXTINF:-1,BLUE RADIO
-https://servidor24.brlogic.com:7630/live
 #EXTINF:-1,Blue Radio
 http://s37.radiolize.com:8020/radio.mp3
+#EXTINF:-1,BLUE RADIO
+https://servidor24.brlogic.com:7630/live
 #EXTINF:-1,Blue Radio™️
 https://s37.radiolize.com/radio/8020/radio.mp3
 #EXTINF:-1,Boervolk Radio – ZA
@@ -483,10 +463,10 @@ https://streamer.radio.co/sa67d9a81d/listen
 https://listen.radioking.com/radio/281506/stream/327253
 #EXTINF:-1,Caledon FM 89.3 - South Africa - Caledon
 https://zas2.ndx.co.za:8164/stream
-#EXTINF:-1,CALM RADIO - Africa
-https://streams.calmradio.com:5128/stream/1/
 #EXTINF:-1,Calm Radio - Africa
 http://streams.calmradio.com:5128/stream
+#EXTINF:-1,CALM RADIO - Africa
+https://streams.calmradio.com:5128/stream/1/
 #EXTINF:-1,CalmUnity Global Internet Radio
 http://s3.radio.co/sa4e1ef65c/listen
 #EXTINF:-1,Canal Sud 92.2
@@ -499,8 +479,6 @@ https://iceant.eclipse-streaming.co.za:8443/VCR
 http://edge.iono.fm/xice/110_medium.aac
 #EXTINF:-1,Cape Pulpit 729AM - South Africa - Bellville
 https://edge.iono.fm/xice/110_medium.mp3
-#EXTINF:-1,Cape Pulpit Kaapse Kansel AM
-http://edge.iono.fm/xice/110_medium.mp3
 #EXTINF:-1,Cape Talk
 http://29334.live.streamtheworld.com/CAPE_TALK
 #EXTINF:-1,Cape Talk – Cape Town – Western Cape – ZA
@@ -539,8 +517,6 @@ https://capitalradio.radioca.st/stream
 https://edge.iono.fm/xice/162_medium.aac
 #EXTINF:-1,Capricorn FM
 https://edge.iono.fm/xice/67_medium.aac?p=embed
-#EXTINF:-1,Capricorn FM
-https://edge.iono.fm/xice/67_medium.aac
 #EXTINF:-1,Capricorn FM – Polokwane – Limpopo – ZA
 http://edge.iono.fm/xice/67_medium.aac
 #EXTINF:-1,Capricorn FM 96.0
@@ -564,15 +540,13 @@ https://chamgeifm-atunwadigital.streamguys1.com/chamgeifm
 #EXTINF:-1,Channel Africa
 http://22533.live.streamtheworld.com/CA247.mp3
 #EXTINF:-1,Channel Africa
-https://29341.live.streamtheworld.com/CA247AAC.aac
-#EXTINF:-1,Channel Africa
 http://25703.live.streamtheworld.com/CA247.mp3
+#EXTINF:-1,Channel Africa
+https://29341.live.streamtheworld.com/CA247AAC.aac
 #EXTINF:-1,Channel Africa 24/7 – Johannesburg – ZA-GT
 https://29341.live.streamtheworld.com/CA247AAC_SC?pname=tdwidgets&dist=triton-widget
 #EXTINF:-1,Channel Africa radio
 https://25603.live.streamtheworld.com/CA247AAC.aac?dist=onlineradiobox
-#EXTINF:-1,Channel Islam International
-http://edge.iono.fm/xice/109_medium.aac
 #EXTINF:-1,Channel Islam International – Johannesburg – ZA-GT
 https://edge.iono.fm/xice/109_medium.aac?ref=https%3A%2F%2Fiframe.iono.fm%2Fs%2F109&adToken=
 #EXTINF:-1,Channel Islam Radio
@@ -597,8 +571,6 @@ https://citi973fm.radioca.st/index.html:80/;stream.mp3
 http://stream.cjam.ca/CJAM-live-256k.mp3.m3u
 #EXTINF:-1,Class 91.3 FM
 https://classfm-atunwadigital.streamguys1.com/classfm
-#EXTINF:-1,Classic 102.7
-http://edge.iono.fm/xice/49_medium.aac
 #EXTINF:-1,Classic 1027
 https://edge.iono.fm/xice/49_high.aac
 #EXTINF:-1,Classic 1027 – 1027 AM – Johannesburg – ZA-GT
@@ -613,10 +585,6 @@ https://edge.iono.fm/xice/49_medium.mp3?p=embed
 http://edge.iono.fm/xice/49_high.mp3
 #EXTINF:-1,Classic FM 1027
 http://edge.iono.fm/xice/49_medium.aac?p=embed
-#EXTINF:-1,Classic FM 1027
-https://edge.iono.fm/xice/49_medium.aac?p=embed
-#EXTINF:-1,Classic1027
-http://edge.iono.fm/xice/49_high.aac
 #EXTINF:-1,Click Radio / TV
 https://clickmultimedia.radioca.st/stream
 #EXTINF:-1,Cliff Central
@@ -670,9 +638,9 @@ https://streams.radio.co/s9eb5e06ba/listen
 #EXTINF:-1,Daai Stasie Internet Radio – ZA
 https://samcloud.spacial.com/api/listen?sid=133234&rid=280361&f=aac,any&br=64000,any&m=m3u&t=ssl
 #EXTINF:-1,Dakar Musique
-https://listen.senemultimedia.net:8092/stream
-#EXTINF:-1,Dakar Musique
 http://listen.senemultimedia.net:8070/stream
+#EXTINF:-1,Dakar Musique
+https://listen.senemultimedia.net:8092/stream
 #EXTINF:-1,Dark Sound United Listen live
 https://dark-sound-united.stream.laut.fm/dark-sound-united?uuid=79acd162-4722-4059-c693-4b63f1f8d657&t302=2026-10-27_10-31-53
 #EXTINF:-1,Darling FM
@@ -740,29 +708,23 @@ https://live.ecr.co.za/ecrhigh.mp3?aw_0_pinpoll=1,2,9
 #EXTINF:-1,East Coast Gold – Durban – KwaZulu-Natal – ZA
 https://live.ecr.co.za/ecrgoldhigh.mp3
 #EXTINF:-1,East Coast Radio
-https://live.ecr.co.za/ecrlow.aac
-#EXTINF:-1,East Coast Radio
 https://live.ecr.co.za/ecrhigh.mp3?aw_0_pinpoll=1,2,9&listenerid=94d1ac3bf877b65e4e17cd7e9bfec132&awparams=companionAds%3Atrue&aw_0_1st.ri=iono
-#EXTINF:-1,East Coast Radio - East Coast Gold
-http://live.ecr.co.za/ecrgoldhigh.mp3
+#EXTINF:-1,East Coast Radio
+https://live.ecr.co.za/ecrlow.aac
 #EXTINF:-1,East Coast Radio – East Coast Gold
 http://live.ecr.co.za/ecrhigh.mp3
-#EXTINF:-1,East Coast Radio (ECR)
-https://live.ecr.co.za/ecrhigh.mp3
 #EXTINF:-1,East FM
 https://atunwapodcasts.com/player/eastfm.html
 #EXTINF:-1,East Rand Stereo
 https://edge.iono.fm/xice/85_medium.mp3
-#EXTINF:-1,Ebnezer Radio
-http://08.stmip.net:10028/;
 #EXTINF:-1,Ebnézer Rádio
 http://08.stmip.net:10028/
+#EXTINF:-1,Ebnezer Radio
+http://08.stmip.net:10028/;
 #EXTINF:-1,Ebony Fm
 https://www.878pridefm.com/
 #EXTINF:-1,ECR - East Coast Radio -KwaZulu Natal
 https://edge.iono.fm/xhls/82_high.m3u8
-#EXTINF:-1,Eden FM
-https://infant.antfarm.co.za/eden-fm/player.asp?id=24
 #EXTINF:-1,Eden FM
 https://iceant.antfarm.co.za/EdenFM
 #EXTINF:-1,Eden FM 93.8 radio
@@ -808,13 +770,13 @@ http://198.7.59.28:34235/stream
 #EXTINF:-1,Ezekiel Radio – ZA
 https://s36.radiolize.com/radio/8160/radio.mp3
 #EXTINF:-1,Faithofgodseedchurch
-https://faithofgodseedchurch.stream.laut.fm/faithofgodseedchurch?pl=pls&t302=2023-05-09_22-30-20&uuid=c7be2743-c937-49ad-ab2d-19075cd9d9ac
-#EXTINF:-1,Faithofgodseedchurch
-http://stream.laut.fm/faithofgodseedchurch.pls
+http://faithofgodseedchurch.stream.laut.fm/faithofgodseedchurch?pl=pls&amp;t302=2026-01-15_04-50-23&amp;uuid=5d8bc606-4ca2-4bf6-9041-04d0b3795527
 #EXTINF:-1,Faithofgodseedchurch
 http://faithofgodseedchurch.stream.laut.fm/faithofgodseedchurch?pl=pls&t302=2026-01-15_04-50-23&uuid=5d8bc606-4ca2-4bf6-9041-04d0b3795527
 #EXTINF:-1,Faithofgodseedchurch
-http://faithofgodseedchurch.stream.laut.fm/faithofgodseedchurch?pl=pls&amp;t302=2026-01-15_04-50-23&amp;uuid=5d8bc606-4ca2-4bf6-9041-04d0b3795527
+http://stream.laut.fm/faithofgodseedchurch.pls
+#EXTINF:-1,Faithofgodseedchurch
+https://faithofgodseedchurch.stream.laut.fm/faithofgodseedchurch?pl=pls&t302=2023-05-09_22-30-20&uuid=c7be2743-c937-49ad-ab2d-19075cd9d9ac
 #EXTINF:-1,FamilyGH
 http://5.135.154.69:8516/
 #EXTINF:-1,Fana Broadcasting Corporate
@@ -834,11 +796,11 @@ https://mp3.ffh.de/ffhplus/hqrock.mp3
 #EXTINF:-1,Fiesta Stereo 88.1 FM
 https://streaming.radiosenlinea.com.ar/8800/stream
 #EXTINF:-1,Fine Music Radio
+http://edge.iono.fm/xhls/fmr_live_medium.m3u8
+#EXTINF:-1,Fine Music Radio
 https://edge.iono.fm/xice/fmr_live_medium.aac
 #EXTINF:-1,Fine Music Radio
 https://edge.iono.fm/xice/fmr_live_medium.aac?p=embed
-#EXTINF:-1,Fine Music Radio
-http://edge.iono.fm/xhls/fmr_live_medium.m3u8
 #EXTINF:-1,Fine Music Radio 101.3 – 101.3 FM – Cape Town – Western Cape – ZA
 https://edge.iono.fm/xice/fmr_live_medium.aac?ref=https%3A%2F%2Fiono.fm%2Fs%2F6&adToken=
 #EXTINF:-1,Fine Music Radio 101.3 FM
@@ -848,9 +810,9 @@ https://icecast.radiofrance.fr/fipworld-midfi.mp3
 #EXTINF:-1,Fit24 Radio – ZA
 https://samcloud.spacial.com/api/listen?sid=127966&rid=268549&f=heaacv2,any&br=64000,any&m=m3u&t=ssl
 #EXTINF:-1,Flash FM Rwanda
-http://80.241.215.175:7410/stream.mp3
-#EXTINF:-1,Flash FM Rwanda
 http://80.241.215.175:7410/
+#EXTINF:-1,Flash FM Rwanda
+http://80.241.215.175:7410/stream.mp3
 #EXTINF:-1,Fleet EDM Radio
 https://s3.fleetradionetwork.com:6001/?ver=583070
 #EXTINF:-1,Four-Keeps
@@ -873,8 +835,6 @@ http://ecmanager5.pro-fhi.net:2060/;
 https://edge.iono.fm/xice/192_medium.aac
 #EXTINF:-1,Fresh Waves Radio
 https://s5.citrus3.com:8226/stream
-#EXTINF:-1,Fresh Waves Radio
-http://s5.citrus3.com:8226/stream
 #EXTINF:-1,Fusion Life Radio - South Africa - Johannesburg
 https://c28.radioboss.fm:18046/stream
 #EXTINF:-1,Gaan Groot Radio
@@ -972,9 +932,9 @@ https://streaming.fabrik.fm/heartfm/echocast/audio/low/index.m3u8
 #EXTINF:-1,GROOTfm 90.5
 https://edge.iono.fm/xice/330_medium.aac?ref=https%3A%2F%2Fwww.grootfm.co.za%2Fu0026adToken=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJkdCI6IjIwMjYtMDYtMTAgMTQ6NTIiLCJpcCI6IjQ5LjE1MC4yMDMuMTA2IiwiYWRpZCI6IiJ9._uG9RxGmrJwf2uo53cVj8hHbGfkssGqZ99YZ-fgkky8u0026pofToken=
 #EXTINF:-1,Guira FM
-https://audio-edge-hy4wy.blr.d.radiomast.io/ce42a7f0-b3a7-47ee-9eb2-97009bba3c2a
-#EXTINF:-1,Guira FM
 https://audio-edge-3mayu.fra.h.radiomast.io/ce42a7f0-b3a7-47ee-9eb2-97009bba3c2a
+#EXTINF:-1,Guira FM
+https://audio-edge-hy4wy.blr.d.radiomast.io/ce42a7f0-b3a7-47ee-9eb2-97009bba3c2a
 #EXTINF:-1,Guira FM – CF-BGF
 https://audio-edge-vqwx4.yyz.g.radiomast.io/ce42a7f0-b3a7-47ee-9eb2-97009bba3c2a
 #EXTINF:-1,Guira FM 93.3 - Central African Republic - Bangui
@@ -1017,8 +977,6 @@ https://radio3.eclipse-streaming.co.za/listen/heart_beat_fm/radio.mp3
 https://a5.asurahosting.com:6600/radio.mp3
 #EXTINF:-1,Helderberg FM
 https://streaming.fabrik.fm/magic828/echocast/audio/high/index.m3u8?
-#EXTINF:-1,Hellenic Radio
-https://albert.antfarm.co.za/hellenic/hellenic.stream/playlist.m3u8
 #EXTINF:-1,Hellenic t/a New Pan-Hellenic Voice
 http://albert.antfarm.co.za/hellenic/hellenic.stream/playlist.m3u8
 #EXTINF:-1,Hello FM
@@ -1035,22 +993,18 @@ https://16643.live.streamtheworld.com/KDOWAMAAC_SC
 http://19113.live.streamtheworld.com/FM947_SC
 #EXTINF:-1,Hii5 Radio
 https://studio21.radiolize.com/radio/8030/radio.mp3
-#EXTINF:-1,Hillbrow Radio
-http://s5.radio.co/s1673f1aa3/listen
 #EXTINF:-1,Hillbrow Radio 24/7
 https://s5.radio.co/s1673f1aa3/listen
 #EXTINF:-1,Hills FM 100.4
-http://s40.myradiostream.com:21392/;
-#EXTINF:-1,Hills FM 100.4
 http://5.135.154.72:21392/stream/1/
+#EXTINF:-1,Hills FM 100.4
+http://s40.myradiostream.com:21392/;
 #EXTINF:-1,Hindvani Radio
 https://edge.iono.fm/xice/129_medium.aac
 #EXTINF:-1,Hiphop Africa Radio
 https://servidor37.brlogic.com:7024/live
 #EXTINF:-1,Hit FM Reunion
 https://hitfm.ice.infomaniak.ch/hitfm-192.mp3
-#EXTINF:-1,Hit Radio
-https://hr-togo.ice.infomaniak.ch/hr-togo-64.aac
 #EXTINF:-1,Hit Radio  - 100% Party
 https://dancefloor.ice.infomaniak.ch/dancefloor-128.mp3
 #EXTINF:-1,Hit Radio - 100% Classique
@@ -1061,12 +1015,8 @@ https://mgharba.ice.infomaniak.ch/mgharba-128.mp3
 https://buzz.ice.infomaniak.ch/buzz-128.mp3
 #EXTINF:-1,Hit Radio (Namibia)
 http://85.25.217.22:8000/hitradio-namibia.mp3
-#EXTINF:-1,Hit radio buzz
-http://buzz.ice.infomaniak.ch/buzz-128.mp3
 #EXTINF:-1,Hit Radio FM 99.8
 https://hitradio-maroc.ice.infomaniak.ch/hitradio-maroc-128.mp3
-#EXTINF:-1,Hit radio mgharba
-http://mgharba.ice.infomaniak.ch/mgharba-128.mp3
 #EXTINF:-1,Hit Radio RCA
 https://hr-rca.ice.infomaniak.ch/hr-rca-64.aac
 #EXTINF:-1,HIT RADIO TOGO
@@ -1074,9 +1024,9 @@ http://hr-togo.ice.infomaniak.ch/hr-togo-64.aac
 #EXTINF:-1,Hitradio Buxtehude Christmas Listen live
 https://hitradio-christmas.stream.laut.fm/hitradio-christmas?ref=radiode
 #EXTINF:-1,Hitradio Namibia
-https://s37.derstream.net/hitradio-namibia.mp3
-#EXTINF:-1,Hitradio Namibia
 http://85.25.217.22:8010/
+#EXTINF:-1,Hitradio Namibia
+https://s37.derstream.net/hitradio-namibia.mp3
 #EXTINF:-1,Hitz FM
 https://atunwapodcasts.com/player/hitzfm.html
 #EXTINF:-1,HitzConnect Radio
@@ -1100,11 +1050,9 @@ https://edge.iono.fm/xice/57_high.mp3
 #EXTINF:-1,Hot 100 Africa
 https://live365.com/listen
 #EXTINF:-1,Hot 102.7 FM
-https://edge.iono.fm/xice/57_medium.aac
-#EXTINF:-1,Hot 102.7 FM
 http://edge.iono.fm/xice/57_high.aac
 #EXTINF:-1,Hot 102.7 FM
-https://edge.iono.fm/xice/57_high.aac
+https://edge.iono.fm/xice/57_medium.aac
 #EXTINF:-1,HOT 102.7 FM – 102.7 FM – Johannesburg – ZA-GT
 https://edge.iono.fm/xice/57_medium.aac?ref=https%3A%2F%2Fiframe.iono.fm%2Fs%2F57&adToken=
 #EXTINF:-1,Hot 102.7 FM Club
@@ -1113,8 +1061,6 @@ https://edge.iono.fm/xice/306_high.aac
 http://faithofgodseedchurch.stream.laut.fm/faithofgodseedchurch?pl=pls&t302=2026-09-11_07-00-47&uuid=cc93c442-2b6f-47ee-ad5b-b83a1812e693
 #EXTINF:-1,Hot 102.7FM
 https://edge.iono.fm/xice/57_medium.aac?ref=https%3A%2F%2Fhot1027.co.za%2F&adToken=
-#EXTINF:-1,HOT 91.9
-http://edge.iono.fm/xice/57_medium.mp3
 #EXTINF:-1,Hot 91.9 FM
 https://edge.iono.fm/xice/57_medium.mp3
 #EXTINF:-1,Hot 919 FM
@@ -1126,17 +1072,15 @@ https://streamer.radio.co/s7379f3184/listen
 #EXTINF:-1,HOT Easy - South Africa - Johannesburg
 https://edge.iono.fm/xice/304_high.aac
 #EXTINF:-1,Hot FM 87.7
-http://s2.yesstreaming.net:7091/stream?type=.mp3%2F%3Bstream.mp3&amp;_=1
-#EXTINF:-1,Hot FM 87.7
 http://s2.yesstreaming.net:7091/stream?type=.mp3%2F%3Bstream.mp3
+#EXTINF:-1,Hot FM 87.7
+http://s2.yesstreaming.net:7091/stream?type=.mp3%2F%3Bstream.mp3&amp;_=1
 #EXTINF:-1,HOT Funk - South Africa - Johannesburg
 https://edge.iono.fm/xice/305_high.aac
 #EXTINF:-1,HOT Rock - South Africa - Johannesburg
 https://edge.iono.fm/xice/303_high.aac
 #EXTINF:-1,Hypa Vbyz Radio
 https://listen.radioking.com/radio/167806/stream/209047
-#EXTINF:-1,I AM Radio
-https://edge.iono.fm/xice/151_medium.aac
 #EXTINF:-1,I Am Y Movement
 http://edge.iono.fm/xice/151_medium.aac
 #EXTINF:-1,IBN TV
@@ -1168,8 +1112,6 @@ https://edge.iono.fm/xice/204_medium.aac
 #EXTINF:-1,Inakekelo FM
 http://sv2.famcast.co.za:8352/stream
 #EXTINF:-1,Inanda FM
-http://streaming.fabrik.fm/inandafm/echocast/audio/low/index.m3u8
-#EXTINF:-1,Inanda FM
 https://streaming.fabrik.fm/inandafm/echocast/audio/low/index.m3u8?session_id=F7QhCzr5lwhLx6D&device_id=gCWDK0co
 #EXTINF:-1,Inanda FM 884 radio
 https://streaming.fabrik.fm/inandafm/echocast/audio/low/index.m3u8
@@ -1197,12 +1139,10 @@ https://18213.live.streamtheworld.com/SP_R2982692_SC?dist=onlineradiobox
 http://54.36.89.71:8102/stream
 #EXTINF:-1,iWave FM Radio
 https://s47.myradiostream.com/:9934/listen.mp3?nocache=1682446754
-#EXTINF:-1,iZwelenala FM
-https://edge.iono.fm/xice/izwelenala_live_medium.aac?p=embed
 #EXTINF:-1,Izwelenala FM
 http://edge.iono.fm/xice/izwelenala_live_medium.aac
-#EXTINF:-1,Izwi LoMzansi
-https://streaming.fabrik.fm/izwi/echocast/audio/index.m3u8
+#EXTINF:-1,iZwelenala FM
+https://edge.iono.fm/xice/izwelenala_live_medium.aac?p=embed
 #EXTINF:-1,Izwi Lomzanzi FM
 http://streaming.fabrik.fm/izwi/echocast/audio/index.m3u8
 #EXTINF:-1,Jabulani Radio
@@ -1214,9 +1154,9 @@ https://live.jacarandafm.com/jacarandalow.aac
 #EXTINF:-1,Jakaranda FM
 https://live.jacarandafm.com/jacarandahigh.mp3
 #EXTINF:-1,jaliya
-https://jaliya.stream.laut.fm/jaliya?t302=2026-10-27_00-41-30&ref=radiode&uuid=82eb6634-4165-a2f5-c707-aea21b0c022e
-#EXTINF:-1,jaliya
 https://jaliya.stream.laut.fm/jaliya?t302=2020-04-23_09-30-39&uuid=591afa8d-674a-414c-9d17-76dd9e9b09d0
+#EXTINF:-1,jaliya
+https://jaliya.stream.laut.fm/jaliya?t302=2026-10-27_00-41-30&ref=radiode&uuid=82eb6634-4165-a2f5-c707-aea21b0c022e
 #EXTINF:-1,JAM FM Afrobeats Radio
 https://rtlberlin.streamabc.net/rtlb_iighjnnjrq_m9yo-mp3-192-7911418?sABC=6nqsr89o%230%2395q64q64o5955spp88231s902311qo31%23fgerrzn&aw_0_1st.playerid=streema&amsparams=playerid:streema;skey:1793058971
 #EXTINF:-1,Jam Radio
@@ -1263,12 +1203,8 @@ https://audio-edge-kef8b.ams.s.radiomast.io/a425e29b-a485-4b55-9e77-a501be8d1ee7
 https://atunwapodcasts.com/player/joyfm.html
 #EXTINF:-1,Joy Gospel Radio
 https://servidor17.brlogic.com:7012/live
-#EXTINF:-1,Joy Gospel Radio
-http://servidor17.brlogic.com:7012/live
 #EXTINF:-1,Jozi FM
 https://edge.iono.fm/xice/51_medium.aac?p=embed
-#EXTINF:-1,Jozi FM
-https://edge.iono.fm/xice/51_medium.aac
 #EXTINF:-1,Jozi FM – Soweto – ZA-GT
 https://edge.iono.fm/xice/51_medium.aac?ref=https%3A%2F%2Fiframe.iono.fm%2Fs%2F51%3Fshow_logo%3D0%26fullscreen%3D0%26sharing%3D0%26layout%3Dlegacy&adToken=
 #EXTINF:-1,Jozi FM (HiFi aac)
@@ -1295,12 +1231,10 @@ https://das-edge93-live365-dal05.cdnstream.com/a26642
 https://edge.iono.fm/xice/82_high.mp3
 #EXTINF:-1,Kaya FM – Johannesburg – ZA-GT
 https://edge.iono.fm/xice/82_medium.aac?p=embed
-#EXTINF:-1,Kaya FM 95.9
-http://edge.iono.fm/xice/82_medium.aac
-#EXTINF:-1,KAYA FM 95.9
-https://live-kayahls.sharp-stream.com/kayalow.aac/playlist.m3u8
 #EXTINF:-1,KAYA FM 95.9
 http://edge.iono.fm/xice/82_medium.mp3
+#EXTINF:-1,KAYA FM 95.9
+https://live-kayahls.sharp-stream.com/kayalow.aac/playlist.m3u8
 #EXTINF:-1,Keith Ngesi Radio - South Africa - East London
 https://edge.iono.fm/xice/285_high.aac
 #EXTINF:-1,Kemet FM radio
@@ -1393,28 +1327,24 @@ https://edge.mixlr.com/channel/ehipp
 https://club.asdmedios.cl/radio/8180/radio.mp3
 #EXTINF:-1,La Voix de la Bible Radio
 https://studio.webradio.solutions/8016/stream/
-#EXTINF:-1,Lagelu FM
-http://edge.mixlr.com/channel/wupzh
 #EXTINF:-1,Lagelu FM 96.7
 https://edge.mixlr.com/channel/wupzh
 #EXTINF:-1,Lagoon Radio
-https://streams.radio.co/s704a86cbe/listen?hash=1571325825949.mp3
-#EXTINF:-1,Lagoon Radio
 http://streams.radio.co/s704a86cbe/listen
+#EXTINF:-1,Lagoon Radio
+https://streams.radio.co/s704a86cbe/listen?hash=1571325825949.mp3
 #EXTINF:-1,Lagos Talks 91.3
 https://atunwapodcasts.com/player/lagostalks.html
 #EXTINF:-1,LagosJump Radio
-https://radio.lagosjumpradio.com/listen/lagosjumpradio/radio.mp3
+https://radio.lagosjumpradio.com:8000/radio.mp3
 #EXTINF:-1,LagosJump Radio
 https://radio.lagosjumpradio.com/listen/lagosjump_radio/radio.mp3
 #EXTINF:-1,LagosJump Radio
-https://radio.lagosjumpradio.com:8000/radio.mp3
+https://radio.lagosjumpradio.com/listen/lagosjumpradio/radio.mp3
 #EXTINF:-1,Le Grigri
 http://listen.radioking.com/radio/139090/stream/179170
 #EXTINF:-1,Le Grigri
 https://listen.radioking.com/radio/139090/stream/273715
-#EXTINF:-1,Le Grigri
-https://listen.radioking.com/radio/139090/stream/179170
 #EXTINF:-1,Legibenin
 https://listen.radioking.com/radio/185545/stream/227638
 #EXTINF:-1,Lekoa FM
@@ -1422,11 +1352,11 @@ http://zas2.ndx.co.za:8070/
 #EXTINF:-1,Lekoa fm
 https://zas1-2-3-6.ndx.co.za/stream/lekoafm?1743647827740
 #EXTINF:-1,Lesedi FM
+http://22353.live.streamtheworld.com/LESEDI.mp3
+#EXTINF:-1,Lesedi FM
 http://25243.live.streamtheworld.com/LESEDI.mp3
 #EXTINF:-1,Lesedi FM
 https://29345.live.streamtheworld.com/LESEDIAAC.aac
-#EXTINF:-1,Lesedi FM
-http://22353.live.streamtheworld.com/LESEDI.mp3
 #EXTINF:-1,Lesedi FM - South Africa - Bloemfontein
 https://25553.live.streamtheworld.com:443/LESEDIAAC.aac
 #EXTINF:-1,Lesedi FM radio
@@ -1440,11 +1370,11 @@ https://www.getmeradio.com/stations/solutionfm-7895/
 #EXTINF:-1,Life&amp;Style 88FM
 https://edge.iono.fm/xice/165_medium.aac
 #EXTINF:-1,Ligwalagwala FM
+http://28993.live.streamtheworld.com/LIGWALAGWALA.mp3
+#EXTINF:-1,Ligwalagwala FM
 http://29103.live.streamtheworld.com/LIGWALAGWALA.mp3
 #EXTINF:-1,Ligwalagwala FM
 https://25583.live.streamtheworld.com/LIGWALAGWALAAAC.aac
-#EXTINF:-1,Ligwalagwala FM
-http://28993.live.streamtheworld.com/LIGWALAGWALA.mp3
 #EXTINF:-1,Ligwalagwala FM radio
 https://25553.live.streamtheworld.com/LIGWALAGWALAAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Link FM
@@ -1473,10 +1403,10 @@ https://atunwapodcasts.com/player/luvfm.html
 http://centova.radioservers.biz:8177/stream/1/
 #EXTINF:-1,LuvBay Afrobeat Music/Talk Radio
 http://149.56.234.138:8177/stream/stream/1
-#EXTINF:-1,LuvBay AfroBeat Radio
-http://149.56.234.138:8177/stream/
 #EXTINF:-1,LuvBay Afrobeat Radio
 http://149.56.234.138:8177/live/stream.mp3
+#EXTINF:-1,LuvBay AfroBeat Radio
+http://149.56.234.138:8177/stream/
 #EXTINF:-1,Luzibo Radio
 https://backupradiostreaming.zbc.co.zw:8010/radio.mp3
 #EXTINF:-1,M2 Radio – M2 Funk
@@ -1493,8 +1423,6 @@ http://cast.fabrik.fm:8106/
 https://streaming.fabrik.fm/magic828/echocast/audio/low/index.m3u8
 #EXTINF:-1,Magic FM
 http://listen.rba.co.rw:8080/
-#EXTINF:-1,Mahikeng FM 96.7
-http://edge.iono.fm/xice/178_medium.aac
 #EXTINF:-1,Mahikeng FM 96.7 - South Africa - Mahikeng
 https://edge.iono.fm/xice/178_medium.aac
 #EXTINF:-1,Maquis Fm
@@ -1515,14 +1443,10 @@ https://mayotte.ice.infomaniak.ch/mayotte-128.mp3
 https://live.myradio.yt/mayotteone
 #EXTINF:-1,MBC Radio 1
 http://radiostream.mbc.mw:88/broadwavehigh.mp3
-#EXTINF:-1,MC 90.3 FM
-http://zas4.ndx.co.za:9066/stream
 #EXTINF:-1,Mdantsane FM 89.5 - South Africa - Mdantsane
 https://mdantsanefm.radioca.st//stream
 #EXTINF:-1,Mdantsane FM 89.5 S&#039;guqul&#039;ubom
 http://148.251.43.149:8134/stream
-#EXTINF:-1,Medi 1
-http://live.medi1.com/medi1/playlist.m3u8
 #EXTINF:-1,Medi 1 Radio
 https://live.medi1.com/medi1/playlist.m3u8
 #EXTINF:-1,Medi1 Afrique
@@ -1536,9 +1460,9 @@ https://vm65162.streamerr.co/listen/cassette_radio/radio.mp3
 #EXTINF:-1,Meiap Mission Radio (Live)
 https://listen.radioking.com/radio/555275/stream/614654
 #EXTINF:-1,MERAFONG 360 ONLINE RADIO
-https://sv2.famcast.co.za/stream/merafong?t=1769529345666
-#EXTINF:-1,MERAFONG 360 ONLINE RADIO
 http://faithofgodseedchurch.stream.laut.fm/faithofgodseedchurch?pl=plsu0026t302=2026-01-15_04-50-23u0026uuid=5d8bc606-4ca2-4bf6-9041-04d0b3795527
+#EXTINF:-1,MERAFONG 360 ONLINE RADIO
+https://sv2.famcast.co.za/stream/merafong?t=1769529345666
 #EXTINF:-1,Meru Radio
 https://merufm-atunwadigital.streamguys1.com/merufm
 #EXTINF:-1,Metal Gods Of Ages – Pretoria – ZA-GT
@@ -1571,8 +1495,6 @@ https://s6.citrus3.com:8192/stream
 https://milelefm-atunwadigital.streamguys1.com/milelefm
 #EXTINF:-1,Mirchi SA Radio
 https://vm65162.streamerr.co/listen/mirchi/radio.mp3
-#EXTINF:-1,Mix 93.8
-http://edge.iono.fm/xice/113_medium.aac
 #EXTINF:-1,Mix FM 93.8
 https://edge.iono.fm/xice/113_medium.aac?p=embed
 #EXTINF:-1,Mix FM 93.8 - South Africa - Johannesburg
@@ -1590,15 +1512,15 @@ https://radioenhd.com:7050/stream
 #EXTINF:-1,MoonLite FM 102.3
 http://stream.lensnetworks.com:4042/stream
 #EXTINF:-1,More Bounce to the Ounce
-https://streaming.coollective.nl:8443/MoBounce
-#EXTINF:-1,More Bounce to the Ounce
 https://edge.iono.fm/xice/362_medium.aac?ref=https%3A%2F%2Fwww.pretoriafm.co.za%2F
+#EXTINF:-1,More Bounce to the Ounce
+https://streaming.coollective.nl:8443/MoBounce
 #EXTINF:-1,Morocco English Radio
 https://streamer.radio.co/s6cba51492/listen
 #EXTINF:-1,Motsweding FM
-https://22193.live.streamtheworld.com:443/MOTSWEDINGAAC.aac
-#EXTINF:-1,Motsweding FM
 http://25683.live.streamtheworld.com/MOTSWEDING.mp3
+#EXTINF:-1,Motsweding FM
+https://22193.live.streamtheworld.com:443/MOTSWEDINGAAC.aac
 #EXTINF:-1,Motsweding FM
 https://29340.live.streamtheworld.com/MOTSWEDINGAAC.aac
 #EXTINF:-1,Motsweding FM radio
@@ -1609,20 +1531,18 @@ https://29093.live.streamtheworld.com/METROFM.mp3
 https://ec4.yesstreaming.net:1925/stream
 #EXTINF:-1,MPM
 https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&port=9063&type=s1
-#EXTINF:-1,MRC:-HIT Maroc
-https://hitradio-maroc.ice.infomaniak.ch:80/hitradio-maroc-128.mp3
-#EXTINF:-1,Msenangu FM
-https://msenangufm-atunwadigital.streamguys1.com/msenangufm
 #EXTINF:-1,Msenangu FM
 http://merufm-atunwadigital.streamguys1.com/msenangufm
+#EXTINF:-1,Msenangu FM
+https://msenangufm-atunwadigital.streamguys1.com/msenangufm
 #EXTINF:-1,Mulembe FM
 https://mulembefm-atunwadigital.streamguys1.com/mulembefm
+#EXTINF:-1,Munghana Lonene FM
+http://22673.live.streamtheworld.com/MUNGANALONENE.mp3
 #EXTINF:-1,Munghana Lonene FM
 http://25223.live.streamtheworld.com/MUNGANALONENE.mp3
 #EXTINF:-1,Munghana Lonene FM
 https://29347.live.streamtheworld.com/MUNGANALONENEAAC.aac
-#EXTINF:-1,Munghana Lonene FM
-http://22673.live.streamtheworld.com/MUNGANALONENE.mp3
 #EXTINF:-1,Munghana Lonene FM - South Africa - Polokwane
 https://22593.live.streamtheworld.com:443/MUNGANALONENEAAC.aac
 #EXTINF:-1,Munghana Lonene FM radio
@@ -1639,10 +1559,10 @@ https://s5.radio.co/s70e4ca0f0/listen
 https://a7.asurahosting.com:6850/radio.mp3
 #EXTINF:-1,Mzansi Urban – Pretoria – ZA-GT
 https://live.urbanza.co.za/radio/8000/mzansiurban_medium
-#EXTINF:-1,Mzansi urban Radio
-https://live.urbanza.co.za/radio/8000/mzansiurban?1600936607
 #EXTINF:-1,Mzansi Urban Radio
 http://live.urbanza.co.za/radio/8000/mzansiurban?1600057209
+#EXTINF:-1,Mzansi urban Radio
+https://live.urbanza.co.za/radio/8000/mzansiurban?1600936607
 #EXTINF:-1,na-radio Listen live
 https://na-radio.stream.laut.fm/na-radio?uuid=da46f56d-4a3e-c60c-cbdb-c858cecdf242&ref=radiode&t302=2026-10-27_00-46-34
 #EXTINF:-1,Nadom Radio
@@ -1672,9 +1592,9 @@ http://eu8.fastcast4u.com:22717/stream
 #EXTINF:-1,NBS 89.4 FM
 https://khodeyo.radioca.st/stream
 #EXTINF:-1,Neat FM
-https://atunwapodcasts.com/player/neatfm.html
-#EXTINF:-1,Neat FM
 http://neatfm.atunwadigital.streamguys1.com/neatfm
+#EXTINF:-1,Neat FM
+https://atunwapodcasts.com/player/neatfm.html
 #EXTINF:-1,NetRadioSA
 https://uslradio.net/8038/stream
 #EXTINF:-1,NEU RADIO
@@ -1728,13 +1648,11 @@ https://edge.iono.fm/xice/ofm_live_high.aac
 #EXTINF:-1,OFM 94 & 97 FM Bloemfontein
 https://edge.iono.fm/xice/330_medium.aac?ref=https%3A%2F%2Fwww.grootfm.co.za%2F&adToken=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJkdCI6IjIwMjYtMDYtMTAgMTQ6NTIiLCJpcCI6IjQ5LjE1MC4yMDMuMTA2IiwiYWRpZCI6IiJ9._uG9RxGmrJwf2uo53cVj8hHbGfkssGqZ99YZ-fgkky8&pofToken=
 #EXTINF:-1,OFM 94 &amp; 97 FM Bloemfontein
-http://edge.iono.fm/xice/ofm_live_medium.aac
-#EXTINF:-1,OFM 94 &amp; 97 FM Bloemfontein
 http://25533.live.streamtheworld.com:80/FM947AAC_SC
+#EXTINF:-1,OFM 94 &amp; 97 FM Bloemfontein
+http://edge.iono.fm/xice/ofm_live_medium.aac
 #EXTINF:-1,OFM FM 96.2 - South Africa - Bloemfontein
 https://edge.iono.fm/xice/ofm_live_medium.aac?p=embed
-#EXTINF:-1,OFM Radio
-https://edge.iono.fm/xice/ofm_live_medium.aac
 #EXTINF:-1,OFM Stasie2
 https://edge.iono.fm/xice/47_medium.mp3
 #EXTINF:-1,Ofure Radio
@@ -1750,9 +1668,9 @@ https://okayfm-atunwadigital.streamguys1.com/okayfm
 #EXTINF:-1,Old Timer's Radio
 https://servidor31.brlogic.com:7150/live?identifier=otr&source=1507
 #EXTINF:-1,Old Timers' Radio
-https://servidor31.brlogic.com:7150/live?identifier=otrstream
-#EXTINF:-1,Old Timers' Radio
 https://servidor31.brlogic.com:7150/live
+#EXTINF:-1,Old Timers' Radio
+https://servidor31.brlogic.com:7150/live?identifier=otrstream
 #EXTINF:-1,Oman FM
 https://atunwapodcasts.com/player/omanfm.html
 #EXTINF:-1,Oman FM 107.1
@@ -1760,9 +1678,9 @@ http://omanfm.atunwadigital.streamguys1.com/omanfm
 #EXTINF:-1,Omulunga Online Radio
 https://edge.iono.fm/xice/193_high.aac
 #EXTINF:-1,Omulunga Radio
-https://streamdb8web.securenetsystems.net/v5/index.cfm?stationCallSign=OMULUNGA
-#EXTINF:-1,Omulunga Radio
 https://edge.iono.fm/xice/193_medium.aac
+#EXTINF:-1,Omulunga Radio
+https://streamdb8web.securenetsystems.net/v5/index.cfm?stationCallSign=OMULUNGA
 #EXTINF:-1,On sports FM
 https://carina.streamerr.co:2020/stream/OnSportFM
 #EXTINF:-1,OnAfro
@@ -1772,9 +1690,9 @@ http://162.244.80.52:8740/;stream.mp3;audio.mp3
 #EXTINF:-1,One House Radio
 https://s95.radiolize.com:8050/radio.mp3
 #EXTINF:-1,OneRadiolink
-https://stream.radio.co/s865966bbf/low
-#EXTINF:-1,OneRadiolink
 https://audio-edge-qse4n.yyz.g.radiomast.io/043feb2e-20ce-4075-9f2d-6d33fa34a7e9
+#EXTINF:-1,OneRadiolink
+https://stream.radio.co/s865966bbf/low
 #EXTINF:-1,Original 91.9fm
 https://originalfm-atunwadigital.streamguys1.com/originalfm
 #EXTINF:-1,Osiepe FM
@@ -1817,8 +1735,6 @@ http://peacefm.atunwadigital.streamguys1.com/peacefm
 https://atunwapodcasts.com/player/peacefm.html
 #EXTINF:-1,Peace FM 104.3
 https://peacefm-atunwadigital.streamguys1.com/peacefm
-#EXTINF:-1,PEFM 87.6
-http://zas4.ndx.co.za:9000/stream/
 #EXTINF:-1,Pep Feel good fm
 https://edge.iono.fm/xice/feelgood_live_high.aac
 #EXTINF:-1,Perfect Silence
@@ -1859,8 +1775,6 @@ https://music-station.live/radio/8030/radio.mp3
 https://edge.iono.fm/xice/65_medium.aac
 #EXTINF:-1,Power FM
 https://edge.iono.fm/xice/65_medium.aac?p=embed
-#EXTINF:-1,Power987
-http://edge.iono.fm/xice/65_medium.aac
 #EXTINF:-1,Power987 - South Africa - Johannesburg
 https://edge.iono.fm/xice/65_high.aac
 #EXTINF:-1,Praise Party 1
@@ -1877,8 +1791,6 @@ https://listen.radioking.com/radio/443393/stream/497783
 https://promisefm-atunwadigital.streamguys1.com/promisefm
 #EXTINF:-1,PUK Fm
 https://edge.iono.fm/xice/pukfm_live_medium.aac
-#EXTINF:-1,PUKfm
-http://edge.iono.fm/xice/pukfm_live_medium.aac
 #EXTINF:-1,Pulse FM 92.9 - South Africa - Rustenburg
 https://edge.iono.fm/xice/205_medium.mp3
 #EXTINF:-1,Pure 95.7 FM
@@ -1906,9 +1818,9 @@ https://22713.live.streamtheworld.com/TLPSTR18.mp3
 #EXTINF:-1,Radio 100.4 Hills Fm
 https://a5.asurahosting.com:7230/radio.mp3
 #EXTINF:-1,Radio 2000
-https://22193.live.streamtheworld.com:443/RADIO2000AAC.aac
-#EXTINF:-1,Radio 2000
 http://23543.live.streamtheworld.com/RADIO2000.mp3
+#EXTINF:-1,Radio 2000
+https://22193.live.streamtheworld.com:443/RADIO2000AAC.aac
 #EXTINF:-1,Radio 2000 - Eclectic Mix from South Africa
 https://25453.live.streamtheworld.com/RADIO2000AAC.aac?dist=stream
 #EXTINF:-1,Radio 2000 (97.2-100 FM) radio
@@ -1924,9 +1836,9 @@ https://29347.live.streamtheworld.com/RADIO2000AAC.aac
 #EXTINF:-1,Radio 254
 https://s4.radio.co/sba1f00abf/listen
 #EXTINF:-1,Radio 47
-https://streaming.shoutcast.com/radio-47
-#EXTINF:-1,Radio 47
 https://stm6.conectastreaming.com:8272/
+#EXTINF:-1,Radio 47
+https://streaming.shoutcast.com/radio-47
 #EXTINF:-1,Radio 702 – 702 AM – Pretoria – ZA-GT
 https://25683.live.streamtheworld.com/FM702AAC_SC?pname=TDSdk&dist=702Web
 #EXTINF:-1,Radio 786
@@ -1997,10 +1909,6 @@ https://tamkorfai1.radioca.st/stream
 http://radio35.virtualtronics.com:8471/stream/
 #EXTINF:-1,Radio Cape Community Fm
 http://edge.iono.fm/xhls/69_medium.m3u8
-#EXTINF:-1,Radio Cape Pulpit
-https://edge.iono.fm/xice/110_medium.aac
-#EXTINF:-1,Radio Cape Town
-http://s2.radio.co/saf65f4dd5/listen
 #EXTINF:-1,Radio Cape Town – Cape Town – Western Cape – ZA
 https://s2.radio.co/saf65f4dd5/listen
 #EXTINF:-1,Radio Capitol
@@ -2020,15 +1928,13 @@ http://66.70.249.70:5784/;stream.mp3
 #EXTINF:-1,RADIO CULTURE +242
 https://listen.radioking.com/radio/654067/stream/717661
 #EXTINF:-1,Radio Dakar City
-https://listen.senemultimedia.net:8002/stream
-#EXTINF:-1,Radio Dakar City
 http://listen.senemultimedia.net:8000/stream
+#EXTINF:-1,Radio Dakar City
+https://listen.senemultimedia.net:8002/stream
 #EXTINF:-1,Radio Danza Italia
 http://sr2.inmystream.info:8036/stream2/
 #EXTINF:-1,RADIO DIOMBADIO-MODI FM KREMIS
 https://www.radiojar.com/g/404/
-#EXTINF:-1,Radio Disa
-http://edge.iono.fm/xice/212_medium.aac
 #EXTINF:-1,Radio Draadloos
 https://a7.asurahosting.com:6570/radio.mp3
 #EXTINF:-1,Radio Eco Health
@@ -2039,8 +1945,6 @@ http://infant.antfarm.co.za/eden-fm/player.asp?id=24
 https://fm.radioeendrag.com/8016/stream.mp3
 #EXTINF:-1,Radio Eendrag Duitsland
 http://fm.radioeendrag.com:8016/stream/
-#EXTINF:-1,Radio Eersterivier
-http://servidor18-1.brlogic.com:8798/live
 #EXTINF:-1,Radio Famastar
 http://sirius.shoutca.st:8527/stream/
 #EXTINF:-1,Radio Family 90.7FM Listen live
@@ -2053,8 +1957,6 @@ http://80.241.215.175:7410/;
 https://rfiafrique64k.ice.infomaniak.ch/rfiafrique-64.mp3
 #EXTINF:-1,Radio France Maghreb 2
 https://francemaghreb2.ice.infomaniak.ch/francemaghreb2-high.mp3
-#EXTINF:-1,Radio Free Africa
-https://s3.radio.co/s8df0149e0/listen
 #EXTINF:-1,Radio Free Africa 1377
 http://s3.radio.co/s8df0149e0/listen
 #EXTINF:-1,Radio Fulbe Internationale
@@ -2081,8 +1983,6 @@ http://edge.iono.fm/xhls/57_medium.m3u8
 http://26343.live.streamtheworld.com/SAM02AAC98_SC
 #EXTINF:-1,Radio Houtstok  Online
 https://24293.live.streamtheworld.com/SAM02AAC98_SC
-#EXTINF:-1,Radio Houtstok  Online
-http://24293.live.streamtheworld.com/SAM02AAC98_SC
 #EXTINF:-1,Radio Houtstok FM 100.6 - South Africa - Saldanha Bay Local Municipality
 https://zas4-5-7.ndx.co.za:8038/stream
 #EXTINF:-1,Radio Huye
@@ -2108,9 +2008,9 @@ https://jaliya.stream.laut.fm/jaliya
 #EXTINF:-1,Radio Jam
 https://auds1.intacs.com/caribbeanpowerjamradio
 #EXTINF:-1,Radio Jambo
-https://atunwapodcasts.com/playerhttp:/adiojambo.html
-#EXTINF:-1,Radio Jambo
 https://atunwapodcasts.com/player/radiojambo.html
+#EXTINF:-1,Radio Jambo
+https://atunwapodcasts.com/playerhttp:/adiojambo.html
 #EXTINF:-1,Rádio Jovem Bissau
 https://player.srvsh.com.br/proxy/7118
 #EXTINF:-1,Radio Kaya
@@ -2120,9 +2020,9 @@ http://dione.shoutca.st:8512/;
 #EXTINF:-1,Radio Kessben FM
 https://atunwapodcasts.com/player/kessbenfmaccra.html
 #EXTINF:-1,Radio Keur Massar
-https://listen.senemultimedia.net:8142/stream
-#EXTINF:-1,Radio Keur Massar
 http://listen.senemultimedia.net:8140/stream
+#EXTINF:-1,Radio Keur Massar
+https://listen.senemultimedia.net:8142/stream
 #EXTINF:-1,radio khadim
 https://fps3.listen2myradio.com:2199/listen.php?ip=109.169.23.124&port=8095&type=ice&mount=stream
 #EXTINF:-1,Radio Kivu1
@@ -2185,10 +2085,10 @@ http://dreamsiteradiocp5.com:8004/stream.mp3
 https://medinafm.ice.infomaniak.ch/medinafm-64.mp3
 #EXTINF:-1,Radio Merveille Océan Indien
 https://listen.radioking.com/radio/694373/stream/759203
-#EXTINF:-1,Radio Merveille Togo
-https://c3.radioboss.fm:18234/stream
 #EXTINF:-1,Radio Merveille ToGo
 http://c3.radioboss.fm:8234/stream
+#EXTINF:-1,Radio Merveille Togo
+https://c3.radioboss.fm:18234/stream
 #EXTINF:-1,Rádio Moçambique
 https://streaming-live.rtp.pt/liveradio/rdpafrica80a/playlist.m3u8
 #EXTINF:-1,Radio Moga
@@ -2201,12 +2101,8 @@ http://listen.rba.co.rw:5000/;
 https://vm65162.streamerr.co/listen/radio_namaste/radio.mp3
 #EXTINF:-1,Radio Newcovenant - Ghana Gospel
 https://newcovenant.radioca.st/stream
-#EXTINF:-1,Radio NFM
-https://zas7.ndx.co.za:8024/stream
 #EXTINF:-1,Radio NFM 98.1
 http://zas7.ndx.co.za:8024/stream
-#EXTINF:-1,Radio Ngoma
-https://african1paris.ice.infomaniak.ch/african1paris-64.mp3
 #EXTINF:-1,Rádio Nosso Tempo
 http://stm25.srvstm.com:6756/RadioNossoTempo.pls?sid=1
 #EXTINF:-1,Radio Nyagatare
@@ -2236,11 +2132,11 @@ https://listen.radioking.com/radio/314909/stream/362240
 #EXTINF:-1,Radio Pourim
 https://zoka.radioca.st/stream
 #EXTINF:-1,Radio Pulpit
-https://edgeza.iono.fm/xice/189_medium.mp3
-#EXTINF:-1,Radio Pulpit
 https://edge.iono.fm/xice/189_medium.aac
 #EXTINF:-1,Radio Pulpit
 https://edge.iono.fm/xice/189_medium.aac?ref=https%3A%2F%2Fwww.radiopulpit.co.za%2F&adToken=
+#EXTINF:-1,Radio Pulpit
+https://edgeza.iono.fm/xice/189_medium.mp3
 #EXTINF:-1,Radio Pulpit (Radiokansel) – Pretoria – ZA-GT
 https://edge.iono.fm/xice/189_medium.mp3
 #EXTINF:-1,Radio Pulpit 657 AM - Radio Kansel
@@ -2254,15 +2150,13 @@ http://streaming10.hstbr.net:8428/autodj
 #EXTINF:-1,Radio Ritme
 http://c28.radioboss.fm:8497/stream
 #EXTINF:-1,Radio Rlcb Tuga
-https://stm6.conectastreaming.com:8272/stream.nsv
+https://ssl.conectastreaming.com:8272/;stream.nsv
 #EXTINF:-1,Radio Rlcb Tuga
 https://stm6.conectastreaming.com:8272/stream
 #EXTINF:-1,Radio Rlcb Tuga
-https://ssl.conectastreaming.com:8272/;stream.nsv
+https://stm6.conectastreaming.com:8272/stream.nsv
 #EXTINF:-1,Radio ROI Listen live
 https://radio.mayotte-streaming.com/8010/server
-#EXTINF:-1,Radio Rosestad
-https://edge.iono.fm/xice/122_medium.aac
 #EXTINF:-1,Radio Rosestad – Bloemfontein – Free State – ZA
 https://edge.iono.fm/xice/122_medium.aac?ref=https%3A%2F%2Frosestad.co.za%2F&adToken=
 #EXTINF:-1,Radio Rosestad 100.6 FM
@@ -2326,15 +2220,13 @@ https://rt1485.out.airtime.pro/rt1485_b
 #EXTINF:-1,Radio Trace Fm Côte d&#039;Ivoire
 https://n02a-eu.rcs.revma.com/wvx3tf5q54zuv?rj-ttl=5&rj-tok=AAABiLPxYW0ALwJMhMJJ4Cdf4Q
 #EXTINF:-1,Radio Turf
-https://iceant.eclipse-streaming.co.za/radio-turf.mp3
-#EXTINF:-1,Radio Turf
 https://a7.asurahosting.com/listen/mzansi_fm/radio.mp3
+#EXTINF:-1,Radio Turf
+https://iceant.eclipse-streaming.co.za/radio-turf.mp3
 #EXTINF:-1,Radio Tv Sal One
 https://a5.asurahosting.com:9450/radio.mp3
 #EXTINF:-1,Radio Tygerberg 104.3 FM
 http://radiotygerberg.highquality.radiostream.co.za:80
-#EXTINF:-1,Radio Tygerberg FM 104
-http://radiotygerberg.highquality.radiostream.co.za/
 #EXTINF:-1,Radio Uhai
 https://s2.citrus3.com:8050/stream
 #EXTINF:-1,radio viana aovivo
@@ -2354,9 +2246,9 @@ https://c32.radioboss.fm:18317/stream
 #EXTINF:-1,Radio XYZ
 https://streaming.coollective.nl:8443/RadioXYZ
 #EXTINF:-1,Radio Yaadien
-https://vm65162.streamerr.co/listen/radioyaadein/radio.mp3
-#EXTINF:-1,Radio Yaadien
 https://stream.radio.co/s7adaa782c/listen
+#EXTINF:-1,Radio Yaadien
+https://vm65162.streamerr.co/listen/radioyaadein/radio.mp3
 #EXTINF:-1,Radio Ylla radio
 https://listen.radioking.com/radio/356392/stream/405727
 #EXTINF:-1,Radio Zibonele
@@ -2378,9 +2270,9 @@ https://servidor18-1.brlogic.com:8798/live
 #EXTINF:-1,Radiokansel
 http://edge.iono.fm/xice/fmr_live_medium.mp3
 #EXTINF:-1,RadioMixx
-http://91.232.4.33:10600/stream?1547315321259.aac
-#EXTINF:-1,RadioMixx
 http://91.232.4.33:10600/stream
+#EXTINF:-1,RadioMixx
+http://91.232.4.33:10600/stream?1547315321259.aac
 #EXTINF:-1,RadioOne
 http://radioonetanzania.radioca.st:8854/stream
 #EXTINF:-1,Radiopagodaonext
@@ -2402,8 +2294,6 @@ https://live.radyositesihazir.com/7000/server
 #EXTINF:-1,Radyoga
 https://listen.radioking.com/radio/32726/stream/68873
 #EXTINF:-1,Rainbow
-https://edge.iono.fm/xice/fmr_live_medium.mp3
-#EXTINF:-1,Rainbow
 http://usa6.fastcast4u.com:5374/
 #EXTINF:-1,Rainbow FM
 http://edge.iono.fm/xice/51_medium.aac
@@ -2416,19 +2306,17 @@ https://edge.iono.fm/xice/237_medium.mp3
 #EXTINF:-1,Rainbow FM radio
 https://edge.iono.fm/xice/237_medium.aac
 #EXTINF:-1,Rainbow Gospel Radio
-https://24293.live.streamtheworld.com/SAM08AAC047.aac
-#EXTINF:-1,Rainbow Gospel Radio
 http://102.130.114.184:8000/Stream/1
+#EXTINF:-1,Rainbow Gospel Radio
+https://24293.live.streamtheworld.com/SAM08AAC047.aac
 #EXTINF:-1,Rajo Fondation Finatawa
 https://listen.radioking.com/radio/675301/stream/739549
-#EXTINF:-1,Ramkat Radio
-http://uslradio.net:8008/stream/
 #EXTINF:-1,Ramkat Radio Kaapstad
 https://uslradio.net:8008/stream
 #EXTINF:-1,Raypower Abuja
-https://streamlive2.hearthis.at:8000/9065169.ogg
-#EXTINF:-1,Raypower Abuja
 https://servidor13-1.brlogic.com:7024/live?listening-from-radio-garden=1692252100
+#EXTINF:-1,Raypower Abuja
+https://streamlive2.hearthis.at:8000/9065169.ogg
 #EXTINF:-1,RDP África
 https://streaming-live.rtp.pt/liveradio/rdpafrica80a/playlist.m3u8?DVR
 #EXTINF:-1,Rebelradiolink
@@ -2465,8 +2353,6 @@ https://edge.iono.fm/xice/73_medium.aac?ref=https%3A%2F%2Frisefm.co.za%2F&adToke
 https://edge.iono.fm/xice/73_medium.mp3
 #EXTINF:-1,Rise FM 94.3 - South Africa - Mpumalanga
 https://edge.iono.fm/xice/73_medium.aac
-#EXTINF:-1,Rise FM 943
-http://edge.iono.fm/xice/73_medium.aac
 #EXTINF:-1,Ritmo salsa y sabor
 http://163.172.198.16:8672/stream
 #EXTINF:-1,Rlcb Tuga
@@ -2477,8 +2363,6 @@ http://192.99.41.102:5429/stream/1/
 http://titan.shoutca.st:8201/stream
 #EXTINF:-1,Rockbox! Radio
 https://radio.9300.co.za/listen/rockbox-radio/radio.mp3
-#EXTINF:-1,rockingcrew.com
-http://s3.radio.co/sbe01ddc86/listen
 #EXTINF:-1,Rockingcrew.com – Johannesburg – ZA-GT
 https://s3.radio.co/sbe01ddc86/listen
 #EXTINF:-1,ROOTS RADIO Cameroun 105.9
@@ -2492,9 +2376,9 @@ https://radio.mayotte-streaming.com/8008/stream
 #EXTINF:-1,RSG
 https://25443.live.streamtheworld.com:443/RSG.mp3
 #EXTINF:-1,RSG
-https://colonya.antfarm.co.za/login
-#EXTINF:-1,RSG
 https://25503.live.streamtheworld.com/RSG.mp3
+#EXTINF:-1,RSG
+https://colonya.antfarm.co.za/login
 #EXTINF:-1,RSG - Talk Radio from South Africa
 https://29083.live.streamtheworld.com/RSG.mp3?dist=stream
 #EXTINF:-1,RSG / Radio Sonder Grense
@@ -2541,10 +2425,10 @@ http://s9.myradiostream.com:46284/
 https://das-edge16-live365-dal02.cdnstream.com/a23201
 #EXTINF:-1,SAfm
 http://29043.live.streamtheworld.com/SAFM.mp3
-#EXTINF:-1,SAFM
-https://29344.live.streamtheworld.com/SAFM.mp3
 #EXTINF:-1,SAfm
 https://28933.live.streamtheworld.com/SAFMAAC.aac
+#EXTINF:-1,SAFM
+https://29344.live.streamtheworld.com/SAFM.mp3
 #EXTINF:-1,SAfm radio
 https://29073.live.streamtheworld.com/SAFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Sajonisi Youth Radio
@@ -2750,9 +2634,9 @@ https://sonic01.instainternet.com/8308/stream
 #EXTINF:-1,TDN Radio Listen live
 https://sonic01.instainternet.com/8308/server
 #EXTINF:-1,Technolovers - AFRO HOUSE
-https://0nlineradio.stream39.radiohost.de/technolovers-afro-house?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMDU5Mzg0JmQ9MjJkM2EwZTZhNmEzYjgxMDhmYjA
-#EXTINF:-1,Technolovers - AFRO HOUSE
 https://0nlineradio.stream13.radiohost.de/technolovers-afro-house?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMDA0Mjc5JmQ9MzhkN2M5YjMyYWZiYjIyMDg1NDc
+#EXTINF:-1,Technolovers - AFRO HOUSE
+https://0nlineradio.stream39.radiohost.de/technolovers-afro-house?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMDU5Mzg0JmQ9MjJkM2EwZTZhNmEzYjgxMDhmYjA
 #EXTINF:-1,Tes3enat FM
 http://178.33.135.244:20095/;?DIST=TuneIn&TGT=TuneIn&maxServers=2&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzNjA1OTE3OCwiaXNzIjoidGlzcnYifQ.Me0snc2PBcQhvlzte9L7zQxa-IHgNinhu3XdNJ6_Xa8
 #EXTINF:-1,TFF Radio
@@ -2771,8 +2655,6 @@ https://radio.eclipse-streaming.co.za/listen/thegrindradio/radio.mp3
 http://streamer.radio.co/s738e802f0/listen
 #EXTINF:-1,The Voice of the Cape
 https://streaming.fabrik.fm/voc/echocast/audio/low/index.m3u8
-#EXTINF:-1,The Wave
-http://streamer.radio.co/sa5b60d514/listen
 #EXTINF:-1,The Wave - South Africa - Cape Town
 https://streamer.radio.co/sa5b60d514/listen
 #EXTINF:-1,The world for Jesus Christ
@@ -2809,8 +2691,6 @@ https://servidor21.brlogic.com:7106/live
 https://ice31.securenetsystems.net/TIMESFM
 #EXTINF:-1,Tinder Radio - Afrobeats
 https://streaming.exclusive.radio/er/afrobeats/icecast.audio
-#EXTINF:-1,Top Congo FM
-https://topcongofm2.ice.infomaniak.ch/topcongofm2-64.mp3
 #EXTINF:-1,Top Congo FM 88.4 Kinshasa
 http://topcongofm2.ice.infomaniak.ch/topcongofm2-64.mp3
 #EXTINF:-1,TopAfric Radio
@@ -2821,8 +2701,6 @@ http://topspotafrica.stream.laut.fm/topspotafrica
 http://s2.yesstreaming.net:7091/stream
 #EXTINF:-1,TRACE FM Martinique
 http://stream.rcs.revma.com/1u2tgf744k0uv
-#EXTINF:-1,TRadio / TFM
-http://streaming.radio.co/se495a11f2/listen
 #EXTINF:-1,Tradio/tfm Tororo
 https://streaming.radio.co/se495a11f2/listen
 #EXTINF:-1,TransAfricaRadio
@@ -2851,14 +2729,10 @@ https://shoutcast.k-planet.eu/9344/stream
 https://edge.iono.fm/xice/93_medium.aac
 #EXTINF:-1,Tuks FM
 https://edge.iono.fm/xice/tuksfm_live_medium.aac
-#EXTINF:-1,Tuks FM
-http://edge.iono.fm/xice/tuksfm_live_medium.aac
 #EXTINF:-1,TUKS FM – Pretoria – ZA-GT
 https://edge.iono.fm/xice/tuksfm_live_medium.aac?p=embed
 #EXTINF:-1,Tuks FM (Pretoria)
 https://edge.iono.fm/xice/tuksfm_live_medium.mp3
-#EXTINF:-1,Tuks FM 107.2
-http://edge.iono.fm/xice/tuksfm_live_medium.mp3
 #EXTINF:-1,TUKS FM 107.2
 https://edge.iono.fm/xice/tuksfm_live_medium.aac?ref=https%3A%2F%2Fwww.tuksfm.co.za%2Fon-air%2Flisten-live%2F&adToken=&pofToken=
 #EXTINF:-1,Tuks FM 107.2 - South Africa - Pretoria
@@ -2866,9 +2740,9 @@ https://edge.iono.fm/xice/tuksfm_live_medium.mp3?p=embed
 #EXTINF:-1,TUT FM 96.2 – 96.2 FM – Centurion – ZA-GT
 https://edge.iono.fm/xice/92_medium.aac
 #EXTINF:-1,Tuta Radio
-https://s11.myradiostream.com/:24282/listen.mp3?nocache=1695119982
-#EXTINF:-1,Tuta Radio
 https://s11.myradiostream.com:24282/listen.mp3?nocache=1793058168
+#EXTINF:-1,Tuta Radio
+https://s11.myradiostream.com/:24282/listen.mp3?nocache=1695119982
 #EXTINF:-1,TWR Africa, Botha’s Hill radio
 https://iceant.antfarm.co.za/TWR
 #EXTINF:-1,Ubiquity Radio
@@ -2895,8 +2769,6 @@ https://streaming.coollective.nl:8443/UbuntuFMreggae
 https://streaming.coollective.nl:8443/UbuntuFMsoul
 #EXTINF:-1,UbuntuFM World Radio
 https://streaming.coollective.nl:8443/UbuntuFM
-#EXTINF:-1,UCT Radio
-https://edge.iono.fm/xice/uctradio_live_medium.aac
 #EXTINF:-1,UCT Radio 104.5
 https://edge.iono.fm/xice/uctradio_live_medium.aac?p=embed
 #EXTINF:-1,UCT Radio 104.5 FM
@@ -2911,14 +2783,12 @@ https://s5.myradiostream.com/:42756/listen.mp3?nocache=1695118009
 https://edge.iono.fm/xice/85_medium.aac
 #EXTINF:-1,Ujima Radio 98 FM
 https://radio.canstream.co.uk:8037/live.mp3
-#EXTINF:-1,Ujima Radio 98fm
-http://radio.canstream.co.uk:8037/live.mp3
-#EXTINF:-1,Ukhozi FM
-https://22653.live.streamtheworld.com:443/UKHOZIFMAAC.aac
 #EXTINF:-1,Ukhozi FM
 http://29043.live.streamtheworld.com/UKHOZIFM.mp3
 #EXTINF:-1,Ukhozi FM
 https://19983.live.streamtheworld.com/UKHOZIFMAAC.aac
+#EXTINF:-1,Ukhozi FM
+https://22653.live.streamtheworld.com:443/UKHOZIFMAAC.aac
 #EXTINF:-1,UKhozi FM - South Africa - Durban
 https://25453.live.streamtheworld.com:443/UKHOZIFMAAC.aac
 #EXTINF:-1,Ukhozi FM radio
@@ -2957,8 +2827,6 @@ https://server6.hostradios.com/8390/stream
 https://onlyrai.ice.infomaniak.ch/onlyrai-high.mp3
 #EXTINF:-1,Urban Hit  Afro Radio
 https://urbanhitblack.ice.infomaniak.ch/urbanhitblack128.mp3
-#EXTINF:-1,Urban Hit Afro
-http://urbanhitblack.ice.infomaniak.ch/urbanhitblack128.mp3
 #EXTINF:-1,Urban Radio
 https://edge.mixlr.com/channel/cfldr
 #EXTINF:-1,UVC Radio
@@ -2980,21 +2848,21 @@ http://edge.radiomontecarlo.net/rmcweb009
 #EXTINF:-1,Victors Radio
 https://a13.asurahosting.com/listen/victors_radio_/radio.mp3
 #EXTINF:-1,Viva Nation Radio
-https://servidor34.brlogic.com:7056/live
-#EXTINF:-1,Viva Nation Radio
 https://servidor34-3.brlogic.com:7056/live
 #EXTINF:-1,Viva Nation Radio
 https://servidor34-3.brlogic.com:7056/live?source=website
+#EXTINF:-1,Viva Nation Radio
+https://servidor34.brlogic.com:7056/live
 #EXTINF:-1,VOC
 https://streaming.fabrik.fm/voc/echocast/audio/low/index.m3u8?session_id=8wKfTQs6bLWBkbu&device_id=EPTf1JHg
-#EXTINF:-1,VOICE OF AFRICA
-https://s13.myradiostream.com/:40212/listen.mp3
 #EXTINF:-1,Voice of Africa
 https://s13.myradiostream.com:40212/listen.mp3?nocache=1793058419
-#EXTINF:-1,voice of Africa Radio
-http://s13.myradiostream.com:40212/;stream.nsv
+#EXTINF:-1,VOICE OF AFRICA
+https://s13.myradiostream.com/:40212/listen.mp3
 #EXTINF:-1,Voice of Africa Radio
 http://s13.myradiostream.com:40212/
+#EXTINF:-1,voice of Africa Radio
+http://s13.myradiostream.com:40212/;stream.nsv
 #EXTINF:-1,Voice of Life radio online
 https://cdn.comeseetv.com:8000/vol
 #EXTINF:-1,Voice of Teso 88
@@ -3009,8 +2877,6 @@ https://edge.iono.fm/xice/101_medium.aac?p=embed
 http://edge.iono.fm/xice/101_medium.aac
 #EXTINF:-1,Voice of Zion
 https://listen.radioking.com/radio/357865/stream/407290
-#EXTINF:-1,VOW FM
-https://edge.iono.fm/xice/101_medium.aac
 #EXTINF:-1,Vow FM
 https://edge.iono.fm/xice/101_medium.aac?ref=http%3A%2F%2Fvowfm.co.za%2F&adToken=
 #EXTINF:-1,VU RADIO Kampala, Feel the Hit!
@@ -3109,8 +2975,6 @@ https://s3.radio.co/s22189b87c/low
 https://atunwapodcasts.com/player/yankee959fm.html
 #EXTINF:-1,Yarona FM
 http://capeant.antfarm.co.za:8000/yarona
-#EXTINF:-1,YFM
-http://streaming.fabrik.fm/yfm/echocast/audio/index.m3u8
 #EXTINF:-1,YFM 102.5 Listen live
 https://yfm1025kumasi-atunwadigital.streamguys1.com/yfm1025kumasi
 #EXTINF:-1,YFM 99.2

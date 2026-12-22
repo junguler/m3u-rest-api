@@ -9,8 +9,6 @@ http://air.pc.cdn.bitgravity.com/air/live/pbaudio138/chunklist.m3u8
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/playlist.m3u8
 #EXTINF:-1,All India Radio - FM Rainbow
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio008/hlspbaudio00864kbps.m3u8
-#EXTINF:-1,All India Radio – AIR Punjabi
-http://air.pc.cdn.bitgravity.com/air/live/pbaudio138/playlist.m3u8
 #EXTINF:-1,All India Radio North Service - AIR Hazaribagh
 http://air.pc.cdn.bitgravity.com/air/live/pbaudio197/playlist.m3u8
 #EXTINF:-1,All India Radio North Service - AIR Jeypore
@@ -48,9 +46,9 @@ http://25243.live.streamtheworld.com/DUB_HIN_GSTAAC.aac
 #EXTINF:-1,Panjab Radio
 https://lunar.citrus3.com:8016/stream
 #EXTINF:-1,Radio Central 24
-https://casper.radioca.st/stream?1670257388383
-#EXTINF:-1,Radio Central 24
 https://casper.radioca.st/stream
+#EXTINF:-1,Radio Central 24
+https://casper.radioca.st/stream?1670257388383
 #EXTINF:-1,Radio Chann Pardesi - Punjabi Radio
 http://ice.mehramedia.com:8763/live
 #EXTINF:-1,Radio Dhantal

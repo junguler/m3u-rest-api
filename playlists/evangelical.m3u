@@ -1109,10 +1109,10 @@ https://s39.maxcast.com.br:8276/live
 http://stm39.conectastm.com:9776/;stream.mp3
 #EXTINF:-1,Rádio FM Gospel
 http://stm25.xcast.com.br:10386/stream
-#EXTINF:-1,Rádio Fonte
-https://srv2.zcast.com.br/erick8105/erick8105/playlist.m3u8
 #EXTINF:-1,Radio Fonte
 http://centova4.transmissaodigital.com:8362/;stream.nsv
+#EXTINF:-1,Rádio Fonte
+https://srv2.zcast.com.br/erick8105/erick8105/playlist.m3u8
 #EXTINF:-1,Rádio Fonte de Vida FM
 https://casthttps1.suaradionanet.net/13689/stream
 #EXTINF:-1,Rádio Fortaleza em Cristo
@@ -1811,8 +1811,6 @@ http://shout.worldkast.com:8314/;
 http://162.244.80.34:9648/stream/1/
 #EXTINF:-1,Sancta Maria Radio
 https://streaming.radio.co/sa7e0251a2/listen
-#EXTINF:-1,Sara Varginha
-https://server01.ouvir.radio.br:8000/stream
 #EXTINF:-1,SaterRadio denver
 https://s10.citrus3.com:8154/stream
 #EXTINF:-1,Saturno Web Rádio
@@ -1827,8 +1825,6 @@ https://ssl.conectastreaming.com:8088/;stream.nsv
 https://player.betelhost.com.br/proxy/11734/
 #EXTINF:-1,Senal Zoe
 https://sp.unoredcdn.net/8012/stream
-#EXTINF:-1,Shalom SJC
-http://server02.ouvir.radio.br:8070/stream
 #EXTINF:-1,Shekinah FM
 https://stm1.voxpainel.com.br:7076/stream
 #EXTINF:-1,Slovo Ljubve

@@ -10,9 +10,11 @@ https://a9radio1-a9media.radioca.st/stream
 #EXTINF:-1,A9 Radio.com
 http://195.154.217.103:8175/stream
 #EXTINF:-1,A9Radio
-http://149.56.234.138:8037/
+http://195.154.217.103:8175/
 #EXTINF:-1,a9radionewhits
 https://a9newhits-a9media.radioca.st/stream
+#EXTINF:-1,ABINAYAM FM
+http://192.99.170.8:5756/
 #EXTINF:-1,Adithya Tamil Fm
 https://adithyatamilfm01.radioca.st/;
 #EXTINF:-1,Adithya Tamil Fm Radio
@@ -67,20 +69,20 @@ https://bakthiisai-unicast2u.radioca.st/stream
 https://stream.rcs.revma.com/cy0s94xf268uv
 #EXTINF:-1,Bathusha Radio
 http://eu10.fastcast4u.com:14550/stream
-#EXTINF:-1,britishindiantamilradio
-https://air.pc.cdn.bitgravity.com/air/live/pbaudio022/playlist.m3u8
 #EXTINF:-1,britishindiantamilradio - 128 - India -
 https://hello.citrus3.com:2020/stream/britishindiantamilradio
 #EXTINF:-1,Canada Radio Tamil
 https://ec2.yesstreaming.net:2545/stream
+#EXTINF:-1,Canada Tamil Radio
+http://ec2.yesstreaming.net:2540/stream
 #EXTINF:-1,Canadian Tamil Broadcasting Corporation
 http://ctbcfmradio.primcast.com:4086/
-#EXTINF:-1,Canadian Tamil Broadcasting Corporation
-http://ctbcfmradio.primcast.com:4086/stream.mp3/
 #EXTINF:-1,Canadian Tamil Broadcasting Corporation
 http://ctbcfmradio.primcast.com:4086/;stream.mp3
 #EXTINF:-1,Canadian Tamil Broadcasting Corporation
 http://ctbcfmradio.primcast.com:4086/;stream.mp3/;
+#EXTINF:-1,Canadian Tamil Broadcasting Corporation
+http://ctbcfmradio.primcast.com:4086/stream.mp3/
 #EXTINF:-1,Canadian Tamil Radio
 http://198.27.66.225:8498/stream/
 #EXTINF:-1,Capital 94.0 FM
@@ -95,8 +97,6 @@ https://air.pc.cdn.bitgravity.com/air/live/pbaudio022/chunklist.m3u8
 http://air.pc.cdn.bitgravity.com/air/live/pbaudio022/playlist.m3u8
 #EXTINF:-1,CIRV-HD3 88.9 "Thaalam FM"(Tamil Stream) Toronto, ON
 http://ec4.yesstreaming.net:1990/stream
-#EXTINF:-1,cityfmtamil
-https://ec4.yesstreaming.net:1990/stream
 #EXTINF:-1,cmr-tamil-hd-radio
 http://136.243.44.41:8513/stream
 #EXTINF:-1,Comforter Radio
@@ -105,12 +105,8 @@ https://s4.radio.co/sd9738032b/listen
 https://devaprasannam-a9media.radioca.st/stream
 #EXTINF:-1,Durham Tamil Radio
 http://ec3.yesstreaming.net:3460/stream
-#EXTINF:-1,Durham Tamil Radio
-https://ec3.yesstreaming.net:3460/stream
 #EXTINF:-1,Eagle FM HD
 http://streaming.radio.co/sf833cd785/listen
-#EXTINF:-1,Eagle FM HD
-https://streaming.radio.co/sf833cd785/listen
 #EXTINF:-1,eaglefm
 https://streaming.boomtamil.com/Toronto
 #EXTINF:-1,East FM 102.7 - CJRK-FM
@@ -119,6 +115,8 @@ http://centova.radioservers.biz:8274/stream/
 https://ecrfm-prabak78.radioca.st/stream
 #EXTINF:-1,ETR.FM
 http://138.201.198.218:8054/stream
+#EXTINF:-1,European Tamil Radio
+https://radiofunandmore.spcast.eu/?time=1792945201
 #EXTINF:-1,European Tamil Radio
 https://stoliver-laatzen.spcast.eu/?time=1793041981
 #EXTINF:-1,eye-tamil-radio
@@ -152,17 +150,21 @@ http://167.114.131.90:5750/stream
 #EXTINF:-1,Galeed FM
 http://178.33.135.245:3502/stream
 #EXTINF:-1,Geethavani FM
-http://149.56.234.138:8037/stream/
+http://149.56.234.138:2199/tunein/eastfmcj.pls?n=b390b1e36ce783b1ccb5
 #EXTINF:-1,Geethavani FM
 http://149.56.234.138:8037/;
+#EXTINF:-1,Geethavani FM
+http://149.56.234.138:8037/stream/
+#EXTINF:-1,Geethavani Tamil Radio
+http://149.56.234.138:8037
 #EXTINF:-1,germantamilfm
 https://gtr-unicast2u.radioca.st/stream
 #EXTINF:-1,Golden Vanavilfm
 https://s7.yesstreaming.net:8060/stream
 #EXTINF:-1,Goundamani Senthil Radio
-http://psrlive3.listenon.in/gounder?station=goundamanisenthilradio
-#EXTINF:-1,Goundamani Senthil Radio
 http://psrlive2.listenon.in/gounder?station=goundamanisenthilradio&cb=1682446726
+#EXTINF:-1,Goundamani Senthil Radio
+http://psrlive3.listenon.in/gounder?station=goundamanisenthilradio
 #EXTINF:-1,GTR.FM – Gokulam Tamil Radio
 http://fm.ibctamil.com:6176/stream.mp3
 #EXTINF:-1,Gurdwara SUKH SAGAR RADIO.co.uk
@@ -178,9 +180,11 @@ http://media2.lankasri.fm/
 #EXTINF:-1,Housemasters Radio
 https://listen.housemasters-radio.com:8000/radio.mp3
 #EXTINF:-1,IBC Tamil
-https://rbx2.hnux.com/http://10454.cloudrad.io:6176/stream.mp3
+http://10454.cloudrad.io:6176/
 #EXTINF:-1,IBC Tamil
 http://10454.cloudrad.io:6176/live
+#EXTINF:-1,IBC Tamil
+https://rbx2.hnux.com/http://10454.cloudrad.io:6176/stream.mp3
 #EXTINF:-1,ibc-tamil-radio
 https://rbx2.hnux.com/http://10454.cloudrad.io:6176/;stream.mp3
 #EXTINF:-1,idhayam fm
@@ -193,12 +197,12 @@ http://psrlive3.listenon.in/irlite?station=ilayarajalite
 http://psrlive1.listenon.in/ir3d?station=raajankam3d
 #EXTINF:-1,Ilayaraja Radio
 https://psrlive2.listenon.in/ir?ah=0e81749e37789e5fb8c290926ce87e3f
-#EXTINF:-1,Inbam FM
-http://stream.radio.co/sf55ced545/listen
 #EXTINF:-1,Inbam FM Radio
 https://stream.radio.co/sf55ced545/listen
 #EXTINF:-1,Inbathamil Oli
 http://usa7.fastcast4u.com:4626/inbathamil
+#EXTINF:-1,IndiFun Radio
+http://indifun.net:7000/
 #EXTINF:-1,Isaiyaruvi FM
 http://cp1.hostcrate.com:8910/stream
 #EXTINF:-1,isaiyaruvifm
@@ -209,20 +213,20 @@ https://radio.iyalisai.top/listen/tamil/songs.mp3
 https://radio.iyalisai.top/listen/jaffna/hits.mp3
 #EXTINF:-1,iYaliSai இயலிசை பக்தி வானொலி
 https://radio.iyalisai.top/listen/bhakti/songs.mp3
-#EXTINF:-1,Jaffna Radio
-https://strl1.openstream.co/789?aw_0_1st.collectionid%3D3556%26stationId%3D3556%26publisherId%3D813%26k%3D1793041940
 #EXTINF:-1,JAFFNA RADIO
 https://strl1.openstream.co/789?aw_0_1st.collectionid%3D3556%26stationId%3D3556%26publisherId%3D813%26k%3D1792956617
+#EXTINF:-1,Jaffna Radio
+https://strl1.openstream.co/789?aw_0_1st.collectionid%3D3556%26stationId%3D3556%26publisherId%3D813%26k%3D1793041940
 #EXTINF:-1,Jaffna Tamil Radio
 http://jtrfm.ddnss.de:8000/
 #EXTINF:-1,Jayam Fm 7.1 Radio
 https://jayamfm-prabak78.radioca.st/stream
 #EXTINF:-1,JehovahRapha FM radio
 https://c22.radioboss.fm/stream/532
-#EXTINF:-1,JEI FM
-http://167.114.131.90:8808/jeifm/
 #EXTINF:-1,Jei Fm
 http://167.114.131.90:8808/
+#EXTINF:-1,JEI FM
+http://167.114.131.90:8808/jeifm/
 #EXTINF:-1,Jesus Coming FM - Chinese
 http://live.jesuscomingfm.com:8272/stream/
 #EXTINF:-1,Jesus Coming FM - Tamil
@@ -245,14 +249,16 @@ https://air.pc.cdn.bitgravity.com/air/live/pbaudio022/master.m3u8
 https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,kummalamradio
 https://kummalam.stream.laut.fm/kummalam
+#EXTINF:-1,Lankasri FM
+http://media1.lankasri.fm:8032
 #EXTINF:-1,Lankasri fm
 http://media2.lankasri.fm/;stream.mp3
 #EXTINF:-1,lankasri-fm
 https://rbx2.hnux.com/http://5984.cloudrad.io:8032/;stream.mp3
 #EXTINF:-1,Lord Radio
-https://lordsradio.radioca.st/stream
-#EXTINF:-1,Lord Radio
 https://lordsradio.radioca.st/;
+#EXTINF:-1,Lord Radio
+https://lordsradio.radioca.st/stream
 #EXTINF:-1,maduraifm
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio126/playlist.m3u8
 #EXTINF:-1,Malayagam FM radio
@@ -299,16 +305,18 @@ http://159.203.111.241:8002/stream
 https://28373.live.streamtheworld.com/OLI968FMAAC.aac?dist=streema
 #EXTINF:-1,Oli 96.8 FM
 https://28453.live.streamtheworld.com/OLI968FMAAC.aac
-#EXTINF:-1,OLI 968
-https://28333.live.streamtheworld.com/OLI968FM_PREM.aac
 #EXTINF:-1,Oli 968
 https://14033.live.streamtheworld.com:443/OLI968FMAAC.aac
+#EXTINF:-1,OLI 968
+https://28333.live.streamtheworld.com/OLI968FM_PREM.aac
+#EXTINF:-1,Oli 968 Radio
+http://22903.live.streamtheworld.com:80/OLI968FMAAC.aac
 #EXTINF:-1,Oli 968 Radio
 http://28323.live.streamtheworld.com/OLI968FMAAC.aac
 #EXTINF:-1,Oli 968 radio
 https://22393.live.streamtheworld.com/OLI968FMAAC.aac?dist=onlineradiobox
-#EXTINF:-1,Oli 968 Radio
-http://22903.live.streamtheworld.com:80/OLI968FMAAC.aac
+#EXTINF:-1,Oli FM 96.8
+http://28313.live.streamtheworld.com/OLI968FM_PREM_SC
 #EXTINF:-1,Om Radio Singapore
 https://18373.live.streamtheworld.com/OMRADIO_S01AAC_SC
 #EXTINF:-1,Paaddu FM
@@ -318,9 +326,11 @@ http://23203.live.streamtheworld.com/3PVRAAC.aac
 #EXTINF:-1,Plenty Valley FM - Mill Park, Melbourne - 88.6 FM (MP3)
 http://28863.live.streamtheworld.com/3PVR.mp3
 #EXTINF:-1,Pollachi FM
-http://104.200.16.182:8000/stream/
+http://104.200.16.182:8000/
 #EXTINF:-1,Pollachi FM
 http://104.200.16.182:8000/;
+#EXTINF:-1,Pollachi FM
+http://104.200.16.182:8000/stream/
 #EXTINF:-1,pothikaifm
 https://mars.streamerr.co/8274/stream
 #EXTINF:-1,PuradsiFM
@@ -337,6 +347,8 @@ http://192.99.170.8:5756/;
 https://casper.radioca.st/;
 #EXTINF:-1,Radio Hi 2 FM
 http://media2.lankasri.fm/;
+#EXTINF:-1,Radio Islam
+http://radioislamin.out.airtime.pro:8000/radioislamin_a
 #EXTINF:-1,Radio Lankasri FM
 http://media1.lankasri.fm:8032/;stream.nsv
 #EXTINF:-1,Radio Lankasri FM
@@ -345,6 +357,8 @@ http://media1.lankasri.fm:8032/stream
 https://lankasri.com/us
 #EXTINF:-1,Radio Maestro
 https://s7.yesstreaming.net:8092/stream
+#EXTINF:-1,Radio Malayalam
+http://radiomalayalamfm.com/radio/8000/radio.mp3
 #EXTINF:-1,Radio Marina
 https://streaming.enacast.com/radiomarina128.mp3
 #EXTINF:-1,Radio Oli FM
@@ -354,9 +368,9 @@ https://radio.lotustechnologieslk.net:8006/stream.mp3
 #EXTINF:-1,Radio Sooriyan FM
 https://radio.lotustechnologieslk.net:2020/stream/sooriyanfmgarden
 #EXTINF:-1,Radio Suno Tamil
-https://14623.live.streamtheworld.com/RADIO_SUNO_TAMIL_S01AAC.aac?dist=onlineradiobox
-#EXTINF:-1,Radio Suno Tamil
 https://14613.live.streamtheworld.com/RADIO_SUNO_TAMIL_S01AAC.aac
+#EXTINF:-1,Radio Suno Tamil
+https://14623.live.streamtheworld.com/RADIO_SUNO_TAMIL_S01AAC.aac?dist=onlineradiobox
 #EXTINF:-1,Radio Suno Tamil
 https://22533.live.streamtheworld.com/SUNO917.mp3
 #EXTINF:-1,Radio Tamilkuyil FM
@@ -365,8 +379,6 @@ http://live.tamilkuyilradio.com:8095/;
 http://hyades.shoutca.st:8717/stream
 #EXTINF:-1,Radiosai Bhajan
 http://stream.radiosai.net:8000/
-#EXTINF:-1,radiosunotamil
-http://17643.live.streamtheworld.com/RADIO_SUNO_TAMIL_S01.mp3
 #EXTINF:-1,radiovaanam
 https://sathees.radioca.st/;
 #EXTINF:-1,RajaRadio
@@ -384,11 +396,11 @@ https://radio.shaivam.org/listen/shaiva-lahari/radio.mp3
 #EXTINF:-1,Shaivam Radio
 https://26343.live.streamtheworld.com/SP_R2923580_SC
 #EXTINF:-1,Shakthi FM
-http://live.trusl.com:1160/
-#EXTINF:-1,Shakthi FM
 https://mbc.thestreamtech.com:8086/index.html/stream
 #EXTINF:-1,Shakthi Fm
 https://mbc.thestreamtech.com:8086/stream
+#EXTINF:-1,Shakthi FM 103.9
+http://live.trusl.com:1160/
 #EXTINF:-1,ShalomBeats Radio - Tamil
 http://rd.shalombeatsradio.com:6090/stream/
 #EXTINF:-1,sirpifm
@@ -433,10 +445,10 @@ https://jakeradi-gecko.radioca.st/stream%3E
 https://28853.live.streamtheworld.com/T_RAD_GRTST_HITS_S01AAC.aac?dist=radioly
 #EXTINF:-1,Swiss Tamil Radio
 http://usa19.fastcast4u.com/swiss
-#EXTINF:-1,SwissTamilRadio
-https://usa19.fastcast4u.com/swiss
 #EXTINF:-1,Sydney Vanoli
 https://servidor23-3.brlogic.com:7022/live
+#EXTINF:-1,Tamil Catholic Daily Radio
+http://142.132.213.6:8056/stream
 #EXTINF:-1,Tamil Comedy Radio
 http://psrlive2.listenon.in/tacom?station=tamilcomedyradio
 #EXTINF:-1,Tamil Kuyil Radio
@@ -474,13 +486,15 @@ http://159.203.111.241:8035/stream
 #EXTINF:-1,tamilkaterumbufm - 128 - India -
 https://tamilkaterumbufm-prabak78.radioca.st/stream
 #EXTINF:-1,TamilKuyil Radio
-http://live.tamilkuyilradio.com:8095/tamilkuyil
-#EXTINF:-1,TamilKuyil Radio
 http://live.tamilkuyilradio.com:8095/
+#EXTINF:-1,TamilKuyil Radio
+http://live.tamilkuyilradio.com:8095/tamilkuyil
 #EXTINF:-1,TamilKuyil-FM
 http://159.203.111.241:8095/stream
 #EXTINF:-1,Tamizen
 https://c34.radioboss.fm:18023/stream
+#EXTINF:-1,TeluguOne Radio TORI
+http://173.203.133.187:9700/
 #EXTINF:-1,Thaalam
 https://thaalam.out.airtime.pro/thaalam_b
 #EXTINF:-1,Thala Thalapaty FM
@@ -497,6 +511,8 @@ http://thenralw.radioca.st:9116/stream/
 http://sc1.sytes.net:9116/
 #EXTINF:-1,ThenralWorldRadio(TWR-Germany)
 http://sc1.sytes.net:9116/;
+#EXTINF:-1,Theophony Tamil Christian Radio
+https://usa19.fastcast4u.com/ttcrp443
 #EXTINF:-1,Theophony Tamil Christian Radio Online Free
 https://usa19.fastcast4u.com:5480//stream
 #EXTINF:-1,Thiruneriya Thamizhosai
@@ -507,8 +523,6 @@ https://stream-eu-a.rcs.revma.com/1ut6qwtbv4uvv/4_qy5qjlvyz3ck02/playlist.m3u8
 http://149.56.157.81:20047/stream
 #EXTINF:-1,Thuthi Fm
 https://streams.radio.co/s790fe269d/listen
-#EXTINF:-1,Thuthi FM
-http://streams.radio.co/s790fe269d/listen
 #EXTINF:-1,Time FM
 https://neramfm.com:8000/stream
 #EXTINF:-1,Tn96fm
@@ -522,7 +536,7 @@ https://eu10.fastcast4u.com:6740/stream
 #EXTINF:-1,US Tamil FM
 http://streaming.radio.co/s0cfc93915/listen
 #EXTINF:-1,US Tamil FM
-https://streaming.radio.co/s0cfc93915/listen
+http://streaming.radio.co/s0cfc93915/listen?n=06126be60787e0737e45
 #EXTINF:-1,Vaanam FM
 https://stream.vaanamfm.com/listen/vaanam_fm/radio.mp3
 #EXTINF:-1,Vaanpura Tamil Radio
@@ -533,16 +547,22 @@ http://psrlive2.listenon.in/vadivu?station=vadivelucomedyradio
 http://psrlive3.listenon.in/vadivu?station=vadivelucomedyradio&cb=1682446538
 #EXTINF:-1,Vaikundar Radio
 https://securestreams7.autopo.st/?uri=http://comet.shoutca.st:8185/stream
+#EXTINF:-1,Vallamaiyin Alaikal - Waves of Power
+https://radio.pixelinmedia.com/vallamai?n=ded74c7c7e8ce067f114
 #EXTINF:-1,Vallamayin Alaikal - Waves of Power Radio & TV
 https://radio.pixelinmedia.com/vallamai
-#EXTINF:-1,Vanavil FM
-http://s7.yesstreaming.net:9000/stream
 #EXTINF:-1,Vanavil Hits Radio
 https://s7.yesstreaming.net:8094/stream
+#EXTINF:-1,Vanavilfm
+https://s7.yesstreaming.net:8062/stream?n=edb83f37368af1cb5243
 #EXTINF:-1,Vanavilfm
 https://s8.yesstreaming.net:17000/stream
 #EXTINF:-1,Vanavilfm -  90&amp#39s Hits Radio
 https://s7.yesstreaming.net:8062/stream
+#EXTINF:-1,Vanavilfm - ARR Radio
+https://s7.yesstreaming.net:8038/stream?n=586afea288e2c8305864
+#EXTINF:-1,Vanavilfm - Radio Maestro
+https://s7.yesstreaming.net:8092/stream?n=5dc76033c399d5356742
 #EXTINF:-1,Vanavilfm radio
 https://s7.yesstreaming.net:9000/stream
 #EXTINF:-1,Vanna Tamil FM
@@ -553,14 +573,14 @@ http://cp12.serverse.com:7229/stream/
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio024/playlist.m3u8
 #EXTINF:-1,Vijay FM
 https://vijayfm-prabak78.radioca.st/stream?type=http&nocache=14
-#EXTINF:-1,Vijay FM
-https://vijayfm-prabak78.radioca.st/stream#
 #EXTINF:-1,Vijay FM 8.1
 https://vijayfm-prabak78.radioca.st/stream
 #EXTINF:-1,Vividh Bharati Chennai
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio024/chunklist.m3u8
-#EXTINF:-1,WORLDRADIOTAMIL
-https://ec2.yesstreaming.net:2540/stream
+#EXTINF:-1,Vividh Bharati Chennai
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio024/chunklist.m3u8?n=e950c8369cf05eb2edf0
+#EXTINF:-1,Y FM 92.7
+http://live.trusl.com:1180/
 #EXTINF:-1,yugam-radio
 https://s6.yesstreaming.net:19012/stream
 #EXTINF:-1,இசைமுரசு FM

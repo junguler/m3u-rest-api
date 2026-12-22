@@ -13,8 +13,6 @@ https://s.aplus.fm/aplus_beat_128
 http://s.aplus.fm:9000/aplus_16.aac
 #EXTINF:-1,Aplus Radio Deep
 http://shoutcast.aplus.fm:9000/aplus_deep_128
-#EXTINF:-1,Aplus Radio Rock
-http://s.aplus.fm/aplus_rock_64
 #EXTINF:-1,Aplus.FM RELAX Radio
 http://shoutcast.aplus.fm:9000/aplus_relax_128
 #EXTINF:-1,Atmosfera Radio - радио Атмосфера
@@ -35,7 +33,7 @@ https://server32349.streamplus.de/stream.mp3
 http://24293.live.streamtheworld.com/SAM03AAC337.aac
 #EXTINF:-1,Dzed Bardaitis Radio - Belarus - Minsk
 https://26343.live.streamtheworld.com:443/SAM03AAC337_SC
-#EXTINF:-1,Euroradio
+#EXTINF:-1,Euroradio.FM
 http://stream.euroradio.fm:8000/euroradio1
 #EXTINF:-1,Euroradio.FM - Толькi BY
 http://stream.euroradio.fm:8000/euroradio5
@@ -125,6 +123,8 @@ https://arabelfm.ice.infomaniak.ch/arabelprodcastfm.mp3
 https://edge2.usp.unistar.by/hls/unistar_main/96k.m3u8
 #EXTINF:-1,Radio Uvaga
 http://up.uvaga.by:8100/uvaga320/
+#EXTINF:-1,Radius FM
+http://stream2.datacenter.by/radiusfm_main
 #EXTINF:-1,Rde laut.fm
 http://rde.stream.laut.fm/rde
 #EXTINF:-1,Syabry Radio
@@ -169,8 +169,6 @@ https://rt.radioslovo.net:4145/stream
 https://rt.radioslovo.net:4135/stream
 #EXTINF:-1,Открытое Слово Инструментальная музыка
 https://rt.radioslovo.net:4275/stream
-#EXTINF:-1,Прайм Радио
-https://listen7.myradio24.com/praims
 #EXTINF:-1,РАдио Вечность - Belarus - Minsk
 https://a2.radioheart.ru:9040/RadioVechnost
 #EXTINF:-1,Радио Параллельный мир

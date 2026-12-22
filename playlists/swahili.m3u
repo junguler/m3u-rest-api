@@ -16,9 +16,9 @@ http://198.7.62.157:10056/stream
 #EXTINF:-1,Afrikana Radio – Live African
 https://radio.afrikanabestsounds.com/listen/live_african/radio.mp3
 #EXTINF:-1,Akaboozi
-http://162.244.80.52:8732/stream.mp3audio.mp3
-#EXTINF:-1,Akaboozi
 http://162.244.80.52:8732/stream.mp3;audio.mp3
+#EXTINF:-1,Akaboozi
+http://162.244.80.52:8732/stream.mp3audio.mp3
 #EXTINF:-1,Akaboozi FM
 http://162.244.80.52:8732/stream/1/
 #EXTINF:-1,Allzic radio
@@ -47,12 +47,14 @@ https://fps5.listen2myradio.com:2199/listen.php?ip=78.129.139.48&ampampport=8024
 https://fps5.listen2myradio.com:2199/listen.php?ip=78.129.139.48&port=8024&type=ice&mount=stream
 #EXTINF:-1,Beat FM, Kampala
 http://5230.cloudrad.io:8354/
+#EXTINF:-1,Beatlock
+http://stream11.shoutcastsolutions.com:8203/
 #EXTINF:-1,Bethel Radio Tanzania
 https://a5.asurahosting.com:7290/radio.mp3
 #EXTINF:-1,Boresha Radio
-https://tlk.io/audio/new.mp3
-#EXTINF:-1,Boresha Radio
 https://halo.streamerr.co/listen/radio_boresha/radio.mp3
+#EXTINF:-1,Boresha Radio
+https://tlk.io/audio/new.mp3
 #EXTINF:-1,Breakthru
 https://edge.mixlr.com/channel/yjpbp
 #EXTINF:-1,Capital FM - 98.4 FM
@@ -62,9 +64,9 @@ https://capitalradio.radioca.st/stream
 #EXTINF:-1,Capital Radio Tanzania
 https://stream.appradiofm.com/stream?url=http://capitalradio.radioca.st/stream
 #EXTINF:-1,CG FM Radio
-http://live2.rcast.net:8590/stream.mp3
-#EXTINF:-1,CG FM Radio
 http://live2.rcast.net:8590/;stream.mp3
+#EXTINF:-1,CG FM Radio
+http://live2.rcast.net:8590/stream.mp3
 #EXTINF:-1,Choice FM - 102.5 FM
 https://media-ssl.musicradio.com/CapitalXTRANational
 #EXTINF:-1,Christ FM 91.6
@@ -104,9 +106,9 @@ http://65.108.124.70:7435/stream
 #EXTINF:-1,Gospel Radio-East Africa
 http://c32.radioboss.fm:8451/stream
 #EXTINF:-1,GOSPEL RADIO-EAST AFRICA
-https://stream.appradiofm.com/stream?url=http://c32.radioboss.fm:8451/stream
-#EXTINF:-1,GOSPEL RADIO-EAST AFRICA
 https://c32.radioboss.fm:18451/stream
+#EXTINF:-1,GOSPEL RADIO-EAST AFRICA
+https://stream.appradiofm.com/stream?url=http://c32.radioboss.fm:8451/stream
 #EXTINF:-1,Guira FM
 https://audio-edge-5bkfj.fra.h.radiomast.io/ce42a7f0-b3a7-47ee-9eb2-97009bba3c2a
 #EXTINF:-1,HERO RADIO
@@ -135,6 +137,8 @@ https://kamemefm-atunwadigital.streamguys1.com/kamemefm
 https://egesafm-atunwadigital.streamguys1.com/egesafm
 #EXTINF:-1,Kampala Business Radio
 https://servidor38.brlogic.com:7218/live
+#EXTINF:-1,KBC Coro FM
+https://mytuner-radio.com/radio/country/kenya-stations
 #EXTINF:-1,KBS Ekisweko FM - 93.0 FM
 http://139.162.195.139:8030/radio.mp3
 #EXTINF:-1,Kicora Radio
@@ -151,6 +155,10 @@ https://s3.radio.co/sbe50ddddb/listen
 https://kkcradio.urdt.net:8000/radio.mp3
 #EXTINF:-1,Kyela Fm Radio 96.1 Mhz Mbeya
 https://edge.mixlr.com/channel/ehipp
+#EXTINF:-1,Magic FM 90.7
+http://listen.rba.co.rw:8080/
+#EXTINF:-1,manukato radio
+https://strw3.openstream.co/1819?aw_0_1st.collectionid%3D5257%26stationId%3D5257%26publisherId%3D1843%26k%3D1792948388
 #EXTINF:-1,Mbaitu FM
 http://201.netromedia.com/MbaituFM001/MbaituFM001/playlist.m3u8
 #EXTINF:-1,Meru FM
@@ -169,8 +177,6 @@ https://mulembefm-atunwadigital.streamguys1.com/mulembefm
 https://mungukwanza.radioca.st/
 #EXTINF:-1,Mungu Kwanza
 https://mungukwanza.radioca.st/;
-#EXTINF:-1,Musyi fm 102.2 FM
-https://musyifm-atunwadigital.streamguys1.com/musyifm#
 #EXTINF:-1,Muuga FM
 https://muugafm-atunwadigital.streamguys1.com/muugafm
 #EXTINF:-1,Mwanakondoo Radio
@@ -199,6 +205,8 @@ https://halo.streamerr.co/listen/italiavera/stream.mp3
 http://5230.cloudrad.io:8354/;
 #EXTINF:-1,Radio Christ FM 91.6
 https://s39.myradiostream.com/:15664/;
+#EXTINF:-1,Radio Citizen
+https://citizen.digital/
 #EXTINF:-1,Radio Citizen FM - 106.7 FM
 https://radiocitizen-atunwadigital.streamguys1.com/radiocitizen
 #EXTINF:-1,Radio City FM
@@ -214,9 +222,9 @@ https://s38.myradiostream.com:15892/listen.mp3?nocache=1793036796
 #EXTINF:-1,Radio Hills FM 100.4
 http://s40.myradiostream.com:21392/;
 #EXTINF:-1,Radio Jambo
-https://radiojambo-atunwadigital.streamguys1.com/radiojambo
-#EXTINF:-1,Radio Jambo
 https://atunwapodcasts.com/player/radiojambo.html
+#EXTINF:-1,Radio Jambo
+https://radiojambo-atunwadigital.streamguys1.com/radiojambo
 #EXTINF:-1,Radio Kabalega FM
 https://stream.hydeinnovations.com:8028/stream
 #EXTINF:-1,Radio Kiis Fm 100.9
@@ -227,8 +235,12 @@ http://serveur2.wanastream.com:25000/stream/1/
 http://uk4-vn.mixstream.net:8052/
 #EXTINF:-1,Radio Kwizera
 http://uk4-vn.mixstream.net:8052/;
+#EXTINF:-1,Radio Kwizera
+http://uk4-vn.mixstream.net:8052/listen.mp3
 #EXTINF:-1,Radio Maria (Tanzania)- 89.1 FM
 http://dreamsiteradiocp2.com:8034/stream
+#EXTINF:-1,Radio Maria Tanzania 103.5 FM
+http://dreamsiteradiocp2.com:8034/
 #EXTINF:-1,Radio NBS 89.4 FM
 https://khodeyo.radioca.st/stream
 #EXTINF:-1,Radio One - 89.7 FM
@@ -302,9 +314,9 @@ https://servidor14.brlogic.com:7160/live
 #EXTINF:-1,Sevenz Radio
 https://servidor15.brlogic.com:7116/live
 #EXTINF:-1,Shalom Radio Arusha
-http://uk3-vn.mixstream.net:8144/listen.mp3
-#EXTINF:-1,Shalom Radio Arusha
 http://uk3-vn.mixstream.net:8144/;
+#EXTINF:-1,Shalom Radio Arusha
+http://uk3-vn.mixstream.net:8144/listen.mp3
 #EXTINF:-1,Snow FM Kasese
 https://sp.streams.ovh/8032/stream
 #EXTINF:-1,Standard Radio
@@ -342,9 +354,9 @@ https://a12.asurahosting.com/listen/ukombozi_fm_geita/radio.mp3
 #EXTINF:-1,UMCA RADIO
 https://a5.asurahosting.com:7270/radio.mp3
 #EXTINF:-1,Uvinza FM Radio
-http://usa1-vn.mixstream.net:8090/listen.mp3
-#EXTINF:-1,Uvinza FM Radio
 http://usa1-vn.mixstream.net:8090/;listen.mp3
+#EXTINF:-1,Uvinza FM Radio
+http://usa1-vn.mixstream.net:8090/listen.mp3
 #EXTINF:-1,Victory Radio
 http://hydra.shoutca.st:8209/;
 #EXTINF:-1,Victory Radio, Dar es Salaam

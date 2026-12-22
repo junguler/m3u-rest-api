@@ -20,9 +20,9 @@ https://surilive.com:8340/
 #EXTINF:-1,Color Radio
 https://surilive.com:8070/stream.mp3
 #EXTINF:-1,Color Radio 102.5 - Powered by SuriLive.com
-https://surilive.com:8070/stream.nsv
-#EXTINF:-1,Color Radio 102.5 - Powered by SuriLive.com
 https://surilive.com:8070/;stream.nsv
+#EXTINF:-1,Color Radio 102.5 - Powered by SuriLive.com
+https://surilive.com:8070/stream.nsv
 #EXTINF:-1,Color Radio 102.5 FM – Powered by SuriLive.com – 102.5 FM – SR-PM
 https://surilive.com:8070/
 #EXTINF:-1,FM.sr Christmas Radio
@@ -41,14 +41,12 @@ https://rocafmadrid.radioca.st/stream
 https://a8.asurahosting.com:7030/radio.mp3
 #EXTINF:-1,NIO FM
 https://surilive.com:8010/stream.mp3
-#EXTINF:-1,NIO FM
-https://surilive.com:8010/stream
 #EXTINF:-1,NIO FM 107.5 - Feel The Music
 https://surilive.com:8010/;stream.nsv
-#EXTINF:-1,NIO FM 107.5 - Feel The Music radio
-https://niofm.beheerstream.nl:8060/stream?
 #EXTINF:-1,NIO FM 107.5 - Feel The Music Radio
 https://niofm.beheerstream.nl:8060/stream
+#EXTINF:-1,NIO FM 107.5 - Feel The Music radio
+https://niofm.beheerstream.nl:8060/stream?
 #EXTINF:-1,NIO FM 107.5 – Feel The Music
 https://surilive.com:8010/
 #EXTINF:-1,Pleasure.sr
@@ -77,14 +75,12 @@ https://surilive.com:8030/
 https://surilive.com:8030/;
 #EXTINF:-1,Radio Immanuel Suriname - Powered by SuriLive.com
 https://surilive.com:8030/stream
-#EXTINF:-1,Radio Immanuel Suriname 95.9 FM
-http://surilive.com:8030/stream/
 #EXTINF:-1,RADIO ISHARA
 https://cast.surilite.net/lite/stream
-#EXTINF:-1,Rádio LPM
-https://surilive.com:8050/stream.mp3
 #EXTINF:-1,RADIO LPM
 https://surilive.com:8050/;stream.nsv
+#EXTINF:-1,Rádio LPM
+https://surilive.com:8050/stream.mp3
 #EXTINF:-1,Rádio LPM 97.5 FM – 97.5 FM – SR-PM
 https://surilive.com:8050/
 #EXTINF:-1,RADIO LPM radio
@@ -97,8 +93,6 @@ https://audio-edge-es6pf.mia.g.radiomast.io/d7e8093b-6a7e-4442-a096-37f259cb7092
 http://162.244.80.245:8014/;
 #EXTINF:-1,Radio Shruti radio
 https://rs.suricloud.com/radio/8000/radio.mp3
-#EXTINF:-1,Radio SRS
-https://surilive.com:8060/stream
 #EXTINF:-1,Radio SRS 96.3
 http://surilive.com:8060/stream/
 #EXTINF:-1,Radio SRS FM 96.3 - Suriname - Paramaribo

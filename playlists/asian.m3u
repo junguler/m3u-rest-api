@@ -7,8 +7,6 @@ http://113fm-edge1.cdnstream.com/1789_128
 http://stream.1more.fr/1more-japan-128.mp3
 #EXTINF:-1,5 Rivers Radio
 https://hello.citrus3.com:2020/stream/5riversradio
-#EXTINF:-1,8K Radio – WWTR
-http://ice7.securenetsystems.net/WWTR
 #EXTINF:-1,ABINAYAM FM
 http://192.99.170.8:5756/
 #EXTINF:-1,Ambientscape Project - Crystal Radio Reciever Broadcast
@@ -21,8 +19,6 @@ https://s2-webradio.webradio.de/fruehlings-hits
 https://kathy.torontocast.com:3350/
 #EXTINF:-1,Asia DREAM Radio - Kawaii Girlbands Listen live
 https://kathy.torontocast.com:3060/
-#EXTINF:-1,asiaDREAMradio - Powerplay Kawaii
-http://kathy.torontocast.com:3060/
 #EXTINF:-1,Asian Air Radio
 https://s2.citrus3.com:8282/stream
 #EXTINF:-1,Asian Music Radio
@@ -63,8 +59,6 @@ https://s3.citrus3.com:8320/stream
 http://streams.greenhost.nl:8080/orientexpress
 #EXTINF:-1,COOL fahrenheit
 https://coolism-web3rd.cdn.byteark.com/stream/1/
-#EXTINF:-1,Crystal Radio Receiver Station
-http://listen.radioking.com/radio/504205/stream/561655
 #EXTINF:-1,Danske 80'er Hits Listen live
 https://live-bauerdk.sharp-stream.com/DK_HQ_RP05.aac
 #EXTINF:-1,Delta FM Jakarta 99.1
@@ -84,9 +78,9 @@ http://centova.radioservers.biz:8274/stream/
 #EXTINF:-1,East FM 89.8-106.3 radio
 https://atunwapodcasts.com/player/eastfm.html
 #EXTINF:-1,EBC Radio
-https://radio.securenetsystems.net/v5/index.cfm?stationCallSign=WWTR
-#EXTINF:-1,EBC Radio
 https://ice7.securenetsystems.net/WWTR?
+#EXTINF:-1,EBC Radio
+https://radio.securenetsystems.net/v5/index.cfm?stationCallSign=WWTR
 #EXTINF:-1,El John FM 95.9 Palembang
 http://103.28.149.117:8032/stream
 #EXTINF:-1,Exclusively Bollywood Listen live
@@ -194,11 +188,9 @@ https://n14.rcs.revma.com/044q61ha7a0uv
 #EXTINF:-1,MRBI KEST 1450 AM
 http://radiokest.serverroom.us:6670/stream.mp3
 #EXTINF:-1,Musicforfriends Radio
-https://radio14.plathong.net/7338/stream.mp3
-#EXTINF:-1,Musicforfriends Radio
 https://radio14.plathong.net/7338/;stream.mp3
 #EXTINF:-1,Musicforfriends Radio
-http://radio14.plathong.net/7338/;stream.mp3
+https://radio14.plathong.net/7338/stream.mp3
 #EXTINF:-1,MYX
 https://22283.live.streamtheworld.com/MYXFMAAC.aac
 #EXTINF:-1,Naya Radio
@@ -240,11 +232,11 @@ https://14533.live.streamtheworld.com/NZME_236_SC
 #EXTINF:-1,Radio Apni Awaz
 https://cupcake.citrus3.com:8274/stream
 #EXTINF:-1,Radio Awaz
-https://gujratfm105-awazradionetwork.radioca.st/stream
+http://fusion.shoutca.st:8096/stream
 #EXTINF:-1,Radio Awaz
 http://fusion.shoutca.st:8128/stream
 #EXTINF:-1,Radio Awaz
-http://fusion.shoutca.st:8096/stream
+https://gujratfm105-awazradionetwork.radioca.st/stream
 #EXTINF:-1,Radio Caprice - Far East Traditional Music
 http://79.111.119.111:8000/fareast
 #EXTINF:-1,Radio Caravan radio
@@ -296,15 +288,13 @@ http://hyades.shoutca.st:8717/stream
 #EXTINF:-1,Radio Voice of Ming Chuan
 http://radio.mcu.edu.tw:8080/radio
 #EXTINF:-1,Radio XL
-https://xlradio.co.uk:8000/
+http://xlradio.co.uk:8000/;u0026
 #EXTINF:-1,Radio XL
 http://xlradio.co.uk:8000/&amp
 #EXTINF:-1,Radio XL
-https://xlradio.co.uk:8000/&amp
+https://xlradio.co.uk:8000/
 #EXTINF:-1,Radio XL
 https://xlradio.co.uk:8000/;&
-#EXTINF:-1,Radio XL
-http://xlradio.co.uk:8000/;u0026
 #EXTINF:-1,Radio XL radio
 http://xlradio.co.uk:8000/\u0026
 #EXTINF:-1,Radio YKTN Channel
@@ -349,10 +339,10 @@ http://88.99.66.246:8020/stream
 http://202.147.199.101:8000/stream.nsv
 #EXTINF:-1,Smooth Jazz Deluxe Listen live
 https://mpc1.mediacp.eu/stream/smoothjazzdeluxe
-#EXTINF:-1,SomaFM Suburbs of Goa radio
-https://somafm.com/suburbsofgoa/
 #EXTINF:-1,SomaFM Suburbs of Goa Radio
 https://ice3.somafm.com/suburbsofgoa-128-mp3
+#EXTINF:-1,SomaFM Suburbs of Goa radio
+https://somafm.com/suburbsofgoa/
 #EXTINF:-1,SomaFM: Suburbs of Goa
 http://ice6.somafm.com/suburbsofgoa-128-aac
 #EXTINF:-1,soulmate Listen live

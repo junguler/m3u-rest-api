@@ -20,13 +20,11 @@ https://listen.011fm.com/stream16
 #EXTINF:-1,011.FM - House of Hair (80s Metal)
 https://listen.011fm.com/stream12
 #EXTINF:-1,0nlineradio METAL
+https://0nlineradio.stream13.radiohost.de/0r-metal?ref=streammitter&upd-meta&upd-scheme=https&_art=dD0xNzkzMTE4NDgyJmQ9YjRkNzc2YzA4ZGE4OTNjZmVjNDA
+#EXTINF:-1,0nlineradio METAL
 https://0nlineradio.stream39.radiohost.de/0r-metal?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMTE2MTQ2JmQ9MzJhNmE2ZTAyNTE3NDk4YzQ4NGU
 #EXTINF:-1,0nlineradio Metal
 https://0nlineradio.stream39.radiohost.de/0r-metal?upd-meta&upd-scheme=https&_art=dD0xNzkzMTE2NjI4JmQ9ZWI5MTg2NzRjMDEwMzE3OTA2NmU
-#EXTINF:-1,0nlineradio METAL
-https://0nlineradio.stream13.radiohost.de/0r-metal?ref=streammitter&upd-meta&upd-scheme=https&_art=dD0xNzkzMTE4NDgyJmQ9YjRkNzc2YzA4ZGE4OTNjZmVjNDA
-#EXTINF:-1,1.FM - High Voltage
-https://strm112.1.fm/highvoltage_mobile_mp3
 #EXTINF:-1,1.FM - High Voltage
 https://strm112.1.fm/highvoltage_mobile_aac
 #EXTINF:-1,1.FM - High Voltage Radio
@@ -44,25 +42,23 @@ http://18533.live.streamtheworld.com/KQXRFM.mp3
 #EXTINF:-1,100.9 Eagle radio
 https://prod-23-20-60-37.amperwave.net/firstmediaservices-wkoyfmaac-hlsc1.m3u8?
 #EXTINF:-1,1000 Hits Best Of Rock
-https://1000hitsbestofrock.stream.laut.fm/1000hits_best_of_rock?t302=2023-09-19_12-23-07&uuid=0d650336-7cbe-42b6-ad0d-b1efc3993b00
-#EXTINF:-1,1000 Hits Best Of Rock
 https://1000hitsbestofrock.stream.laut.fm/1000hits_best_of_rock?t302=2022-09-28_13-27-49&uuid=21c989cb-a5e7-4d12-8906-3c7c0bbaaa7c
+#EXTINF:-1,1000 Hits Best Of Rock
+https://1000hitsbestofrock.stream.laut.fm/1000hits_best_of_rock?t302=2023-09-19_12-23-07&uuid=0d650336-7cbe-42b6-ad0d-b1efc3993b00
 #EXTINF:-1,1000 Rock Hits
 https://1000rockhits.stream.laut.fm/1000rockhits
 #EXTINF:-1,1000 Webradios – 1000 Rock Hits
 http://1000rockhits.stream.laut.fm/1000rockhits?t302=2026-10-27_16-58-00&uuid=65947cd3-d501-7e57-d66d-e82b32dab694
 #EXTINF:-1,100hitz - Heavy Metal
+http://gr01.cdnstream.com:8350/
+#EXTINF:-1,100hitz - Heavy Metal
 http://pureplay.cdnstream1.com/6015_64.aac
 #EXTINF:-1,100hitz - Heavy Metal
 https://pureplay.cdnstream1.com/6015_128.mp3
-#EXTINF:-1,100hitz - Heavy Metal
-http://gr01.cdnstream.com:8350/
-#EXTINF:-1,100Rock
-http://100rock.stream.laut.fm/100rock?t302=2026-10-27_16-44-06&uuid=e25884e9-6a66-feb7-f4cb-799a7ec3c60f
 #EXTINF:-1,100rock
 http://100rock.stream.laut.fm/100rock
-#EXTINF:-1,100ROCK
-https://100rock.stream.laut.fm/100rock
+#EXTINF:-1,100Rock
+http://100rock.stream.laut.fm/100rock?t302=2026-10-27_16-44-06&uuid=e25884e9-6a66-feb7-f4cb-799a7ec3c60f
 #EXTINF:-1,100Rock
 https://100rock.stream.laut.fm/100rock?t302=2026-10-27_17-22-22&uuid=38066f1b-857d-6ca2-064b-f120a13038f7
 #EXTINF:-1,101.5 The Wolf - CKWF-FM
@@ -125,8 +121,6 @@ https://rogers-hls.leanstream.co/rogers/ott1061.stream/48k/playlist.m3u8
 https://vistaradio.streamb.live/SB00090
 #EXTINF:-1,106.3 KLOO - KLOO-FM
 http://us9.maindigitalstream.com:7329/stream/
-#EXTINF:-1,106.5 Lakes FM
-https://ice7.securenetsystems.net/KFMC
 #EXTINF:-1,106.5 Lakes FM - KFMC
 http://ice7.securenetsystems.net/KFMC
 #EXTINF:-1,106.5 Lakes FM radio
@@ -135,8 +129,6 @@ https://streamdb4web.securenetsystems.net/v5/KFMC
 http://17573.live.streamtheworld.com/WSFLFM
 #EXTINF:-1,106.7 WIZN – WIZN
 http://18063.live.streamtheworld.com/WIZNFM
-#EXTINF:-1,107.7 The RockIt
-http://das-edge14-live365-dal02.cdnstream.com/a86728
 #EXTINF:-1,107.7 The Rockit - Rock 2.0
 https://das-edge14-live365-dal02.cdnstream.com/a86728
 #EXTINF:-1,107.9 The Beat – WWRQ-FM
@@ -197,8 +189,6 @@ https://radio-drachenblut.ch:8443/192/listen.mp3
 http://4400-ironcity.stream.laut.fm/4400-ironcity
 #EXTINF:-1,4400 Ironcity
 https://4400-ironcity.stream.laut.fm/4400-ironcity?t302=2026-10-27_16-49-10&uuid=23db62fd-2e4a-8ad2-b60d-3cb62dee3f5a
-#EXTINF:-1,4400.ironcity
-https://4400-ironcity.stream.laut.fm/4400-ironcity
 #EXTINF:-1,4U French 80s Radio
 https://str4uice.streamakaci.com/4ufrench.mp3
 #EXTINF:-1,4U Hard FM
@@ -249,8 +239,6 @@ https://prod-13-222-197-5.amperwave.net/mhcc-kmhchd2aac-hlsc1.m3u8?source=v7play
 http://18063.live.streamtheworld.com/CIMXFM.mp3
 #EXTINF:-1,92 KQRS – KQRS-FM
 https://www.youtube.com/watch?_=1&v=5XdWgUkA_Fg&feature=youtu.be
-#EXTINF:-1,92.1 WSQV
-https://ice41.securenetsystems.net/WSQV
 #EXTINF:-1,92.1 WSQV – WSQV
 http://ice41.securenetsystems.net/WSQV
 #EXTINF:-1,92.1 WSQV radio
@@ -261,10 +249,10 @@ https://18193.live.streamtheworld.com/KOFXFMAAC.aac?dist=onlineradiobox
 http://rogers-hls.leanstream.co/rogers/sud927.stream/icy
 #EXTINF:-1,92.9 The X
 https://18093.live.streamtheworld.com/WECLFMAAC.aac?dist=radioly
-#EXTINF:-1,92.9 The X radio
-https://29327.live.streamtheworld.com/WECLFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,92.9 The X Radio
 https://29327.live.streamtheworld.com/WECLFMAAC.aac
+#EXTINF:-1,92.9 The X radio
+https://29327.live.streamtheworld.com/WECLFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,93 QFM
 https://das-edge13-live365-dal02.cdnstream.com/a88405
 #EXTINF:-1,93.1 The Buzz – KMCS
@@ -288,15 +276,15 @@ https://14833.live.streamtheworld.com/WJJOFM.mp3?dist=TuneIn&amp;source=TuneIn&a
 #EXTINF:-1,94.1 JJO
 https://14843.live.streamtheworld.com/WJJOFMAAC.aac
 #EXTINF:-1,94.1 The Rock
-https://streamdb5web.securenetsystems.net/cirrusencore/KSDNFM
-#EXTINF:-1,94.1 The Rock
 https://ice23.securenetsystems.net/KSDNFM?playSessionID=942E4B20-F535-432B-2DCB1E12D241C5AA
+#EXTINF:-1,94.1 The Rock
+https://streamdb5web.securenetsystems.net/cirrusencore/KSDNFM
 #EXTINF:-1,94.1 The Rock – KSDN-FM
 http://ice23.securenetsystems.net:80/KSDNFM
 #EXTINF:-1,94.1 WJJO
-https://29319.live.streamtheworld.com/WJJOFMAAC.aac?dist=onlineradiobox
-#EXTINF:-1,94.1 WJJO
 https://29309.live.streamtheworld.com/WJJOFMAAC.aac?dist=radioly
+#EXTINF:-1,94.1 WJJO
+https://29319.live.streamtheworld.com/WJJOFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,94.1 WJJO radio
 https://quincy.torontocast.com:2100/stream
 #EXTINF:-1,94.3 CKSY - CKSY-FM
@@ -319,10 +307,6 @@ http://14543.live.streamtheworld.com/WDNLFM.mp3
 https://20593.live.streamtheworld.com/CKGEFMAAC.aac
 #EXTINF:-1,94X Pure Rock
 https://current.stream.publicradio.org/current.aac
-#EXTINF:-1,95 & 96-1 The Rock - WTCX
-https://ice24.securenetsystems.net/WTCX
-#EXTINF:-1,95 & 96-1 The Rock – WTCX
-http://ice24.securenetsystems.net/WTCX
 #EXTINF:-1,95 WIIL ROCK
 https://prod-52-87-198-201.amperwave.net/alphacorporate-wiilfmaac-ibc4?session-id=b321b763cde6b0a4fdc7b5cbfe0cf43f
 #EXTINF:-1,95 WIIL Rock – WIIL
@@ -332,11 +316,11 @@ https://prod-52-87-198-201.amperwave.net/alphacorporate-wiilfmaac-ibc4?session-i
 #EXTINF:-1,95-1 & 96-1 The Rock – W236AG
 http://ice24.securenetsystems.net:80/WTCX
 #EXTINF:-1,95.1 The Fox
-https://29313.live.streamtheworld.com/WXFXFM.mp3?dist=onlineradiobox
-#EXTINF:-1,95.1 The Fox
 https://18153.live.streamtheworld.com/WXFXFM.mp3?dist=radioly
 #EXTINF:-1,95.1 The Fox
 https://26193.live.streamtheworld.com/WXFXFM.mp3?dist=radioly
+#EXTINF:-1,95.1 The Fox
+https://29313.live.streamtheworld.com/WXFXFM.mp3?dist=onlineradiobox
 #EXTINF:-1,95.1 The Moose
 https://mooseradio.com/listen-live/
 #EXTINF:-1,95.3 The Beach
@@ -348,21 +332,17 @@ https://ice25.securenetsystems.net/KJFX
 #EXTINF:-1,95.9 The Edge - K24DW
 http://ice6.securenetsystems.net/K24DW
 #EXTINF:-1,95.9 The Hog
-https://streamdb4web.securenetsystems.net/ce/index.cfm?stationCallSign=WRZK
-#EXTINF:-1,95.9 The Hog
 https://ice66.securenetsystems.net/WRZK?playSessionID=594D6BB8-155D-C0F3-03169207F44AF1D4
+#EXTINF:-1,95.9 The Hog
+https://streamdb4web.securenetsystems.net/ce/index.cfm?stationCallSign=WRZK
 #EXTINF:-1,95.9 The Hog - WRZK
 https://ice66.securenetsystems.net:80/WRZK
-#EXTINF:-1,95.9 The Hog – WRZK
-http://ice66.securenetsystems.net/WRZK
 #EXTINF:-1,96.1 BBB
 https://29318.live.streamtheworld.com/WBBBFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,96.7 The Buzz - WSUB-LP
 https://streamdb7web.securenetsystems.net/cirrusencore/index.cfm?stationCallSign=WRBZ
 #EXTINF:-1,96.9 KZMZ - KZMZ
 https://ice5.securenetsystems.net:80/KZMZ
-#EXTINF:-1,96.9 KZMZ – KZMZ
-http://ice5.securenetsystems.net:80/KZMZ
 #EXTINF:-1,96FM Perth
 https://23193.live.streamtheworld.com/ARN_96FMAAC/HLS/playlist.m3u8
 #EXTINF:-1,97.1 The Point - KXPT
@@ -380,15 +360,13 @@ https://29318.live.streamtheworld.com/CHTZFMAAC_SC?dist=onlineradiobox
 #EXTINF:-1,97.7 HTZ-FM – CHTZ-FM
 http://17573.live.streamtheworld.com/CHTZFM.mp3
 #EXTINF:-1,97.9X
-https://14543.live.streamtheworld.com/WBSXFMAAC_SC?dist=onlineradiobox
-#EXTINF:-1,97.9X
 https://14543.live.streamtheworld.com/WBSXFMAAC_SC
+#EXTINF:-1,97.9X
+https://14543.live.streamtheworld.com/WBSXFMAAC_SC?dist=onlineradiobox
 #EXTINF:-1,973 The ARC - Your True Alternative
 http://das-edge62-live365-dal03.cdnstream.com/a65345
 #EXTINF:-1,98.5 The Hawk - KHAQ
 https://ice9.securenetsystems.net/KHAQ
-#EXTINF:-1,98.5 The Hawk – KHAQ
-http://ice9.securenetsystems.net/KHAQ
 #EXTINF:-1,98.9 Jet FM - CFCP-FM
 http://vistaradio.streamb.live/SB00079
 #EXTINF:-1,99 Extremo Comitan 99.1 FM
@@ -421,8 +399,6 @@ http://ares12.radiochoice.net/1027_a080smetal64k
 https://edge59.live-sm.absolutradio.de/absolut-rock/stream/mp3
 #EXTINF:-1,abyss
 http://abyss.stream.laut.fm/abyss
-#EXTINF:-1,Abyss
-https://abyss.stream.laut.fm/abyss
 #EXTINF:-1,Accept
 https://stream04.pcradio.app/accept-hi
 #EXTINF:-1,AccuRadio Metal for the Masses
@@ -453,20 +429,16 @@ https://streamdb3web.securenetsystems.net/v5/WXYG
 https://alexfm.stream.laut.fm/alexfm?t302=2026-10-27_16-46-25&ref=radiode&uuid=d1ff0e91-8ea3-8592-d520-c06ff21414b6
 #EXTINF:-1,AlexFM (Алекс ФМ)
 http://listen6.myradio24.com:9000/2411
-#EXTINF:-1,AlexFM Lets Rock
-http://listen6.myradio24.com/2411
 #EXTINF:-1,AlexFM LetsRock
 https://alexfm.stream.laut.fm/alexfm?t302=2026-10-27_16-56-31&uuid=5a2048e5-9fa1-b8c6-b493-36375251edc5
 #EXTINF:-1,AlexFM RadioStation
 https://listen6.myradio24.com/2411
 #EXTINF:-1,Alibi Radio
 https://das-edge12-live365-dal02.cdnstream.com/a86183
-#EXTINF:-1,alive
-http://alive.stream.laut.fm/alive
-#EXTINF:-1,Alive Radio
-https://alive.stream.laut.fm/alive?t302=2026-10-27_17-19-00&uuid=570ecec5-68e5-eefd-cee3-9da11ecc8f84
 #EXTINF:-1,Alive Radio
 https://alive.stream.laut.fm/alive
+#EXTINF:-1,Alive Radio
+https://alive.stream.laut.fm/alive?t302=2026-10-27_17-19-00&uuid=570ecec5-68e5-eefd-cee3-9da11ecc8f84
 #EXTINF:-1,Alive Radio 107.3
 http://stream2.hippynet.co.uk:8013/
 #EXTINF:-1,All In One
@@ -477,14 +449,12 @@ https://s20.reliastream.com:8026/stream
 https://s20.reliastream.com/stream/8126
 #EXTINF:-1,allaboutrock
 http://allaboutrock.stream.laut.fm/allaboutrock
-#EXTINF:-1,ALLESDRIN
-https://allesdrin.stream.laut.fm/allesdrin?t302=2026-10-27_16-49-10&uuid=f1c4ee02-7a9d-3a3e-7fab-02d6bfa362b0
 #EXTINF:-1,allesdrin
 http://allesdrin.stream.laut.fm/allesdrin?t302=2026-10-27_17-08-27&uuid=5833602b-bdce-7d9a-846a-70c99ffe9a67
+#EXTINF:-1,ALLESDRIN
+https://allesdrin.stream.laut.fm/allesdrin?t302=2026-10-27_16-49-10&uuid=f1c4ee02-7a9d-3a3e-7fab-02d6bfa362b0
 #EXTINF:-1,alltimeclassics
 http://alltimeclassics.stream.laut.fm/alltimeclassics
-#EXTINF:-1,Allzic Hard et Heavy
-https://allzic18.ice.infomaniak.ch/allzic18.mp3
 #EXTINF:-1,ALLZIC RADIO GOTHIQUE
 http://allzic27.ice.infomaniak.ch/allzic27
 #EXTINF:-1,Allzic Radio Hard Heavy
@@ -521,14 +491,10 @@ https://das-edge93-live365-dal05.cdnstream.com/a29044
 https://radio1.xn--9o8hpe.ws:7003/stream
 #EXTINF:-1,Andrew Haug Metal Radio
 http://streamer.radio.co/s6a349b3a2/listen
-#EXTINF:-1,AndrewHaug.com
-https://streamer.radio.co/s6a349b3a2/listen
 #EXTINF:-1,AngelsRadio
 http://channel.angelsradio.ru:9000/angels
 #EXTINF:-1,ANR Radio
 https://stream.anr.dk/anr
-#EXTINF:-1,ANR Rock
-http://stream.anr.dk/anr
 #EXTINF:-1,AntenaMetal
 https://servidor26-4.brlogic.com:8006/live
 #EXTINF:-1,Antenna Web Bologna Radio
@@ -587,12 +553,10 @@ https://evcast.mediacp.eu:1290/stream
 https://das-edge93-live365-dal05.cdnstream.com/a15683
 #EXTINF:-1,Atlantic Rock
 https://cwilliam.radioca.st/stream
-#EXTINF:-1,audimaxx
-http://audimaxx.stream.laut.fm/audimaxx
-#EXTINF:-1,Audimaxx Radio
-https://audimaxx.stream.laut.fm/audimaxx?t302=2026-10-27_17-04-24&uuid=8881dcdd-78a3-e2e6-b1bc-065eed891714
 #EXTINF:-1,Audimaxx Radio
 https://audimaxx.stream.laut.fm/audimaxx
+#EXTINF:-1,Audimaxx Radio
+https://audimaxx.stream.laut.fm/audimaxx?t302=2026-10-27_17-04-24&uuid=8881dcdd-78a3-e2e6-b1bc-065eed891714
 #EXTINF:-1,Avenged Sevenfold
 https://stream04.pcradio.app/avenged_sevenfold-hi
 #EXTINF:-1,Avenged Sevenfold
@@ -609,8 +573,6 @@ http://server-66.stream-server.nl:8840/
 http://ais-sa2.cdnstream1.com/1369_64
 #EXTINF:-1,Bad Ass Radio Network
 https://das-edge11-live365-dal03.cdnstream.com/a26881
-#EXTINF:-1,bad wolf
-http://bad-wolf.stream.laut.fm/bad-wolf
 #EXTINF:-1,Bad Wolf Radio
 https://bad-wolf.stream.laut.fm/bad-wolf
 #EXTINF:-1,Bad-wolf
@@ -621,12 +583,10 @@ http://badheart.stream.laut.fm/badheart
 http://baly.stream.laut.fm/baly
 #EXTINF:-1,Bandwagon Network Radio(BWNR)
 https://streamdb6web.securenetsystems.net/v5/BWNR
-#EXTINF:-1,bang
-http://bang.stream.laut.fm/bang
-#EXTINF:-1,Bang! Radio
-https://bang.stream.laut.fm/bang
 #EXTINF:-1,Bang! Radio
 http://bang.stream.laut.fm/bang?pl=m3u&#038t302=2021-01-17_16-00-48&#038uuid=26fa0920-95f0-4538-a1ec-5c99c825a855
+#EXTINF:-1,Bang! Radio
+https://bang.stream.laut.fm/bang
 #EXTINF:-1,Bar de Blues Radio
 http://streamingraddios.online:10264/stream/
 #EXTINF:-1,Bates FM - Hard Rock
@@ -731,8 +691,6 @@ https://ice6.securenetsystems.net/KTGA?playSessionID=EFECEFB9-0672-4F15-BE49953E
 https://streamdb5web.securenetsystems.net/v5/KTGA
 #EXTINF:-1,Big Foot 99 – KTGA 99.3 FM
 https://ice6.securenetsystems.net/KTGA
-#EXTINF:-1,Big Foot 99 KTGA – KTGA
-http://ice6.securenetsystems.net:80/KTGA
 #EXTINF:-1,Big Hair
 https://ice4.somafm.com/metal-128-aac
 #EXTINF:-1,Big Hair Radio
@@ -761,8 +719,6 @@ https://bigrradio.cdnstream1.com/5171_128?listenerid=ea4ef9d7-dc2d-496b-9f18-5bb
 https://bigrradio.cdnstream1.com/5200_128
 #EXTINF:-1,Big R Radio - Post Grunge Rock
 https://bigrradio.cdnstream1.com/5203_128
-#EXTINF:-1,Big R Radio - The Rock Mix
-https://bigrradio.cdnstream1.com/5172_128
 #EXTINF:-1,Big R Radio - Worship
 https://bigrradio.cdnstream1.com/5179_128
 #EXTINF:-1,Big R Radio - Yacht Rock
@@ -776,8 +732,6 @@ http://biggestbeats.stream.laut.fm/biggestbeats
 #EXTINF:-1,BigR - 100.3 The Rock Mix
 http://bigrradio.cdnstream1.com/5171_48
 #EXTINF:-1,BigR - 80s Metal FM
-https://bigrradio.cdnstream1.com/5186_128
-#EXTINF:-1,BigR - 80s Metal FM
 https://bigrradio.cdnstream1.com/5186_48
 #EXTINF:-1,Biker FM Radio
 https://listen4.myradio24.com/69846
@@ -785,12 +739,10 @@ https://listen4.myradio24.com/69846
 https://edge.iono.fm/xice/158_medium.aac
 #EXTINF:-1,bitace
 http://bitace.stream.laut.fm/bitace
-#EXTINF:-1,bizarre Radio
-http://bizarre-radio.stream.laut.fm/bizarre-radio?uuid=39c1f5ba-7b86-e6f5-0048-b7af692f4a1e&t302=2026-10-27_16-44-08
 #EXTINF:-1,bizarre radio
 http://bizarre-radio.stream.laut.fm/bizarre-radio
-#EXTINF:-1,Bizarre Radio
-https://bizarre-radio.stream.laut.fm/bizarre-radio
+#EXTINF:-1,bizarre Radio
+http://bizarre-radio.stream.laut.fm/bizarre-radio?uuid=39c1f5ba-7b86-e6f5-0048-b7af692f4a1e&t302=2026-10-27_16-44-08
 #EXTINF:-1,bizarre-radio
 https://bizarre-radio.stream.laut.fm/bizarre-radio?t302=2026-10-27_16-46-25&ref=radiode&uuid=db051acb-819c-c052-7329-2980b64550d8
 #EXTINF:-1,black blood radio
@@ -800,9 +752,9 @@ http://black-celebration.stream.laut.fm/black-celebration
 #EXTINF:-1,Black Diamond Radio
 https://ice42.securenetsystems.net/RVLT
 #EXTINF:-1,Black Metal Radio
-https://live.streamingradiosmr.com/8680/stream
-#EXTINF:-1,Black Metal Radio
 https://das-edge16-live365-dal02.cdnstream.com/a05584
+#EXTINF:-1,Black Metal Radio
+https://live.streamingradiosmr.com/8680/stream
 #EXTINF:-1,Black Neon Radio
 https://blackneonradio.stream.laut.fm/blackneonradio?t302=2026-10-27_16-51-50&uuid=9319122b-4f99-cca6-c040-87217ac82518
 #EXTINF:-1,Black Neon Radio - Dark Wave
@@ -813,14 +765,10 @@ http://black-raven.stream.laut.fm/black-raven
 https://das-edge13-live365-dal02.cdnstream.com/a62286
 #EXTINF:-1,blackmagicdwarf
 http://blackmagicdwarf.stream.laut.fm/blackmagicdwarf
-#EXTINF:-1,BlackMagicDwarf
-https://blackmagicdwarf.stream.laut.fm/blackmagicdwarf
 #EXTINF:-1,blackpearl radio
 http://blackpearl-radio.stream.laut.fm/blackpearl-radio
 #EXTINF:-1,BlackwoodFM
 http://server-21.stream-server.nl:8326/stream
-#EXTINF:-1,Blown
-http://ais-sa2.cdnstream1.com/1370_128
 #EXTINF:-1,Blown - 192 - Canada - 60's - 70's - classic rock - hard rock - heavy metal
 http://regiocast.streamabc.net/regc-radiobobdeathmetal8709679-mp3-192-6241857?sABC=6nr0prsr%230%238q56n1o65428p377p0s1so8s64p4rq4s%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1793117950
 #EXTINF:-1,Blown Classic Rock Radio
@@ -849,8 +797,6 @@ https://s44.myradiostream.com:6588/?type=http&ampnocache=1562402700?0.0063721496
 http://newcap.leanstream.co/CKKYFM-MP3
 #EXTINF:-1,Boom 96.7 - CFXW-FM
 https://newcap.leanstream.co/CFXWFM
-#EXTINF:-1,Boom 96.7 – CFXW-FM
-http://newcap.leanstream.co/CFXWFM
 #EXTINF:-1,Boom Rock Radio
 https://stream.radioboom.ro:8520/radio.mp3
 #EXTINF:-1,boomradio
@@ -869,8 +815,6 @@ http://bort.stream.laut.fm/bort
 https://das-edge93-live365-dal05.cdnstream.com/a44015
 #EXTINF:-1,Bremen City Nights
 https://bremencitynights.stream.laut.fm/bremencitynights
-#EXTINF:-1,bremencitynights
-http://bremencitynights.stream.laut.fm/bremencitynights
 #EXTINF:-1,Brews Radio
 http://usa14.fastcast4u.com:5088/stream
 #EXTINF:-1,BritAsia Radio
@@ -878,9 +822,9 @@ https://s4.radio.co/sfefce156f/listen
 #EXTINF:-1,Broken Buddies
 https://brokenbuddies.stream.laut.fm/broken_buddies?t302=2026-10-27_16-54-56&ref=radiode&uuid=29b0f982-c9df-d3f2-0bdb-f99c40764acf
 #EXTINF:-1,Broken Neck Radio
-https://a7.asurahosting.com:8690/radio.mp3
-#EXTINF:-1,Broken Neck Radio
 http://18093.live.streamtheworld.com/SP_R5218302_SC
+#EXTINF:-1,Broken Neck Radio
+https://a7.asurahosting.com:8690/radio.mp3
 #EXTINF:-1,Brutalnerd Radio
 https://brutalnerdradio.stream.laut.fm/brutalnerdradio?t302=2026-10-27_16-55-04&ref=radiode&uuid=c206b7b6-d87d-ca46-027d-72a45acc7f02
 #EXTINF:-1,bunker radio
@@ -889,8 +833,6 @@ http://bunker-radio.stream.laut.fm/bunker-radio
 https://radio.burgstudio.co.za:8000/radio.mp3
 #EXTINF:-1,Burn Your Ears
 http://burnyourears.stream.laut.fm/burnyourears?pl=m3u&#038t302=2021-01-17_16-07-12&#038uuid=cfa56303-5aa0-4f4a-a7d5-ea789defffa6
-#EXTINF:-1,BurnFM
-https://kathy.torontocast.com:2820/
 #EXTINF:-1,Burnout FM
 https://burnoutfm.stream.laut.fm/burnoutfm?t302=2026-10-27_16-55-09&ref=radiode&uuid=ef6a7cce-294b-0d76-fd0b-6002f97233fa
 #EXTINF:-1,burnoutfm
@@ -905,8 +847,6 @@ http://bytefm.stream14.radiohost.de/bytefm-main_mp3-128?ar-distributor=f0a8&upd-
 https://ccradio.stream.laut.fm/ccradio
 #EXTINF:-1,cacophony
 http://cacophony.stream.laut.fm/cacophony
-#EXTINF:-1,Cacophony
-https://cacophony.stream.laut.fm/cacophony
 #EXTINF:-1,Cauquenesnet Radio Chile
 https://c15.radioboss.fm:18476/stream
 #EXTINF:-1,CESAR Radio Rock
@@ -927,10 +867,10 @@ http://ice41.securenetsystems.net:80/KROK
 http://chaos-radio.stream.laut.fm/chaos-radio
 #EXTINF:-1,chaos station
 http://chaos-station.stream.laut.fm/chaos-station
-#EXTINF:-1,chaos-radio
-https://chaos-radio.stream.laut.fm/chaos-radio?t302=2026-10-27_16-46-40&ref=radiode&uuid=01cc3e48-b936-b2b9-ec27-23553cbfe2c2
 #EXTINF:-1,CHAOS-RADIO
 http://chaos-radio.stream.laut.fm/chaos-radio?pl=m3u&amp;t302=2026-01-15_06-12-13&amp;uuid=7a2e77ae-db6b-48a8-b1ed-a898e33aa15f
+#EXTINF:-1,chaos-radio
+https://chaos-radio.stream.laut.fm/chaos-radio?t302=2026-10-27_16-46-40&ref=radiode&uuid=01cc3e48-b936-b2b9-ec27-23553cbfe2c2
 #EXTINF:-1,ChaosRadio
 https://chaos-radio.stream.laut.fm/chaos-radio?t302=2026-10-27_16-49-11&uuid=4fdcce1d-9bcf-823e-c153-ee34b4ad2c40
 #EXTINF:-1,chaoswg
@@ -953,16 +893,14 @@ http://listen.christianrock.net/stream/3/
 http://192.95.18.39:5784/stream
 #EXTINF:-1,ChroniX | GRIT®
 http://167.114.11.79:6332/stream
-#EXTINF:-1,chroniX AGGRESSION
-http://usa17.fastcast4u.com:5784/stream/1/
-#EXTINF:-1,ChroniX Aggression
-http://usa17.fastcast4u.com:5784/stream?type=http&ampnocache=2329
-#EXTINF:-1,Chronix Aggression
-https://usa19.fastcast4u.com:5720/;
 #EXTINF:-1,ChroniX AGGRESSION
 http://192.95.18.39:5784/stream/1/
-#EXTINF:-1,Chronix Aggression radio
-https://usa19.fastcast4u.com:5720/
+#EXTINF:-1,ChroniX Aggression
+http://usa17.fastcast4u.com:5784/stream?type=http&ampnocache=2329
+#EXTINF:-1,chroniX AGGRESSION
+http://usa17.fastcast4u.com:5784/stream/1/
+#EXTINF:-1,Chronix Aggression
+https://usa19.fastcast4u.com:5720/;
 #EXTINF:-1,ChroniX Grit
 http://usa5.fastcast4u.com:6332/
 #EXTINF:-1,ChroniX Metalcore
@@ -981,12 +919,12 @@ http://usa17.fastcast4u.com:5508/
 https://das-edge93-live365-dal05.cdnstream.com/a55211
 #EXTINF:-1,CHTZ HTZ-FM 97.7
 http://26433.live.streamtheworld.com/CHTZFM_SC
+#EXTINF:-1,cia radio
+http://cia-radio.stream.laut.fm/cia-radio
 #EXTINF:-1,CIA Radio
 http://cia-radio.stream.laut.fm/cia-radio?t302=2026-10-27_16-44-08&uuid=0482f048-dbc3-a37c-3e00-4b27294e96c9
 #EXTINF:-1,CIA Radio
 https://cia-radio.stream.laut.fm/cia-radio?t302=2026-10-27_16-45-43&ref=radiode&uuid=77392ba5-8c0e-0821-47cc-fc1a1ad6d2bc
-#EXTINF:-1,cia radio
-http://cia-radio.stream.laut.fm/cia-radio
 #EXTINF:-1,cia rock
 http://cia-rock.stream.laut.fm/cia-rock
 #EXTINF:-1,CIA Rock
@@ -999,8 +937,6 @@ https://das-edge13-live365-dal02.cdnstream.com/a75607
 https://26113.live.streamtheworld.com/CJAYFMAAC_SC?dist=onlineradiobox
 #EXTINF:-1,CJAY92 - CJAY-FM
 http://15233.live.streamtheworld.com/CJAYFM.mp3
-#EXTINF:-1,CJIQ FM
-https://conestoga.leanstream.co/CJIQFM
 #EXTINF:-1,CJLO 1690 AM
 http://rosetta.shoutca.st:8883/stream/1/
 #EXTINF:-1,CKXX K-Rock 103.9 FM
@@ -1059,8 +995,6 @@ https://streaming.viphosting.cl/8012/stream
 https://core.stream.laut.fm/core?t302=2026-10-27_16-46-12&ref=radiode&uuid=416b0569-e935-763f-f4a0-7567f89926d3
 #EXTINF:-1,core mix
 http://core-mix.stream.laut.fm/core-mix
-#EXTINF:-1,Core Mix
-https://core-mix.stream.laut.fm/core-mix
 #EXTINF:-1,Core Mix Radio
 https://core-mix.stream.laut.fm/core-mix?t302=2026-10-27_17-04-35&uuid=db573371-9fe3-02bf-85dc-376097800977
 #EXTINF:-1,coreschuppen
@@ -1071,24 +1005,22 @@ https://stream04.pcradio.app/Corroded_swe-hi
 http://corvusnigrum.stream.laut.fm/corvusnigrum
 #EXTINF:-1,COSTÃO FM | RÁDIO ROCK ITAPEMA
 https://streaming.livebroadcast.biz:8010/classica
-#EXTINF:-1,covenant
-https://covenant.stream.laut.fm/covenant?t302=2026-10-27_16-46-40&ref=radiode&uuid=adc712bc-e48d-9057-aaed-c88b33fe8124
-#EXTINF:-1,Covenant
-https://covenant.stream.laut.fm/covenant
 #EXTINF:-1,Covenant
 http://covenant.stream.laut.fm/covenant?t302=2026-10-27_16-58-35&uuid=a2081aaa-1b02-1aad-e486-3ed282ed005a
+#EXTINF:-1,Covenant
+https://covenant.stream.laut.fm/covenant
+#EXTINF:-1,covenant
+https://covenant.stream.laut.fm/covenant?t302=2026-10-27_16-46-40&ref=radiode&uuid=adc712bc-e48d-9057-aaed-c88b33fe8124
 #EXTINF:-1,Crazy Poisons Radio International
 http://server4.streamserver24.com:26607
 #EXTINF:-1,crazy-radio
 http://crazy-radio.stream.laut.fm/crazy-radio?t302=2026-10-27_17-08-14&uuid=c34bada7-3c66-64e6-b663-3082aefa2ded
-#EXTINF:-1,crimson fm
-http://crimson-fm.stream.laut.fm/crimson-fm
 #EXTINF:-1,Crimson FM Radio
 https://crimson-fm.stream.laut.fm/crimson-fm
-#EXTINF:-1,Crimson-fm
-https://crimson-fm.stream.laut.fm/crimson-fm?t302=2026-10-27_16-58-35&uuid=0bbc81ce-bee0-f0b0-1971-d383c3f3eb5b
 #EXTINF:-1,crimson-fm
 http://crimson-fm.stream.laut.fm/crimson-fm?t302=2026-10-27_17-08-27&uuid=8d6557ab-9b10-cc72-d528-9661adc3b785
+#EXTINF:-1,Crimson-fm
+https://crimson-fm.stream.laut.fm/crimson-fm?t302=2026-10-27_16-58-35&uuid=0bbc81ce-bee0-f0b0-1971-d383c3f3eb5b
 #EXTINF:-1,crizzfm
 http://crizzfm.stream.laut.fm/crizzfm
 #EXTINF:-1,CRnet Hard Rock (128)
@@ -1119,10 +1051,10 @@ http://fr.radio-streamhosting.com:8000/metalheartradioczsk128mp3
 https://streamdb5web.securenetsystems.net/cirrusencore/WDNS
 #EXTINF:-1,D 93 WDNS – WDNS
 http://ice5.securenetsystems.net:80/WDNS
-#EXTINF:-1,D-Rock Radio
-https://das-edge93-live365-dal05.cdnstream.com/a07118?dist=theonestopradio
 #EXTINF:-1,D-ROCK RADIO
 https://das-edge93-live365-dal05.cdnstream.com/a07118
+#EXTINF:-1,D-Rock Radio
+https://das-edge93-live365-dal05.cdnstream.com/a07118?dist=theonestopradio
 #EXTINF:-1,DangerRadio
 https://das-edge14-live365-dal02.cdnstream.com/a93069
 #EXTINF:-1,DankFM
@@ -1141,8 +1073,6 @@ https://darkmuzic.stream.laut.fm/darkmuzic
 http://dark_noir.stream.laut.fm/dark_noir
 #EXTINF:-1,Dark Sound United
 https://dark-sound-united.stream.laut.fm/dark-sound-united
-#EXTINF:-1,Dark Star
-https://s4.radio.co/s21ae5f2ee/listen
 #EXTINF:-1,Dark Star Radio
 http://s4.radio.co/s21ae5f2ee/listen
 #EXTINF:-1,Dark Symphony Radio
@@ -1156,21 +1086,19 @@ https://darkwave-sounds.stream.laut.fm/darkwave-sounds?t302=2026-10-27_16-54-02&
 #EXTINF:-1,Dark Zero Radio
 https://darkzeroradio.stream.laut.fm/darkzeroradio?t302=2026-10-27_16-58-36&uuid=bceec7ee-f5cd-987c-c802-e1647c28df32
 #EXTINF:-1,Dark-Bites
-https://dark-bites.stream.laut.fm/dark-bites?t302=2026-10-27_17-04-39&uuid=040b8c5f-8e03-d145-f464-df9e5e3091d9
-#EXTINF:-1,Dark-Bites
 http://dark-bites.stream.laut.fm/dark-bites?t302=2026-10-27_17-23-07&uuid=697b5f36-1e99-9013-009e-08be9110e29a
+#EXTINF:-1,Dark-Bites
+https://dark-bites.stream.laut.fm/dark-bites?t302=2026-10-27_17-04-39&uuid=040b8c5f-8e03-d145-f464-df9e5e3091d9
+#EXTINF:-1,dark-metal-radio
+http://dark-metal-radio.stream.laut.fm/dark-metal-radio?t302=2026-10-27_17-08-07&uuid=1ba71147-21a4-59ba-2ee9-361c64d29a2f
 #EXTINF:-1,Dark-Metal-Radio
 https://dark-metal-radio.stream.laut.fm/dark-metal-radio?t302=2026-10-27_16-46-12&ref=radiode&uuid=ef5e360d-9290-aee4-42f4-4db30f48b799
 #EXTINF:-1,Dark-Metal-radio
 https://dark-metal-radio.stream.laut.fm/dark-metal-radio?t302=2026-10-27_17-04-39&uuid=861bb8c2-7488-a52b-e73a-839d051d7800
-#EXTINF:-1,dark-metal-radio
-http://dark-metal-radio.stream.laut.fm/dark-metal-radio?t302=2026-10-27_17-08-07&uuid=1ba71147-21a4-59ba-2ee9-361c64d29a2f
 #EXTINF:-1,dark-sound-united
 http://dark-sound-united.stream.laut.fm/dark-sound-united?t302=2026-10-27_17-08-08&uuid=ecf77654-8ac3-1ab4-69ce-03e5a99771bc
 #EXTINF:-1,darkmotion
 http://darkmotion.stream.laut.fm/darkmotion
-#EXTINF:-1,darkmuzic
-http://darkmuzic.stream.laut.fm/darkmuzic
 #EXTINF:-1,DarkRadio
 https://kaleidoskop.spcast.eu/?time=1793116269
 #EXTINF:-1,Darkradio Brasil
@@ -1181,8 +1109,6 @@ https://darkraveradio.stream.laut.fm/darkrave_radio?t302=2026-10-27_16-54-59&ref
 http://stream.laut.fm/darkrockradio.m3u
 #EXTINF:-1,darkrose radio
 http://darkrose-radio.stream.laut.fm/darkrose-radio
-#EXTINF:-1,DarkRose Radio
-https://darkrose-radio.stream.laut.fm/darkrose-radio
 #EXTINF:-1,Darkrose-Radio
 http://darkrose-radio.stream.laut.fm/darkrose-radio?t302=2026-10-27_16-58-36&uuid=8cccb7db-c562-e45e-26e6-66061ba394fe
 #EXTINF:-1,darkrose-radio
@@ -1199,8 +1125,6 @@ http://puma.streemlion.com:1580/stream
 http://hi5.death.fm:80/
 #EXTINF:-1,Death FM Radio
 http://hi5.death.fm/?esPlayer&ampcb=946911.mp3
-#EXTINF:-1,Death.FM
-http://hi5.death.fm/
 #EXTINF:-1,deathmetal
 http://deathmetal.stream.laut.fm/deathmetal
 #EXTINF:-1,Deathstars
@@ -1287,10 +1211,10 @@ https://docmodo.stream.laut.fm/docmodo?t302=2026-10-27_16-46-12&ref=radiode&uuid
 https://donnerfeuer.stream.laut.fm/donnerfeuer?t302=2026-10-27_16-54-32&ref=radiode&uuid=0f8806b5-08be-bbb2-4f56-cafb021d7119
 #EXTINF:-1,Donnerfeuer radio
 https://donnerfeuer.stream.laut.fm/donnerfeuer
-#EXTINF:-1,DONsART Radio
-https://donsart.stream.laut.fm/donsart?t302=2026-10-27_17-04-40&uuid=7e09e941-c4ce-ced8-ad50-414e0d7af5d2
 #EXTINF:-1,Donsart Radio
 http://donsart.stream.laut.fm/donsart?t302=2026-10-27_17-07-13&uuid=bb56c047-1e5e-1f82-aa5a-47a30f56242d
+#EXTINF:-1,DONsART Radio
+https://donsart.stream.laut.fm/donsart?t302=2026-10-27_17-04-40&uuid=7e09e941-c4ce-ced8-ad50-414e0d7af5d2
 #EXTINF:-1,dposhop
 http://dposhop.stream.laut.fm/dposhop
 #EXTINF:-1,Dravens Radio from the Crypt
@@ -1353,8 +1277,6 @@ http://regiocast.streamabc.net/regc-radiobobchillout8068831-mp3-192-5567718?sABC
 http://regiocast.streamabc.net/regc-radiobobwacken2377952-mp3-192-7315957?sABC=6nr0p6qq%230%238q56n1o65428p377p0s1so8s64p4rq4s%23zrqvncynlre&aw_0_1st.playerid=mediaplayer&amsparams=playerid:mediaplayer;skey:1793115869
 #EXTINF:-1,DrGnu - X-Mas Rock II
 https://fluxfm.streamabc.net/flx-event04-mp3-320-5268754?sABC=6202r047%230%23sorr1p583723p06268o324o2ps5n399q%23fgernzf.syhksz.qr\u0026amsparams=playerid:streams.fluxfm.deskey:1644355655
-#EXTINF:-1,drr
-http://drr.stream.laut.fm/drr
 #EXTINF:-1,dunklewelle
 http://dunklewelle.stream.laut.fm/dunklewelle
 #EXTINF:-1,durchgehoert
@@ -1385,8 +1307,6 @@ https://e-17.stream.laut.fm/e-17?t302=2026-10-27_17-04-41&uuid=f5302da5-341f-a3c
 https://bhs-live2-ais-relay1.leanstream.co/goldenwest/CKUVFM.stream/playlist.m3u8
 #EXTINF:-1,Eargasm USA
 https://das-edge93-live365-dal05.cdnstream.com/a56858
-#EXTINF:-1,eargasmUSA
-http://das-edge93-live365-dal05.cdnstream.com/a56858
 #EXTINF:-1,East Carolinas Alternative - WZMB
 https://ice41.securenetsystems.net/WZMB
 #EXTINF:-1,eastend
@@ -1400,9 +1320,9 @@ http://edgy.stream.laut.fm/edgy
 #EXTINF:-1,EDM Radio
 https://c22.radioboss.fm:8653/stream
 #EXTINF:-1,EHB Rock - A Rádio Rock
-https://8249.brasilstream.com.br/stream
-#EXTINF:-1,EHB Rock - A Rádio Rock
 https://8245.brasilstream.com.br/stream
+#EXTINF:-1,EHB Rock - A Rádio Rock
+https://8249.brasilstream.com.br/stream
 #EXTINF:-1,EHB Web Rock
 http://stm16.painelcast.com:7134/
 #EXTINF:-1,Eibiza Hip Hop
@@ -1429,8 +1349,6 @@ http://server2.veemesoft.com.ar:12506/stream/
 https://rocanrosaurio-mayeutica.radioca.st/stream.nsv
 #EXTINF:-1,El Rocanrosaurio Radio
 https://rocanrosaurio-mayeutica.radioca.st/stream
-#EXTINF:-1,elduderadio
-http://elduderadio.stream.laut.fm/elduderadio
 #EXTINF:-1,elztalwelle rock
 http://elztalwelle-rock.stream.laut.fm/elztalwelle-rock
 #EXTINF:-1,Emisora Timbio Cauca Radio 102
@@ -1441,8 +1359,6 @@ https://n3fb-e2.revma.ihrhls.com/zc9380/63_zun0p3v3w43c02/playlist.m3u8?streamid
 https://endzeitfm.stream.laut.fm/endzeitfm
 #EXTINF:-1,endermetal
 https://endermetal.stream.laut.fm/endermetal?t302=2026-10-27_16-46-40&ref=radiode&uuid=71ca12f1-a767-ecea-e42a-d85173002c2e
-#EXTINF:-1,endzeitfm
-http://endzeitfm.stream.laut.fm/endzeitfm
 #EXTINF:-1,Énergie
 https://17803.live.streamtheworld.com/CKMFFMAAC.aac
 #EXTINF:-1,Énergie radio
@@ -1472,9 +1388,9 @@ https://ultradarkradio.stream.laut.fm/ultradarkradio
 #EXTINF:-1,Estación Rock
 https://estacionrockson.radioca.st/
 #EXTINF:-1,Eternal Metal
-https://stm16.voxhd.com.br:8618/stream
-#EXTINF:-1,Eternal Metal
 https://stm16.voxhd.com.br:8618
+#EXTINF:-1,Eternal Metal
+https://stm16.voxhd.com.br:8618/stream
 #EXTINF:-1,european-fun-radio
 http://european-fun-radio.stream.laut.fm/european-fun-radio?t302=2026-10-27_17-08-15&uuid=9b03a9c5-0e4e-6bf7-8fbe-068ab70b282e
 #EXTINF:-1,Everything Rocks Radio
@@ -1496,13 +1412,11 @@ http://experimentalgems.stream.laut.fm/experimentalgems
 #EXTINF:-1,Fantasy Radio UK
 https://fantasyradionew.radioca.st/
 #EXTINF:-1,Fantasy Radio UK
-https://server.fantasyradio.co.uk/fantasyradio?rp_source=1&=&&___cb=429388646733734
-#EXTINF:-1,Fantasy Radio UK
 https://fantasyradionew.radioca.st/;
+#EXTINF:-1,Fantasy Radio UK
+https://server.fantasyradio.co.uk/fantasyradio?rp_source=1&=&&___cb=429388646733734
 #EXTINF:-1,Fastball Music
 https://fastballmusic.stream.laut.fm/fastballmusic
-#EXTINF:-1,fastballmusic
-http://fastballmusic.stream.laut.fm/fastballmusic
 #EXTINF:-1,feierabendbier
 http://feierabendbier.stream.laut.fm/feierabendbier
 #EXTINF:-1,Fenrir's Noise radio
@@ -1533,18 +1447,16 @@ http://firefm.stream.laut.fm/firefm?t302=2026-10-27_17-08-10&uuid=b1e21d42-61ac-
 http://servidor19.brlogic.com:7194/live
 #EXTINF:-1,Fist Full of Metal Radio
 https://servidor19.brlogic.com:7194/live?type=.m3u
-#EXTINF:-1,Fist Full of Metal Radio
-http://servidor19.brlogic.com:7194/live?type=.m3u
 #EXTINF:-1,Five Finger Death Punch
 https://stream04.pcradio.app/five_finger_death_punch-hi
 #EXTINF:-1,Flash FM
 http://91.201.235.225:8017/stream
 #EXTINF:-1,Flatlines Radio
 https://flatlines.stream.laut.fm/flatlines?t302=2026-10-27_16-44-30&uuid=0745e2aa-aa51-0bb4-4af1-1345de25d51f
-#EXTINF:-1,Flight of pegasus
-http://s3.onweb.gr:8480/stream
 #EXTINF:-1,Flight of Pegasus
 http://s3.onweb.gr:8480
+#EXTINF:-1,Flight of pegasus
+http://s3.onweb.gr:8480/stream
 #EXTINF:-1,flo210500 radio
 http://flo210500-radio.stream.laut.fm/flo210500-radio
 #EXTINF:-1,Flux Hard Rock FM
@@ -1552,15 +1464,13 @@ https://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-320-3394445?sABC=6nr0q23n%230%
 #EXTINF:-1,FluxFM - Metal FM
 https://fluxfm.streamabc.net/flx-metalfm-mp3-128-3137496
 #EXTINF:-1,FluxFM - MetalFM
-http://streams.fluxfm.de/metalfm/mp3-320/radiode/play.m3u
-#EXTINF:-1,FluxFM - MetalFM
 http://fluxfm.streamabc.net/flx-metalfm-mp3-320-9154971?sABC=69682r4r%230%230r6n2r63589p0102nq2100136q803p71%23enqvbqr&amp;aw_0_1st.playerid=radiode&amp;amsparams=playerid:radiode;skey:1768435278
+#EXTINF:-1,FluxFM - MetalFM
+http://streams.fluxfm.de/metalfm/mp3-320/radiode/play.m3u
 #EXTINF:-1,FluxFM - MetalFM - 0 - Germany - metal
 http://streams.fluxfm.de/metalfm/aac-64/radiode/play.m3u
 #EXTINF:-1,FM 104.9 - KSAL-FM
 http://ice23.securenetsystems.net/KSALFM
-#EXTINF:-1,FM 96
-https://live.leanstream.co/CFPLFM
 #EXTINF:-1,FM 96 London – CFPL-FM
 http://live.leanstream.co/CFPLFM
 #EXTINF:-1,FM 99 WNOR radio
@@ -1569,10 +1479,10 @@ https://prod-44-195-61-138.amperwave.net/saga-wnorfmaac-hlsc1.m3u8?
 http://radio13.servidorderadio.net:8178/stream/
 #EXTINF:-1,FM Galáctica 97.1
 http://streaming01.shockmedia.com.ar:8170/live/
-#EXTINF:-1,FM Schenker
-https://streaming01.shockmedia.com.ar:10343/index.html?sid=1
 #EXTINF:-1,fm schenker
 https://streaming01.shockmedia.com.ar:10343/
+#EXTINF:-1,FM Schenker
+https://streaming01.shockmedia.com.ar:10343/index.html?sid=1
 #EXTINF:-1,FM Schenker Radio
 https://streaming01.shockmedia.com.ar:10343/stream
 #EXTINF:-1,FM Schenker Radio Online
@@ -1581,10 +1491,10 @@ http://streaming01.shockmedia.com.ar:8388/stream/
 http://radiofmascri.dyndns.org:33456/stream/2/
 #EXTINF:-1,Fofinho Rock Club
 http://foreverinrock.radioca.st:9560/stream
-#EXTINF:-1,fortschritt
-https://fortschritt.stream.laut.fm/fortschritt?t302=2026-10-27_16-46-41&ref=radiode&uuid=92fb0cd6-0d99-ed0e-a5e6-b4f1aeae2b74
 #EXTINF:-1,Fortschritt
 https://fortschritt.stream.laut.fm/fortschritt
+#EXTINF:-1,fortschritt
+https://fortschritt.stream.laut.fm/fortschritt?t302=2026-10-27_16-46-41&ref=radiode&uuid=92fb0cd6-0d99-ed0e-a5e6-b4f1aeae2b74
 #EXTINF:-1,Fortschritt Radio
 https://fortschritt.stream.laut.fm/fortschritt?t302=2026-10-27_17-04-44&uuid=8b34a66a-30ba-f80d-6e44-3da5833f5d87
 #EXTINF:-1,Fox 101.9 FM
@@ -1633,8 +1543,6 @@ https://fullcrossover.stream.laut.fm/full_crossover?t302=2026-10-27_17-04-46&uui
 https://das-edge13-live365-dal02.cdnstream.com/a04590
 #EXTINF:-1,Fun 101 - KRFN
 https://ice42.securenetsystems.net/KRFN
-#EXTINF:-1,Fun 101 – KRFN
-http://ice42.securenetsystems.net/KRFN
 #EXTINF:-1,Funky Corner Radio
 https://ais-sa2.cdnstream1.com/2447_192.mp3
 #EXTINF:-1,Funky Radio
@@ -1643,8 +1551,6 @@ https://funkyradio.streamingmedia.it/play.mp3
 http://27423.live.streamtheworld.com/FUTURO
 #EXTINF:-1,g h radio
 http://g-h-radio.stream.laut.fm/g-h-radio
-#EXTINF:-1,G-H-Radio
-https://g-h-radio.stream.laut.fm/g-h-radio
 #EXTINF:-1,Gadingharjo Core - 48 - Indonesia - black metal - symphonic black metal
 http://79.120.77.11:8002/blackmetal
 #EXTINF:-1,gaming funk
@@ -1661,10 +1567,10 @@ http://gernex.stream.laut.fm/gernex?t302=2026-10-27_17-08-21&uuid=5c56bf63-2586-
 https://das-edge16-live365-dal02.cdnstream.com/a28293
 #EXTINF:-1,Get Ready to ROCK! Radio
 https://streamer.radio.co/s24ae1285c/listen
-#EXTINF:-1,Ghostdog
-https://ghostdog.stream.laut.fm/ghostdog?t302=2026-10-27_16-58-51&uuid=3f4d79d4-c69e-b58f-ad47-aaa598133366
 #EXTINF:-1,ghostdog
 https://audiotainment-sw.streamabc.net/atsw-metallica-mp3-128-9732981?sABC=6nr0pp67%230%2345r793no1s023n8s4pp1110qp8275721%23enqvbsz&aw_0_1st.playerid=radiofm&amsparams=playerid:radiofm;skey:1793117287
+#EXTINF:-1,Ghostdog
+https://ghostdog.stream.laut.fm/ghostdog?t302=2026-10-27_16-58-51&uuid=3f4d79d4-c69e-b58f-ad47-aaa598133366
 #EXTINF:-1,Giant FM
 https://mybroadcasting.streamb.live/SB00329?_=60593
 #EXTINF:-1,Giant FM 91.7 radio
@@ -1709,8 +1615,6 @@ https://goth.stream.laut.fm/goth?t302=2026-10-27_16-54-54&ref=radiode&uuid=d39c6
 http://gothic-radio-saar.stream.laut.fm/gothic-radio-saar
 #EXTINF:-1,gothica
 http://gothica.stream.laut.fm/gothica
-#EXTINF:-1,Gothica
-https://gothica.stream.laut.fm/gothica
 #EXTINF:-1,Gothmetal
 https://gothmetal.stream.laut.fm/gothmetal?t302=2026-10-27_16-54-54&ref=radiode&uuid=6fc3a57d-874b-e77b-826c-60ad7aa4d5e9
 #EXTINF:-1,Gothwriter&#x27;s Home Radio
@@ -1720,9 +1624,9 @@ http://gothwritershome.stream.laut.fm/gothwritershome
 #EXTINF:-1,GotRadio - Metal Madness
 https://pureplay.cdnstream1.com/6014_64.aac
 #EXTINF:-1,GotRadio Metal Madness
-https://pureplay.cdnstream1.com/6014_128.mp3
-#EXTINF:-1,GotRadio Metal Madness
 http://gr02.cdnstream.com:8340
+#EXTINF:-1,GotRadio Metal Madness
+https://pureplay.cdnstream1.com/6014_128.mp3
 #EXTINF:-1,gravenbruch
 http://gravenbruch.stream.laut.fm/gravenbruch
 #EXTINF:-1,Grimy Hell
@@ -1739,12 +1643,12 @@ https://us3new.listen2myradio.com:2199/listen.php?port=8237&#038type=s2&#038moun
 http://s2.stationplaylist.com:9460/guerrilla
 #EXTINF:-1,Guitarutopia radio
 https://global2.citrus3.com:2020/stream/moshvilleradio
+#EXTINF:-1,guitarworld
+http://guitarworld.stream.laut.fm/guitarworld?t302=2026-10-27_17-08-07&uuid=6ebf5047-6a29-7c6f-4891-0a27745b5e9f
 #EXTINF:-1,Guitarworld
 https://guitarworld.stream.laut.fm/guitarworld?t302=2026-10-27_16-46-13&ref=radiode&uuid=9a6ff4be-366b-4b33-ad1f-0976fe4c6c39
 #EXTINF:-1,GuitarWorld
 https://guitarworld.stream.laut.fm/guitarworld?t302=2026-10-27_17-04-47&uuid=7123cb26-67e5-0a9d-7037-94b95eb1e52a
-#EXTINF:-1,guitarworld
-http://guitarworld.stream.laut.fm/guitarworld?t302=2026-10-27_17-08-07&uuid=6ebf5047-6a29-7c6f-4891-0a27745b5e9f
 #EXTINF:-1,h_1330,al_c/da16a2_6c71f261543d4388bda4f4ecba24fc00%7Emv2.jpeg",Raven&#039;s Cave Radio
 http://s5.citrus3.com:8270/stream
 #EXTINF:-1,Hair Metal Radio BOB!
@@ -1752,9 +1656,9 @@ https://regiocast.streamabc.net/regc-bobhairmetal-mp3-192-1656252
 #EXTINF:-1,Hairball John Radio
 https://streamdb9web.securenetsystems.net/cirrusencore/HBJ
 #EXTINF:-1,Hairband Havoc
-https://das-edge63-live365-dal03.cdnstream.com/a48811
-#EXTINF:-1,Hairband Havoc
 https://das-edge13-live365-dal02.cdnstream.com/a48811
+#EXTINF:-1,Hairband Havoc
+https://das-edge63-live365-dal03.cdnstream.com/a48811
 #EXTINF:-1,HAIRNETRADIO.COM
 https://das-edge12-live365-dal02.cdnstream.com/a67542
 #EXTINF:-1,Hall of Music
@@ -1763,24 +1667,20 @@ https://hallofmusic.stream.laut.fm/hallofmusic?t302=2026-10-27_16-45-40&ref=radi
 https://hallofmusic2.stream.laut.fm/hallofmusic2?t302=2026-10-27_17-24-30&uuid=b7ba0d34-b0af-ab4d-aa89-2c051b955ca8
 #EXTINF:-1,hallofmusic2
 http://hallofmusic2.stream.laut.fm/hallofmusic2
-#EXTINF:-1,hammer
-https://hammer.stream.laut.fm/hammer?t302=2026-10-27_16-46-35&ref=radiode&uuid=2d14e60c-30af-3b72-a77f-b75d33e35672
 #EXTINF:-1,Hammer
 https://hammer.stream.laut.fm/hammer
-#EXTINF:-1,handmade music
-http://handmade-music.stream.laut.fm/handmade-music
+#EXTINF:-1,hammer
+https://hammer.stream.laut.fm/hammer?t302=2026-10-27_16-46-35&ref=radiode&uuid=2d14e60c-30af-3b72-a77f-b75d33e35672
 #EXTINF:-1,Handmade-Music Radio
 https://handmade-music.stream.laut.fm/handmade-music
-#EXTINF:-1,handsup
-http://handsup.stream.laut.fm/handsup
-#EXTINF:-1,Handsup Radio
-https://handsup.stream.laut.fm/handsup?t302=2026-10-27_17-04-48&uuid=beab5ccf-df8f-4045-424c-fec821719f82
 #EXTINF:-1,Handsup Radio
 https://handsup.stream.laut.fm/handsup
-#EXTINF:-1,Hang10RockRadio
-https://securestreams.reliastream.com:1079/
+#EXTINF:-1,Handsup Radio
+https://handsup.stream.laut.fm/handsup?t302=2026-10-27_17-04-48&uuid=beab5ccf-df8f-4045-424c-fec821719f82
 #EXTINF:-1,Hang10rockradio
 http://158.69.227.214:8113/stream/stream/1
+#EXTINF:-1,Hang10RockRadio
+https://securestreams.reliastream.com:1079/
 #EXTINF:-1,Hard  Radio
 http://2217.cloudrad.io/
 #EXTINF:-1,Hard &ampamp Heavy Metal Hits Radio
@@ -1788,9 +1688,9 @@ https://audio.serv.pt/8040/stream
 #EXTINF:-1,Hard Radio
 http://144.217.29.205:80/live/
 #EXTINF:-1,Hard Rock Heaven
-https://listen.cdnstream.com/hrhradio/1521_128.m3u
-#EXTINF:-1,Hard Rock Heaven
 http://hydra.cdnstream.com/1521_128
+#EXTINF:-1,Hard Rock Heaven
+https://listen.cdnstream.com/hrhradio/1521_128.m3u
 #EXTINF:-1,Hard Rock Hell
 https://tbfmonli.radioca.st/stream
 #EXTINF:-1,Hard Rock Hell Radio
@@ -1822,19 +1722,17 @@ http://144.217.29.205/live?type=http
 #EXTINF:-1,Hardradio.com
 http://2217.cloudrad.io/stream/1/
 #EXTINF:-1,HardRadio.com - Hard Radio
-http://144.217.29.205/;
+http://144.217.29.205:80/;stream.nsv
 #EXTINF:-1,HardRadio.com - Hard Radio
 http://144.217.29.205:80/stream
 #EXTINF:-1,HardRadio.com - Hard Radio
-http://144.217.29.205:80/;stream.nsv
+http://144.217.29.205/;
 #EXTINF:-1,HardRadio.com – Hard Radio
 http://144.217.29.205:80/
 #EXTINF:-1,HardRock-FM
 https://fmradionet1.com:8000/stream
 #EXTINF:-1,Hardstyle And Hardcore
 https://hardstyle-and-hardcore.stream.laut.fm/hardstyle-and-hardcore?t302=2026-10-27_16-46-14&ref=radiode&uuid=98bc770c-a692-74ab-2d30-0fc3ea5aace6
-#EXTINF:-1,hardware
-http://hardware.stream.laut.fm/hardware
 #EXTINF:-1,Hardware Radio
 https://hardware.stream.laut.fm/hardware
 #EXTINF:-1,hardworkout
@@ -1845,8 +1743,6 @@ http://harte_tour.stream.laut.fm/harte_tour
 https://hasifromhell.stream.laut.fm/hasifromhell?t302=2026-10-27_17-04-49&uuid=2fa47eea-3328-6c9d-7f68-1a27047287d3
 #EXTINF:-1,Hasi From Hell Radio
 https://hasifromhell.stream.laut.fm/hasifromhell
-#EXTINF:-1,hasifromhell
-http://hasifromhell.stream.laut.fm/hasifromhell
 #EXTINF:-1,Haze Pub Radio
 https://relay.leproradio.com/rocks.ogg?c4e7f2b3144a20f15010bf282a04329aa98609cb
 #EXTINF:-1,HBC RADIO
@@ -1873,10 +1769,10 @@ https://rautemusik.stream17.radiohost.de/shredded_mp3-192?ref=radiode&upd-meta&u
 https://listen.radioking.com/radio/119653/stream/159121?
 #EXTINF:-1,Heavy1
 https://listen.radioking.com/radio/119653/stream/159127
-#EXTINF:-1,Heavymetalradio
-https://sonic.portalfoxmix.cl/8436/stream
 #EXTINF:-1,HEAVYMETALRADIO
 https://sonic.portalfoxmix.cl:7278/
+#EXTINF:-1,Heavymetalradio
+https://sonic.portalfoxmix.cl/8436/stream
 #EXTINF:-1,heinhart
 http://heinhart.stream.laut.fm/heinhart
 #EXTINF:-1,Heinhart
@@ -1926,25 +1822,23 @@ https://26193.live.streamtheworld.com/WIXVFM.mp3?dist=onlineradiobox
 #EXTINF:-1,I-95 Radio
 https://29313.live.streamtheworld.com/WIXVFM.mp3
 #EXTINF:-1,I-Rock
-https://streamdb9web.securenetsystems.net/v5/KQBLHD2
-#EXTINF:-1,I-Rock
 https://ice64.securenetsystems.net/KQBLHD2?playSessionID=EFF312AF-ED2D-A5B4-810D902B6F2B481A
+#EXTINF:-1,I-Rock
+https://streamdb9web.securenetsystems.net/v5/KQBLHD2
 #EXTINF:-1,IAradio Metal
 https://iaradiometal.ice.infomaniak.ch/iaradiometal-128.mp3
 #EXTINF:-1,Ictus FM radio
 https://mars.streamerr.co/8234/stream
 #EXTINF:-1,idobi Anthm
 https://idobi-live-a.cdnstream1.com/10725_128.mp3?/
-#EXTINF:-1,idobi Howl
-http://idobi-live-a.cdnstream1.com/10724_128.mp3?/stream.mp3
-#EXTINF:-1,idobi Howl
-http://idobi-live-a.cdnstream1.com/10724_128.mp3?/;stream.mp3
 #EXTINF:-1,idobi howl
 http://fluxfm.streamabc.net/flx-70er-mp3-320-4383769?sABC=6202qr25%230%237osorqnn86p8nnp979o1124290qqo247%23fgernzf.syhksz.qr&amsparams=playerid:streams.fluxfm.de;skey:1644355109
+#EXTINF:-1,idobi Howl
+http://idobi-live-a.cdnstream1.com/10724_128.mp3?/;stream.mp3
+#EXTINF:-1,idobi Howl
+http://idobi-live-a.cdnstream1.com/10724_128.mp3?/stream.mp3
 #EXTINF:-1,idobi Radio
 http://idobi-live-a.cdnstream1.com/10723_128.mp3?/;stream.mp3
-#EXTINF:-1,idobi Radio Howl
-https://idobi-live-a.cdnstream1.com/10724_128.mp3?/
 #EXTINF:-1,ikm radio
 http://ikm-radio.stream.laut.fm/ikm-radio
 #EXTINF:-1,illerrock
@@ -1954,21 +1848,19 @@ https://das-edge13-live365-dal02.cdnstream.com/a88809
 #EXTINF:-1,Indie Radio
 https://insight.hrmfitness.app/listen/indie/radio.mp3
 #EXTINF:-1,Infección Auditiva Radio
-https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&port=10447&type=ice&mount=stream
-#EXTINF:-1,Infección Auditiva Radio
 https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&ampampport=10447&ampamptype=ice&ampampmount=stream
 #EXTINF:-1,Infección Auditiva Radio
 https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&ampport=10447&amptype=ice&ampmount=stream
+#EXTINF:-1,Infección Auditiva Radio
+https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&port=10447&type=ice&mount=stream
 #EXTINF:-1,Infección Auditiva Radio
 https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17u0026port=10447u0026type=iceu0026mount=stream
 #EXTINF:-1,infernale
 https://infernale.stream.laut.fm/infernale?t302=2026-10-27_16-46-41&ref=radiode&uuid=1ae452ae-a1de-c3eb-c22d-523436fb56fb
 #EXTINF:-1,Insane Realm Radio
-https://radio.streemlion.com:3620/stream
-#EXTINF:-1,Insane Realm Radio
-http://radio.streemlion.com:3670/stream
-#EXTINF:-1,Insane Realm Radio
 http://136.243.79.109:2680/stream/1/
+#EXTINF:-1,Insane Realm Radio
+https://radio.streemlion.com:3620/stream
 #EXTINF:-1,Insane Realm Radio - IRR
 http://136.243.79.109:2680/
 #EXTINF:-1,Insane Rock Station
@@ -2051,22 +1943,18 @@ http://74.91.125.187:8068/stream
 http://janus.shoutca.st:8049/stream
 #EXTINF:-1,katzui radio
 http://katzui-radio.stream.laut.fm/katzui-radio
-#EXTINF:-1,Katzui Radio
-https://katzui-radio.stream.laut.fm/katzui-radio
 #EXTINF:-1,katzui-radio
 https://katzui-radio.stream.laut.fm/katzui-radio?t302=2026-10-27_16-46-41&ref=radiode&uuid=f3f971ce-f937-1c81-6ffe-0d92993427e5
-#EXTINF:-1,kbrock
-https://kbrock.stream.laut.fm/kbrock?t302=2026-10-27_16-46-41&ref=radiode&uuid=7d95274b-d3f9-5aa0-149a-6241e417d792
 #EXTINF:-1,KBRock
 https://kbrock.stream.laut.fm/kbrock
+#EXTINF:-1,kbrock
+https://kbrock.stream.laut.fm/kbrock?t302=2026-10-27_16-46-41&ref=radiode&uuid=7d95274b-d3f9-5aa0-149a-6241e417d792
 #EXTINF:-1,Kbrock Radio
 https://kbrock.stream.laut.fm/kbrock?t302=2026-10-27_17-04-55&uuid=2d38d3d8-3c8d-927d-641c-fdfffd5b1fc0
 #EXTINF:-1,KBUS 101.9 - KBUS
 http://ice5.securenetsystems.net/KBUS
 #EXTINF:-1,KCSS Radio
 http://kcss.streamguys1.com/live
-#EXTINF:-1,KCSS Radio
-https://kcss.streamguys1.com/live
 #EXTINF:-1,Kents Krypt
 http://das-edge93-live365-dal05.cdnstream.com/a94693
 #EXTINF:-1,KEXXX Rocks
@@ -2077,8 +1965,6 @@ http://listen6.myradio24.com:9000/51020
 https://listen6.myradio24.com/51020
 #EXTINF:-1,Key 101 - KEYF-FM
 https://ice6.securenetsystems.net/KEYF
-#EXTINF:-1,Key 101 – KEYF-FM
-http://ice6.securenetsystems.net/KEYF
 #EXTINF:-1,khasandria
 https://khasandria.stream.laut.fm/khasandria?t302=2026-10-27_17-36-10&uuid=33429e6b-f461-0120-2d1b-3766ff798965
 #EXTINF:-1,KICB
@@ -2093,10 +1979,10 @@ http://29023.live.streamtheworld.com/KINK_DISTORTION.mp3
 https://22663.live.streamtheworld.com/KINK_DISTORTION.mp3
 #EXTINF:-1,Kink Aardschok
 https://29033.live.streamtheworld.com/KINK_DISTORTIONAAC.aac
-#EXTINF:-1,Kink Distortion
-https://22613.live.streamtheworld.com/KINK_DISTORTION_SC?dist=onlineradiobox
 #EXTINF:-1,KINK Distortion
 https://22333.live.streamtheworld.com/KINK_DISTORTION_SC
+#EXTINF:-1,Kink Distortion
+https://22613.live.streamtheworld.com/KINK_DISTORTION_SC?dist=onlineradiobox
 #EXTINF:-1,KINK Distortion
 https://playerservices.streamtheworld.com/pls/KINK_DISTORTION.pls?DIST=TuneIn&amp;TGT=TuneIn&amp;maxServers=2&amp;gdpr=1&amp;partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc4MTkwOTY3MywiaXNzIjoidGlzcnYifQ.Gn-7JJ9aGT1unFWcCnJjCdFjhpRkTdKTpCVqjrJxJck
 #EXTINF:-1,KIYI Turkce
@@ -2145,10 +2031,10 @@ https://radio12.shoutcast.net.au:2020/stream/northmetropolitantafe
 http://kult.stream.laut.fm/kult?t302=2026-10-27_17-08-13&uuid=f771469c-557c-9681-a153-475de6b42237
 #EXTINF:-1,kultrock
 http://kultrock.stream.laut.fm/kultrock
-#EXTINF:-1,kunderbunt
-https://kunderbunt.stream.laut.fm/kunderbunt?t302=2026-10-27_16-46-41&ref=radiode&uuid=87aa19b7-dd29-b2f2-d219-6afd8392ca6b
 #EXTINF:-1,Kunderbunt
 https://kunderbunt.stream.laut.fm/kunderbunt
+#EXTINF:-1,kunderbunt
+https://kunderbunt.stream.laut.fm/kunderbunt?t302=2026-10-27_16-46-41&ref=radiode&uuid=87aa19b7-dd29-b2f2-d219-6afd8392ca6b
 #EXTINF:-1,kvrgonline
 http://kvrgonline.stream.laut.fm/kvrgonline
 #EXTINF:-1,KW ROCK_! radio
@@ -2158,13 +2044,11 @@ https://ice24.securenetsystems.net/KXLP?playSessionID=C8FC8883-F504-DD57-475E8B8
 #EXTINF:-1,KXLP Classic Rock 94.1 radio
 https://radio.securenetsystems.net/cwa/KXLP
 #EXTINF:-1,KZMZ FM
-https://streamdb7web.securenetsystems.net/cirrusencore/KZMZ
-#EXTINF:-1,KZMZ FM
 https://ice5.securenetsystems.net/KZMZ?playSessionID=7494F80E-9773-7A90-66D618BF4CF99334
+#EXTINF:-1,KZMZ FM
+https://streamdb7web.securenetsystems.net/cirrusencore/KZMZ
 #EXTINF:-1,kzradio
 https://kzradio.mediacast.co.il/kzradio_live/kzradio/icecast.audio
-#EXTINF:-1,KZradio
-http://kzradio.mediacast.co.il/kzradio_live/kzradio/icecast.audio
 #EXTINF:-1,La M 107.3 – KMLM-FM
 http://ice10.securenetsystems.net/KMLM
 #EXTINF:-1,La Morgue
@@ -2172,9 +2056,9 @@ https://eswirdmorgen.stream.laut.fm/eswirdmorgen?t302=2026-10-27_16-51-11&uuid=f
 #EXTINF:-1,La Pajarraca Radio
 http://67.20.61.70:8281/
 #EXTINF:-1,La Pajarraca Radio
-http://67.20.61.70:8281/stream
-#EXTINF:-1,La Pajarraca Radio
 http://67.20.61.70:8281/;stream.nsv
+#EXTINF:-1,La Pajarraca Radio
+http://67.20.61.70:8281/stream
 #EXTINF:-1,La Rock and Soul
 http://cloudstream2034.conectarhosting.com:8016/stream/
 #EXTINF:-1,Labgate Hard Rock
@@ -2196,9 +2080,9 @@ http://stream.laut.fm/metalcore.m3u
 #EXTINF:-1,laut.fm / sockenschuss-x
 https://sockenschuss-x.stream.laut.fm/sockenschuss-x?t302=2020-04-23_02-02-04&uuid=51a16d54-b5cd-4985-8f5e-7122381c9705
 #EXTINF:-1,Laut.fm alive
-http://stream.laut.fm/alive.m3u
-#EXTINF:-1,Laut.fm alive
 http://alive.stream.laut.fm/alive?pl=m3u&amp;t302=2026-01-15_00-45-50&amp;uuid=3dec07d1-db8c-455f-9231-d7383e8da02c
+#EXTINF:-1,Laut.fm alive
+http://stream.laut.fm/alive.m3u
 #EXTINF:-1,Laut.FM Bang! Radio
 http://bang.stream.laut.fm/bang?uuid=b36e5bef-6a2a-c7fe-c403-9c5418c4f383&t302=2026-10-27_16-44-42
 #EXTINF:-1,laut.fm Fantasyradio
@@ -2223,8 +2107,6 @@ https://prod-44-195-61-138.amperwave.net/saga-wlzxfmaac-hlsc2.m3u8?
 https://stream04.pcradio.app/Led_Zeppelin-hi
 #EXTINF:-1,Legend FM
 https://onairmediagroup.live24.gr/legend1016xanthi
-#EXTINF:-1,Legend FM
-http://onairmediagroup.live24.gr:80/legend1016xanthi
 #EXTINF:-1,Legión del Metal
 http://rautemusik.stream12.radiohost.de/metal_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkzMTE4NDk1JmQ9NjVjODdhNzcwZGQzZDNlOGU2ZTQ
 #EXTINF:-1,Leproradio
@@ -2239,8 +2121,6 @@ http://streaming2.locucionar.com:8622/stream/
 https://das-edge13-live365-dal02.cdnstream.com/a15056
 #EXTINF:-1,Lick It
 https://lickit.stream.laut.fm/lickit
-#EXTINF:-1,lickit
-http://lickit.stream.laut.fm/lickit
 #EXTINF:-1,Lickit
 http://lickit.stream.laut.fm/lickit?t302=2026-10-27_16-59-14&uuid=f09c95c9-9673-af0b-d9a1-4740cb8f5ec2
 #EXTINF:-1,Lickit Radio
@@ -2327,14 +2207,10 @@ https://ecmanager5.pro-fhi.net:1350/stream
 https://listen.radioking.com/radio/650563/stream/714007
 #EXTINF:-1,mash
 http://mash.stream.laut.fm/mash
-#EXTINF:-1,Mash
-https://mash.stream.laut.fm/mash
 #EXTINF:-1,Massive Rock Radio
 http://69.162.75.218:8488/stream
 #EXTINF:-1,Máxima 96.3 - XEVS
 http://www.tuasesorweb.com:8028/stream
-#EXTINF:-1,Maximum Heavy Monday
-http://heavymonday.hostingradio.ru/heavymonday96.aacp
 #EXTINF:-1,MAXIMUM Ozzy Osbourne
 https://maximum-ozzy.hostingradio.ru/ozzy96.aacp
 #EXTINF:-1,maximum radio
@@ -2352,17 +2228,17 @@ https://radio.torchwoodhosting.com/8016/stream
 #EXTINF:-1,MAXXX Radio
 https://rs9-krk2-cyfronet.rmfstream.pl/RMFMAXXX48
 #EXTINF:-1,MBRadio
-https://mbradio.stream.laut.fm/mbradio?t302=2026-10-27_16-51-41&uuid=a9b1398f-f123-9f28-c3c1-37f0f9df8586
-#EXTINF:-1,MBRadio
 https://mbradio.stream.laut.fm/mbradio?t302=2023-07-10_11-03-05&uuid=3fdef45e-4fba-453a-a4a0-b4e10ec5a89f
+#EXTINF:-1,MBRadio
+https://mbradio.stream.laut.fm/mbradio?t302=2026-10-27_16-51-41&uuid=a9b1398f-f123-9f28-c3c1-37f0f9df8586
 #EXTINF:-1,mc-radio
 http://mc-radio.stream.laut.fm/mc-radio?t302=2026-10-27_17-08-24&uuid=25eab305-5df3-fa8e-dd2d-9d45a03ac276
 #EXTINF:-1,Medusa FM
 https://medusafm.stream.laut.fm/medusafm?t302=2026-10-27_17-05-00&uuid=2c75e1bb-3ede-c1db-1739-9bf182011274
-#EXTINF:-1,MedusaFM
-https://medusafm.stream.laut.fm/medusafm?t302=2026-10-27_16-45-44&ref=radiode&uuid=51aac1a4-a447-cecd-9bfb-e8ba689d698c
 #EXTINF:-1,medusafm
 http://medusafm.stream.laut.fm/medusafm
+#EXTINF:-1,MedusaFM
+https://medusafm.stream.laut.fm/medusafm?t302=2026-10-27_16-45-44&ref=radiode&uuid=51aac1a4-a447-cecd-9bfb-e8ba689d698c
 #EXTINF:-1,Megadeth
 https://stream04.pcradio.app/megadeth-hi
 #EXTINF:-1,Megarock Radio - All Request Rock!
@@ -2375,10 +2251,10 @@ http://79.111.119.111:8002/melodicblackmetal
 https://www.tunefm.de:2000/stream/melodicradio
 #EXTINF:-1,Melodic Rock Inside
 https://melodic-rock-inside.stream.laut.fm/melodic-rock-inside?t302=2026-10-27_17-05-00&uuid=9051d6b9-8cb5-be01-0bdc-79c4756231d8
-#EXTINF:-1,MELODIC-ROCK-INSIDE
-https://melodic-rock-inside.stream.laut.fm/melodic-rock-inside
 #EXTINF:-1,melodic-rock-inside
 http://melodic-rock-inside.stream.laut.fm/melodic-rock-inside?t302=2026-10-27_17-08-05&uuid=53497ae1-6b89-0aa6-912d-f8f4f5b012a8
+#EXTINF:-1,MELODIC-ROCK-INSIDE
+https://melodic-rock-inside.stream.laut.fm/melodic-rock-inside
 #EXTINF:-1,melodicrockstation
 http://melodicrockstation.stream.laut.fm/melodicrockstation
 #EXTINF:-1,Melville's Rock Station The Buzz
@@ -2396,11 +2272,9 @@ https://metal4life.stream.laut.fm/metal4life?t302=2026-10-27_16-54-54&ref=radiod
 #EXTINF:-1,Metal 4 NRW Radio
 https://metal4nrw-radio.stream.laut.fm/metal4nrw-radio?t302=2026-10-27_16-51-30&uuid=96c85020-c468-5302-f6f9-544653e6b14c
 #EXTINF:-1,Metal and Wine Radio
-https://metal-and-wine.stream.laut.fm/metal-and-wine?t302=2026-10-27_16-49-13&uuid=4cb5d114-6d47-3dac-5411-3f7c4cd63156
-#EXTINF:-1,Metal and Wine Radio
 https://metal-and-wine.stream.laut.fm/metal-and-wine?t302=2022-09-27_11-00-52&uuid=7e9872d4-e9b7-40f8-aca6-2be7c173b9ee
-#EXTINF:-1,Metal Detector
-https://ice6.somafm.com/metal-128-mp3
+#EXTINF:-1,Metal and Wine Radio
+https://metal-and-wine.stream.laut.fm/metal-and-wine?t302=2026-10-27_16-49-13&uuid=4cb5d114-6d47-3dac-5411-3f7c4cd63156
 #EXTINF:-1,metal devastation radio
 https://c13.radioboss.fm:18099/
 #EXTINF:-1,Metal Devastation Radio
@@ -2421,8 +2295,6 @@ https://metalgeneration.stream.laut.fm/metalgeneration?
 https://metalgeneration.stream.laut.fm/metalgeneration
 #EXTINF:-1,metal hammer
 http://metal-hammer.stream.laut.fm/metal-hammer
-#EXTINF:-1,Metal Hammer
-https://metal-hammer.stream.laut.fm/metal-hammer
 #EXTINF:-1,Metal Hammer Radio 重金屬音樂電台
 https://metal-hammer.stream.laut.fm/metal-hammer?t302=2026-10-27_16-52-21&uuid=e25119e3-c715-33dc-3008-a9a72cf5aa4f
 #EXTINF:-1,Metal Heart
@@ -2430,23 +2302,19 @@ http://fr.radio-streamhosting.com:8000/metalheartradio64aac
 #EXTINF:-1,Metal Heart Radio - Soft Channel
 https://cz.radio-streamhosting.com:8443/metalheartradio128mp3
 #EXTINF:-1,Metal Invasion Radio
-https://radio.metal-invasion.fr/radio/8000/stream96
-#EXTINF:-1,Metal Invasion Radio
 https://radio.metal-invasion.fr/radio/8000/stream.mp3
+#EXTINF:-1,Metal Invasion Radio
+https://radio.metal-invasion.fr/radio/8000/stream96
 #EXTINF:-1,Metal Island
 https://a2.radioheart.ru:8009/RH76643
 #EXTINF:-1,Metal Madness Radio
 http://69.162.75.218:8288/stream
 #EXTINF:-1,Metal Maximum Radio (MMR)
 https://s5.ssl-stream.com:8022/stream
-#EXTINF:-1,Metal Mayhem Underground
-https://das-edge15-live365-dal02.cdnstream.com/a01561
-#EXTINF:-1,Metal Messiah Radio
-https://d1pfint8izqszg.cloudfront.net/sounds/pop.mp3
 #EXTINF:-1,Metal Messiah Radio
 https://az11.yesstreaming.net:8430/live
-#EXTINF:-1,metal oldies rock
-http://metal-oldies-rock.stream.laut.fm/metal-oldies-rock
+#EXTINF:-1,Metal Messiah Radio
+https://d1pfint8izqszg.cloudfront.net/sounds/pop.mp3
 #EXTINF:-1,METAL ONLINE RADIO | DRGNU METAL 2
 https://fluxfm.streamabc.net/flx-metalfm-mp3-320-9154971
 #EXTINF:-1,METAL ONLINE RADIO | INFERNO RADIO
@@ -2467,8 +2335,6 @@ https://metalonly.spcast.eu/listen.m3u
 https://metalonly.spcast.eu/stream?time=1793118687
 #EXTINF:-1,Metal Radio
 https://stream.radiotechnikum.at/METALRadio
-#EXTINF:-1,Metal Radio
-https://stream.radiotechnikum.at:80/METALRadio
 #EXTINF:-1,metal rock bluesbox
 http://metal-rock-bluesbox.stream.laut.fm/metal-rock-bluesbox
 #EXTINF:-1,Metal Rock Bluesbox
@@ -2478,11 +2344,9 @@ https://s9.myradiostream.com:5824/listen.mp3?nocache=1793116566
 #EXTINF:-1,metal rock radio
 https://kathy.torontocast.com:2800/
 #EXTINF:-1,Metal Rock Radio
-http://kathy.torontocast.com:2800/
+https://kathy.torontocast.com:2800/;
 #EXTINF:-1,Metal Rock Radio
 https://kathy.torontocast.com:2800/?type=http&nocache=1594732682&us_privacy=1YNY
-#EXTINF:-1,Metal Rock Radio
-https://kathy.torontocast.com:2800/;
 #EXTINF:-1,Metal Rock.fm
 https://kathy.torontocast.com:2800/?type=http&ampnocache=1679588153
 #EXTINF:-1,metal shop - 192 - Canada -
@@ -2505,8 +2369,6 @@ https://das-edge12-live365-dal02.cdnstream.com/a93362
 http://metal-up-your-ass.stream.laut.fm/metal-up-your-ass
 #EXTINF:-1,Metal Watson Radio
 https://metalwatsonradio.stream.laut.fm/metal_watson_radio?t302=2026-10-27_16-55-04&ref=radiode&uuid=dffc1c3f-e7f5-fe35-faa9-18d87998b69c
-#EXTINF:-1,Metal World Radio
-https://das-edge93-live365-dal05.cdnstream.com/a18249
 #EXTINF:-1,metal xmas
 http://metal-xmas.stream.laut.fm/metal-xmas
 #EXTINF:-1,METAL XMAS
@@ -2516,21 +2378,19 @@ https://vrt.streamabc.net/vrt-stubrutijdloze-mp3-128-1875746?sABC=6nr0q2s1%230%2
 #EXTINF:-1,metal-and-wine
 http://metal-and-wine.stream.laut.fm/metal-and-wine?t302=2026-10-27_17-08-08&uuid=6a0396ad-bd0d-c548-4a0b-8e6d03c4fd39
 #EXTINF:-1,Metal-FM.com
-https://metal-fm-com.stream.laut.fm/metal-fm-com?t302=2026-10-27_16-54-02&ref=radiode&uuid=6a01512e-f3a1-3a1f-ef47-8213416ac37f
-#EXTINF:-1,Metal-FM.com
 https://metal-fm-com.stream.laut.fm/metal-fm-com?t302=2026-08-23_15-56-28&uuid=1989a7d1-3493-4c52-942f-b3ad40a0c166
+#EXTINF:-1,Metal-FM.com
+https://metal-fm-com.stream.laut.fm/metal-fm-com?t302=2026-10-27_16-54-02&ref=radiode&uuid=6a01512e-f3a1-3a1f-ef47-8213416ac37f
 #EXTINF:-1,metal-hammer
 https://metal-hammer.stream.laut.fm/metal-hammer?t302=2026-10-27_16-46-34&ref=radiode&uuid=8b2c6b52-229e-3af8-87ea-7df7582e84f3
-#EXTINF:-1,metal-oldies-rock
-https://metal-oldies-rock.stream.laut.fm/metal-oldies-rock?t302=2026-10-27_16-46-34&ref=radiode&uuid=1b253d26-d9cf-4c24-b290-239bdbec878e
 #EXTINF:-1,Metal-Oldies-Rock
 http://metal-oldies-rock.stream.laut.fm/metal-oldies-rock?t302=2026-10-27_16-59-17&uuid=9f2ca63c-fa32-1877-dc5e-7f5ec873fbdf
+#EXTINF:-1,metal-oldies-rock
+https://metal-oldies-rock.stream.laut.fm/metal-oldies-rock?t302=2026-10-27_16-46-34&ref=radiode&uuid=1b253d26-d9cf-4c24-b290-239bdbec878e
 #EXTINF:-1,Metal-Oldies-Rock Radio
 https://metal-oldies-rock.stream.laut.fm/metal-oldies-rock
 #EXTINF:-1,metal-up-your-ass
 https://metal-up-your-ass.stream.laut.fm/metal-up-your-ass?t302=2026-10-27_16-46-34&ref=radiode&uuid=be88c375-cdf5-f536-332d-313dc3012608
-#EXTINF:-1,METAL-UP-YOUR-ASS
-https://metal-up-your-ass.stream.laut.fm/metal-up-your-ass
 #EXTINF:-1,metal-xmas
 https://metal-xmas.stream.laut.fm/metal-xmas?t302=2026-10-27_16-46-42&ref=radiode&uuid=cc5fa09d-79cf-c64c-969a-13d07760407f
 #EXTINF:-1,Metal!Mania
@@ -2547,28 +2407,26 @@ http://metalblastfm.stream.laut.fm/metalblastfm?t302=2017-10-20_08-53-20&ampuuid
 https://metalblastfm.stream.laut.fm/metalblastfm?t302=2026-10-27_16-46-14&ref=radiode&uuid=e5ecb9e0-e9ad-4ec1-ef10-b97ab8779b7a
 #EXTINF:-1,metalcore
 http://metalcore.stream.laut.fm/metalcore
-#EXTINF:-1,Metalcore
-https://metalcore.stream.laut.fm/metalcore
 #EXTINF:-1,Metalcrash-Radio
 https://metalcrashradio.stream.laut.fm/metalcrashradio?t302=2026-10-27_17-23-01&uuid=80b36066-f3ea-c8e1-976b-2f158ee71e69
 #EXTINF:-1,metalcrashradio
 https://metalcrashradio.stream.laut.fm/metalcrashradio?t302=2026-10-27_16-46-17&ref=radiode&uuid=3b4f839a-444d-5e5e-5169-707705b1389b
 #EXTINF:-1,metalearth
 http://metalearth.stream.laut.fm/metalearth
-#EXTINF:-1,Metalearth
-https://metalearth.stream.laut.fm/metalearth?t302=2026-10-27_16-55-05&ref=radiode&uuid=a9f3a680-3209-5b46-ed9b-2489d69fc7ee
 #EXTINF:-1,METALEARTH
 http://metalearth.stream.laut.fm/metalearth?pl=m3u&amp;t302=2026-01-15_04-12-57&amp;uuid=76e10bd8-1871-4403-818f-e8060912962a
+#EXTINF:-1,Metalearth
+https://metalearth.stream.laut.fm/metalearth?t302=2026-10-27_16-55-05&ref=radiode&uuid=a9f3a680-3209-5b46-ed9b-2489d69fc7ee
 #EXTINF:-1,MetalFlames
 https://tunein.com/radio/bi-fm-929-s137613/
 #EXTINF:-1,MetalFM
-https://fluxfm.streamabc.net/flx-metalfm-mp3-320-9154971?sABC=6nr0p73r%230%2345r793no1s023n8s4pp1110qp8275721%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793115966
-#EXTINF:-1,MetalFM
-https://fluxfm.streamabc.net/flx-metalfm-aacplus-64-8203871
+http://135-125-135-127-85878c.sfn.edge-ovh-de1.streams.radiosphere.io/557b7263-9216-46b5-a813-a156ffbc9acb/channels/c07531b0-a882-42f2-ae6d-645435c634db/stream.mp3?source=channels.fluxfm.de
 #EXTINF:-1,MetalFM
 http://fluxfm.streamabc.net/flx-metalfm-mp3-320-9154971?sABC=6nr0pss7%230%238q56n1o65428p377p0s1so8s64p4rq4s%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793118199
 #EXTINF:-1,MetalFM
-http://135-125-135-127-85878c.sfn.edge-ovh-de1.streams.radiosphere.io/557b7263-9216-46b5-a813-a156ffbc9acb/channels/c07531b0-a882-42f2-ae6d-645435c634db/stream.mp3?source=channels.fluxfm.de
+https://fluxfm.streamabc.net/flx-metalfm-aacplus-64-8203871
+#EXTINF:-1,MetalFM
+https://fluxfm.streamabc.net/flx-metalfm-mp3-320-9154971?sABC=6nr0p73r%230%2345r793no1s023n8s4pp1110qp8275721%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793115966
 #EXTINF:-1,metalgeneration
 https://metalgeneration.stream.laut.fm/metalgeneration?t302=2026-10-27_16-46-17&ref=radiode&uuid=e74b3402-cfe4-8c1d-2603-782f365e1c43
 #EXTINF:-1,metalhead
@@ -2596,9 +2454,9 @@ http://metalmaster-alf.stream.laut.fm/metalmaster-alf
 #EXTINF:-1,Metalmaster Alf
 https://metalmaster-alf.stream.laut.fm/metalmaster-alf?ref=radiode&uuid=feaca122-1eef-5826-953b-358fc4c41208&t302=2026-10-27_16-55-14
 #EXTINF:-1,Metalourgio
-http://cast.metalourgio.com:9043/stream2.pls
-#EXTINF:-1,Metalourgio
 http://cast.metalourgio.com:9043/stream.pls/
+#EXTINF:-1,Metalourgio
+http://cast.metalourgio.com:9043/stream2.pls
 #EXTINF:-1,metalradio
 https://metalradio.stream.laut.fm/metalradio?t302=2026-10-27_16-46-35&ref=radiode&uuid=bcfdc10f-0ebe-e092-ab5b-0e538378286d
 #EXTINF:-1,Metalradio.co.nz
@@ -2607,14 +2465,14 @@ http://kathy.torontocast.com:2820/?type=http&#038nocache=1594764494
 https://cast3.torontocast.com:1320/;?type=http&nocache=1780316369?x=1780316647656
 #EXTINF:-1,MetalRock Radio
 https://cast3.torontocast.com:1310/;?type=http&nocache=1780316288?x=1780316291779
+#EXTINF:-1,MetalRock.FM
+http://kathy.torontocast.com:2820/
+#EXTINF:-1,metalrock.fm
+http://kathy.torontocast.com:2820/;?type=http&amp;nocache=1594751889
 #EXTINF:-1,metalrock.fm
 http://kathy.torontocast.com:2820/?type=http\u0026nocache=1594751889
 #EXTINF:-1,MetalRock.FM
-http://kathy.torontocast.com:2820/
-#EXTINF:-1,MetalRock.FM
 https://kathy.torontocast.com:2820/?type=http&nocache=1594751889
-#EXTINF:-1,metalrock.fm
-http://kathy.torontocast.com:2820/;?type=http&amp;nocache=1594751889
 #EXTINF:-1,MetalRock06 Radio
 https://listen.radioking.com/radio/131959/stream/171853
 #EXTINF:-1,metalrockpunkking
@@ -2631,8 +2489,6 @@ https://metalstation.stream.laut.fm/metalstation?t302=2026-10-27_16-45-39&ref=ra
 https://metaltime.stream.laut.fm/metaltime?t302=2026-10-27_16-46-42&ref=radiode&uuid=65fdc8f6-9897-866d-bd5b-3078baea9934
 #EXTINF:-1,Metaltime
 https://metaltime.stream.laut.fm/metaltime?t302=2026-10-27_16-51-05&uuid=7d833606-8715-4d24-01e2-1d2194a3c656
-#EXTINF:-1,Metaltime
-https://metal-fm-com.stream.laut.fm/metal-fm-com
 #EXTINF:-1,metaltvradio
 http://metaltvradio.stream.laut.fm/metaltvradio
 #EXTINF:-1,METALUPYOURASS
@@ -2661,26 +2517,24 @@ https://radio.torchwoodhosting.com/8002/stream
 http://streaming.radio.co/s0e833644c/listen
 #EXTINF:-1,Mittelalter-net
 https://mittelalter-net.stream.laut.fm/mittelalter-net?t302=2026-10-27_17-05-03&uuid=747eb862-73df-bddd-239f-1ada055cb031
-#EXTINF:-1,Mittelalterserver
-https://mittelalterserver.stream.laut.fm/mittelalterserver?t302=2026-10-27_17-05-03&uuid=4156fe13-9179-2aa6-f051-fecfbb791770
 #EXTINF:-1,mittelalterserver
 http://mittelalterserver.stream.laut.fm/mittelalterserver?t302=2026-10-27_17-08-08&uuid=31212545-00f3-4879-0948-fec5e9dcb11e
+#EXTINF:-1,Mittelalterserver
+https://mittelalterserver.stream.laut.fm/mittelalterserver?t302=2026-10-27_17-05-03&uuid=4156fe13-9179-2aa6-f051-fecfbb791770
+#EXTINF:-1,MIX ROCK METAL RADIO
+http://s3.myradiostream.com:4202/;stream.nsv
 #EXTINF:-1,Mix Rock Metal Radio
 https://s3.myradiostream.com:4202/listen.mp3
 #EXTINF:-1,MIX ROCK METAL RADIO
 https://s3.myradiostream.com:4202/stream
-#EXTINF:-1,MIX ROCK METAL RADIO
-http://s3.myradiostream.com:4202/;stream.nsv
 #EXTINF:-1,mixtape
 http://mixtape.stream.laut.fm/mixtape
 #EXTINF:-1,mma radio
 http://mma-radio.stream.laut.fm/mma-radio
-#EXTINF:-1,MMA Radio
-https://mma-radio.stream.laut.fm/mma-radio
-#EXTINF:-1,MMA-Radio
-https://mma-radio.stream.laut.fm/mma-radio?t302=2026-10-27_16-46-17&ref=radiode&uuid=7456364e-b6cb-a131-d07d-8e19a9fe2680
 #EXTINF:-1,mma-radio
 http://mma-radio.stream.laut.fm/mma-radio?t302=2026-10-27_17-08-08&uuid=bfb6c4d4-4290-1ee7-88b3-88698eba7368
+#EXTINF:-1,MMA-Radio
+https://mma-radio.stream.laut.fm/mma-radio?t302=2026-10-27_16-46-17&ref=radiode&uuid=7456364e-b6cb-a131-d07d-8e19a9fe2680
 #EXTINF:-1,mmorpg
 http://mmorpg.stream.laut.fm/mmorpg
 #EXTINF:-1,MMORPG Radio
@@ -2700,15 +2554,11 @@ http://26343.live.streamtheworld.com/SAM04AAC135_SC
 #EXTINF:-1,moshhead
 http://moshhead.stream.laut.fm/moshhead
 #EXTINF:-1,Moshhead
-https://moshhead.stream.laut.fm/moshhead
+http://moshhead.stream.laut.fm/moshhead?pl=m3u&amp;t302=2026-01-15_03-59-47&amp;uuid=76a97c0a-6600-49d3-b0ca-1d798b1d6e3d
 #EXTINF:-1,MOSHHEAD
 https://moshhead.stream.laut.fm/moshhead?t302=2020-04-23_06-52-33&uuid=1b5a1887-cd94-403f-8668-f6a8afd47c5e
-#EXTINF:-1,Moshhead
-http://moshhead.stream.laut.fm/moshhead?pl=m3u&amp;t302=2026-01-15_03-59-47&amp;uuid=76a97c0a-6600-49d3-b0ca-1d798b1d6e3d
 #EXTINF:-1,Moshhead Black Metal
 https://moshhead-blackmetal.stream.laut.fm/moshhead-blackmetal
-#EXTINF:-1,moshhead blackmetal
-http://moshhead-blackmetal.stream.laut.fm/moshhead-blackmetal
 #EXTINF:-1,moshhead gothic
 http://moshhead-gothic.stream.laut.fm/moshhead-gothic
 #EXTINF:-1,Moshhead Mix
@@ -2723,20 +2573,20 @@ http://moshhead-lovesongs.stream.laut.fm/moshhead-lovesongs?t302=2026-10-27_17-0
 http://moshhead.stream.laut.fm/moshhead?t302=2026-10-27_16-56-07&uuid=f5d5ee44-cac2-ce96-8903-b021f13bd1a3
 #EXTINF:-1,moshheadmix
 http://moshheadmix.stream.laut.fm/moshheadmix?t302=2026-10-27_17-08-33&uuid=505dcb44-4639-ee37-b3a1-1906b25619b4
+#EXTINF:-1,Motorbreath
+https://motorbreath.stream.laut.fm/motorbreath
 #EXTINF:-1,motorbreath
 https://motorbreath.stream.laut.fm/motorbreath?t302=2026-10-27_16-46-17&ref=radiode&uuid=d5abf9c2-c815-6f59-6ec7-9d4ff07abcb5
 #EXTINF:-1,Motorbreath
 https://motorbreath.stream.laut.fm/motorbreath?t302=2026-10-27_17-05-03&uuid=a2f1bc39-366b-fa5f-7117-0067691d8d9b
-#EXTINF:-1,Motorbreath
-https://motorbreath.stream.laut.fm/motorbreath
 #EXTINF:-1,mountainvillage
 http://mountainvillage.stream.laut.fm/mountainvillage
 #EXTINF:-1,mr radio
 http://mr-radio.stream.laut.fm/mr-radio
-#EXTINF:-1,Mr-Radio
-https://mr-radio.stream.laut.fm/mr-radio?t302=2026-10-27_17-05-03&uuid=58b654e0-187f-c213-9965-ef38557808a7
 #EXTINF:-1,mr-radio
 http://mr-radio.stream.laut.fm/mr-radio?t302=2026-10-27_17-08-12&uuid=929cacc8-2d1e-025e-b3db-8e57ac187139
+#EXTINF:-1,Mr-Radio
+https://mr-radio.stream.laut.fm/mr-radio?t302=2026-10-27_17-05-03&uuid=58b654e0-187f-c213-9965-ef38557808a7
 #EXTINF:-1,MRG.fm – Rock Radio
 http://62.149.196.16:8080/stream/
 #EXTINF:-1,MrmetalGod Radio
@@ -2787,20 +2637,20 @@ https://mwr1.stream.laut.fm/mwr1?t302=2026-10-27_16-53-28&uuid=9ed239fe-9bf4-8fe
 https://mycore.stream.laut.fm/mycore
 #EXTINF:-1,mycore
 http://mycore.stream.laut.fm/mycore?t302=2026-10-27_17-08-08&uuid=4438c906-910a-47b1-cd3d-7601dc1187f4
-#EXTINF:-1,MyHitMusic - Jeff Rocks
-https://radio2.myhitmusic.de/Jeff-Rocks.mp3
 #EXTINF:-1,Myhitmusic - JEFF ROCKs
 https://radio.myhitmusic.de/Jeff-Rocks-aac.mp3
+#EXTINF:-1,MyHitMusic - Jeff Rocks
+https://radio2.myhitmusic.de/Jeff-Rocks.mp3
 #EXTINF:-1,myROCK
 https://live-bauerdk.sharp-stream.com/myrock_dk_mp3
 #EXTINF:-1,N.A.R. - Metal
 https://nar-metal.stream.laut.fm/nar-metal?t302=2026-10-27_16-52-03&uuid=eec15fe6-fc09-c937-f300-9015290ebb60
 #EXTINF:-1,na-radio
 http://na-radio.stream.laut.fm/na-radio?t302=2026-10-27_17-08-25&uuid=fdf8abdf-9edd-16e4-dfb1-03e0880bd260
-#EXTINF:-1,nachtfalter
-https://nachtfalter.stream.laut.fm/nachtfalter?t302=2026-10-27_16-46-42&ref=radiode&uuid=17d6291d-ac82-eac7-60f7-e70df2f5972e
 #EXTINF:-1,Nachtfalter
 https://nachtfalter.stream.laut.fm/nachtfalter
+#EXTINF:-1,nachtfalter
+https://nachtfalter.stream.laut.fm/nachtfalter?t302=2026-10-27_16-46-42&ref=radiode&uuid=17d6291d-ac82-eac7-60f7-e70df2f5972e
 #EXTINF:-1,Napalm Death
 https://stream04.pcradio.app/napalm_death-hi
 #EXTINF:-1,NAR - Sankt Augustin
@@ -2827,14 +2677,12 @@ http://stream.neslaboe.ru:9000/neslaboe
 https://listen.radioking.com/radio/1743/stream/125
 #EXTINF:-1,Netrock101 The Animal
 https://listen.radioking.com/radio/744985/stream/813097
-#EXTINF:-1,netzperlentaucher
-http://netzperlentaucher.stream.laut.fm/netzperlentaucher
 #EXTINF:-1,NetzPerlenTaucher Radio
 https://netzperlentaucher.stream.laut.fm/netzperlentaucher
 #EXTINF:-1,Neue Burg Radio
-https://neue-burg-radio.stream.laut.fm/neue-burg-radio?t302=2026-10-27_16-51-39&uuid=38ef7501-226d-e35d-0083-8b39ea0c5f83
-#EXTINF:-1,Neue Burg Radio
 https://neue-burg-radio.stream.laut.fm/neue-burg-radio
+#EXTINF:-1,Neue Burg Radio
+https://neue-burg-radio.stream.laut.fm/neue-burg-radio?t302=2026-10-27_16-51-39&uuid=38ef7501-226d-e35d-0083-8b39ea0c5f83
 #EXTINF:-1,neue-burg-radio
 http://neue-burg-radio.stream.laut.fm/neue-burg-radio?t302=2026-10-27_17-08-21&uuid=3d716759-e3eb-366c-f0e4-1aa6db20861e
 #EXTINF:-1,Nevermore Radio - Nevermore Network
@@ -2843,8 +2691,6 @@ https://panel.nevermorenetwork.com/listen/nevermorenetwork.com/radio.mp3
 http://newcomer-radio.stream.laut.fm/newcomer-radio
 #EXTINF:-1,newpro
 http://newpro.stream.laut.fm/newpro
-#EXTINF:-1,Newpro
-https://newpro.stream.laut.fm/newpro
 #EXTINF:-1,News Talk 560 KLVI
 https://stream.revma.ihrhls.com/zc2197
 #EXTINF:-1,newsound
@@ -2877,10 +2723,10 @@ http://streaming01.shockmedia.com.ar:8960/stream
 http://noizebazooka.stream.laut.fm/noizebazooka
 #EXTINF:-1,NØMERCY radio
 https://listen5.myradio24.com/nomercy
-#EXTINF:-1,nonpop
-https://nonpop.stream.laut.fm/nonpop?t302=2026-10-27_16-46-28&ref=radiode&uuid=8b7440f8-4ef0-c080-80ed-007d64da13e5
 #EXTINF:-1,Nonpop
 https://nonpop.stream.laut.fm/nonpop
+#EXTINF:-1,nonpop
+https://nonpop.stream.laut.fm/nonpop?t302=2026-10-27_16-46-28&ref=radiode&uuid=8b7440f8-4ef0-c080-80ed-007d64da13e5
 #EXTINF:-1,Nonstop Metal | Best of Rock.FM
 https://radio21.streamabc.net/radio21-metal-mp3-256-1277714?sABC=6nr0p75q%230%2345r793no1s023n8s4pp1110qp8275721%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793115997
 #EXTINF:-1,Northern Metal Radio Extreme
@@ -2908,9 +2754,9 @@ https://nrwhc.stream.laut.fm/nrwhc?t302=2026-10-27_16-51-44&uuid=6f1aae07-0a80-6
 #EXTINF:-1,Nu Metal Radio
 http://stream.revma.ihrhls.com/zc9483/hls.m3u8
 #EXTINF:-1,Nu Rock Radio
-https://a12.asurahosting.com/listen/nu_rock/radio.mp3
-#EXTINF:-1,Nu Rock Radio
 https://a1.asurahosting.com:8930/radio.mp3
+#EXTINF:-1,Nu Rock Radio
+https://a12.asurahosting.com/listen/nu_rock/radio.mp3
 #EXTINF:-1,Nuclear Fallout Radio
 https://s4.radioforge.com:5170/stream
 #EXTINF:-1,Nwothm
@@ -2921,10 +2767,10 @@ https://nwr-metal.stream.laut.fm/nwr-metal
 https://nwr-metal.stream.laut.fm/nwr-metal?t302=2026-10-27_16-46-43&ref=radiode&uuid=2e0f2f59-539d-5d36-1ef0-34bd98a0e08c
 #EXTINF:-1,O95,3 - CHOE-FM
 http://18303.live.streamtheworld.com/CHOE_FM.mp3
-#EXTINF:-1,odinsmetalrockclub
-https://odinsmetalrockclub.stream.laut.fm/odinsmetalrockclub?t302=2026-10-27_16-46-44&ref=radiode&uuid=e13de838-5fae-4b3c-7d71-271c5aee5291
 #EXTINF:-1,ODINSMETALROCKCLUB
 https://odinsmetalrockclub.stream.laut.fm/odinsmetalrockclub?pl=m3u&amp;t302=2026-01-15_06-47-08&amp;uuid=a3f143a2-3f6a-450e-ab7a-0c9f463704ff
+#EXTINF:-1,odinsmetalrockclub
+https://odinsmetalrockclub.stream.laut.fm/odinsmetalrockclub?t302=2026-10-27_16-46-44&ref=radiode&uuid=e13de838-5fae-4b3c-7d71-271c5aee5291
 #EXTINF:-1,ODINSMETALROCKCLUB - 128 - Germany - gothic - gothic rock - heavy metal - metal - mittelalter - rock
 https://stream.laut.fm/odinsmetalrockclub.m3u
 #EXTINF:-1,OFF CENTER
@@ -2951,10 +2797,10 @@ https://server1.radiocast.es/listen/onda_capital/capitalweb
 http://oner.stream.laut.fm/oner
 #EXTINF:-1,OnkelsRadio Saarbrigge
 https://bo.stream.laut.fm/b_o?t302=2026-10-27_17-31-45&uuid=b66691d0-740a-f85e-7414-bbe937e162e8
-#EXTINF:-1,ostmetal
-https://ostmetal.stream.laut.fm/ostmetal?t302=2026-10-27_16-46-44&ref=radiode&uuid=69e7a228-3f64-57aa-812b-ac36a74a6684
 #EXTINF:-1,Ostmetal
 https://ostmetal.stream.laut.fm/ostmetal
+#EXTINF:-1,ostmetal
+https://ostmetal.stream.laut.fm/ostmetal?t302=2026-10-27_16-46-44&ref=radiode&uuid=69e7a228-3f64-57aa-812b-ac36a74a6684
 #EXTINF:-1,Ostmetal Radio
 https://ostmetal.stream.laut.fm/ostmetal?t302=2026-10-27_17-05-08&uuid=a45be5d4-15cb-2750-5cd6-d9bda410e14f
 #EXTINF:-1,ostwelle
@@ -2973,10 +2819,10 @@ https://otticfm.stream.laut.fm/otticfm?t302=2026-10-27_16-52-05&uuid=0804eb25-c3
 http://ouifm5.ice.infomaniak.ch/ouifm5.mp3
 #EXTINF:-1,OÜI FM Alternatif
 http://alternatif.stream.ouifm.fr/ouifm2.mp3
-#EXTINF:-1,OUI FM Alternatif
-https://ouifm2.ice.infomaniak.ch/ouifm2.mp3
 #EXTINF:-1,OÜI FM Alternatif
 http://ouifm2.ice.infomaniak.ch/ouifm2.aac
+#EXTINF:-1,OUI FM Alternatif
+https://ouifm2.ice.infomaniak.ch/ouifm2.mp3
 #EXTINF:-1,OUI FM Bring The Noise
 http://bringthenoise.stream.ouifm.fr/ouifmbringthenoise.mp3
 #EXTINF:-1,Outland FM
@@ -2999,14 +2845,10 @@ http://s1.streaming10.com:9000/stream
 https://stream04.pcradio.app/Pain-hi
 #EXTINF:-1,Panda Rock Radio
 http://das-edge93-live365-dal05.cdnstream.com/a53848
-#EXTINF:-1,PandaRadio.Rocks
-https://das-edge93-live365-dal05.cdnstream.com/a53848
 #EXTINF:-1,Pantera
 https://stream04.pcradio.app/Pantera-hi
 #EXTINF:-1,papa mike
 http://papa-mike.stream.laut.fm/papa-mike
-#EXTINF:-1,Papa Mike
-https://papa-mike.stream.laut.fm/papa-mike
 #EXTINF:-1,papa-mike
 https://papa-mike.stream.laut.fm/papa-mike?t302=2026-10-27_16-46-18&ref=radiode&uuid=22723103-85a9-6caa-31c1-7b3d75b398be
 #EXTINF:-1,Patrisamato Radio
@@ -3015,10 +2857,10 @@ https://patrisamato.com/listen/live/radio.mp3
 https://stream04.pcradio.app/Pendulum-hi
 #EXTINF:-1,peppi60
 http://peppi60.stream.laut.fm/peppi60
-#EXTINF:-1,philsrockstation
-https://philsrockstation.stream.laut.fm/philsrockstation?t302=2026-10-27_16-46-45&ref=radiode&uuid=814c88cf-0f0d-e610-0cf6-09d7389353f5
 #EXTINF:-1,PHILSROCKSTATION
 http://philsrockstation.stream.laut.fm/philsrockstation?pl=m3u&amp;t302=2026-01-15_01-06-31&amp;uuid=8501dddc-9f79-4341-a547-f4f767050b50
+#EXTINF:-1,philsrockstation
+https://philsrockstation.stream.laut.fm/philsrockstation?t302=2026-10-27_16-46-45&ref=radiode&uuid=814c88cf-0f0d-e610-0cf6-09d7389353f5
 #EXTINF:-1,Phoenix 666
 http://diemortals.listen2myradio.com/
 #EXTINF:-1,physalisradio
@@ -3041,10 +2883,10 @@ https://stream.piraterock.se:8100/webradio
 http://pit-mosh.stream.laut.fm/pit-mosh
 #EXTINF:-1,Pit Mosh
 https://pit-mosh.stream.laut.fm/pit-mosh?t302=2026-10-27_16-49-22&uuid=822dea70-8a9b-0cd5-be87-bace5cc73b6d
-#EXTINF:-1,pit-mosh
-https://pit-mosh.stream.laut.fm/pit-mosh?t302=2026-10-27_16-46-26&ref=radiode&uuid=d6e3ee0f-fffa-1569-96c4-8fcd0ebaa582
 #EXTINF:-1,Pit-Mosh
 http://pit-mosh.stream.laut.fm/pit-mosh?t302=2026-10-27_16-59-30&uuid=678db3cd-bd00-c41b-3f6d-c78336aa03b9
+#EXTINF:-1,pit-mosh
+https://pit-mosh.stream.laut.fm/pit-mosh?t302=2026-10-27_16-46-26&ref=radiode&uuid=d6e3ee0f-fffa-1569-96c4-8fcd0ebaa582
 #EXTINF:-1,PITCHEDstereo
 http://pstereo.stream.laut.fm/pstereo?autoplay=1&uuid=618ce950-e907-72e2-cd12-204d7aba7f13&t302=2026-10-27_16-59-33
 #EXTINF:-1,PITCHEDstereo Radio
@@ -3052,11 +2894,11 @@ https://pstereo.stream.laut.fm/pstereo?uuid=61edba82-0750-09fc-4f40-ecb4eff4c03b
 #EXTINF:-1,pixelhype
 http://pixelhype.stream.laut.fm/pixelhype
 #EXTINF:-1,Pixy 103
-https://streamdb3web.securenetsystems.net/v5/wpxc
-#EXTINF:-1,Pixy 103
 https://ice7.securenetsystems.net/WPXC?playSessionID=1D84826E-EF5F-60AA-7926AA2BFD824773
 #EXTINF:-1,Pixy 103
 https://lobotomie.stream.laut.fm/lobotomie?t302=2022-10-04_12-45-53&uuid=ee1bb7b0-c9c1-4f79-a931-2a016e127b1d
+#EXTINF:-1,Pixy 103
+https://streamdb3web.securenetsystems.net/v5/wpxc
 #EXTINF:-1,Pixy 103 - WPXC
 http://ice7.securenetsystems.net/WPXC
 #EXTINF:-1,Plaisio
@@ -3090,9 +2932,9 @@ http://popstars.stream.laut.fm/popstars
 #EXTINF:-1,Powder Monkey Radio
 https://das-edge63-live365-dal03.cdnstream.com/a49769
 #EXTINF:-1,Power 106.3 FM
-https://streamdb5web.securenetsystems.net/v5/KPHR
-#EXTINF:-1,Power 106.3 FM
 https://ais-sa8.cdnstream1.com/p0zbr98vu6z/ct0ziwywwym?listenerId=esTrackblock0851687&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1754377977
+#EXTINF:-1,Power 106.3 FM
+https://streamdb5web.securenetsystems.net/v5/KPHR
 #EXTINF:-1,Power 97 - CJKR-FM
 http://live.leanstream.co/CJKRFM
 #EXTINF:-1,power hit radio
@@ -3111,8 +2953,6 @@ http://powerhitz.powerhitz.com:6520/?cb=280181.mp3
 https://powerplantradio.stream.laut.fm/powerplantradio?t302=2026-10-27_16-47-00&uuid=c481b666-695d-264c-fcf3-5faef4a964ea
 #EXTINF:-1,Powerplant Radio LautFM
 https://powerplantradio.stream.laut.fm/powerplantradio
-#EXTINF:-1,powerplantradio
-http://powerplantradio.stream.laut.fm/powerplantradio
 #EXTINF:-1,prettyinnoise
 http://prettyinnoise.stream.laut.fm/prettyinnoise
 #EXTINF:-1,Prog Alley
@@ -3120,9 +2960,9 @@ https://progalley.stream.laut.fm/progalley?t302=2026-10-27_16-45-35&ref=radiode&
 #EXTINF:-1,PROG FFM
 http://progfm.stream.laut.fm/prog_fm?t302=2026-10-27_17-32-11&uuid=0bc5722b-c916-ce5b-5af0-e4643a839a5b
 #EXTINF:-1,Prog Palace Radio
-https://cheetah.streemlion.com:4775/stream
-#EXTINF:-1,Prog Palace Radio
 https://cheetah.streemlion.com:4770/stream
+#EXTINF:-1,Prog Palace Radio
+https://cheetah.streemlion.com:4775/stream
 #EXTINF:-1,Prog Palace Radio&#039;s The Armory
 https://cheetah.streemlion.com/progpalace64
 #EXTINF:-1,Prog Rock and Metal
@@ -3133,22 +2973,20 @@ http://progalley.stream.laut.fm/progalley?t302=2026-10-27_17-08-07&uuid=f606c0d3
 http://progman.stream.laut.fm/progman?t302=2026-10-27_17-08-06&uuid=932ed329-49d9-2ce6-d074-a35d40b08a8e
 #EXTINF:-1,Progressive Rock AZUSA
 https://mytuner-radio.com/radio/country/united-states-stations
-#EXTINF:-1,ProgressiveMusic
-http://progressivemusic.stream.laut.fm/progressivemusic?t302=2026-10-27_16-44-52&uuid=b41f26e0-f363-65bc-0d0b-a4a5b98c26c4
 #EXTINF:-1,progressivemusic
 http://progressivemusic.stream.laut.fm/progressivemusic
+#EXTINF:-1,ProgressiveMusic
+http://progressivemusic.stream.laut.fm/progressivemusic?t302=2026-10-27_16-44-52&uuid=b41f26e0-f363-65bc-0d0b-a4a5b98c26c4
 #EXTINF:-1,promofabrik-radio
 https://promofabrik-radio.stream.laut.fm/promofabrik-radio?t302=2026-10-27_16-45-45&ref=radiode&uuid=65216506-f6fc-16fe-06f8-47c3e22f2ce1
 #EXTINF:-1,ProNoize Radio
-https://pronoize-radio.stream.laut.fm/pronoize-radio?t302=2026-10-27_17-05-10&uuid=051d3830-4a94-6bed-12c0-62c6127cea4c
-#EXTINF:-1,ProNoize Radio
 https://pronoize-radio.stream.laut.fm/pronoize-radio
+#EXTINF:-1,ProNoize Radio
+https://pronoize-radio.stream.laut.fm/pronoize-radio?t302=2026-10-27_17-05-10&uuid=051d3830-4a94-6bed-12c0-62c6127cea4c
 #EXTINF:-1,Pseudo One Live
 http://pseudoone.listen2myradio.com
 #EXTINF:-1,pstereo
 http://pstereo.stream.laut.fm/pstereo
-#EXTINF:-1,psychographics
-http://psychographics.stream.laut.fm/psychographics
 #EXTINF:-1,Psychographics
 https://psychographics.stream.laut.fm/psychographics?t302=2026-10-27_16-59-32&uuid=cd04e7d9-9336-2303-a805-eb2bd4eaba6d
 #EXTINF:-1,Psychographics Radio
@@ -3178,17 +3016,13 @@ https://prod-100-26-100-53.amperwave.net/classiccomm-kwdqfmaac-ibc2?session-id=0
 #EXTINF:-1,Q 103.3 - Rockin' the Temecula Valley!
 https://stream.revma.ihrhls.com/zc5130/hls.m3u8
 #EXTINF:-1,Q 105.1 Rocks
-https://streamdb3web.securenetsystems.net/v5/KQWB
-#EXTINF:-1,Q 105.1 Rocks
 https://ice3.securenetsystems.net/KQWB?playSessionID=1AB5D89E-A719-8BC3-EEFCA398F9CB59A0
 #EXTINF:-1,Q 105.1 Rocks
 https://ice3.securenetsystems.net/KQWB?playSessionID=590008A3-CE31-9BA7-312BB300CBEE78A5
-#EXTINF:-1,Q100 – WYPV
-http://ice8.securenetsystems.net/WQON
+#EXTINF:-1,Q 105.1 Rocks
+https://streamdb3web.securenetsystems.net/v5/KQWB
 #EXTINF:-1,Q100.3 - WQON
 https://ice8.securenetsystems.net/WQON
-#EXTINF:-1,Q100.3 – WQON
-http://ice8.securenetsystems.net:80/WQON
 #EXTINF:-1,Q100.3 (94.5-106.3 FM) radio
 https://streamdb9web.securenetsystems.net/v5/WQON?CFID=75ff7b59-67fe-400c-beff-4839d5b046b6&CFTOKEN=0
 #EXTINF:-1,Q102
@@ -3254,17 +3088,15 @@ https://rsa.streamabc.net/regc-rsasachsenostrock7923745-mp3-192-1162842?sABC=6nr
 #EXTINF:-1,R.SA Ostrock Radio
 https://rsa.streamabc.net/regc-rsasachsenostrock7923745-mp3-192-1162842?sABC=6nr0q05r%230%2345r793no1s023n8s4pp1110qp8275721%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793118302
 #EXTINF:-1,R.SA Rockzirkus
-http://streams.rsa-sachsen.de/rsa-rockzirkus/mp3-192/streams.rsa-sachsen.de/play.m3u
-#EXTINF:-1,R.SA Rockzirkus
 http://rsa.streamabc.net/regc-rsasachsenrockzirkus8440598-mp3-192-3220659?sABC=696849r7%230%23r30o443r1929r059s085628511796n57%23fgernzf.efn-fnpufra.qr&amp;aw_0_1st.playerid=streams.rsa-sachsen.de&amp;amsparams=playerid:streams.rsa-sachsen.de;skey:1768442343
+#EXTINF:-1,R.SA Rockzirkus
+http://streams.rsa-sachsen.de/rsa-rockzirkus/mp3-192/streams.rsa-sachsen.de/play.m3u
 #EXTINF:-1,r3 fm
 http://r3-fm.stream.laut.fm/r3-fm
 #EXTINF:-1,Raar FM
 http://stream.raarfm.com:8000/
 #EXTINF:-1,RadCap - Crossover Thrash Metal
 https://audiotainment-sw.streamabc.net/atsw-metal-mp3-128-9461233?sABC=6nr0q312%230%2345r793no1s023n8s4pp1110qp8275721%23qnesz&aw_0_1st.playerid=darfm&amsparams=playerid:darfm;skey:1793118994
-#EXTINF:-1,RadCap - Death Metal
-http://nashe1.hostingradio.ru/ultra-256
 #EXTINF:-1,RadCap - Melodic Metalcore
 http://trueblackmetalradio.com:666/radio
 #EXTINF:-1,RadCap - Metalstep - 320 - The Russian Federation - metal - metalstep - radio caprice
@@ -3294,9 +3126,9 @@ https://radio-soest.stream.laut.fm/radio-soest?t302=2026-10-27_16-55-00&ref=radi
 #EXTINF:-1,Radio 098 - Más música! radio
 https://s32.myradiostream.com/:9204/listen.mp3
 #EXTINF:-1,Radio 107.5
-http://65.60.45.74:8400/;stream/1;
-#EXTINF:-1,Radio 107.5
 http://65.60.45.74:8400/;stream/1
+#EXTINF:-1,Radio 107.5
+http://65.60.45.74:8400/;stream/1;
 #EXTINF:-1,RADIO 21 - NRW
 https://radio21.streamabc.net/radio21-nrw-mp3-128-1352633?sABC=6nr0p956%230%2345r793no1s023n8s4pp1110qp8275721%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793116502
 #EXTINF:-1,Radio 64FM
@@ -3390,9 +3222,9 @@ http://regiocast.streamabc.net/regc-radiobobwacken2377952-mp3-192-7315957?sABC=6
 #EXTINF:-1,Radio BOB! AC DC
 https://regiocast.streamabc.net/regc-radiobobacdc4694296-aacplus-64-3697749?sABC=6nr0q232%230%2345r793no1s023n8s4pp1110qp8275721%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793118770
 #EXTINF:-1,RADIO BOB! BOB's metalcore - 0 - Germany - bob's - metalcore - radio bob
-http://regiocast.streamabc.net/regc-radiobobmetalcore1855704-mp3-192-1809267?sABC=6nr0ps1p%230%238q56n1o65428p377p0s1so8s64p4rq4s%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1793117980
-#EXTINF:-1,RADIO BOB! BOB's metalcore - 0 - Germany - bob's - metalcore - radio bob
 http://regiocast.streamabc.net/regc-radiobobmetalcore1855704-mp3-192-1809267?sABC=6nqqqps1%230%23536939p8so5np51315nn082722q367ro%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1792924913
+#EXTINF:-1,RADIO BOB! BOB's metalcore - 0 - Germany - bob's - metalcore - radio bob
+http://regiocast.streamabc.net/regc-radiobobmetalcore1855704-mp3-192-1809267?sABC=6nr0ps1p%230%238q56n1o65428p377p0s1so8s64p4rq4s%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1793117980
 #EXTINF:-1,Radio Bob! BOBs 80er Rock
 https://regiocast.streamabc.net/regc_vkoopjpz9v_6um8-mp3-128-8811542?sABC=6nr0p818%230%2345r793no1s023n8s4pp1110qp8275721%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793116184
 #EXTINF:-1,Radio Bob! BOBs 80er Rock
@@ -3421,18 +3253,18 @@ https://regiocast.streamabc.net/regc-radiobobgrunge4112801-aacplus-64-4023388?sA
 https://regiocast.streamabc.net/regc-radiobobhartesaite4742158-aacplus-64-9954861?sABC=6nr0p73n%230%2345r793no1s023n8s4pp1110qp8275721%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793115962
 #EXTINF:-1,RADIO BOB! BOBs Kuschelrock
 http://regiocast.streamabc.net/regc-radiobobkuschelrock7157763-mp3-192-3881289?sABC=6nr0q212%230%238q56n1o65428p377p0s1so8s64p4rq4s%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1793118738
-#EXTINF:-1,RADIO BOB! BOBs Metal
-https://regiocast.streamabc.net/regc-radiobobmetal3070164-mp3-128-6586471?sABC=6nr0p741%230%2345r793no1s023n8s4pp1110qp8275721%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793115969
 #EXTINF:-1,Radio Bob! BOBs Metal
 https://regiocast.streamabc.net/regc-radiobobmetal3070164-aacplus-64-5587302?sABC=6nr0p839%230%2345r793no1s023n8s4pp1110qp8275721%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793116217
 #EXTINF:-1,Radio Bob! BOBs Metal
 https://regiocast.streamabc.net/regc-radiobobmetal3070164-aacplus-64-5587302?sABC=6nr0q03p%230%2345r793no1s023n8s4pp1110qp8275721%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793118268
+#EXTINF:-1,RADIO BOB! BOBs Metal
+https://regiocast.streamabc.net/regc-radiobobmetal3070164-mp3-128-6586471?sABC=6nr0p741%230%2345r793no1s023n8s4pp1110qp8275721%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793115969
 #EXTINF:-1,RADIO BOB! BOBs Metal - 0 - Germany - heavy metal
 http://regiocast.streamabc.net/regc-radiobobmetal3070164-mp3-192-5354778?sABC=6nr0ps1p%230%238q56n1o65428p377p0s1so8s64p4rq4s%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1793117980
 #EXTINF:-1,RADIO BOB! BOBs Metalcore
-https://regiocast.streamabc.net/regc-radiobobmetalcore1855704-mp3-192-1809267?sABC=6nr0pp4r%230%2345r793no1s023n8s4pp1110qp8275721%23enqvb.qr&aw_0_1st.playerid=radio.de&amsparams=playerid:radio.de;skey:1793117262
-#EXTINF:-1,RADIO BOB! BOBs Metalcore
 http://regiocast.streamabc.net/regc-radiobobmetalcore1855704-mp3-192-1809267?sABC=6nr0q193%230%238q56n1o65428p377p0s1so8s64p4rq4s%23gharva&aw_0_1st.playerid=tunein&amsparams=playerid:tunein;skey:1793118611
+#EXTINF:-1,RADIO BOB! BOBs Metalcore
+https://regiocast.streamabc.net/regc-radiobobmetalcore1855704-mp3-192-1809267?sABC=6nr0pp4r%230%2345r793no1s023n8s4pp1110qp8275721%23enqvb.qr&aw_0_1st.playerid=radio.de&amsparams=playerid:radio.de;skey:1793117262
 #EXTINF:-1,RADIO BOB! BOBs Mittelalter Rock
 http://regiocast.streamabc.net/regc-radiobobmittelalter7445036-mp3-192-8025500?sABC=6nr0p700%230%238q56n1o65428p377p0s1so8s64p4rq4s%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1793115904
 #EXTINF:-1,Radio Bob! BOBs Punk
@@ -3451,12 +3283,12 @@ http://regiocast.streamabc.net/regc-radiobobwacken2377952-mp3-192-7315957?sABC=6
 https://metallica.hostingradio.ru/metallica96.aacp
 #EXTINF:-1,RADIO BOB! Death Metal
 https://regiocast.streamabc.net/regc-radiobobdeathmetal8709679-mp3-192-6241857?sABC=6nr0p94q%230%2345r793no1s023n8s4pp1110qp8275721%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793116493
-#EXTINF:-1,RADIO BOB! Der dunkle Parabelritter
-https://regiocast.streamabc.net/regc-radiobob2000rock2507507-mp3-192-9881528?sABC=6nr0p93q%230%2345r793no1s023n8s4pp1110qp8275721%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793116477
 #EXTINF:-1,RADIO BOB! Der Dunkle Parabelritter
 http://regiocast.streamabc.net/regc-radiobob2000rock2507507-mp3-192-9881528?sABC=6nr0pssp%230%238q56n1o65428p377p0s1so8s64p4rq4s%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793118204
 #EXTINF:-1,RADIO BOB! Der dunkle Parabelritter
 http://regiocast.streamabc.net/regc-radiobob2000rock2507507-mp3-192-9881528?sABC=6nr0q11s%230%238q56n1o65428p377p0s1so8s64p4rq4s%23gharva&aw_0_1st.playerid=tunein&amsparams=playerid:tunein;skey:1793118495
+#EXTINF:-1,RADIO BOB! Der dunkle Parabelritter
+https://regiocast.streamabc.net/regc-radiobob2000rock2507507-mp3-192-9881528?sABC=6nr0p93q%230%2345r793no1s023n8s4pp1110qp8275721%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793116477
 #EXTINF:-1,RADIO BOB! Gothic Stream
 http://regiocast.streamabc.net/regc-radiobobgothic6924976-mp3-128-9551546?sABC=6nr0q196%230%238q56n1o65428p377p0s1so8s64p4rq4s%23gharva&aw_0_1st.playerid=tunein&amsparams=playerid:tunein;skey:1793118614
 #EXTINF:-1,RADIO BOB! Hardrock
@@ -3493,10 +3325,10 @@ https://s44.myradiostream.com:6588/;?type=http&nocache=1571393528?0.959212781668
 https://regiocast.streamabc.net/regc-boblivesh-mp3-192-1678947?sABC=6nr0q02p%230%2345r793no1s023n8s4pp1110qp8275721%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793118252
 #EXTINF:-1,Radio Bob! rockt Schleswig-Holstein
 https://regiocast.streamabc.net/regc-boblivesh-mp3-192-1678947?sABC=6nr0q145%230%2345r793no1s023n8s4pp1110qp8275721%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793118533
-#EXTINF:-1,RADIO BOB! Symphonic Metal
-https://www.radiobob.de/bobs-symphonic-metal-stream
 #EXTINF:-1,Radio Bob! Symphonic Metal
 https://regiocast.streamabc.net/regc-radiobobsymphmetal4646931-mp3-192-2318934?sABC=6nr0q04s%230%2345r793no1s023n8s4pp1110qp8275721%23zrqvncynlre&aw_0_1st.playerid=mediaplayer&amsparams=playerid:mediaplayer;skey:1793118287
+#EXTINF:-1,RADIO BOB! Symphonic Metal
+https://www.radiobob.de/bobs-symphonic-metal-stream
 #EXTINF:-1,Radio BOB! Wacken Nonstop
 http://regiocast.streamabc.net/regc-radiobobwacken2377952-mp3-192-7315957?sABC=6nr0p700%230%238q56n1o65428p377p0s1so8s64p4rq4s%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793115904
 #EXTINF:-1,Radio Bob! Woodstock
@@ -3614,9 +3446,9 @@ http://79.111.119.111:8002/melodicheavy
 #EXTINF:-1,Radio Caprice - Melodic Metalcore - 48 -  - metalcore
 http://79.111.14.76:8002/melodicmetalcore
 #EXTINF:-1,Radio Caprice - Melodic Power Metal
-http://79.111.119.111:8002/melodicpower
-#EXTINF:-1,Radio Caprice - Melodic Power Metal
 http://79.111.119.111:8000/melodicpower
+#EXTINF:-1,Radio Caprice - Melodic Power Metal
+http://79.111.119.111:8002/melodicpower
 #EXTINF:-1,Radio Caprice - Metalcore Melodic
 http://79.120.39.202:8002/metalcore
 #EXTINF:-1,Radio Caprice - Metalcore/Melodic Metalcore
@@ -3626,17 +3458,17 @@ http://79.111.119.111:8000/neoclassicalmetal
 #EXTINF:-1,Radio Caprice - Neue Deutsche Härte
 http://213.141.131.10:8000/ndh
 #EXTINF:-1,Radio Caprice - Nu Metal
-http://79.111.14.76:8002/numetal
-#EXTINF:-1,Radio Caprice - Nu Metal
 http://79.111.14.76:8000/numetal
+#EXTINF:-1,Radio Caprice - Nu Metal
+http://79.111.14.76:8002/numetal
 #EXTINF:-1,Radio Caprice - Nu Metal - 320 - The Russian Federation - metal - nu metal - radio caprice
 http://79.111.14.76:8000/numetal.m3u
 #EXTINF:-1,Radio Caprice - Oriental Metal
 http://79.111.119.111:8000/orientalmetal
 #EXTINF:-1,Radio Caprice - Pagan Metal
-http://79.111.119.111:8000/paganmetal.m3u
-#EXTINF:-1,Radio Caprice - Pagan Metal
 http://79.111.119.111:8000/paganmetal
+#EXTINF:-1,Radio Caprice - Pagan Metal
+http://79.111.119.111:8000/paganmetal.m3u
 #EXTINF:-1,Radio Caprice - Post Metal
 http://79.120.39.202:8000/postmetal
 #EXTINF:-1,Radio Caprice - Post Metal - 48 - The Russian Federation - post metal
@@ -3674,9 +3506,9 @@ http://213.141.131.10:8002/symphogoth
 #EXTINF:-1,Radio Caprice - Symphonic Metal
 http://79.120.77.11:8002/symphometal
 #EXTINF:-1,Radio Caprice - Symphonic Power Metal
-http://79.111.119.111:8000/melodicheavy
-#EXTINF:-1,Radio Caprice - Symphonic Power Metal
 http://213.141.131.10:8000/symphopower
+#EXTINF:-1,Radio Caprice - Symphonic Power Metal
+http://79.111.119.111:8000/melodicheavy
 #EXTINF:-1,Radio Caprice - Thrash Heavy
 http://213.141.131.10:8002/thrashheavy
 #EXTINF:-1,Radio Caprice - Thrash Metal/Crossover Thrash
@@ -3704,25 +3536,23 @@ https://radiodarkpulse.stream.laut.fm/radiodarkpulse
 #EXTINF:-1,radio dark universe
 http://radio-dark-universe.stream.laut.fm/radio-dark-universe
 #EXTINF:-1,Radio Dark Universe
-https://radio-dark-universe.stream.laut.fm/radio-dark-universe
-#EXTINF:-1,Radio Dark Universe
 http://radio-dark-universe.stream.laut.fm/radio-dark-universe?pl=m3u&amp;t302=2026-01-14_23-33-03&amp;uuid=bc3e9843-2a19-483b-8475-3febc61c0f20
 #EXTINF:-1,Radio DarkFire
 https://www.radio-darkfire.com/listen/radiodar.asx
 #EXTINF:-1,Radio de Rock y Metal
 https://aacplus.rstreaminghd.com/8036/stream
 #EXTINF:-1,Radio Deep Music
-https://sbc-radio.stream.laut.fm/sbc-radio?t302=2026-10-27_17-09-00&uuid=8aa40ad9-b602-fd61-9d19-1a783e8f90e7
-#EXTINF:-1,Radio Deep Music
 https://sbc-radio.stream.laut.fm/sbc-radio?t302=2022-10-20_12-07-08&uuid=33fa46f9-13a6-40f6-a0b4-ac43456aab8e
-#EXTINF:-1,Radio Diabolus
-https://dunkelhost.com:7800/stream
+#EXTINF:-1,Radio Deep Music
+https://sbc-radio.stream.laut.fm/sbc-radio?t302=2026-10-27_17-09-00&uuid=8aa40ad9-b602-fd61-9d19-1a783e8f90e7
 #EXTINF:-1,Radio Diabolus
 https://dunkelhost.com:7800/mobil
-#EXTINF:-1,Radio Diefflen
-https://stream.laut.fm/radiodiefflen.m3u
+#EXTINF:-1,Radio Diabolus
+https://dunkelhost.com:7800/stream
 #EXTINF:-1,Radio Diefflen
 https://radiodiefflen.stream.laut.fm/radiodiefflen?pl=m3u&amp;t302=2026-01-15_06-03-50&amp;uuid=9a3fd861-dd28-4228-b902-e69eda1b80e4
+#EXTINF:-1,Radio Diefflen
+https://stream.laut.fm/radiodiefflen.m3u
 #EXTINF:-1,Radio Drachenblut
 http://radio-drachenblut.ch:8000/listen.mp3
 #EXTINF:-1,Radio Drachenblut
@@ -3786,9 +3616,9 @@ http://158.69.227.214:8113/stream
 #EXTINF:-1,Radio Haninge Direkt
 http://213.115.49.175:1157/
 #EXTINF:-1,Radio Headshot
-https://radio-headshot.stream.laut.fm/radio-headshot?t302=2026-10-27_16-50-59&uuid=eff87b21-912e-5d8b-8564-bb3f4e665567
-#EXTINF:-1,Radio Headshot
 https://radio-headshot.stream.laut.fm/radio-headshot
+#EXTINF:-1,Radio Headshot
+https://radio-headshot.stream.laut.fm/radio-headshot?t302=2026-10-27_16-50-59&uuid=eff87b21-912e-5d8b-8564-bb3f4e665567
 #EXTINF:-1,Radio Heavy Haulage
 http://s2.stationplaylist.com:7046/listen.aac
 #EXTINF:-1,Radio Heavy Metal
@@ -3823,12 +3653,8 @@ https://stream.radiosenpy.net/8188/;
 https://radio.pjcks.com/7234/stream
 #EXTINF:-1,Radio Lora
 http://lora.ice.infomaniak.ch/lora.mp3
-#EXTINF:-1,radio m
-http://radio-m.stream.laut.fm/radio-m
 #EXTINF:-1,radio magic firebird
 http://radio-magic-firebird.stream.laut.fm/radio-magic-firebird
-#EXTINF:-1,Radio Magic Firebird
-https://radio-magic-firebird.stream.laut.fm/radio-magic-firebird
 #EXTINF:-1,Radio Marlab
 https://marlab.radioca.st/stream
 #EXTINF:-1,Radio Maximum - Beats &amp; Riffs
@@ -3857,12 +3683,12 @@ https://radiometalon.com/listen/radio_metal_on_the_brutal/radio.mp3
 http://radiometalon.com:8000/radio.mp3
 #EXTINF:-1,Radio Metal ON: The Thrasher
 https://radiometalon.com/listen/radio_metal_on_the_thrasher/radio.mp3
-#EXTINF:-1,Radio Metal ON: Toxic
-https://radiometalon.com/radio/8040/radio.mp3
-#EXTINF:-1,Radio Metal On: Toxic
-https://radiometalon.com/listen/radio_metal_on_toxic/radio.mp3
 #EXTINF:-1,Radio Metal On: Toxic
 http://cast1.my-control-panel.com:7551/stream?type=http&nocache=8
+#EXTINF:-1,Radio Metal On: Toxic
+https://radiometalon.com/listen/radio_metal_on_toxic/radio.mp3
+#EXTINF:-1,Radio Metal ON: Toxic
+https://radiometalon.com/radio/8040/radio.mp3
 #EXTINF:-1,Radio Metal Warriors
 https://nd02.ehostingperu.net:8005/stream
 #EXTINF:-1,Radio MetalFM
@@ -3916,11 +3742,11 @@ http://radio-phoenixsystem.stream.laut.fm/radio-phoenixsystem
 #EXTINF:-1,Radio Plauderinsel
 https://plauderinsel.stream.laut.fm/plauderinsel?t302=2026-10-27_17-27-02&uuid=c6cfbf95-8eec-5492-8ffd-a704b7c2bdae
 #EXTINF:-1,Radio Prestige
-https://s3.slotex.pl:7524/stream/1/
+https://s3.slotex.pl:7076/stream/1/
 #EXTINF:-1,Radio Prestige
 https://s3.slotex.pl:7076/stream/1/?sid=1
 #EXTINF:-1,Radio Prestige
-https://s3.slotex.pl:7076/stream/1/
+https://s3.slotex.pl:7524/stream/1/
 #EXTINF:-1,Radio prog palace radio
 http://nap.casthost.net:8324/1
 #EXTINF:-1,Radio progRock
@@ -3965,8 +3791,6 @@ http://uk20freenew.listen2myradio.com:26119/;
 https://rockallover.stream.laut.fm/rockallover?uuid=54e40809-ef8a-d391-0644-aad3ccf5f303&t302=2026-10-27_17-05-33
 #EXTINF:-1,radio rock fm
 http://radio-rock-fm.stream.laut.fm/radio-rock-fm
-#EXTINF:-1,Radio Rock FM
-https://radio-rock-fm.stream.laut.fm/radio-rock-fm
 #EXTINF:-1,Radio ROCK FM GUNS'N'ROSES
 https://audiotainment-sw.streamabc.net/atsw-90errock-mp3-128-6134933?sABC=6nr0q145%230%2345r793no1s023n8s4pp1110qp8275721%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793118533
 #EXTINF:-1,Radio Rock Nation
@@ -4004,9 +3828,9 @@ https://schattenreich.stream.laut.fm/schattenreich
 #EXTINF:-1,Radio Schattenwelt
 https://radiopuettlingen.stream.laut.fm/radiopuettlingen?t302=2026-10-27_16-54-11&ref=radiode&uuid=cfa76082-e5a7-0456-f9cb-dd77f95a5924
 #EXTINF:-1,Radio Schwarze Welle
-https://sc.schwarze-welle.de:7500/stream
-#EXTINF:-1,Radio Schwarze Welle
 https://sc.schwarze-welle.de:7500/;stream.nsv
+#EXTINF:-1,Radio Schwarze Welle
+https://sc.schwarze-welle.de:7500/stream
 #EXTINF:-1,radio schwarzeseele
 http://radio-schwarzeseele.stream.laut.fm/radio-schwarzeseele
 #EXTINF:-1,Radio Schwarzeseele
@@ -4030,9 +3854,9 @@ http://sinnflut.stream.laut.fm/sinnflut?t302=2026-10-27_17-00-04&uuid=52a7ecca-1
 #EXTINF:-1,Radio Sinnflut
 https://sinnflut.stream.laut.fm/sinnflut
 #EXTINF:-1,Radio SLM
-https://stream.radioslm.fr:8443/stream.mp3
-#EXTINF:-1,Radio SLM
 https://stream.radioslm.fr:8443/;stream.mp3
+#EXTINF:-1,Radio SLM
+https://stream.radioslm.fr:8443/stream.mp3
 #EXTINF:-1,Radio Sockenschuss-x
 https://sockenschuss-x.stream.laut.fm/sockenschuss-x?t302=2026-10-27_17-05-36&uuid=83f23ae3-609e-a1b1-a311-907d50a000fb
 #EXTINF:-1,Radio Sol
@@ -4068,9 +3892,9 @@ http://todamax.stream.laut.fm/todamax?t302=2026-10-27_16-45-07&uuid=5252a9df-fb0
 #EXTINF:-1,radio tralala
 http://radio-tralala.stream.laut.fm/radio-tralala
 #EXTINF:-1,Radio Tricolrock
-https://cast.tricolrock.com:8000/radio-tricolrock-sc
-#EXTINF:-1,Radio Tricolrock
 https://cast.tricolrock.com:8000/radio-tricolrock
+#EXTINF:-1,Radio Tricolrock
+https://cast.tricolrock.com:8000/radio-tricolrock-sc
 #EXTINF:-1,Radio Tsunami
 http://centova.euroti.com.br:8024/stream;
 #EXTINF:-1,Radio Tsunami, Rome radio
@@ -4100,9 +3924,9 @@ https://noasrv.caster.fm:10028/stream
 #EXTINF:-1,Radio Vrije Vogel
 http://www.goedkoopstreamen.nl/luister/citystadher/pls
 #EXTINF:-1,Radio Willich
-https://radiowillich.stream.laut.fm/radio_willich?t302=2026-10-27_17-05-42&uuid=272eedfd-6d11-4b56-8c17-0a8721c6ecaf
-#EXTINF:-1,Radio Willich
 https://radiowillich.stream.laut.fm/radio_willich?t302=2023-05-05_13-05-41&uuid=07a09f0b-dd49-4c3b-ab14-18f01943ae95
+#EXTINF:-1,Radio Willich
+https://radiowillich.stream.laut.fm/radio_willich?t302=2026-10-27_17-05-42&uuid=272eedfd-6d11-4b56-8c17-0a8721c6ecaf
 #EXTINF:-1,Radio Z Rock 106.9 KKZR
 http://zrockkkzr.com:9000/;
 #EXTINF:-1,Radio Радио ULTRA
@@ -4141,8 +3965,6 @@ https://radio-tralala.stream.laut.fm/radio-tralala?uuid=d235e4d9-5a68-033f-0c50-
 https://das-edge12-live365-dal02.cdnstream.com/a63200
 #EXTINF:-1,radio24hitsrock
 http://radio24hitsrock.stream.laut.fm/radio24hitsrock
-#EXTINF:-1,Radio24Hitsrock
-https://radio24hitsrock.stream.laut.fm/radio24hitsrock
 #EXTINF:-1,Radio2wei
 https://radio35.virtualtronics.com:20012
 #EXTINF:-1,RadioActive Rock
@@ -4162,9 +3984,9 @@ http://regiocast.streamabc.net/regc-radiobobmetal3070164-aacplus-64-5587302?sABC
 #EXTINF:-1,RadioBOB Metalcore (64 kbps AAC)
 https://regiocast.streamabc.net/regc-radiobobmetalcore1855704-aacplus-64-4582652?sABC=6nqqqps6%230%23p93p65o94pn950qsn42r6686665q4nqq%23zrqvncynlre&aw_0_1st.playerid=mediaplayer&amsparams=playerid:mediaplayer;skey:1792924918
 #EXTINF:-1,RadioBOB Metalcore (64 kbps AAC) - 0 - Germany - metalcore - rock
-http://regiocast.streamabc.net/regc-radiobobmetalcore1855704-aacplus-64-4582652?sABC=6nr0ps1r%230%238q56n1o65428p377p0s1so8s64p4rq4s%23zrqvncynlre&aw_0_1st.playerid=mediaplayer&amsparams=playerid:mediaplayer;skey:1793117982
-#EXTINF:-1,RadioBOB Metalcore (64 kbps AAC) - 0 - Germany - metalcore - rock
 http://regiocast.streamabc.net/regc-radiobobmetalcore1855704-aacplus-64-4582652?sABC=6nqqqps1%230%23536939p8so5np51315nn082722q367ro%23zrqvncynlre&aw_0_1st.playerid=mediaplayer&amsparams=playerid:mediaplayer;skey:1792924913
+#EXTINF:-1,RadioBOB Metalcore (64 kbps AAC) - 0 - Germany - metalcore - rock
+http://regiocast.streamabc.net/regc-radiobobmetalcore1855704-aacplus-64-4582652?sABC=6nr0ps1r%230%238q56n1o65428p377p0s1so8s64p4rq4s%23zrqvncynlre&aw_0_1st.playerid=mediaplayer&amsparams=playerid:mediaplayer;skey:1793117982
 #EXTINF:-1,RadioBOB Metallica (64 kbps AAC) - 0 - Germany - heavy metal - rock
 http://regiocast.streamabc.net/regc-radiobobmetallica3164584-aacplus-64-6676430?sABC=6nr0ps1r%230%238q56n1o65428p377p0s1so8s64p4rq4s%23zrqvncynlre&aw_0_1st.playerid=mediaplayer&amsparams=playerid:mediaplayer;skey:1793117982
 #EXTINF:-1,RadioBOB Ozzy
@@ -4173,8 +3995,6 @@ https://regiocast.streamabc.net/regc-bobozzy-mp3-192-9669457?sABC=6nr0q28p%230%2
 http://regiocast.streamabc.net/regc-radiobobrockhits4737502-aacplus-64-9225810?sABC=6nr0q28q%230%238q56n1o65428p377p0s1so8s64p4rq4s%23zrqvncynlre&aw_0_1st.playerid=mediaplayer&amsparams=playerid:mediaplayer;skey:1793118861
 #EXTINF:-1,RadioBOB Wacken (64 kbps AAC)
 http://regiocast.streamabc.net/regc-radiobobwacken2377952-aacplus-64-9095858?sABC=6nr0p705%230%238q56n1o65428p377p0s1so8s64p4rq4s%23zrqvncynlre&aw_0_1st.playerid=mediaplayer&amsparams=playerid:mediaplayer;skey:1793115909
-#EXTINF:-1,radiocarnap
-http://radiocarnap.stream.laut.fm/radiocarnap
 #EXTINF:-1,radiodarkpulse
 http://radiodarkpulse.stream.laut.fm/radiodarkpulse?t302=2026-10-27_17-08-08&uuid=8487da6f-d9ab-65ad-9d39-fdbe173305bf
 #EXTINF:-1,radioeuro
@@ -4213,12 +4033,10 @@ https://radiosilenceone.stream.laut.fm/radiosilenceone?t302=2026-10-27_16-46-46&
 https://sinnflut.stream.laut.fm/sinnflut?t302=2026-10-27_16-46-29&ref=radiode&uuid=125bddba-cccb-3e21-94c3-19515e2abe8d
 #EXTINF:-1,radiostolberg rock
 http://radiostolberg-rock.stream.laut.fm/radiostolberg-rock
-#EXTINF:-1,RadioStolberg Rock
-https://radiostolberg-rock.stream.laut.fm/radiostolberg-rock
-#EXTINF:-1,Radiotfsc
-https://radiotfsc.stream.laut.fm/radiotfsc?t302=2026-10-27_16-46-46&ref=radiode&uuid=bd2c57c9-cb71-0f66-96d5-ac5c0141e165
 #EXTINF:-1,radiotfsc
 http://radiotfsc.stream.laut.fm/radiotfsc
+#EXTINF:-1,Radiotfsc
+https://radiotfsc.stream.laut.fm/radiotfsc?t302=2026-10-27_16-46-46&ref=radiode&uuid=bd2c57c9-cb71-0f66-96d5-ac5c0141e165
 #EXTINF:-1,RadioU - Battery
 https://s20.reliastream.com/stream/8068
 #EXTINF:-1,radiouranio
@@ -4255,8 +4073,6 @@ http://rautemusik.stream25.radiohost.de/metal_mp3-192?upd-meta&upd-scheme=http&_
 http://rautemusik.stream25.radiohost.de/metal_mp3-192?ref=tunein%3F&upd-meta&upd-scheme=http&_art=dD0xNzkzMTE3NDQ1JmQ9YjFiNWQ4MGI4MWE5YzRiZjQ5YWQ
 #EXTINF:-1,rays franken rock
 http://rays-franken-rock.stream.laut.fm/rays-franken-rock
-#EXTINF:-1,Razor 94.7
-https://woodward-radio.streamb.live/SB00039
 #EXTINF:-1,Razor 94.7
 https://woodward-radio.streamb.live/SB00039?args=web_01&starttime=1694428287
 #EXTINF:-1,Razor 94.7 104.7 - WZOS
@@ -4304,19 +4120,19 @@ https://reddrock.stream.laut.fm/reddrock?t302=2026-10-27_17-05-46&uuid=96c553a6-
 #EXTINF:-1,RedStar Radio
 https://redstarradio.stream.laut.fm/redstarradio?t302=2018-02-12_10-39-29&uuid=3b8fe89f-ca8b-49c1-9ef0-ef8c343520aa
 #EXTINF:-1,Redstar Radio
-https://redstarradio.stream.laut.fm/redstarradio?t302=2026-10-27_16-50-54&uuid=06ede676-2230-3a02-018f-2ecc57a456bc
-#EXTINF:-1,Redstar Radio
 https://redstarradio.stream.laut.fm/redstarradio?t302=2022-09-29_13-38-16&uuid=d5b423c9-3ec2-4def-86da-0a7d0e1b17f6
+#EXTINF:-1,Redstar Radio
+https://redstarradio.stream.laut.fm/redstarradio?t302=2026-10-27_16-50-54&uuid=06ede676-2230-3a02-018f-2ecc57a456bc
 #EXTINF:-1,redstarradio
 http://redstarradio.stream.laut.fm/redstarradio
 #EXTINF:-1,REGENBOGEN 2
 https://audiotainment-sw.streamabc.net/atsw-rockfmrheinneckar-mp3-128-9812465?sABC=6nr0po79%230%2345r793no1s023n8s4pp1110qp8275721%23gjy65&aw_0_1st.playerid=twl65&amsparams=playerid:twl65;skey:1793117049
 #EXTINF:-1,REGENBOGEN 2  - Metal
 https://audiotainment-sw.streamabc.net/atsw-metal-mp3-128-9461233?sABC=6nr0p9n7%230%2345r793no1s023n8s4pp1110qp8275721%23enqvbthvqr&aw_0_1st.playerid=radioguide&amsparams=playerid:radioguide;skey:1793116583
-#EXTINF:-1,REGENBOGEN 2 - METAL
-https://audiotainment-sw.streamabc.net/atsw-metal-mp3-128-9461233?sABC=6nr0po76%230%2345r793no1s023n8s4pp1110qp8275721%23yvirenqvbvr&aw_0_1st.playerid=liveradioie&amsparams=playerid:liveradioie;skey:1793117046
 #EXTINF:-1,REGENBOGEN 2 - Metal
 https://audiotainment-sw.streamabc.net/atsw-metal-mp3-128-9461233?sABC=65097433%230%234r22236104s8nr3n29rss56oo6qo07n6%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1695118387
+#EXTINF:-1,REGENBOGEN 2 - METAL
+https://audiotainment-sw.streamabc.net/atsw-metal-mp3-128-9461233?sABC=6nr0po76%230%2345r793no1s023n8s4pp1110qp8275721%23yvirenqvbvr&aw_0_1st.playerid=liveradioie&amsparams=playerid:liveradioie;skey:1793117046
 #EXTINF:-1,REGENBOGEN 2 - Metal
 https://audiotainment-sw.streamabc.net/atsw-metal-mp3-128-9461233?sABC=6nr0pssr%230%2345r793no1s023n8s4pp1110qp8275721%23fgernzvggre&aw_0_1st.playerid=streamitter&amsparams=playerid:streamitter;skey:1793118206
 #EXTINF:-1,REGENBOGEN 2 - Metallica
@@ -4327,14 +4143,14 @@ https://audiotainment-sw.streamabc.net/atsw-metallica-mp3-128-9732981?sABC=6nr0p
 https://audiotainment-sw.streamabc.net/atsw-deutschrock-mp3-128-1153662?sABC=6nr0q274%230%2345r793no1s023n8s4pp1110qp8275721%23enqvboebjfre&aw_0_1st.playerid=radiobrowser&amsparams=playerid:radiobrowser;skey:1793118836
 #EXTINF:-1,REGENBOGEN 2 – LIEDERMACHER
 https://audiotainment-sw.streamabc.net/atsw-80errock-mp3-128-5885855?sABC=6nr0q238%230%2345r793no1s023n8s4pp1110qp8275721%23enqvboebjfre&aw_0_1st.playerid=radiobrowser&amsparams=playerid:radiobrowser;skey:1793118776
-#EXTINF:-1,REGENBOGEN 2 METAL
-https://audiotainment-sw.streamabc.net/atsw-metal-mp3-128-9461233?sABC=6nr0p911%230%2345r793no1s023n8s4pp1110qp8275721%23enqvbibyan&aw_0_1st.playerid=radiovolna&amsparams=playerid:radiovolna;skey:1793116433
 #EXTINF:-1,REGENBOGEN 2 Metal
 https://audiotainment-sw.streamabc.net/atsw-metal-aac-128-5734859?sABC=6nr0p91q%230%2345r793no1s023n8s4pp1110qp8275721%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793116445
-#EXTINF:-1,REGENBOGEN 2 METALLICA
-https://audiotainment-sw.streamabc.net/atsw-metallica-mp3-128-9732981?sABC=6nr0p911%230%2345r793no1s023n8s4pp1110qp8275721%23enqvbibyan&aw_0_1st.playerid=radiovolna&amsparams=playerid:radiovolna;skey:1793116433
+#EXTINF:-1,REGENBOGEN 2 METAL
+https://audiotainment-sw.streamabc.net/atsw-metal-mp3-128-9461233?sABC=6nr0p911%230%2345r793no1s023n8s4pp1110qp8275721%23enqvbibyan&aw_0_1st.playerid=radiovolna&amsparams=playerid:radiovolna;skey:1793116433
 #EXTINF:-1,REGENBOGEN 2 Metallica
 https://audiotainment-sw.streamabc.net/atsw-metallica-aac-128-7932706?sABC=6nr0p93r%230%2345r793no1s023n8s4pp1110qp8275721%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793116478
+#EXTINF:-1,REGENBOGEN 2 METALLICA
+https://audiotainment-sw.streamabc.net/atsw-metallica-mp3-128-9732981?sABC=6nr0p911%230%2345r793no1s023n8s4pp1110qp8275721%23enqvbibyan&aw_0_1st.playerid=radiovolna&amsparams=playerid:radiovolna;skey:1793116433
 #EXTINF:-1,Reign Radio 1 - The Rock Station
 https://purerock.radioca.st/stream/1/
 #EXTINF:-1,Rela Radio
@@ -4342,17 +4158,15 @@ https://s19.myradiostream.com/:15508/
 #EXTINF:-1,Renegade Radio
 https://radio.securenetsystems.net/v5/index.cfm?stationCallSign=WMEX
 #EXTINF:-1,Repubblic Rock Radio
+https://repubblicrockradio.stream.laut.fm/repubblicrockradio?ref=web-app&amp;start_time=1632920059398&amp;t302=2021-09-29_14-54-19&amp;uuid=58cf1184-76b2-4e9c-bd17-1b7b88500313
+#EXTINF:-1,Repubblic Rock Radio
 https://repubblicrockradio.stream.laut.fm/repubblicrockradio?t302=2026-10-27_16-53-06&uuid=ec4027d2-f1aa-f368-ae52-b38685989b49
 #EXTINF:-1,Repubblic Rock Radio
 https://sleaze-rock-radio.stream.laut.fm/sleaze-rock-radio?t302=2022-09-29_10-28-33&uuid=def876a3-2e5a-43f7-b933-379946ee1811
-#EXTINF:-1,Repubblic Rock Radio
-https://repubblicrockradio.stream.laut.fm/repubblicrockradio?ref=web-app&amp;start_time=1632920059398&amp;t302=2021-09-29_14-54-19&amp;uuid=58cf1184-76b2-4e9c-bd17-1b7b88500313
-#EXTINF:-1,rer
-http://rer.stream.laut.fm/rer
-#EXTINF:-1,RER Radio
-https://rer.stream.laut.fm/rer?t302=2026-10-27_17-05-46&uuid=17a0df21-c9cb-8281-dcf1-f458136c8348
 #EXTINF:-1,Rer Radio
 https://rer.stream.laut.fm/rer
+#EXTINF:-1,RER Radio
+https://rer.stream.laut.fm/rer?t302=2026-10-27_17-05-46&uuid=17a0df21-c9cb-8281-dcf1-f458136c8348
 #EXTINF:-1,Retter Radio
 http://retter-radio.de:8000/
 #EXTINF:-1,Retter Radio
@@ -4360,17 +4174,15 @@ http://retter-radio.de:8000/;
 #EXTINF:-1,REV 96.7
 https://river967.com/listen-live/
 #EXTINF:-1,Revolution Radio Online
-https://visual.shoutca.st/stream/revolutionone/stream
-#EXTINF:-1,Revolution Radio Online
 http://visual.shoutca.st:8136/stream
+#EXTINF:-1,Revolution Radio Online
+https://visual.shoutca.st/stream/revolutionone/stream
 #EXTINF:-1,Rheinhessen Rocks Radio
 https://rheinhessenrocks.stream.laut.fm/rheinhessenrocks?t302=2026-10-27_17-25-19&uuid=31cc5385-9f53-f64c-b935-ac7de1310df1
 #EXTINF:-1,rheinhessenrocks
 http://rheinhessenrocks.stream.laut.fm/rheinhessenrocks
 #EXTINF:-1,Rhino Radio
 https://cloud8.vsgtech.co/8106/stream
-#EXTINF:-1,Ricardone
-https://01.solumedia.com.ar:8402/stream
 #EXTINF:-1,ripmav666
 http://ripmav666.stream.laut.fm/ripmav666
 #EXTINF:-1,Ritus
@@ -4414,9 +4226,9 @@ http://192.99.41.102:5429/;
 #EXTINF:-1,ROaker Radio Romania
 https://a6.asurahosting.com:6760/radio.mp3
 #EXTINF:-1,Rock
-https://radiorock.stream.laut.fm/radiorock?t302=2026-10-27_16-45-33&ref=radiode&uuid=d4d9ef0b-c8b8-9298-b2b2-9ee8ee827388
-#EXTINF:-1,Rock
 https://live.rockfm.ro/rockfm.aacp?listening-from-radio-garden=1688527572
+#EXTINF:-1,Rock
+https://radiorock.stream.laut.fm/radiorock?t302=2026-10-27_16-45-33&ref=radiode&uuid=d4d9ef0b-c8b8-9298-b2b2-9ee8ee827388
 #EXTINF:-1,Rock - Heavy FM
 http://jfm1.hostingradio.ru:14536/metal.mp3
 #EXTINF:-1,Rock 'n' Metal radio
@@ -4428,9 +4240,9 @@ https://rocknmetal.stream.laut.fm/rocknmetal
 #EXTINF:-1,Rock &amp#39n&amp#39 Metal
 https://rocknmetal.stream.laut.fm/rocknmetal?
 #EXTINF:-1,Rock 100.5 FM
-https://17853.live.streamtheworld.com/KATTFMAAC.aac?dist=onlineradiobox
-#EXTINF:-1,Rock 100.5 FM
 https://17853.live.streamtheworld.com/KATTFMAAC.aac
+#EXTINF:-1,Rock 100.5 FM
+https://17853.live.streamtheworld.com/KATTFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Rock 101 - CFMI-FM
 http://live.leanstream.co/CFMIFM
 #EXTINF:-1,Rock 101 KLOL
@@ -4463,8 +4275,6 @@ https://rock24fm.stream.laut.fm/rock24fm?t302=2026-10-27_16-55-22&ref=radiode&uu
 http://ice64.securenetsystems.net/WVLD
 #EXTINF:-1,Rock 94 & 1/2 - KHTQ - Spokane
 https://18433.live.streamtheworld.com/KHTQFMAAC.aac
-#EXTINF:-1,Rock 95
-https://cob-ais.leanstream.co/CFJBFM
 #EXTINF:-1,Rock 95 - CFJB-FM
 https://cob-ais.leanstream.co/CFJBFM-MP3
 #EXTINF:-1,Rock 95.1 - KQRX
@@ -4478,9 +4288,9 @@ https://streaming.radio.co/s0ebd65fd5/listen
 #EXTINF:-1,rock a z
 http://rock-a-z.stream.laut.fm/rock-a-z
 #EXTINF:-1,Rock A-Z
-https://rock-a-z.stream.laut.fm/rock-a-z?uuid=b79115b6-aa5f-e2db-c175-f6b9e3f0ccc1&t302=2026-10-27_16-51-32
-#EXTINF:-1,Rock A-Z
 https://rock-a-z.stream.laut.fm/rock-a-z?t302=2022-10-03_11-25-11&uuid=b20a9179-fa38-4897-af19-3f185d22e0ac
+#EXTINF:-1,Rock A-Z
+https://rock-a-z.stream.laut.fm/rock-a-z?uuid=b79115b6-aa5f-e2db-c175-f6b9e3f0ccc1&t302=2026-10-27_16-51-32
 #EXTINF:-1,Rock All Out Radio
 https://das-edge93-live365-dal05.cdnstream.com/a69844
 #EXTINF:-1,Rock am Ring Radio BOB!
@@ -4496,11 +4306,9 @@ https://dunkelhost.com:7800/isdn
 #EXTINF:-1,Rock Angels Radio
 https://azuracast.streams.ovh/radio/8030/radio.mp3
 #EXTINF:-1,Rock Antenne
-https://s1-webradio.rockantenne.hamburg/rockantenne-hamburg/stream/mp3?aw_0_1st.playerid=MyTuner
-#EXTINF:-1,Rock Antenne
 http://s2-webradio.rockantenne.de/deutschrock
 #EXTINF:-1,Rock Antenne
-http://s1-webradio.rockantenne.de/heavy-metal
+https://s1-webradio.rockantenne.hamburg/rockantenne-hamburg/stream/mp3?aw_0_1st.playerid=MyTuner
 #EXTINF:-1,ROCK ANTENNE - Hair Metal
 https://s2-webradio.rockantenne.de/hair-metal/stream/mp3?aw_0_1st.playerid=radio.de
 #EXTINF:-1,Rock Antenne - Heavy Metal
@@ -4517,30 +4325,30 @@ https://s3-webradio.rockantenne.bayern/rockantenne-bayern/stream/mp3
 https://s8-webradio.rockantenne.de/hair-metal/stream/mp3
 #EXTINF:-1,Rock Antenne Classic Perlen
 https://s2-webradio.rockantenne.de/classic-perlen
-#EXTINF:-1,ROCK ANTENNE Coversongs
-https://s2-webradio.rockantenne.de/coversongs/stream/aacp
 #EXTINF:-1,Rock Antenne Coversongs
 https://s1-webradio.webradio.de/coversongs
-#EXTINF:-1,Rock Antenne Hair Metal
-https://s9-webradio.rockantenne.de/hair-metal/stream
-#EXTINF:-1,ROCK ANTENNE Hair Metal
-https://s4-webradio.rockantenne.de/hair-metal?aw_0_1st.playerid=MyTuner
+#EXTINF:-1,ROCK ANTENNE Coversongs
+https://s2-webradio.rockantenne.de/coversongs/stream/aacp
 #EXTINF:-1,ROCK ANTENNE Hair Metal
 https://s2-webradio.rockantenne.de/hair-metal/stream/aacp
-#EXTINF:-1,ROCK ANTENNE Hamburg
-https://s4-webradio.rockantenne.hamburg/rockantenne-hamburg?aw_0_1st.playerid=MyTuner
+#EXTINF:-1,ROCK ANTENNE Hair Metal
+https://s4-webradio.rockantenne.de/hair-metal?aw_0_1st.playerid=MyTuner
+#EXTINF:-1,Rock Antenne Hair Metal
+https://s9-webradio.rockantenne.de/hair-metal/stream
 #EXTINF:-1,Rock Antenne Hamburg
 https://s2-webradio.rockantenne.hamburg/rockantenne-hamburg/stream/mp3
+#EXTINF:-1,ROCK ANTENNE Hamburg
+https://s4-webradio.rockantenne.hamburg/rockantenne-hamburg?aw_0_1st.playerid=MyTuner
+#EXTINF:-1,ROCK ANTENNE Heavy Metal
+https://s1-webradio.rockantenne.de/heavy-metal
 #EXTINF:-1,Rock Antenne Heavy Metal
 https://s2-webradio.rockantenne.de/heavy-metal/stream/aacp
 #EXTINF:-1,ROCK ANTENNE Heavy Metal
 https://s3-webradio.rockantenne.de/heavy-metal?aw_0_1st.playerid=MyTuner
-#EXTINF:-1,ROCK ANTENNE Heavy Metal
-https://s1-webradio.rockantenne.de/heavy-metal
-#EXTINF:-1,ROCK ANTENNE Modern Metal
-https://s5-webradio.rockantenne.de/modern-metal/stream/mp3
 #EXTINF:-1,Rock Antenne Modern Metal
 https://rs201-krk.rmfstream.pl/rmf_classic_rock
+#EXTINF:-1,ROCK ANTENNE Modern Metal
+https://s5-webradio.rockantenne.de/modern-metal/stream/mp3
 #EXTINF:-1,Rock Antenne Modern Rock
 http://s4-webradio.rockantenne.de/modern-rock/stream/mp3
 #EXTINF:-1,ROCK ANTENNE Xmas Rock
@@ -4569,10 +4377,10 @@ http://rock-dragon.stream.laut.fm/rock-dragon
 https://rock-dragon.stream.laut.fm/rock-dragon?t302=2026-10-27_16-55-09&ref=radiode&uuid=e3a0f811-3814-238d-8665-f8841b4e9d09
 #EXTINF:-1,Rock Feuer radio
 https://rockfeuer.stream.laut.fm/rockfeuer?t302=2026-10-27_17-11-18&uuid=a2b753ed-3b4c-b295-14f6-3d6adfbb9077
-#EXTINF:-1,Rock FM
-https://live.rockfm.ro/rockfm.aacp
 #EXTINF:-1,ROCK FM
 http://audiotainment-sw.streamabc.net/atsw-rockfmbawue-mp3-128-1213334?sABC=6nr0q27o%230%238q56n1o65428p377p0s1so8s64p4rq4s%23gjy&aw_0_1st.playerid=twl&amsparams=playerid:twl;skey:1793118843
+#EXTINF:-1,Rock FM
+https://live.rockfm.ro/rockfm.aacp
 #EXTINF:-1,Rock FM 105.5
 https://securestream.us/radio/8050/radio.mp3
 #EXTINF:-1,Rock FM 94.5
@@ -4581,10 +4389,10 @@ http://rockfm.rockfm.com.tr:9450/
 https://audiotainment-sw.streamabc.net/atsw-modernrock-mp3-128-2329307?sABC=6nr0q232%230%2345r793no1s023n8s4pp1110qp8275721%23enqvb-oebjfre&aw_0_1st.playerid=radio-browser&amsparams=playerid:radio-browser;skey:1793118770
 #EXTINF:-1,ROCK FM BEATLES
 http://audiotainment-sw.streamabc.net/atsw-70errock-mp3-128-6349953?sABC=6nr0q287%230%238q56n1o65428p377p0s1so8s64p4rq4s%23enqvboebjfre&aw_0_1st.playerid=radiobrowser&amsparams=playerid:radiobrowser;skey:1793118855
-#EXTINF:-1,ROCK FM Classic Rock
-https://audiotainment-sw.streamabc.net/atsw-classicrock-mp3-128-2538548?
 #EXTINF:-1,ROCK FM CLASSIC ROCK
 http://audiotainment-sw.streamabc.net/atsw-classicrock-mp3-128-2538548?sABC=6nr0q212%230%238q56n1o65428p377p0s1so8s64p4rq4s%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793118738
+#EXTINF:-1,ROCK FM Classic Rock
+https://audiotainment-sw.streamabc.net/atsw-classicrock-mp3-128-2538548?
 #EXTINF:-1,Rock FM Costa Rica
 https://centova.hostingtico.com:7070/stream
 #EXTINF:-1,ROCK FM COUNTRY
@@ -4595,10 +4403,10 @@ http://audiotainment-sw.streamabc.net/atsw-deutschrock-mp3-128-1153662?sABC=6nr0
 http://audiotainment-sw.streamabc.net/atsw-90errock-mp3-128-6134933?sABC=6nr0q1ss%230%238q56n1o65428p377p0s1so8s64p4rq4s%23enqvboebjfre&aw_0_1st.playerid=radiobrowser&amsparams=playerid:radiobrowser;skey:1793118719
 #EXTINF:-1,ROCK FM LIEDERMACHER
 http://audiotainment-sw.streamabc.net/atsw-80errock-mp3-128-5885855?sABC=6nr0q284%230%238q56n1o65428p377p0s1so8s64p4rq4s%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793118852
-#EXTINF:-1,Rock FM Metal
-https://edge42.cdn.bitflip.ee:8888/rckmetal?_i=14dd44f9
 #EXTINF:-1,ROCK FM METAL
 https://audiotainment-sw.streamabc.net/atsw-metal-mp3-128-9461233?sABC=6nr0q2r9%230%2345r793no1s023n8s4pp1110qp8275721%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793118953
+#EXTINF:-1,Rock FM Metal
+https://edge42.cdn.bitflip.ee:8888/rckmetal?_i=14dd44f9
 #EXTINF:-1,ROCK FM METAL - 0 - Germany - hardrock - heavy metal - metal
 http://audiotainment-sw.streamabc.net/atsw-metal-mp3-128-9461233?sABC=6nr0ps1s%230%238q56n1o65428p377p0s1so8s64p4rq4s%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793117983
 #EXTINF:-1,ROCK FM METAL Radio
@@ -4608,9 +4416,9 @@ https://audiotainment-sw.streamabc.net/atsw-metallica-aac-128-7932706
 #EXTINF:-1,ROCK FM METALLICA
 https://audiotainment-sw.streamabc.net/atsw-metallica-mp3-128-9732981?sABC=6nr0q2rp%230%2345r793no1s023n8s4pp1110qp8275721%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793118956
 #EXTINF:-1,ROCK FM METALLICA - 0 - Germany - hardrock - metal - metallica
-http://audiotainment-sw.streamabc.net/atsw-metallica-mp3-128-9732981?sABC=6nr0ps1s%230%238q56n1o65428p377p0s1so8s64p4rq4s%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793117983
-#EXTINF:-1,ROCK FM METALLICA - 0 - Germany - hardrock - metal - metallica
 http://audiotainment-sw.streamabc.net/atsw-metallica-mp3-128-9732981?sABC=6n8o43o0%230%23pq1p6s8127sq3o4ppps1rp4360324srn%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1787511728
+#EXTINF:-1,ROCK FM METALLICA - 0 - Germany - hardrock - metal - metallica
+http://audiotainment-sw.streamabc.net/atsw-metallica-mp3-128-9732981?sABC=6nr0ps1s%230%238q56n1o65428p377p0s1so8s64p4rq4s%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793117983
 #EXTINF:-1,ROCK FM NUR MUSK
 https://audiotainment-sw.streamabc.net/atsw-musik-mp3-128-5533717?sABC=6nr0q238%230%2345r793no1s023n8s4pp1110qp8275721%23enqvboebjfre&aw_0_1st.playerid=radiobrowser&amsparams=playerid:radiobrowser;skey:1793118776
 #EXTINF:-1,ROCK FM RHEIN-NECKAR
@@ -4633,8 +4441,6 @@ http://jfm1.hostingradio.ru:14536/prog.mp3
 http://streamdb2web.securenetsystems.net/v4/index.cfm?stationCallSign=ROCK1&amprelocateURL=true
 #EXTINF:-1,Rock Ma Vie - CHME-FM
 http://149.56.234.138:8278/stream/
-#EXTINF:-1,Rock Machine Radio
-http://26343.live.streamtheworld.com/SAM03AAC337_SC
 #EXTINF:-1,Rock Metal Ballads Radio Caprice
 http://79.120.77.11:8000/rockballads
 #EXTINF:-1,rock metal more
@@ -4649,18 +4455,18 @@ https://s32.radiolize.com/radio/8010/radio.mp3
 http://147.135.130.215:8172/
 #EXTINF:-1,Rock Ohne Grenzen
 https://rock-ohne-grenzen.stream.laut.fm/rock-ohne-grenzen
-#EXTINF:-1,Rock on Bavaria
-https://rock-on-bavaria.stream.laut.fm/rock-on-bavaria?t302=2026-10-27_16-46-28&ref=radiode&uuid=8fab3a25-23aa-dad9-4756-d6813c26409b
 #EXTINF:-1,rock on bavaria
 http://rock-on-bavaria.stream.laut.fm/rock-on-bavaria
-#EXTINF:-1,Rock on the Rise Radio
-http://199.180.75.2:9383/1?cb=989933.mp3
+#EXTINF:-1,Rock on Bavaria
+https://rock-on-bavaria.stream.laut.fm/rock-on-bavaria?t302=2026-10-27_16-46-28&ref=radiode&uuid=8fab3a25-23aa-dad9-4756-d6813c26409b
 #EXTINF:-1,Rock On The Rise Radio
 http://199.180.75.2:9383/
-#EXTINF:-1,Rock Radio
-https://29023.live.streamtheworld.com/ROCK_RADIO.aac
+#EXTINF:-1,Rock on the Rise Radio
+http://199.180.75.2:9383/1?cb=989933.mp3
 #EXTINF:-1,Rock Radio
 http://uk20freenew.listen2myradio.com:26119/
+#EXTINF:-1,Rock Radio
+https://29023.live.streamtheworld.com/ROCK_RADIO.aac
 #EXTINF:-1,Rock Radio 87.6-97.3 FM
 https://22343.live.streamtheworld.com/ROCK_RADIO.aac?dist=onlineradiobox
 #EXTINF:-1,Rock Radio Hard &ampamp Heavy
@@ -4685,10 +4491,10 @@ https://nl4.mystreaming.net/uber/rtwheavymetal/icecast.audio
 https://drive.uber.radio/uber/rtwheavymetal/icecast.audio
 #EXTINF:-1,Rock Velvet
 http://cast.iplayradio.net:8060/stream
-#EXTINF:-1,Rock y Metal
-https://www.rcnradio.com/rock
 #EXTINF:-1,ROCK y METAL
 https://cesarradio.realserver.es/listen/rock_y_metal/radio.mp3
+#EXTINF:-1,Rock y Metal
+https://www.rcnradio.com/rock
 #EXTINF:-1,rock_fusion_27
 https://rockfusion27.stream.laut.fm/rock_fusion_27?t302=2026-10-27_16-46-48&ref=radiode&uuid=6a89f56b-4359-92c5-8595-5ebb09cc4b58
 #EXTINF:-1,rock_n_radio
@@ -4707,8 +4513,6 @@ http://rock24fm.stream.laut.fm/rock24fm
 http://rock3000.stream.laut.fm/rock3000
 #EXTINF:-1,Rockabilly Radio
 http://lin3.ash.fast-serv.com:6026/stream_96
-#EXTINF:-1,rockallover
-http://rockallover.stream.laut.fm/rockallover
 #EXTINF:-1,Rockallover
 https://26313.live.streamtheworld.com/SP_R2617659_SC
 #EXTINF:-1,Rockallover Radio
@@ -4742,15 +4546,13 @@ http://rockchris.stream.laut.fm/rockchris?uuid=933c13d6-14d0-4a33-baa6-34bb82107
 #EXTINF:-1,rockclassics
 https://rockclassics.stream.laut.fm/rockclassics?t302=2026-10-27_16-46-08&ref=radiode&uuid=9314b0b6-4010-6251-ce08-404fd77ba992
 #EXTINF:-1,Rockenfolie
-https://player.rockenfolie.com/stream/1/
-#EXTINF:-1,Rockenfolie
 https://player.rockenfolie.com/
+#EXTINF:-1,Rockenfolie
+https://player.rockenfolie.com/stream/1/
 #EXTINF:-1,rocker hannover
 http://rocker-hannover.stream.laut.fm/rocker-hannover
 #EXTINF:-1,Rocker Rádió
 http://rockerradio.online/live.mp3.m3u
-#EXTINF:-1,Rocker Rádió
-https://fast.citrus3.com:8796/stream
 #EXTINF:-1,Rocker Rádió radio
 http://fast.citrus3.com:8796/stream
 #EXTINF:-1,rockerportal
@@ -4763,16 +4565,12 @@ https://radiobash.net:2000/stream/rockfilemediallcstream-fire/stream
 https://nashe1.hostingradio.ru:80/rock-128.mp3
 #EXTINF:-1,rockheavy
 http://rockheavy.stream.laut.fm/rockheavy
-#EXTINF:-1,RockHeavy
-https://rockheavy.stream.laut.fm/rockheavy
 #EXTINF:-1,Rockheavy
 http://rockheavy.stream.laut.fm/rockheavy?t302=2026-10-27_17-32-56&uuid=856fc224-83d8-99a7-98d7-b372bbb44fa4
 #EXTINF:-1,rockhouse
 http://rockhouse.stream.laut.fm/rockhouse?t302=2026-10-27_17-08-10&uuid=e0b7f7ce-2b5c-3979-99c7-a605789ba771
 #EXTINF:-1,rockhuhn
 http://rockhuhn.stream.laut.fm/rockhuhn
-#EXTINF:-1,Rockhuhn
-https://rockhuhn.stream.laut.fm/rockhuhn
 #EXTINF:-1,Rockhuhn
 http://rockhuhn.stream.laut.fm/rockhuhn?t302=2026-10-27_17-31-42&uuid=0a5f8b36-62d7-2e65-3ffd-3d67391e28e3
 #EXTINF:-1,Rockin 101 - WHMH
@@ -4807,20 +4605,18 @@ http://rockmusik.stream.laut.fm/rockmusik
 http://s8.myradiostream.com:56048/;listen.mp3
 #EXTINF:-1,rocknhardcore
 http://rocknhardcore.stream.laut.fm/rocknhardcore?t302=2026-10-27_17-08-08&uuid=205c8a6a-c126-b0c4-e019-f340e9cde977
-#EXTINF:-1,rocknmetal
-http://rocknmetal.stream.laut.fm/rocknmetal
 #EXTINF:-1,rocknmetal_de
 https://rocknmetalde.stream.laut.fm/rocknmetal_de?t302=2026-10-27_16-46-47&ref=radiode&uuid=c52ac6e1-2ae3-cc58-82ee-e6e2c0304190
 #EXTINF:-1,RocknRollica Radio
 https://das-edge14-live365-dal02.cdnstream.com/a79743
 #EXTINF:-1,rockplanet
 http://rockplanet.stream.laut.fm/rockplanet
-#EXTINF:-1,rockradio
-https://rockradio.stream.laut.fm/rockradio?t302=2026-10-27_16-46-20&ref=radiode&uuid=7f12c156-979a-e382-6da1-542863a2960d
-#EXTINF:-1,Rockradio
-https://rockradio.stream.laut.fm/rockradio?ref=web-app&t302=2019-06-19_12-38-41&uuid=359ce4c1-54b1-4ffe-b430-1d7c4c478aa6
 #EXTINF:-1,Rockradio
 https://rockradio.stream.laut.fm/rockradio?
+#EXTINF:-1,Rockradio
+https://rockradio.stream.laut.fm/rockradio?ref=web-app&t302=2019-06-19_12-38-41&uuid=359ce4c1-54b1-4ffe-b430-1d7c4c478aa6
+#EXTINF:-1,rockradio
+https://rockradio.stream.laut.fm/rockradio?t302=2026-10-27_16-46-20&ref=radiode&uuid=7f12c156-979a-e382-6da1-542863a2960d
 #EXTINF:-1,rockradio de
 http://rockradio-de.stream.laut.fm/rockradio-de
 #EXTINF:-1,RockRadio Metal
@@ -4857,16 +4653,12 @@ https://a5.asurahosting.com:7120/radio.mp3
 https://das-edge12-live365-dal02.cdnstream.com/a68506
 #EXTINF:-1,ROCKSTATION
 http://rs11.stream24.org:8130/
-#EXTINF:-1,Rockstation
-https://radio2.stream24.net:8130/live.mp3
 #EXTINF:-1,ROCKSTATION&#039;s Broadcast
 http://radio2.stream24.net:8130/live.mp3
 #EXTINF:-1,rockthefolk
 http://rockthefolk.stream.laut.fm/rockthefolk
 #EXTINF:-1,RockTime Radio
 http://a9.radioheart.ru:8049/rocktime
-#EXTINF:-1,RockTime Radio
-https://a9.radioheart.ru:8049/rocktime
 #EXTINF:-1,rockundmetal
 https://rockundmetal.stream.laut.fm/rockundmetal?t302=2026-10-27_16-46-20&ref=radiode&uuid=06c600da-b605-9ea0-4929-4e736e0036b9
 #EXTINF:-1,rockverdammt
@@ -4875,10 +4667,10 @@ https://rockverdammt.stream.laut.fm/rockverdammt?t302=2026-10-27_16-46-47&ref=ra
 http://rockvibes.stream.laut.fm/rockvibes?t302=2026-10-27_17-08-11&uuid=dd837677-595f-c443-e799-6a67f2071217
 #EXTINF:-1,rockvirus
 http://rockvirus.stream.laut.fm/rockvirus
-#EXTINF:-1,rockXradio
-http://158.69.227.214:8000/stream
 #EXTINF:-1,RockXradio
 http://158.69.227.214:8000/listen.mp3
+#EXTINF:-1,rockXradio
+http://158.69.227.214:8000/stream
 #EXTINF:-1,rockXradio : Canada's Internet Radio Station
 http://158.69.227.214:8000/
 #EXTINF:-1,Roger Radio
@@ -4916,13 +4708,13 @@ https://audiotainment-sw.streamabc.net/atsw-heavymetal-mp3-128-1256837?sABC=6nr0
 #EXTINF:-1,RPR1. – Heavy Metal
 http://audiotainment-sw.streamabc.net/atsw-heavymetal-mp3-128-1256837?sABC=6nr0pno2%230%238q56n1o65428p377p0s1so8s64p4rq4s%23gjy25&aw_0_1st.playerid=twl25&amsparams=playerid:twl25;skey:1793116850
 #EXTINF:-1,RPR1. Heavy Metal
-https://audiotainment-sw.streamabc.net/atsw-heavymetal-mp3-128-1256837?sABC=6nr0p911%230%2345r793no1s023n8s4pp1110qp8275721%23enqvbibyan&aw_0_1st.playerid=radiovolna&amsparams=playerid:radiovolna;skey:1793116433
+https://audiotainment-sw.streamabc.net/atsw-heavymetal-aac-128-3924196
 #EXTINF:-1,RPR1. Heavy Metal
 https://audiotainment-sw.streamabc.net/atsw-heavymetal-mp3-128-1256837?sABC=6334072p%230%23p1on1rq9qn359p81opo9r43541500020%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradioboxskey:1664354092
 #EXTINF:-1,RPR1. Heavy Metal
-https://audiotainment-sw.streamabc.net/atsw-heavymetal-mp3-128-1256837?sABC=6nr0psss%230%2345r793no1s023n8s4pp1110qp8275721%23fgernzvggre&aw_0_1st.playerid=streamitter&amsparams=playerid:streamitter;skey:1793118207
+https://audiotainment-sw.streamabc.net/atsw-heavymetal-mp3-128-1256837?sABC=6nr0p911%230%2345r793no1s023n8s4pp1110qp8275721%23enqvbibyan&aw_0_1st.playerid=radiovolna&amsparams=playerid:radiovolna;skey:1793116433
 #EXTINF:-1,RPR1. Heavy Metal
-https://audiotainment-sw.streamabc.net/atsw-heavymetal-aac-128-3924196
+https://audiotainment-sw.streamabc.net/atsw-heavymetal-mp3-128-1256837?sABC=6nr0psss%230%2345r793no1s023n8s4pp1110qp8275721%23fgernzvggre&aw_0_1st.playerid=streamitter&amsparams=playerid:streamitter;skey:1793118207
 #EXTINF:-1,RPR1. Heavy Metal - 0 - Germany - heavy metal - metal
 https://audiotainment-sw.streamabc.net/atsw-heavymetal-mp3-128-1256837?sABC=6nr0ps20%230%2345r793no1s023n8s4pp1110qp8275721%23enqvboebjfre&aw_0_1st.playerid=radiobrowser&amsparams=playerid:radiobrowser;skey:1793117984
 #EXTINF:-1,RPR1. Heavy-Metal
@@ -4973,14 +4765,14 @@ http://schleibeat108.stream.laut.fm/schleibeat108
 https://schmusehaeschen-records.stream.laut.fm/schmusehaeschen-records?t302=2026-10-27_16-55-08&ref=radiode&uuid=fd524f7c-2483-b345-5196-cd1c317bd577
 #EXTINF:-1,schulradio-deutschland
 http://schulradio-deutschland.stream.laut.fm/schulradio-deutschland?t302=2026-10-27_17-08-24&uuid=aa2c0939-1a88-841d-7f24-dcfd5591722e
-#EXTINF:-1,schwarzeszene
-https://schwarzeszene.stream.laut.fm/schwarzeszene?t302=2026-10-27_16-46-29&ref=radiode&uuid=826f443c-b56b-145b-1e69-b34d74738d3e
 #EXTINF:-1,Schwarzeszene
 http://schwarzeszene.stream.laut.fm/schwarzeszene?pl=m3u&amp;t302=2026-01-15_02-01-41&amp;uuid=7b98b3cd-41b4-4556-8e29-30e70147ebc6
-#EXTINF:-1,Schwarzlauscher Radio
-https://schwarzlauscher.stream.laut.fm/schwarzlauscher?t302=2026-10-27_16-53-21&uuid=8c04aa8b-98b9-75b1-fed8-f97cb868e97c
+#EXTINF:-1,schwarzeszene
+https://schwarzeszene.stream.laut.fm/schwarzeszene?t302=2026-10-27_16-46-29&ref=radiode&uuid=826f443c-b56b-145b-1e69-b34d74738d3e
 #EXTINF:-1,Schwarzlauscher Radio
 http://schwarzlauscher.stream.laut.fm/schwarzlauscher?t302=2026-10-27_17-23-27&uuid=900f8faf-67bf-b894-39a1-e679cc92f9ca
+#EXTINF:-1,Schwarzlauscher Radio
+https://schwarzlauscher.stream.laut.fm/schwarzlauscher?t302=2026-10-27_16-53-21&uuid=8c04aa8b-98b9-75b1-fed8-f97cb868e97c
 #EXTINF:-1,Scott's Renegade Rock Radio
 https://das-edge93-live365-dal05.cdnstream.com/a48595
 #EXTINF:-1,Scotty Gee Radio
@@ -4997,10 +4789,10 @@ http://secu-radio.stream.laut.fm/secu-radio
 http://septemberwind.stream.laut.fm/septemberwind?t302=2026-10-27_17-08-13&uuid=eb68b109-7437-8aef-b189-7369d52f56a0
 #EXTINF:-1,Sepultura
 https://stream04.pcradio.app/Sepultura-hi
-#EXTINF:-1,Session
-https://session.stream.laut.fm/session?t302=2026-10-27_16-45-45&ref=radiode&uuid=35ea5361-7f7b-51fd-d721-770339a67fa2
 #EXTINF:-1,session
 http://session.stream.laut.fm/session
+#EXTINF:-1,Session
+https://session.stream.laut.fm/session?t302=2026-10-27_16-45-45&ref=radiode&uuid=35ea5361-7f7b-51fd-d721-770339a67fa2
 #EXTINF:-1,Seven Rock Radio
 https://c30.radioboss.fm:18569/stream
 #EXTINF:-1,SEVEN ROCK RADIO
@@ -5009,10 +4801,10 @@ https://c30.radioboss.fm:8569/stream
 https://fferreir.radioca.st/stream
 #EXTINF:-1,SFTD - Songs for the Deaf Radio live
 http://centova.radios.pt:9506/stream/
-#EXTINF:-1,SFTD RADIO
-http://hyades.shoutca.st:8270/stream/1/
 #EXTINF:-1,SFTD Radio
 http://hyades.shoutca.st:8270/stream
+#EXTINF:-1,SFTD RADIO
+http://hyades.shoutca.st:8270/stream/1/
 #EXTINF:-1,Shack Rock Radio
 https://usa19.fastcast4u.com/theshack
 #EXTINF:-1,Shamanic_tunes
@@ -5023,12 +4815,12 @@ https://listen.radioking.com/radio/468587/stream/524558
 http://bmir-ice.streamguys.com/live
 #EXTINF:-1,SHREDDED by RauteMusik (rm.fm)
 https://rautemusik.stream17.radiohost.de/shredded_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzkzMTE2MjI1JmQ9NDc3ODY4MzdhYWRiYjA3ODU1YTQ
-#EXTINF:-1,Sign Of The Horns
-http://epsilon.shoutca.st:8322/stream1
 #EXTINF:-1,Sign of the Horns
 http://epsilon.shoutca.st:8322/stream?type=http&ampnocache=1/
 #EXTINF:-1,Sign of the Horns
 http://epsilon.shoutca.st:8322/stream?type=http&nocache=1%2F%3B
+#EXTINF:-1,Sign Of The Horns
+http://epsilon.shoutca.st:8322/stream1
 #EXTINF:-1,Sign of the Horns radio
 http://epsilon.shoutca.st:8322/stream?type=http\u0026nocache=1/
 #EXTINF:-1,Signal To Noise
@@ -5041,8 +4833,6 @@ https://simufm.stream.laut.fm/simufm?t302=2026-10-27_16-52-15&uuid=5d9fb79e-778b
 http://simulator1rock.stream.laut.fm/simulator1rock
 #EXTINF:-1,simurocknpop
 http://simurocknpop.stream.laut.fm/simurocknpop
-#EXTINF:-1,sinnflut
-http://sinnflut.stream.laut.fm/sinnflut
 #EXTINF:-1,Sintoniza Rock
 https://s04.maxcast.com.br:8930/autodj
 #EXTINF:-1,Slack Radio - 320 - The United States Of America - "bob" - "bob"dobbs - heavy metal - jazz - metal - new wave - punk - rap - rock - shows - subgenius
@@ -5051,10 +4841,10 @@ http://ice1.somafm.com/metal-128-aac
 https://sleradiogroup.com/listen/sle_radio_1/sleone.mp3
 #EXTINF:-1,sleaze rock radio
 http://sleaze-rock-radio.stream.laut.fm/sleaze-rock-radio
-#EXTINF:-1,Sleaze-Rock-Radio
-https://sleaze-rock-radio.stream.laut.fm/sleaze-rock-radio?t302=2026-10-27_16-45-35&ref=radiode&uuid=47b89644-d81a-a463-e3e2-3bad07a434ba
 #EXTINF:-1,sleaze-rock-radio
 http://sleaze-rock-radio.stream.laut.fm/sleaze-rock-radio?t302=2026-10-27_17-08-08&uuid=8553a368-0f77-adc1-04cf-23a61035b31c
+#EXTINF:-1,Sleaze-Rock-Radio
+https://sleaze-rock-radio.stream.laut.fm/sleaze-rock-radio?t302=2026-10-27_16-45-35&ref=radiode&uuid=47b89644-d81a-a463-e3e2-3bad07a434ba
 #EXTINF:-1,sleepingcity
 http://sleepingcity.stream.laut.fm/sleepingcity
 #EXTINF:-1,Slipknot
@@ -5091,10 +4881,10 @@ https://ice4.somafm.com/metal-32-aac
 https://somafm.com/metal32.pls
 #EXTINF:-1,SomaFM Metal Detector (64k AAC) - 80 - The United States Of America - black metal - doom metal - post-punk - progressive rock - sludge - stoner rock - trash
 https://somafm.com/metal64.pls
-#EXTINF:-1,SomaFM Metal Detector radio
-https://somafm.com/metal/
 #EXTINF:-1,SomaFM Metal Detector Radio
 https://ice3.somafm.com/metal-128-mp3
+#EXTINF:-1,SomaFM Metal Detector radio
+https://somafm.com/metal/
 #EXTINF:-1,SomaFM: Metal Detector
 https://ice2.somafm.com/metal-128-mp3
 #EXTINF:-1,sonderfunk
@@ -5118,9 +4908,9 @@ https://soundeff-3kt--mix.stream.laut.fm/sound_eff-3kt-_-mix?t302=2026-10-27_16-
 #EXTINF:-1,Sound_Eff-3KT-_-Mix radio
 https://soundeff-3kt--mix.stream.laut.fm/sound_eff-3kt-_-mix
 #EXTINF:-1,Sound7
-https://sound7.stream.laut.fm/sound7?t302=2026-10-27_16-51-52&uuid=920a505c-4d7c-2d11-1b16-dba3d284ce2b
-#EXTINF:-1,Sound7
 https://sound7.stream.laut.fm/sound7?t302=2023-02-27_10-00-12&uuid=df4e7397-4697-41ca-9241-7213463dfabd
+#EXTINF:-1,Sound7
+https://sound7.stream.laut.fm/sound7?t302=2026-10-27_16-51-52&uuid=920a505c-4d7c-2d11-1b16-dba3d284ce2b
 #EXTINF:-1,soundking
 http://soundking.stream.laut.fm/soundking
 #EXTINF:-1,soundpool
@@ -5130,17 +4920,17 @@ http://soundwelten.stream.laut.fm/soundwelten
 #EXTINF:-1,Space Monkey Radio
 https://das-edge63-live365-dal03.cdnstream.com/a58330
 #EXTINF:-1,sprengiesworldfm
-https://sprengiesworldfm.stream.laut.fm/sprengiesworldfm?t302=2026-10-27_16-46-21&ref=radiode&uuid=0a81243b-2cf3-d129-c9f9-3e2ed2cf0c37
-#EXTINF:-1,sprengiesworldfm
 http://sprengiesworldfm.stream.laut.fm/sprengiesworldfm
+#EXTINF:-1,sprengiesworldfm
+https://sprengiesworldfm.stream.laut.fm/sprengiesworldfm?t302=2026-10-27_16-46-21&ref=radiode&uuid=0a81243b-2cf3-d129-c9f9-3e2ed2cf0c37
 #EXTINF:-1,Spud FM - CJRW
 https://mbsradio.leanstream.co/CJRWFM-MP3
 #EXTINF:-1,SSCR Tampa Radio
 https://radioactive.sscrtampa.com/listen/sscr_tampa/radio.mp3
 #EXTINF:-1,Stahlradio
-https://wildewelle.spcast.eu/?time=1793117265
-#EXTINF:-1,Stahlradio
 https://stahlradio.spcast.eu/stream
+#EXTINF:-1,Stahlradio
+https://wildewelle.spcast.eu/?time=1793117265
 #EXTINF:-1,Stahlradio - 128 - Austria - hard rock - heavy metal - neue deutsche härte
 https://starfm.streamabc.net/30-newmetal-mp3-192-2579923?sABC=6nr0ps22%230%2345r793no1s023n8s4pp1110qp8275721%23venqvb&aw_0_1st.playerid=iradio&amsparams=playerid:iradio;skey:1793117986
 #EXTINF:-1,Star FM - 80er Rock
@@ -5152,9 +4942,9 @@ https://starfm.streamabc.net/30-simulcastberlin-mp3-128-1745806
 #EXTINF:-1,Star FM - Christmas Rock
 https://starfm.streamabc.net/30-christmasrock-mp3-128-1649166?sABC=6nr0p894%230%2345r793no1s023n8s4pp1110qp8275721%23jrofrvgr&aw_0_1st.playerid=webseite&amsparams=playerid:webseite;skey:1793116308
 #EXTINF:-1,Star FM - From Hell
-https://starfm.streamabc.net/30-fromhell-mp3-128-2236052?sABC=6nr0p90r%230%2345r793no1s023n8s4pp1110qp8275721%23jrofrvgr&aw_0_1st.playerid=webseite&amsparams=playerid:webseite;skey:1793116430
-#EXTINF:-1,Star FM - From Hell
 https://starfm.streamabc.net/30-fromhell-mp3-128-2236052
+#EXTINF:-1,Star FM - From Hell
+https://starfm.streamabc.net/30-fromhell-mp3-128-2236052?sABC=6nr0p90r%230%2345r793no1s023n8s4pp1110qp8275721%23jrofrvgr&aw_0_1st.playerid=webseite&amsparams=playerid:webseite;skey:1793116430
 #EXTINF:-1,Star FM - Hot Top of Rock
 https://starfm.streamabc.net/30-simulcastberlin-mp3-192-1167662?
 #EXTINF:-1,Star FM - National Live
@@ -5174,19 +4964,17 @@ http://starfm.streamabc.net/30-starfmnrw-mp3-192-8280972?sABC=6nr0q29o%230%238q5
 #EXTINF:-1,stark gemeinsam ehrlich
 http://stark-gemeinsam-ehrlich.stream.laut.fm/stark-gemeinsam-ehrlich
 #EXTINF:-1,Static X Radio Reloaded
-https://strw3.openstream.co/1533?aw_0_1st.collectionid%3D4745%26stationId%3D4745%26publisherId%3D1557%26k%3D1793116290
-#EXTINF:-1,Static X Radio Reloaded
 https://strw3.openstream.co/1533?aw_0_1st.collectionid%3D4745%26stationId%3D4745%26publisherId%3D1557%26k%3D1712830119
+#EXTINF:-1,Static X Radio Reloaded
+https://strw3.openstream.co/1533?aw_0_1st.collectionid%3D4745%26stationId%3D4745%26publisherId%3D1557%26k%3D1793116290
 #EXTINF:-1,Static X Radio Reloaded
 https://strw3.openstream.co/1533?aw_0_1st.collectionid%3D4745%26stationId%3D4745%26publisherId%3D1557%26k%3D1793118449
 #EXTINF:-1,STEAM Magazine Radio
 https://s11.citrus3.com:8116/stream
-#EXTINF:-1,steff
-http://steff.stream.laut.fm/steff
-#EXTINF:-1,Stem Cell Radio
-https://s3.fleetradionetwork.com:6026/?ver=287421
 #EXTINF:-1,Stem Cell Radio
 https://s3.fleetradionetwork.com:6026/;?ver=287421
+#EXTINF:-1,Stem Cell Radio
+https://s3.fleetradionetwork.com:6026/?ver=287421
 #EXTINF:-1,Stench Radio
 http://184.154.145.114:8032/
 #EXTINF:-1,STOCKSEN
@@ -5225,8 +5013,6 @@ http://svoystil.stream.laut.fm/svoystil
 http://spmainstream.listen2myradio.com/
 #EXTINF:-1,Swiss Biker Week Radio
 http://swissbikerradio.ice.infomaniak.ch/swissbikerradio-128.mp3
-#EXTINF:-1,Swiss Biker Week Radio
-https://swissbikerradio.ice.infomaniak.ch/swissbikerradio-128.mp3
 #EXTINF:-1,T and J&#039;s Radio
 https://radio.tandj-homelab.dev/listen/t_and_js_radio/HQradio.mp3
 #EXTINF:-1,tac fm
@@ -5273,12 +5059,8 @@ https://streamdb4web.securenetsystems.net/v5/KJFX
 http://176.31.98.109:14268/
 #EXTINF:-1,The Generator FM
 https://s1.myradiostream.com/:14268/stream/1/
-#EXTINF:-1,The Goat
-https://vistaradio.streamb.live/SB00066
 #EXTINF:-1,The Grind Radio
 https://radio.eclipse-streaming.co.za/listen/thegrindradio/radio.mp3
-#EXTINF:-1,The Hairband Channel
-http://bigrradio.cdnstream1.com/5119_128
 #EXTINF:-1,The Hawk
 https://kmhk.com/listen-live/
 #EXTINF:-1,The HOG radio
@@ -5324,9 +5106,9 @@ https://rockingdutchman.stream.laut.fm/rockingdutchman?t302=2026-10-27_17-24-15&
 #EXTINF:-1,The Shark
 https://18853.live.streamtheworld.com/WWSKFM_SC?dist=onlineradiobox
 #EXTINF:-1,The Sound 228
-https://das-edge62-live365-dal03.cdnstream.com/a84023
-#EXTINF:-1,The Sound 228
 https://das-edge12-live365-dal02.cdnstream.com/a84023
+#EXTINF:-1,The Sound 228
+https://das-edge62-live365-dal03.cdnstream.com/a84023
 #EXTINF:-1,The Voice Of Doom
 https://streaming.galaxywebsolutions.com:9046/stream
 #EXTINF:-1,The Wire Radio
@@ -5354,17 +5136,15 @@ https://direct.sharp-stream.com/live
 #EXTINF:-1,Thrash Heavy Metal - Caprice Radio
 http://213.141.131.10:8000/thrashheavy
 #EXTINF:-1,thrashking
-https://thrashking.stream.laut.fm/thrashking?t302=2026-10-27_16-46-07&ref=radiode&uuid=1e16ebc7-0474-8471-b341-0576d7555062
-#EXTINF:-1,thrashking
 http://thrashking.stream.laut.fm/thrashking
+#EXTINF:-1,thrashking
+https://thrashking.stream.laut.fm/thrashking?t302=2026-10-27_16-46-07&ref=radiode&uuid=1e16ebc7-0474-8471-b341-0576d7555062
 #EXTINF:-1,thrashordie
 https://thrashordie.stream.laut.fm/thrashordie?t302=2026-10-27_16-46-49&ref=radiode&uuid=f6b27ed9-4fbb-86eb-6fae-935951a58477
 #EXTINF:-1,Throwback 80s
 https://das-edge15-live365-dal02.cdnstream.com/a64425
 #EXTINF:-1,Thunder 103.9 - WIMC
 https://forcht.streamguys1.com/wimc-fm
-#EXTINF:-1,Thunder 103.9 – WIMC
-http://forcht.streamguys1.com/wimc-fm
 #EXTINF:-1,time for music
 http://time_for_music.stream.laut.fm/time_for_music
 #EXTINF:-1,Tiquicia Rock
@@ -5395,8 +5175,6 @@ https://toni.stream.laut.fm/toni?t302=2026-10-27_16-54-52&ref=radiode&uuid=18e62
 https://sp.wnetserver.com/9940/stream
 #EXTINF:-1,Top Rock Radio
 https://listen.switchradio.co.uk/jim
-#EXTINF:-1,tossy fm
-http://tossy-fm.stream.laut.fm/tossy-fm
 #EXTINF:-1,Tossy Fm Radio
 https://tossy-fm.stream.laut.fm/tossy-fm
 #EXTINF:-1,tossy-fm
@@ -5524,15 +5302,15 @@ https://tuneintoradio1.com:8010/radio.mp3
 #EXTINF:-1,Violent Forces Radio: &amp#3980s Thrash
 https://www.tuneintoradio1.com/radio/8010/radio.mp3
 #EXTINF:-1,Violent Forces Radio: General Thrash
-https://tuneintoradio1.com/listen/violent_forces_radio/radio.mp3
-#EXTINF:-1,Violent Forces Radio: General Thrash
 https://tuneintoradio1.com:8000/radio.mp3
+#EXTINF:-1,Violent Forces Radio: General Thrash
+https://tuneintoradio1.com/listen/violent_forces_radio/radio.mp3
 #EXTINF:-1,Virage Radio Légendes du Rock
 https://virage-radio-legende-du-rock.ice.infomaniak.ch/virage-radio-legende-du-rock.aac
 #EXTINF:-1,Virage Radio Metal
-https://virage-radio-metal.ice.infomaniak.ch/virage-radio-metal.aac?i=65804
-#EXTINF:-1,Virage Radio Metal
 https://virage-radio-metal.ice.infomaniak.ch/virage-radio-metal.aac
+#EXTINF:-1,Virage Radio Metal
+https://virage-radio-metal.ice.infomaniak.ch/virage-radio-metal.aac?i=65804
 #EXTINF:-1,Virage Radio Musique de pub
 http://vir-wr02.ice.infomaniak.ch/vir-wr02.mp3
 #EXTINF:-1,Virgin Radio - Hard Rock
@@ -5553,8 +5331,6 @@ https://virginradio.ice.infomaniak.ch/virgin-radio.mp3
 http://icy.unitedradio.it/um1028.mp3
 #EXTINF:-1,Virgin Radio Rockstar: Guns N&#039; Roses
 http://icy.unitedradio.it/um1029.mp3
-#EXTINF:-1,VOCM K-Rock 97.5 FM
-https://newcap.leanstream.co/VOCMFM
 #EXTINF:-1,Vorterix Merlo
 http://streamall.alsolnet.com/vorterixaudio
 #EXTINF:-1,w o d
@@ -5562,21 +5338,21 @@ http://w-o-d.stream.laut.fm/w-o-d
 #EXTINF:-1,wacken
 https://wacken.stream.laut.fm/wacken?t302=2026-10-27_16-46-08&ref=radiode&uuid=0561fd37-86e0-bb28-e6be-33d4d3acf29f
 #EXTINF:-1,Wacken Radio
-https://rautemusik.stream43.radiohost.de/metal_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzkzMTE2NDcwJmQ9ZDZjOTU3YTc4YzgyYmNiOWM0ZTA
+http://rautemusik.stream17.radiohost.de/metal_mp3-192?ref=tunein&upd-meta&upd-scheme=http&_art=dD0xNzkzMTE4NTE1JmQ9YTZmM2VjZWI0MTEzYTJlNjEwNTA
+#EXTINF:-1,Wacken Radio
+http://rautemusik.stream25.radiohost.de/metal_aac-48?ref=tunein%2F%3B&upd-meta&upd-scheme=http&_art=dD0xNzkzMTE4ODg5JmQ9NWY1NjNiMjhmMDMyNWExMGEyMWY
 #EXTINF:-1,Wacken Radio
 https://rautemusik.stream25.radiohost.de/metal_mp3-192?ref=radiode&upd-meta&upd-scheme=https&_art=dD0xNzkzMTE3NTY4JmQ9YjAwNDM1MDA3YTk0ZDRjYzM2ZmQ
 #EXTINF:-1,Wacken Radio
-http://rautemusik.stream17.radiohost.de/metal_mp3-192?ref=tunein&upd-meta&upd-scheme=http&_art=dD0xNzkzMTE4NTE1JmQ9YTZmM2VjZWI0MTEzYTJlNjEwNTA
+https://rautemusik.stream43.radiohost.de/metal_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzkzMTE2NDcwJmQ9ZDZjOTU3YTc4YzgyYmNiOWM0ZTA
 #EXTINF:-1,Wacken Radio
 https://regiocast.streamabc.net/regc-radiobobwacken2377952-mp3-192-7315957
-#EXTINF:-1,Wacken Radio
-http://rautemusik.stream25.radiohost.de/metal_aac-48?ref=tunein%2F%3B&upd-meta&upd-scheme=http&_art=dD0xNzkzMTE4ODg5JmQ9NWY1NjNiMjhmMDMyNWExMGEyMWY
 #EXTINF:-1,Wacken Radio (official)
 http://0nlineradio.stream13.radiohost.de/0r-trending-charts?ref=npm&path=de-hz-fal-stream08.rautemusik.fm%2Fwackenradio&upd-meta&upd-scheme=http&_art=dD0xNzkzMTE3NTg3JmQ9NGQ5Njg3N2RiODBiMmFlNGI1MjA
-#EXTINF:-1,Wacken Radio by rautemusik.fm
-https://rautemusik.stream43.radiohost.de/metal_mp3-192?ref=radiode&upd-meta&upd-scheme=https&_art=dD0xNzkzMTE2MjY3JmQ9ZTY1OGYyMTY0NGNkNDk2NTk1Yjc
 #EXTINF:-1,Wacken Radio by RauteMusik.FM
 https://rautemusik.stream12.radiohost.de/metal_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzkzMTE2Njg0JmQ9ZTBlNWY0NTg1ZTUzMGNkMTQ0ZDI
+#EXTINF:-1,Wacken Radio by rautemusik.fm
+https://rautemusik.stream43.radiohost.de/metal_mp3-192?ref=radiode&upd-meta&upd-scheme=https&_art=dD0xNzkzMTE2MjY3JmQ9ZTY1OGYyMTY0NGNkNDk2NTk1Yjc
 #EXTINF:-1,Wacken Radio by RauteMusik.FM Live
 https://rautemusik.stream38.radiohost.de/metal_mp3-192?_art=dD0xNzQ3NjQ3NDU3JmQ9MjcxMDIyNjZhMDQ4ZjhmZmNhYmI
 #EXTINF:-1,wambo
@@ -5585,14 +5361,12 @@ http://wambo.stream.laut.fm/wambo
 http://wambo.stream.laut.fm/wambo?t302=2026-10-27_17-08-34&uuid=930d42ca-9037-3eff-6c0d-aa93b2ec20bc
 #EXTINF:-1,WAMBO FM Radio
 https://wambo.stream.laut.fm/wambo?t302=2026-10-27_17-26-28&uuid=61fb9d13-cab3-e780-4bdb-43d21c6369b1
-#EXTINF:-1,WAPL
-https://woodward-radio.streamb.live/SB00020
 #EXTINF:-1,WAPL 105.7
 https://woodward-radio.streamb.live/SB00020?disc=thenonstopradio.com
 #EXTINF:-1,Waste Water Music
-https://wastewatermusic.stream.laut.fm/wastewatermusic?t302=2026-10-27_16-49-29&uuid=86c022f9-80cd-c8ea-6e65-c123a949e048
-#EXTINF:-1,Waste Water Music
 https://wastewatermusic.stream.laut.fm/wastewatermusic?t302=2023-03-09_10-45-51&uuid=8a17b034-0642-4e82-b303-ced30d04b09c
+#EXTINF:-1,Waste Water Music
+https://wastewatermusic.stream.laut.fm/wastewatermusic?t302=2026-10-27_16-49-29&uuid=86c022f9-80cd-c8ea-6e65-c123a949e048
 #EXTINF:-1,Waste Water Music radio
 http://i2.streams.ovh:7058/stream/
 #EXTINF:-1,wastewatermusic
@@ -5611,8 +5385,6 @@ https://us2new.listen2myradio.com:2199/listen.php?port=8129u0026type=s2u0026moun
 https://cromwell-ice.streamguys1.com/WBUZFM?starttime=1597071203
 #EXTINF:-1,WCDI - Home Of Compound, Concentrate&#x27;s and Coffee Radio
 https://das-edge63-live365-dal03.cdnstream.com/a67895
-#EXTINF:-1,WDNS D 93.3 FM
-https://ice5.securenetsystems.net/WDNS
 #EXTINF:-1,WDSP-DB 101.9 Fox FM
 http://idobi-live-a.cdnstream1.com/10724_128.mp3?/
 #EXTINF:-1,we-love-beatzz
@@ -5628,9 +5400,9 @@ https://wgm.stream.laut.fm/wgm?t302=2026-10-27_16-46-49&ref=radiode&uuid=8dcae28
 #EXTINF:-1,WGRD 97.9 FM
 https://wgrd.com/listen-live/
 #EXTINF:-1,Whatever68 Radio
-http://149.56.185.82:8010/index.html?sid=1
-#EXTINF:-1,Whatever68 Radio
 http://149.56.185.82:8010//stream/1/
+#EXTINF:-1,Whatever68 Radio
+http://149.56.185.82:8010/index.html?sid=1
 #EXTINF:-1,whitestarradio
 http://whitestarradio.stream.laut.fm/whitestarradio
 #EXTINF:-1,Wicked Spins Radio
@@ -5650,9 +5422,9 @@ https://prod-3-86-242-242.amperwave.net/heartlandcom-wjjhfmaac-ibc4?session-id=2
 #EXTINF:-1,WJOE - Findlay's Home for Rock & Roll
 https://das-edge12-live365-dal02.cdnstream.com/a00558
 #EXTINF:-1,WKIT
-https://streamdb4web.securenetsystems.net/ce/WKIT
-#EXTINF:-1,WKIT
 https://ice6.securenetsystems.net/WKIT?playSessionID=3A313F1A-93FE-6564-6731D4802174A260
+#EXTINF:-1,WKIT
+https://streamdb4web.securenetsystems.net/ce/WKIT
 #EXTINF:-1,WKIT-FM 100.3 - WKIT-FM
 http://ice6.securenetsystems.net/WKIT
 #EXTINF:-1,WKNH
@@ -5668,9 +5440,9 @@ https://listen.radioking.com/radio/209827/stream/252796
 #EXTINF:-1,Wolves Den Radio - Scranton
 http://listen.radioking.com/radio/209827/stream/252796?disc=thenonstopradio.com
 #EXTINF:-1,World Of Metal
-http://hyades.shoutca.st:8270/streamTitle1=World%20Of%20MetalLength1=-1version=2
-#EXTINF:-1,World Of Metal
 http://hyades.shoutca.st:8270/
+#EXTINF:-1,World Of Metal
+http://hyades.shoutca.st:8270/streamTitle1=World%20Of%20MetalLength1=-1version=2
 #EXTINF:-1,WPNT-DB / Panther 95.7
 https://das-edge12-live365-dal02.cdnstream.com/a15513
 #EXTINF:-1,WSBR - Studio B Radio
@@ -5721,8 +5493,6 @@ https://prod-44-204-225-175.amperwave.net/saga-wzzpfmmp3-ibc2?session-id=167535f
 https://prod-44-195-61-138.amperwave.net/saga-wzzpfmaac-hlsc2.m3u8?
 #EXTINF:-1,Z 98.5 - WZLQ
 https://ice41.securenetsystems.net/WZLQ
-#EXTINF:-1,Z 98.5 – WZLQ
-http://ice41.securenetsystems.net/WZLQ
 #EXTINF:-1,Z 98.9 - CIZZ-FM
 http://newcap.leanstream.co/CIZZFM
 #EXTINF:-1,Z Rock 106.9 - KKZR
@@ -5776,9 +5546,9 @@ http://radiostream.neotel.mk/kanal103
 #EXTINF:-1,Кипелов
 https://stream04.pcradio.app/kipelov-hi
 #EXTINF:-1,Коррозия металла
-https://stream04.pcradio.app/korrozia_metalla-hi
-#EXTINF:-1,Коррозия металла
 https://stream02.pcradio.biz/korrozia_metalla-hi
+#EXTINF:-1,Коррозия металла
+https://stream04.pcradio.app/korrozia_metalla-hi
 #EXTINF:-1,Неслабое радио
 https://listen6.myradio24.com/neslaboe
 #EXTINF:-1,Неслучайное Радио
@@ -5793,8 +5563,6 @@ https://heavymonday.hostingradio.ru/heavymonday96.aacp
 https://maximum-linkinpark.hostingradio.ru/linkinpark96.aacp
 #EXTINF:-1,Радио Maximum - Supernova
 https://maximum-unplugged.hostingradio.ru/maxunplugged96.aacp
-#EXTINF:-1,Радио ULTRA
-http://nashe1.hostingradio.ru/ultra-128.mp3
 #EXTINF:-1,Радио Ангелов
 http://listen2.myradio24.com:9000/8162
 #EXTINF:-1,Радио Ангелов

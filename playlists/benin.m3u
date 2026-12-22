@@ -11,8 +11,8 @@ https://manager4.streamradio.fr:1045/stream
 https://ice.creacast.com/bipradio
 #EXTINF:-1,Capp FM
 http://cappfm.ice.infomaniak.ch/cappfm-96.mp3
-#EXTINF:-1,CAPP FM
-https://cappfm.ice.infomaniak.ch/cappfm-96.mp3
+#EXTINF:-1,Capp FM
+http://cappfm.ice.infomaniak.ch/cappfm-96.mp3?n=45c056ab111ce554dc13
 #EXTINF:-1,Favor Radio (Benin)
 https://a10.asurahosting.com:7660/benin.mp3
 #EXTINF:-1,Fraternité FM 96.5 - Benin - Parakou
@@ -41,8 +41,6 @@ https://listen.radioking.com/radio/357802/stream/407221
 https://stream2.svrdedicado.org:7230/stream
 #EXTINF:-1,MEC-Radio
 https://listen.radioking.com/radio/404350/stream/456556
-#EXTINF:-1,ORTB - Radio Bénin
-http://listen.radioking.com/radio/47608/stream/84424
 #EXTINF:-1,ORTB - Radio Parakou
 http://listen.radioking.com/radio/51919/stream/88927
 #EXTINF:-1,ORTB Atlantic FM 92.2 - Benin - Abomey Calavi
@@ -57,10 +55,10 @@ https://listen.radioking.com/radio/47608/stream/84424
 http://uk1.streamingpulse.com:7091/stream
 #EXTINF:-1,Radio Maranatha
 https://listen.radioking.com/radio/128665/stream/168487
-#EXTINF:-1,Radio Parakou
-https://listen.radioking.com/radio/51919/stream/88927
 #EXTINF:-1,Radio RCL
 https://listen.radioking.com/radio/699122/stream/764123
+#EXTINF:-1,Radio Tokpa
+https://www.surfmusic.de/m3u/radio-tokpa-104-3-fm,16625.m3u?n=ad706fd9e2f1be058cca
 #EXTINF:-1,Radio Waka Waka
 https://liveonlineradio.net/file/OffAir.mp3
 #EXTINF:-1,RFI Afrique

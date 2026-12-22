@@ -52,9 +52,9 @@ https://rcavliveaudio.akamaized.net/hls/live/2006635/P-2QMTL0_MTL/adaptive_192/m
 #EXTINF:-1,1 classic  - 128 - The United States Of America - classic
 https://d141.rndfnk.com/ard/wdr/1live/live/mp3/128/stream.mp3?cid=01FBRZTS1K1TCD4KA2YZ1ND8X3&sid=3LGg6r8ZuLj3HQvfQnMGsZ6JQ4T&token=KZnNe28znsS3h7sYz0a8I8IcRhoMISeNDkvj4y9x8hw&tvf=RUy6AIpl4hhkMTQxLnJuZGZuay5jb20
 #EXTINF:-1,1 Pure Alternative Radio
-https://kathy.torontocast.com:2475/stream
-#EXTINF:-1,1 Pure Alternative Radio
 http://kathy.torontocast.com:2470/stream
+#EXTINF:-1,1 Pure Alternative Radio
+https://kathy.torontocast.com:2475/stream
 #EXTINF:-1,1-Boss Radio 66 - 63 - The United States Of America - 60s - oldies
 https://streaming.exclusive.radio/er/thinlizzy/icecast.audio
 #EXTINF:-1,1.FM Y2K Radio (2000s) - 192 - Switzerland - 2000 - 2000's - 2000s - decades - early 2000s - y2k
@@ -63,10 +63,10 @@ https://cast.mediaonline.net.ua/avtoradio
 https://strw3.openstream.co/1220?aw_0_1st.collectionid%3D4240%26stationId%3D4240%26publisherId%3D1244%26k%3D1793085292
 #EXTINF:-1,100 GREATEST OF THE 80'S - 192 - Canada - 1980's - 80s - 80s radio - 80s rock - the best decade 80s radio around. - the best of 80's
 https://maggie.torontocast.com:2020/stream/100greatestofthe80s
-#EXTINF:-1,100 GREATEST OF THE 80s
-https://maggie.torontocast.com:8064/stream
 #EXTINF:-1,100 GREATEST OF THE 80S
 https://maggie.torontocast.com:2020/stream/100greatestofthe80s?n=ddc20572559cd1979485
+#EXTINF:-1,100 GREATEST OF THE 80s
+https://maggie.torontocast.com:8064/stream
 #EXTINF:-1,100 Hip Hop and RNB FM (Official) - 128 - The United States Of America - hip-hop - rap hiphop rnb - ridwan - rnb
 https://streaming.shoutcast.com/100-hip-hop-and-rnb-fm
 #EXTINF:-1,100.3 big - 24 - The United States Of America - classic rock
@@ -81,16 +81,12 @@ https://uksoutha.streaming.broadcast.radio/home?1721747577077=
 https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/5c8d6406f98fbf269f57c82c?aid=5c58a34e176c2c0813b22e4b&pid=RUD0r4q8f9ftqRsdUmVoRYYUGLrmKhXz&sid=eoOc8Vb8eqUGWLZjieMqIkDeHC7e7tZV&uid=Yrr1Ar0yLVV54e2f7sj5yx8CdoS6nwN1&es=us-b4-p-e-jn18-audio.cdn.mdstrm.com&ote=1793172049588&ot=3vjKkuaNYLAWHVq5XtK_nw&proto=https&pz=us&cP=128000&awCollectionId=5c58a34e176c2c0813b22e4b&liveId=5c8d6406f98fbf269f57c82c&listenerId=Yrr1Ar0yLVV54e2f7sj5yx8CdoS6nwN1
 #EXTINF:-1,100% COVERS LOUNGE
 https://az1.mediacp.eu/listen/100coverslounge/radio.mp3
-#EXTINF:-1,100% Radio - Carcassonne - 128 - France -
-http://100radio-carcassonne.ice.infomaniak.ch/100radio-carcassonne-128.mp3
 #EXTINF:-1,100% Radio Carcassonne - 128 - France - hot adult contemporary - pop
 https://100radio-carcassonne.ice.infomaniak.ch/100radio-carcassonne-128.mp3
 #EXTINF:-1,101 Hamilton Radio
 https://strw3.openstream.co/818?aw_0_1st.collectionid%3D3609%26stationId%3D3609%26publisherId%3D842%26k%3D1726132635
 #EXTINF:-1,101.1 Big FM
 https://live.leanstream.co/CIQBFM
-#EXTINF:-1,101.1 More FM
-https://ais-sa1.streamon.fm/7133_48k.aac
 #EXTINF:-1,101.7 The One
 https://live.leanstream.co/CKNXFM-MP3?tunein
 #EXTINF:-1,101.9 ROCK
@@ -117,10 +113,6 @@ http://master.shoutcast.com:8000/104-4-radio-
 http://162.244.80.106:11583/markfm.aac
 #EXTINF:-1,104.7 2Day FM
 https://vistaradio.streamb.live/SB00091
-#EXTINF:-1,104.7 Heart FM
-https://ais-sa1.streamon.fm/7135_48k.aac
-#EXTINF:-1,105.1 The River
-https://ais-sa1.streamon.fm/7258_48k.aac
 #EXTINF:-1,105.5 HITS FM
 https://music.wixstatic.com/mp3/cdbd5a_54dce566619a4c31bdf10b6a2fa0eb5b.mp3
 #EXTINF:-1,105.9 Shine FM
@@ -186,9 +178,9 @@ http://usa7.fastcast4u.com:5868/;
 #EXTINF:-1,570 News Kitchener
 https://rogers-hls.leanstream.co/rogers/kit570.stream/playlist.m3u8?n=5d9e04a79822cb05e742
 #EXTINF:-1,580 CFRA News Talk Radio
-https://15693.live.streamtheworld.com/CFRAAMAAC_SC
-#EXTINF:-1,580 CFRA News Talk Radio
 https://14543.live.streamtheworld.com/CFRAAMAAC_SC
+#EXTINF:-1,580 CFRA News Talk Radio
+https://15693.live.streamtheworld.com/CFRAAMAAC_SC
 #EXTINF:-1,590 CJCW
 https://mbsradio.leanstream.co/CJCWAM-MP3
 #EXTINF:-1,6.90 RADIO ROMANTICAS - 0 - Colombia - amor - baladas en español - musica romantica - oldies
@@ -246,9 +238,9 @@ http://regiocast.streamabc.net/regc-80s80smaxis2114493-mp3-192-5359027?sABC=6549
 #EXTINF:-1,80s80s Neo - 0 - Germany - 80s - 80s stars - 80s style - current bands - decades - new music - remixes
 https://regiocast.streamabc.net/regc-80s80sdinnerparty6359900-mp3-192-9622069?sABC=6575s5ro%230%23no3p736o0qs80nno0o57916n3rn3s114%23fgernzf.80f80f.qr&aw 0 1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;skey:1702229483
 #EXTINF:-1,829 Radio
-https://samcloud.spacial.com/api/listen?sid=72150&rid=284153&f=mp3,any&br=128000,any&m=m3u&t=ssl
-#EXTINF:-1,829 Radio
 https://15113.live.streamtheworld.com/SAM06AAC018_SC
+#EXTINF:-1,829 Radio
+https://samcloud.spacial.com/api/listen?sid=72150&rid=284153&f=mp3,any&br=128000,any&m=m3u&t=ssl
 #EXTINF:-1,829 Radio Greek
 https://samcloud.spacial.com/api/listen?sid=83462&rid=284154&f=mp3,any&br=128000,any&m=m3u&t=ssl
 #EXTINF:-1,829 Radio Indie
@@ -291,8 +283,6 @@ https://stream2.statsradio.com:8154/stream.m3u?n=4be04ff326074821a8f1
 https://cast10.plugstreaming.com:2000/sslstream/famseattle
 #EXTINF:-1,93.7 K Country
 https://torres-media.streamb.live/SB00191?starttime=1692206600?n=9f2994557cc80bdd64c2
-#EXTINF:-1,94,5 Unique FM
-http://stream2.statsradio.com:8038/stream
 #EXTINF:-1,94.3 CKSY
 https://live.leanstream.co/CKSYFM
 #EXTINF:-1,94.3 CKSY
@@ -326,9 +316,9 @@ https://c16.radioboss.fm:18115/stream?icecast
 #EXTINF:-1,98 Rock - 56 - The United States Of America - rock
 https://stm41.stmsrv.com:16614/stream?type=http&nocache=1897905694
 #EXTINF:-1,98,5 FM
-https://29321.live.streamtheworld.com/CHMPFMAAC/HLS/playlist.m3u8?dist=onlineradiobox
-#EXTINF:-1,98,5 FM
 https://29320.live.streamtheworld.com/CHMPFMAAC.aac?dist=cogecomedia-mytuner
+#EXTINF:-1,98,5 FM
+https://29321.live.streamtheworld.com/CHMPFMAAC/HLS/playlist.m3u8?dist=onlineradiobox
 #EXTINF:-1,98.1 2day FM
 https://vistaradio.streamb.live/SB00094
 #EXTINF:-1,98.1 KBEAR - 128 - The United States Of America -
@@ -343,8 +333,6 @@ https://stream2.statsradio.com:8150/stream?n=7088ce68bdcd7e2f1915
 https://29308.live.streamtheworld.com/CHMPFMAAC.aac
 #EXTINF:-1,98.9 The Bridge - 48 - The United States Of America - urban contemporary
 https://radio12.shoutcast.net.au:2020/stream/8012
-#EXTINF:-1,989 XFM
-https://edge.mixlr.com/channel/zwjte
 #EXTINF:-1,99.7 The River
 https://vistaradio.streamb.live/SB00078
 #EXTINF:-1,99.9 KISW - The Rock of Seattle - 128 - The United States Of America - classic metal - classic rock - metal - rock
@@ -369,10 +357,10 @@ http://eu2.fastcast4u.com:3330/1/
 https://caster05.streampakket.com/proxy/8321/stream
 #EXTINF:-1,A Tribal Smile - 128 - The United States Of America -
 https://impoid.radioca.st/;
-#EXTINF:-1,A9Radio
-https://a9radio1-a9media.radioca.st/stream
 #EXTINF:-1,A9RADIO
 http://195.154.217.103:8175/
+#EXTINF:-1,A9Radio
+https://a9radio1-a9media.radioca.st/stream
 #EXTINF:-1,ABC 106.5MHz FM Mount Isa QLD Northwest Queensland Local Radio - 0 - Australia - contemporary - current affairs - local radio - news - sport - weather
 https://streaming.abc-cdn.net.au/audio/hls/localnorthwest.m3u8
 #EXTINF:-1,ABC 540kHz AM Longreach QLD Western Queensland Local Radio 20220701 - 0 - Australia - community - contemporary - current affairs - local radio - news - sport - weather
@@ -411,10 +399,6 @@ http://quincy.torontocast.com:2920/stream?n=c8c37f4000f23b376334
 https://usa19.fastcast4u.com/adeem
 #EXTINF:-1,Adoration from Family Life - 128 - The United States Of America - christian - christian contemporary - praise
 https://stream.deegay.fm/deegay3.mp3?id=Oa9irZz5Qm&FLID=1&aw 0 req.gdpr=true&listenerid=79ac2cc9cb7616aca4d7286d94dd9291&awparams=companionAds%3Atrue
-#EXTINF:-1,Adrian Boult - Classical Radio - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/cradrianboult/icecast.audio
-#EXTINF:-1,Africa N°1 - 128 - France -
-http://african1paris.ice.infomaniak.ch/african1paris-128.mp3
 #EXTINF:-1,Africa N°1 - 64 - France -
 http://african1paris.ice.infomaniak.ch/african1paris-64.mp3
 #EXTINF:-1,Africa Radio Abidjan - 96 - Coted Ivoire - african - news - pop
@@ -452,17 +436,15 @@ http://centova.radioservers.biz:2199/tunein/alltimehitsradio.pls?n=99e1249542a99
 #EXTINF:-1,All4Music A4M1
 http://cast1.torontocast.com:3710/stream
 #EXTINF:-1,Allsound Radio
-https://kathy.torontocast.com:2495/stream?listening-from-radio-garden=1660889480
-#EXTINF:-1,Allsound Radio
 https://kathy.torontocast.com:2495/stream
+#EXTINF:-1,Allsound Radio
+https://kathy.torontocast.com:2495/stream?listening-from-radio-garden=1660889480
 #EXTINF:-1,Alpicat Ràdio - 128 - Spain - alpicat
 https://streaming.enacast.com/alpicatradio128.mp3
 #EXTINF:-1,ALT 103.7 - Dallas - 128 - The United States Of America - alternative - alternative rock
 http://44.202.70.162/audacy-kvilfmaac-imc?session-id=da466b0fa907950804895ef7a844b3f8
 #EXTINF:-1,ALT Nation - 24 - The United States Of America - alternative - alternative rock - rock
 https://jenny.torontocast.com:8050/stream
-#EXTINF:-1,ALT-80
-http://jenny.torontocast.com:8050/stream
 #EXTINF:-1,ALT/80
 http://jenny.torontocast.com:8050
 #EXTINF:-1,ALT2K - 24 - The United States Of America - 2000s - alternative - hits
@@ -623,8 +605,6 @@ https://rcavliveaudio.akamaized.net/hls/live/2006987/M-7QRIM0_RIM/master.m3u8?n=
 https://uksoutha.streaming.broadcast.radio/bathhr
 #EXTINF:-1,Batı Radyo - 64 - Türkiye - classical
 https://br.lucasmultimedia.com/stream.ogg
-#EXTINF:-1,Bavarian Radio Symphony Orchestra - 0 - The United Arab Emirates - classical
-https://drive.uber.radio/uber/crbavarianradioorchestra/icecast.audio
 #EXTINF:-1,Bay County Scanner - 16 - The United States Of America -
 http://feeds.baycountyscanner.org:8010/scanner.mp3.m3u
 #EXTINF:-1,Bay of Islands Radio - CKVB
@@ -688,9 +668,9 @@ https://panel.radiocaleasprecer.com/radio/8010/radio.mp3
 #EXTINF:-1,Big 102.5 Hd2 Ckit-db
 http://162.244.80.106:11339/stream
 #EXTINF:-1,Big 97.5
-https://live.leanstream.co/CJKRFM-MP3?tunein
-#EXTINF:-1,Big 97.5
 https://live.leanstream.co/CJKRFM-MP3?radioly
+#EXTINF:-1,Big 97.5
+https://live.leanstream.co/CJKRFM-MP3?tunein
 #EXTINF:-1,Big Land
 https://newcap.leanstream.co/CFLNFM-MP3
 #EXTINF:-1,Bigfoot Legends WWCH 94.1-101.3 - 32 - The United States Of America - clarion - classic country - dubois - wwch
@@ -795,120 +775,18 @@ http://bytefm.stream18.radiohost.de/bytefm-hamburg_mp3-128?addradio&upd-meta&upd
 https://newcap.leanstream.co/CJMOFM?args=3rdparty_02&uid=d2ed5f88-3673-405c-8a36-626f94de66e0
 #EXTINF:-1,c- tv coptic chanl - 0 - Egypt - classical
 https://s45.myradiostream.com:18304/;?type=http&nocache=1728303081?0.29796721986116603
-#EXTINF:-1,C.R - Joan Sutherland - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crjoansutherland/icecast.audio
-#EXTINF:-1,C.R - London Symphony Orchestra - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crlso/icecast.audio
-#EXTINF:-1,C.R - Mozart - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crmozart/icecast.audio
-#EXTINF:-1,C.R - Vladimir Horovitz - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crvladamirhorowitz/icecast.audio
-#EXTINF:-1,C.R. - André Rieu  - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crandrerieu/icecast.audio
-#EXTINF:-1,C.R. - Andres Segovia  - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crandressegovia/icecast.audio
-#EXTINF:-1,C.R. - Arturo Toscanini - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crarturotoscanini/icecast.audio
 #EXTINF:-1,C.R. - Bavarian Radio Symphony Orchestra - 0 - The United Arab Emirates - classical
 http://drive.uber.radio/uber/crbavarianradioorchestra/icecast.audio
 #EXTINF:-1,C.R. - Berlin Philarmonic - 0 - The United Arab Emirates - classical
 http://drive.uber.radio/uber/crberlinphilharmonic/icecast.audio
-#EXTINF:-1,C.R. - Brahms - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crbrahms/icecast.audio
-#EXTINF:-1,C.R. - Bryn Terfel - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crbrynterfel/icecast.audio
-#EXTINF:-1,C.R. - Calm - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crcalm/icecast.audio
-#EXTINF:-1,C.R. - Chicago Symphony Orchestra  - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crchicagosymphonyorchestra/icecast.audio
-#EXTINF:-1,C.R. - Chopin - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crchopin/icecast.audio
-#EXTINF:-1,C.R. - Cleveland Orchestra  - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crclevelandorchestra/icecast.audio
-#EXTINF:-1,C.R. - Colin Davis - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crcolindavis/icecast.audio
-#EXTINF:-1,C.R. - Debussy - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crdebussy/icecast.audio
-#EXTINF:-1,C.R. - Essential Classics - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/cressentialclassics/icecast.audio
-#EXTINF:-1,C.R. - Handel - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crhandel/icecast.audio
-#EXTINF:-1,C.R. - Herbert Von Karajan - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crherbertvonkarajan/icecast.audio
 #EXTINF:-1,C.R. - J.S. Bach - 0 - The United Arab Emirates - classical
 http://drive.uber.radio/uber/crjsbach/icecast.audio
-#EXTINF:-1,C.R. - Jacqueline Du Pre  - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crjacquelinedurpre/icecast.audio
-#EXTINF:-1,C.R. - John Williams  - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crjohnwilliams/icecast.audio
-#EXTINF:-1,C.R. - John Williams  (Guitarist) - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crjohnwilliamsguitarist/icecast.audio
-#EXTINF:-1,C.R. - Jose Carreras  - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crjosevarreras/icecast.audio
-#EXTINF:-1,C.R. - Julian Bream - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crjulianbream/icecast.audio
-#EXTINF:-1,C.R. - Julian Lloyd Webber - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crjulianlloydwebber/icecast.audio
-#EXTINF:-1,C.R. - Katherine Jenkins - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crkatherinejenkins/icecast.audio
-#EXTINF:-1,C.R. - Kiri Te Kanawa - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crkiritekanawa/icecast.audio
-#EXTINF:-1,C.R. - Lang Lang - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crlanglang/icecast.audio
 #EXTINF:-1,C.R. - Liszt - 0 - The United Arab Emirates - classical
 http://drive.uber.radio/uber/crliszt/icecast.audio
-#EXTINF:-1,C.R. - Lorin Maazel - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crlorinmaazel/icecast.audio
-#EXTINF:-1,C.R. - Luciano Pavarotti - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crlucianopavarotti/icecast.audio
-#EXTINF:-1,C.R. - Malcolm Sargent - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crmalcolmsargent/icecast.audio
-#EXTINF:-1,C.R. - Maria Callas - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crmariacallas/icecast.audio
-#EXTINF:-1,C.R. - Marin Alsop - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crmarinalsop/icecast.audio
-#EXTINF:-1,C.R. - Monserrat Caballe - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crmonserratcaballe/icecast.audio
-#EXTINF:-1,C.R. - Nadia Boulanger - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crnadiaboulanger/icecast.audio
-#EXTINF:-1,C.R. - New Release - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crnewreleases/icecast.audio
-#EXTINF:-1,C.R. - Nigel Kennedy - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crnigelkennedy/icecast.audio
-#EXTINF:-1,C.R. - Placido Domingo - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crplacidodomingo/icecast.audio
-#EXTINF:-1,C.R. - Ralph Vaugham Williams - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crralphvaughanwilliams/icecast.audio
-#EXTINF:-1,C.R. - Ravel - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crravel/icecast.audio
 #EXTINF:-1,C.R. - Royal Concert Orchestra of Netherlands - 0 - The United Arab Emirates - classical
 http://drive.uber.radio/uber/crrcon/icecast.audio
-#EXTINF:-1,C.R. - Schubert - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crschubert/icecast.audio
-#EXTINF:-1,C.R. - Shostakovich - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crshostakovich/icecast.audio
-#EXTINF:-1,C.R. - Sibelius - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crsibelius/icecast.audio
 #EXTINF:-1,C.R. - Simon Rattle - 0 - The United Arab Emirates - classical
 https://drive.uber.radio/uber/crsimonrattle/icecast.audio
-#EXTINF:-1,C.R. - Strauss - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crstrauss/icecast.audio
-#EXTINF:-1,C.R. - Stravinsky - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crstravinsky/icecast.audio
-#EXTINF:-1,C.R. - Tchaikovsky  - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crtchaikovsky/icecast.audio
-#EXTINF:-1,C.R. - Vanessa Mae - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crvanessamae/icecast.audio
-#EXTINF:-1,C.R. - Verdi - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crverdi/icecast.audio
-#EXTINF:-1,C.R. - Vienna Philarmonic Orchestra - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crviennaphilharmonic/icecast.audio
-#EXTINF:-1,C.R. - Vivaldi - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crvivaldi/icecast.audio
-#EXTINF:-1,C.R. - Wagner - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crwagner/icecast.audio
-#EXTINF:-1,C.R. - Yehudi Menuin  - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/cryehudimenuin/icecast.audio
 #EXTINF:-1,C95
 https://rawlco.leanstream.co/CFMCFM?args=web_01
 #EXTINF:-1,C97.7
@@ -1057,8 +935,6 @@ http://streams.calmradio.com:4328/stream
 http://streams.calmradio.com:5328/stream
 #EXTINF:-1,CalmRadio.com - Jazz Piano
 https://streams.calmradio.com:30728/stream/1/
-#EXTINF:-1,CalmRadio.com - Jazz Piano
-http://streams.calmradio.com:30728/stream/1/
 #EXTINF:-1,CalmRadio.com - Lute
 http://streams.calmradio.com:12728/stream
 #EXTINF:-1,CalmRadio.com - Mantra
@@ -1115,8 +991,6 @@ https://cast.redewt.net:9825/stream
 https://noar.capinzalfm.com.br/capinzalfm.mp3
 #EXTINF:-1,CAPITAL 92.9 FM - 0 - Bolivarian Republic Of Venezuela - entretenimiento - music - música en español - popular - salsa - vallenato
 https://icecast.thisisdax.com/CapitalDanceMP3
-#EXTINF:-1,capital fm  - 64 - Brazil - sertanejo
-http://capitalfm.cloudrad.io/stream
 #EXTINF:-1,Capital Public Radio Classical - 96 - The United States Of America - classical - public radio
 http://playerservices.streamtheworld.com/m3u/ClassicalStream.m3u
 #EXTINF:-1,Capital Public Radio News (KXJZ -  KKTO -  KUOP -  KQNC) - 96 - The United States Of America - news - npr - public radio
@@ -1411,8 +1285,6 @@ http://s41.myradiostream.com:29922/listen.mp3?n=b72f8b8a6eecefacc3cb
 http://198.162.21.84:8002/?n=f9ace8d2d5b68827a8a9
 #EXTINF:-1,CFCA-FM 105.3 Kool FM
 https://26223.live.streamtheworld.com/CFCAFMAAC_SC
-#EXTINF:-1,CFCB 570 AM
-https://newcap.leanstream.co/CFCBAM
 #EXTINF:-1,CFCB 570 Corner Brook -  NL - 57 - Canada - commercial - corner brook - local news - vocm network
 http://newcap.leanstream.co/CFCBAM
 #EXTINF:-1,CFCB 570 Corner Brook, NL
@@ -1464,9 +1336,9 @@ https://rogers-hls.leanstream.co/rogers/cal660.stream/playlist.m3u8?n=318ecaf66c
 #EXTINF:-1,CFGE-FM Rhythme 93.7 & 98.1 Sherbrooke, QC & Magog, QC
 https://26353.live.streamtheworld.com/CFGEFMAAC/HLS/playlist.m3u8?n=512bee0511c35fe69dc9
 #EXTINF:-1,CFGO - TSN 1200 Ottawa
-https://20593.live.streamtheworld.com/CFGOAMAAC_SC
-#EXTINF:-1,CFGO - TSN 1200 Ottawa
 https://14133.live.streamtheworld.com/CFGOAMAAC_SC
+#EXTINF:-1,CFGO - TSN 1200 Ottawa
+https://20593.live.streamtheworld.com/CFGOAMAAC_SC
 #EXTINF:-1,CFGO TSN 1200 Ottawa, ON
 https://provisioning.streamtheworld.com/pls/CFGOAMAAC.pls?n=bebfa1bb461ea1f3eadb
 #EXTINF:-1,CFGP 97.7 Rock Grande Prairie, AB
@@ -1478,9 +1350,9 @@ http://live.leanstream.co/CFGQFM-MP3?n=fb9f242a5405d77500d2
 #EXTINF:-1,CFGQ 107.3 QR Calgary 107 & 770 Calgary, AB
 http://live.leanstream.co/CFGQFM-MP3?n=d1176e0eaba0dffbeef4
 #EXTINF:-1,CFGQ-FM Q107
-https://live.leanstream.co/CFGQFM-MP3
-#EXTINF:-1,CFGQ-FM Q107
 https://live.leanstream.co/CFGQFM
+#EXTINF:-1,CFGQ-FM Q107
+https://live.leanstream.co/CFGQFM-MP3
 #EXTINF:-1,CFGT Planete 104.5 Alma, QC
 https://14833.live.streamtheworld.com/CFGTFMAAC.aac?n=6f0155cbc640c8fc779a
 #EXTINF:-1,CFGW 94.1 Fox FM Yorkton, SK
@@ -1580,8 +1452,6 @@ http://cfnjzp.mine.nu:9700/
 #EXTINF:-1,CFNJ 99.1 Saint-Gabriel-de-Brandon, QC
 http://cfnjzp.mine.nu:9700/?n=b673ac173c7576e2541f
 #EXTINF:-1,CFNO
-https://ais-sa1.streamon.fm/7032_32k.aac
-#EXTINF:-1,CFNO
 https://ais-sa1.streamon.fm/7032_32k.aac/playlist.m3u8
 #EXTINF:-1,CFNO 93.1 Marathon, ON
 http://ais-sa1.streamon.fm/7032_32k.aac
@@ -1610,9 +1480,9 @@ http://live.leanstream.co/CFPLAM-MP3?n=641937dc990e7ac5b684
 #EXTINF:-1,CFPL-FM 95.9 FM96 London, ON
 http://live.leanstream.co/CFPLFM-MP3?n=6e9ec8199359b9294e7d
 #EXTINF:-1,CFPL-FM FM96
-https://live.leanstream.co/CFPLFM?args=dplayer&type=.flv&uid=2ea6100a-cbdf-4a92-ac0f-cb85d0b15c7f
-#EXTINF:-1,CFPL-FM FM96
 https://live.leanstream.co/CFPLFM-MP3
+#EXTINF:-1,CFPL-FM FM96
+https://live.leanstream.co/CFPLFM?args=dplayer&type=.flv&uid=2ea6100a-cbdf-4a92-ac0f-cb85d0b15c7f
 #EXTINF:-1,CFPS 97.9 98 The Beach Port Elgin, ON
 http://bayshore.leanstream.co/CFPSFM?n=fbd214df3109186279d6
 #EXTINF:-1,CFPS-FM 97.9 The Bruce Port Elgin, ON MP3 Stream
@@ -1630,9 +1500,9 @@ https://provisioning.streamtheworld.com/pls/CFRAAMAAC.pls?n=60c4b65962d95b740db9
 #EXTINF:-1,CFRB News/Talk 1010 Toronto, ON
 https://provisioning.streamtheworld.com/pls/CFRBAMAAC.pls?n=71140f4e14324c708b0a
 #EXTINF:-1,CFRB Newstalk 1010
-https://29324.live.streamtheworld.com/CFRBAMAAC_SC
-#EXTINF:-1,CFRB Newstalk 1010
 https://14223.live.streamtheworld.com/CFRBAMAAC_SC
+#EXTINF:-1,CFRB Newstalk 1010
+https://29324.live.streamtheworld.com/CFRBAMAAC_SC
 #EXTINF:-1,CFRC 101.9
 https://audio-edge-qse4n.yyz.g.radiomast.io/e5ebc530-289b-4105-9840-364a792d625f
 #EXTINF:-1,CFRC 101.9 Queens University Kingston, ON
@@ -1655,8 +1525,6 @@ https://sboucher.radioca.st/stream?n=019c3fe0ebb8dc2d3413
 http://listen-coopradio.sharp-stream.com/coopradio.mp3
 #EXTINF:-1,CFRO Vancouver Cooperative Radio
 https://listen-coopradio.sharp-stream.com/coopradio.mp3?n=1056b1249ea7f63e2407
-#EXTINF:-1,CFRO-FM Co-op Radio
-https://listen-coopradio.sharp-stream.com/coopradio.mp3
 #EXTINF:-1,CFRQ 104.3 Q104 Halifax,NS
 http://newcap.leanstream.co/CFRQFM?n=6a0d65eaec0a14cac065
 #EXTINF:-1,CFRQ-FM Q104
@@ -1707,8 +1575,6 @@ http://northumberland.serverroom.net:8850/
 http://newcap.leanstream.co/CFXEFM
 #EXTINF:-1,CFXE 94.3 Real Country West Edson, AB
 http://newcap.leanstream.co/CFXEFM?n=9b046d2b9e82e3d63105
-#EXTINF:-1,CFXE Real Country West
-https://newcap.leanstream.co/CFXEFM
 #EXTINF:-1,CFXJ 93.5 The Move Toronto, ON
 http://newcap.leanstream.co/CFXJFM?n=82a6f09e002c99a65949
 #EXTINF:-1,CFXJ 93.5 Today Radio Toronto, ON
@@ -1743,8 +1609,6 @@ https://18853.live.streamtheworld.com/CFXYFMAAC_SC
 https://bhs-live3-ais-relay1.leanstream.co/goldenwest/CFYMAM.stream/playlist.m3u8?n=92b302e792cf6805a3aa
 #EXTINF:-1,CFYX-FM 93.3 Rimouski, QC
 http://stream.statsradio.com:8048/stream?n=187ac6a7a9409bcb31aa
-#EXTINF:-1,Cfyx93
-https://stream.statsradio.com:8048/stream
 #EXTINF:-1,CFZN-FM 93.5 Moose FM Haliburton, ON
 https://vistaradio.streamb.live/SB00113?n=fa64b1e1b8e80e08b727
 #EXTINF:-1,CFZZ Boom FM 104.1
@@ -2010,19 +1874,15 @@ https://shoutcast.christianrock.net/stream/5/
 #EXTINF:-1,ChristianCountryGospel.Net - 128 - The United States Of America -
 http://eu1.fastcast4u.com:9326/stream
 #EXTINF:-1,Christmas Radio
-https://edg1-iad-gold.streamguys1.com/christmasradio
-#EXTINF:-1,Christmas Radio
 http://s7.viastreaming.net:7000/
+#EXTINF:-1,Christmas Radio
+https://edg1-iad-gold.streamguys1.com/christmasradio
 #EXTINF:-1,Christmas Songs Radio
 https://cheetah.streemlion.com:1050/stream
-#EXTINF:-1,Christmas Songs Radio
-https://cheetah.streemlion.com:1050/stream#.mp3?n=2c96c66d91101051a980
 #EXTINF:-1,CHRK "Giant 101.9" Sydney -  NS - 135 - Canada - cape breton - contemporary hits - hot adult contemporary - sydney
 http://newcap.leanstream.co/CHRKFM
 #EXTINF:-1,CHRK Giant 101.9 Sydney, NS
 http://newcap.leanstream.co/CHRKFM?n=2f64b9e0f30d20d3c1fe
-#EXTINF:-1,CHRK-FM 101.9 The Giant
-https://newcap.leanstream.co/CHRKFM
 #EXTINF:-1,CHRK-FM Hot 101.9 - Sydney, NS
 http://newcap.leanstream.co/CHRKFM?n=5653f6d89ddfa05a8b6c
 #EXTINF:-1,CHRM-FM Plaisir105.3  Matane, QC
@@ -2067,8 +1927,6 @@ https://provisioning.streamtheworld.com/pls/CHTGFMAAC.pls?n=b4f2ef61d495dcfa5629
 http://newcap.leanstream.co/CHTNFM?n=efffb9efa92c1a7d3389
 #EXTINF:-1,CHTN-FM Ocean 100
 https://newcap.leanstream.co/CHTNFM-MP3
-#EXTINF:-1,CHTN-FM Ocean 100
-https://newcap.leanstream.co/CHTNFM
 #EXTINF:-1,CHTT KISS 103.1 Victoria, BC
 https://rogers-hls.leanstream.co/rogers/vic1031.stream/playlist.m3u8?n=4d708148865c296ee2f3
 #EXTINF:-1,CHTZ-FM 97.7 HTZ (CA Only)
@@ -2197,8 +2055,6 @@ http://newcap.leanstream.co/CIHIFM
 http://newcap.leanstream.co/CIHIFM?n=1dd7fcf4945b70575158
 #EXTINF:-1,CIHI-FM Rewind 93.1 - Fredericton, NB
 http://newcap.leanstream.co/CIHIFM?n=e44c78fb4e77a4a02af9
-#EXTINF:-1,CIHI-FM Up! 93.1
-https://newcap.leanstream.co/CIHIFM
 #EXTINF:-1,CIHO Charlevoix 96.3 Saint-Hilarion, QC
 http://stream.cloudmjs.com:8000/ciho.mp3?n=cd1a42089fdbac475175
 #EXTINF:-1,CIHO FM 96,3
@@ -2337,8 +2193,6 @@ http://newcap.leanstream.co/CIRKFM
 https://ice66.securenetsystems.net/CIRF?n=8c1e59802f114ecd3c40
 #EXTINF:-1,CIRK 97.3 K-97 Edmonton, AB
 http://newcap.leanstream.co/CIRKFM?n=17df372883b839d57824
-#EXTINF:-1,CIRK K-97 Classic Rock
-https://newcap.leanstream.co/CIRKFM
 #EXTINF:-1,CIRV 88.9 Toronto, ON
 http://ice5.securenetsystems.net/CIRV?n=765bf18ce5839b8d653f
 #EXTINF:-1,CIRV Red FM
@@ -2459,8 +2313,6 @@ https://rawlco.leanstream.co/CIZLFM
 http://newcap.leanstream.co/CIZZFM?n=785d84f72fd34fb633b2
 #EXTINF:-1,CIZZ-FM Z 98.9
 http://newcap.leanstream.co/CIZZFM?n=0f6988d75f667c99ca93
-#EXTINF:-1,CIZZ-FM Zed 98.9 FM
-https://newcap.leanstream.co/CIZZFM
 #EXTINF:-1,CJAB-FM Energie Saguenay-Lac-Saint-Jean 94.5  Saguenay, QC
 https://provisioning.streamtheworld.com/pls/CJABFMAAC.pls?n=8d58ad8858494050e528
 #EXTINF:-1,CJAD 800
@@ -2662,9 +2514,9 @@ http://usa2.fastcast4u.com:3264/stream?n=8527e183c5a442ed6686
 #EXTINF:-1,CJMQ-FM the QUBE 88.9
 http://the.radioservers.biz:9996/
 #EXTINF:-1,CJMR 1320
-https://18863.live.streamtheworld.com/CJMRAMAAC.aac
-#EXTINF:-1,CJMR 1320
 https://18863.live.streamtheworld.com/CJMRAM_SC
+#EXTINF:-1,CJMR 1320
+https://18863.live.streamtheworld.com/CJMRAMAAC.aac
 #EXTINF:-1,CJMR 1320 Mississauga, ON
 https://provisioning.streamtheworld.com/pls/CJMRAMAAC.pls?n=9fb8e5cd29550a6f3350
 #EXTINF:-1,CJMV Énergie Abitibi 102.7
@@ -2751,8 +2603,6 @@ https://rogers-hls.leanstream.co/rogers/let1067.stream/playlist.m3u8?n=46e187c76
 https://shinefm.streamguys1.com/cjry?n=ff466e7be907b4ad966b
 #EXTINF:-1,CJSD 94.3 Rock 94 Thunder Bay, ON
 http://ais-sa1.streamon.fm/7097_32k.aac
-#EXTINF:-1,CJSE
-https://stream2.statsradio.com:8008/stream
 #EXTINF:-1,CJSE 89.5 Country 89 Shediac, NB
 http://stream2.statsradio.com:8008/stream?n=d4a58be3d5c0c214b83a
 #EXTINF:-1,CJSE Radio Beauséjour
@@ -2771,8 +2621,6 @@ http://stream.statsradio.com:8032/stream
 https://live.leanstream.co/CJWFFM?type=.flv
 #EXTINF:-1,CJSP/CJWF Windsors Country 95.9 & 92.7 Leamington, ON
 http://live.leanstream.co/CJWFFM?n=d89a12cd6e12ceb380f1
-#EXTINF:-1,CJSR
-https://ais-sa1.streamon.fm/7093_24k.aac
 #EXTINF:-1,CJSR 88.5 University of Alberta, Edmonton, AB
 http://ais-sa1.streamon.fm/7093_24k.aac
 #EXTINF:-1,CJSS Boom 101.9 FM
@@ -2850,9 +2698,9 @@ https://mbsradio.leanstream.co/CJYCFM-MP3?n=6f7a1b5862bc18a07dca
 #EXTINF:-1,CJYC-FM Kool 98
 https://mbsradio.leanstream.co/CJYCFM
 #EXTINF:-1,CJYE-AM Joy 1250
-https://18373.live.streamtheworld.com/JOY1250AAC_SC
-#EXTINF:-1,CJYE-AM Joy 1250
 https://17653.live.streamtheworld.com/JOY1250AAC_SC
+#EXTINF:-1,CJYE-AM Joy 1250
+https://18373.live.streamtheworld.com/JOY1250AAC_SC
 #EXTINF:-1,CJYM 1330
 https://goldenwest.leanstream.co/CJYMAM-MP3?args=tunein_02
 #EXTINF:-1,CJYM 1330 Rosetown, SK
@@ -2870,9 +2718,9 @@ http://s41.myradiostream.com:37436/listen.mp3
 #EXTINF:-1,CKAJ 92.5 & 99.7 Saguenay, QC
 http://stream.statsradio.com:8060/stream?n=b705c893c405a9e8cec3
 #EXTINF:-1,CKAJ-FM
-https://stream.statsradio.com/8060/stream
-#EXTINF:-1,CKAJ-FM
 http://stream.statsradio.com:8060/stream
+#EXTINF:-1,CKAJ-FM
+https://stream.statsradio.com/8060/stream
 #EXTINF:-1,CKAP 100.9 Moose FM Kapuskasing, ON
 https://vistaradio.streamb.live/SB00104?n=e34617bb641c33b616b7
 #EXTINF:-1,CKAP-FM 100.9 Moose FM
@@ -2907,8 +2755,6 @@ http://newcap.leanstream.co/CKCHFM
 http://stream.statsradio.com:8056/stream?n=dcdcfe00ed38baad2bcd
 #EXTINF:-1,CKBN Via 90.5 Saint-Gregoire, QC
 http://stream.statsradio.com:8056/stream?n=179dd06be250f7647464
-#EXTINF:-1,CKBN-FM
-https://stream.statsradio.com:8056/stream
 #EXTINF:-1,CKBN-FM VIA 90.5 FM
 http://stream.statsradio.com:8056/stream
 #EXTINF:-1,CKBT 91.5 The Beat Kitchener, ON
@@ -2933,8 +2779,6 @@ http://live.leanstream.co/CKCBFM-MP3?n=0232f33a281232efca68
 https://live.leanstream.co/CKCBFM
 #EXTINF:-1,CKCH New Country 103.5  Sydney, NS
 http://newcap.leanstream.co/CKCHFM?n=a000d683e7bf326c2443
-#EXTINF:-1,CKCH New Country 103.5 FM
-https://newcap.leanstream.co/CKCHFM
 #EXTINF:-1,CKCK Jack FM 94.5 Regina, SK
 http://rawlco.leanstream.co/CKCKFM?n=10ed283b2f20056d148e
 #EXTINF:-1,CKCK-FM 94.5 Jack FM
@@ -2958,9 +2802,9 @@ https://vistaradio.streamb.live/SB00087?n=fc94139b2ee3b691dd1d
 #EXTINF:-1,CKCW 94.5 K94 Moncton, NB
 http://mbsradio.leanstream.co/CKCWFM-MP3?n=5fe1c6b38fd4d084aab0
 #EXTINF:-1,CKCW K94.5
-https://mbsradio.leanstream.co/CKCWFM-MP3?args=web_01&gdpr=false&uid=32a1f5f4-2014-4f04-ab08-5aeec003f73d&user_hash=3a5F5XrEfEhYdmv9T9KLSNW9KX1mkVkY
-#EXTINF:-1,CKCW K94.5
 https://mbsradio.leanstream.co/CKCWFM-MP3?args=web_01
+#EXTINF:-1,CKCW K94.5
+https://mbsradio.leanstream.co/CKCWFM-MP3?args=web_01&gdpr=false&uid=32a1f5f4-2014-4f04-ab08-5aeec003f73d&user_hash=3a5F5XrEfEhYdmv9T9KLSNW9KX1mkVkY
 #EXTINF:-1,CKDH 101.7 Amherst, NS
 http://mbsradio.leanstream.co/CKDHFM-MP3?n=74c7d4f2111151f60fff
 #EXTINF:-1,CKDJ 107.9
@@ -2979,8 +2823,6 @@ https://26733.live.streamtheworld.com/CKDOFMAAC_SC?dist=radioly
 https://provisioning.streamtheworld.com/pls/CKDOFMAAC.pls?n=d72bdd95053b860f84fc
 #EXTINF:-1,CKDQ 910 CFCW  Drumheller, AB
 http://newcap.leanstream.co/CKDQAM?n=b8460d2eb801f36bc72c
-#EXTINF:-1,CKDQ Q91 Country
-https://newcap.leanstream.co/CKDQAM
 #EXTINF:-1,CKDR
 https://ais-sa1.streamon.fm/7231_128k.aac/playlist.m3u8
 #EXTINF:-1,CKDR-FM  92.7 Dryden, ON
@@ -3085,8 +2927,6 @@ https://newcap.leanstream.co/CKIXFM
 http://newcap.leanstream.co/CKIXFM?n=838ea5561cfb629c8137
 #EXTINF:-1,CKIX-FM Hot 99.1  St. Johns, NL
 http://newcap.leanstream.co/CKIXFM?n=d8e7883d8b559c4379e6
-#EXTINF:-1,CKJM
-https://stream2.statsradio.com:8036/stream
 #EXTINF:-1,CKJM Cooperative Radio Cheticamp 106.1 FM
 http://stream2.statsradio.com:8036/stream
 #EXTINF:-1,CKJM-FM 106.1 Cheticamp, NS
@@ -3187,8 +3027,6 @@ https://localradio.streamb.live/SB00096?n=b2e820d4ac75a26e8205
 http://newcap.leanstream.co/CKMPFM
 #EXTINF:-1,CKMP 90.3 Amp Radio Calgary, AB
 http://newcap.leanstream.co/CKMPFM?n=92e997cec9276deaef90
-#EXTINF:-1,CKMP-FM 90.3 Amp
-https://newcap.leanstream.co/CKMPFM
 #EXTINF:-1,CKMR-FM 104.5 More Country Strathmore, AB
 https://bhs-live2-ais-relay1.leanstream.co/goldenwest/CKMRFM.stream/playlist.m3u8?n=39164fe1bb34611c6dc6
 #EXTINF:-1,CKMW-FM Country 88.9 Winkler, MB
@@ -3259,8 +3097,6 @@ https://mbsradio.leanstream.co/CKPEFM-MP3
 https://vistaradio.streamb.live/SB00111?n=b3436bc83dff55b6457b
 #EXTINF:-1,CKPP Coast 107.9 FM
 https://vistaradio.streamb.live/SB00111
-#EXTINF:-1,CKPR
-https://ais-sa1.streamon.fm/7096_32k.aac
 #EXTINF:-1,CKPR 91.5 Thunder Bay, ON
 http://ais-sa1.streamon.fm/7096_32k.aac
 #EXTINF:-1,CKPW-FM 107.1 Play 107 Edmonton, AB
@@ -3273,8 +3109,6 @@ https://rogers-hls.leanstream.co/rogers/abb1071.stream/playlist.m3u8?n=75bf1d521
 https://rogers-hls.leanstream.co/rogers/abb1071.stream/icy
 #EXTINF:-1,CKQK 105.5 Hot 105 Charlottetown, PE
 http://newcap.leanstream.co/CKQKFM?n=edb972f4bf9188e2d3dc
-#EXTINF:-1,CKQK Hot 105.5 FM
-https://newcap.leanstream.co/CKQKFM
 #EXTINF:-1,CKQK Hot 105.5 FM
 https://newcap.leanstream.co/CKQKFM-MP3
 #EXTINF:-1,CKQR 99.3 FM The Goat Castlegar, BC
@@ -3295,8 +3129,6 @@ https://vin-live2-ais-relay1.leanstream.co/goldenwest/CKRCFM.stream/playlist.m3u
 https://ais-sa1.streamon.fm/7264_64k.aac/playlist.m3u8
 #EXTINF:-1,CKRK K103.7 Kahnawake, QC
 http://stream.statsradio.com:8092/stream?n=99d437d5cf1906b41658
-#EXTINF:-1,CKRM
-https://ais-sa1.streamon.fm/7267_64k.aac
 #EXTINF:-1,CKRM 620 Regina, SK
 http://ais-sa1.streamon.fm/7267_64k.aac
 #EXTINF:-1,CKRP-FM 95.7 Nord Ouest FM Falher, AB
@@ -3315,8 +3147,6 @@ http://live.leanstream.co/CKRYFM-MP3?n=33b39978a40b4ce4ad51
 https://stream2.statsradio.com:8132/stream?n=5c6fd5a0fd5a4aa22170
 #EXTINF:-1,CKRZ FM - live
 https://stream2.statsradio.com:8132/stream?
-#EXTINF:-1,CKSA - Real Country 95.9 FM
-https://newcap.leanstream.co/CKSAFM
 #EXTINF:-1,CKSA 95.9 Real Country Lloydminster, AB
 http://newcap.leanstream.co/CKSAFM?n=115f2f4d07536f961a9b
 #EXTINF:-1,CKSE 106.1 Rock 106 Estevan, SK
@@ -3348,15 +3178,15 @@ http://149.56.234.138:8173/stream?n=fbed12ca13f5e4c1d3fe
 #EXTINF:-1,CKTP The Wolf 95.7 FM
 http://149.56.234.138:8173/stream
 #EXTINF:-1,CKTS 900
-http://149.56.234.138:8085/stream.nsv
-#EXTINF:-1,CKTS 900
 http://149.56.234.138:8085/
+#EXTINF:-1,CKTS 900
+http://149.56.234.138:8085/stream.nsv
 #EXTINF:-1,CKUA
 https://ais-sa1.streamon.fm/7000_64k.mp3?n=a88dc5b2b9f58e925da2
 #EXTINF:-1,CKUA Radio Network
-https://ais-sa1.streamon.fm/7000_48k.aac/playlist.m3u8
-#EXTINF:-1,CKUA Radio Network
 http://ais-sa1.streamon.fm/7000_64k.mp3
+#EXTINF:-1,CKUA Radio Network
+https://ais-sa1.streamon.fm/7000_48k.aac/playlist.m3u8
 #EXTINF:-1,CKUE Cool 95.1 Chatham, ON
 http://live.leanstream.co/CKUEFM?n=2af5c0e14f7e68b0c47e
 #EXTINF:-1,CKUE-FM 100.7 Cool FM
@@ -3450,9 +3280,9 @@ https://17563.live.streamtheworld.com/CKYKFMAAC.aac
 #EXTINF:-1,CKYL 610 YL Country Peace River, AB
 https://provisioning.streamtheworld.com/pls/CKYLFMAAC.pls?n=33162aa75bc42260383a
 #EXTINF:-1,CKYL YL Country
-https://29327.live.streamtheworld.com/CKYLFMAAC_SC
-#EXTINF:-1,CKYL YL Country
 https://18093.live.streamtheworld.com/CKYLFMAAC_SC
+#EXTINF:-1,CKYL YL Country
+https://29327.live.streamtheworld.com/CKYLFMAAC_SC
 #EXTINF:-1,CKYQ Hit Country 95.7 Centre-du-Quebec Plessisville, QC
 https://playerservices.streamtheworld.com/pls/CKYQ_FM.pls?n=56a0701f2b2f6c1b9b9d
 #EXTINF:-1,CKYR RedFM
@@ -3527,8 +3357,6 @@ https://drive.uber.radio/uber/crstravinsky/icecast.audio
 https://drive.uber.radio/uber/crandrerieu/icecast.audio
 #EXTINF:-1,Classical Radio - Andrea Segovia - 0 - The United Arab Emirates - classical guitar
 https://drive.uber.radio/uber/crandressegovia/icecast.audio
-#EXTINF:-1,Classical Radio - Beethoven - 0 - The United Arab Emirates - classical
-https://drive.uber.radio/uber/crbeethoven/icecast.audio
 #EXTINF:-1,Classical Radio - Brahms - 0 - The United Arab Emirates - classical
 https://drive.uber.radio/uber/crbrahms/icecast.audio
 #EXTINF:-1,Classical Radio - CALM - 0 - The United Arab Emirates - relaxing
@@ -3626,11 +3454,11 @@ https://stream.emisorasmusicales.net/listen/comboi/comboi.mp3
 #EXTINF:-1,Complete Music Radio
 https://maggie.torontocast.com:2020/stream/completemusicradio
 #EXTINF:-1,Connect FM 91.5
-https://stream.rcs.revma.com/ygxn9vgennruv
+https://n03.rcs.revma.com/ygxn9vgennruv?rj-tok=AAABcOlS9FwAMlwt0l6t_ZoUdg&rj-ttl=5
 #EXTINF:-1,Connect FM 91.5
 https://n11.rcs.revma.com/ygxn9vgennruv?rj-ttl=5&rj-tok=AAABepqyhAoAYiNOhInEGbR6Vw
 #EXTINF:-1,Connect FM 91.5
-https://n03.rcs.revma.com/ygxn9vgennruv?rj-tok=AAABcOlS9FwAMlwt0l6t_ZoUdg&rj-ttl=5
+https://stream.rcs.revma.com/ygxn9vgennruv
 #EXTINF:-1,Connecticut Radio Information System (CRIS) - 80 - The United States Of America - radio for the print handicapped - radio reading service
 https://chrconquest.radioca.st/radio.mp3
 #EXTINF:-1,Constellations Radio - 320 - Colombia - hits - musica latina - top40
@@ -3738,9 +3566,9 @@ https://shoutcast.christianrock.net/stream/2/
 #EXTINF:-1,Crs Radio - 128 - The United States Of America -
 https://uksoutha.streaming.broadcast.radio/crucial
 #EXTINF:-1,Crucial Velocity Radio
-https://ais-sa2.cdnstream1.com/1369_128
-#EXTINF:-1,Crucial Velocity Radio
 http://ais-sa2.cdnstream1.com/1369_64
+#EXTINF:-1,Crucial Velocity Radio
+https://ais-sa2.cdnstream1.com/1369_128
 #EXTINF:-1,Crucial Velocity Radio Blown
 https://ais-sa2.cdnstream1.com/1370_128?n=871d115ff70ff8e6282a
 #EXTINF:-1,Cruisin' Oldies 94.7 FM & 1110 AM - 32 - The United States Of America - oldies
@@ -3907,8 +3735,6 @@ https://27033.live.streamtheworld.com/CKTFFMAAC_SC?pname=TDSdk
 https://29308.live.streamtheworld.com/CIGBFMAAC_SC
 #EXTINF:-1,Energie Saguenay 94.5
 https://14133.live.streamtheworld.com/CJABFMAAC_SC
-#EXTINF:-1,Energy 103/104
-https://ais-sa1.streamon.fm/7098_32k.aac
 #EXTINF:-1,EPIC CLASSICAL - Classical Music For Sleep - 192 - Germany - ambient - ambient and relaxation music - chillout - classic - classical - klassik - relax - relaxing
 https://0nlineradio.stream13.radiohost.de/classical-classical-music-for-sleep?upd-meta&upd-scheme=https&_art=dD0xNzkzMDg2MzExJmQ9NWU5OWM3Mjg0MzVlZTk2ODE1ZmI
 #EXTINF:-1,EPIC CLASSICAL - Classical Nighttime - 192 - Germany - classic - classical - nightlife
@@ -4085,8 +3911,6 @@ https://filmradio.stream.laut.fm/filmradio?t302=2018-03-10 04-44-05&uuid=59ca68e
 https://shoutcast.finestfm.fi/stream/1/:80/;stream
 #EXTINF:-1,Finfinnee Raadiyoo - 0 - Ethiopia - african music
 http://visual.shoutca.st:8000/;
-#EXTINF:-1,FIP - 192 - France - classical
-https://icecast.radiofrance.fr/fip-hifi.aac
 #EXTINF:-1,Five3Radio - 320 - The United States Of America -
 https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/65afe4a0357cec56667ac739?aid=65afe021932b88086588cb4c&pid=mQbv5Wgzr179kLtlyByujQp9SLh3kq27&sid=dsnw00IvM8tATpkQqkVNBaFlEEvGKote&uid=s1MbqF4BJp5zz9RGSeGxwaPsP8duzkgq&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1793172452345&ot=3DHzvmvzy0sgTTRn-nQO9Q&proto=https&pz=us&cP=128000&awCollectionId=65afe021932b88086588cb4c&liveId=65afe4a0357cec56667ac739&listenerId=s1MbqF4BJp5zz9RGSeGxwaPsP8duzkgq
 #EXTINF:-1,Flashback Alternatives
@@ -4151,8 +3975,6 @@ http://forumenfrancais.ice.infomaniak.ch/forumenfrancais-128.mp3
 https://ais-sa1.streamon.fm/7037_32k.aac
 #EXTINF:-1,Fosse 107 - 80 - The United Kingdom Of Great Britain And Northern Ireland - 80s - 90s - local news - news - rock
 https://icecast.maxxwave.co.uk/fossehinckleyhq
-#EXTINF:-1,Fox FM
-https://ais-sa1.streamon.fm/7252_64k.aac
 #EXTINF:-1,Francais dans le monde - 192 - France - general
 https://icecast.radiofrance.fr/fbchansonfrancaise-midfi.mp3
 #EXTINF:-1,France Musique - 128 - France - classical - jazz - music - public radio - radio france
@@ -4212,9 +4034,9 @@ https://gay-dance.stream.laut.fm/gay-dance?uuid=caabbfd9-b459-6135-de90-f5bf5541
 #EXTINF:-1,GD Radio [low] - 48 - The United States Of America - blues rock - jamband - rock
 https://streamcdnr8-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapital/radiocapital/play1.m3u8
 #EXTINF:-1,Geethavani FM
-http://149.56.234.138:8037/
-#EXTINF:-1,Geethavani FM
 http://149.56.234.138:2199/tunein/eastfmcj.pls?n=d89afbef020a21708d63
+#EXTINF:-1,Geethavani FM
+http://149.56.234.138:8037/
 #EXTINF:-1,Gen Mix Radio
 https://ecmanager2.pro-fhi.net/generationmix
 #EXTINF:-1,Gen X Radio - 24 - The United States Of America -
@@ -4266,9 +4088,9 @@ https://gsp.torontocast.stream/stream.m3u
 #EXTINF:-1,Gritty Rock
 https://listen.radioking.com/radio/10713/stream/21674
 #EXTINF:-1,Gritty Rock Radio
-https://listen.radioking.com/radio/10713/stream/224413
-#EXTINF:-1,Gritty Rock Radio
 https://listen.radioking.com/radio/10713/stream/21674?n=6d150c7c170373ad4438
+#EXTINF:-1,Gritty Rock Radio
+https://listen.radioking.com/radio/10713/stream/224413
 #EXTINF:-1,Grizzly Country Streaming
 https://kathy.torontocast.com:3465/stream
 #EXTINF:-1,GTC Radio - 320 - The United States Of America -
@@ -4283,12 +4105,8 @@ http://streams.calmradio.com:2728/?n=231b224651d90a00966f
 http://icecast.365net.is:8000/orbGullBylgjan.aac.m3u
 #EXTINF:-1,Gurbani Kirtan 24x7
 https://gurbanikirtan.radioca.st/start.mp3
-#EXTINF:-1,Gurbani Kirtan 24x7
-https://gurbanikirtan.radioca.st/start.mp3#
 #EXTINF:-1,GVO Radio
 http://usa10.fastcast4u.com:3240/?nocache=1572357904&type=http
-#EXTINF:-1,GX94
-https://ais-sa1.streamon.fm/7259_64k.aac
 #EXTINF:-1,Hala FM - 64 - Oman - arabic - arabic music - arabic songs - muscat
 https://s3.radio.co/s75a8968ca/listen
 #EXTINF:-1,Halton Hills Online
@@ -4383,8 +4201,6 @@ https://homemaderadio-brianager.radioca.st/;
 https://hospita1.radioca.st/;
 #EXTINF:-1,Hot 89.9
 https://newcap.leanstream.co/CIHTFM?args=web_01&type=.mp3
-#EXTINF:-1,Hot 93.5 - CIGM-FM
-https://newcap.leanstream.co/CIGMFM
 #EXTINF:-1,Hot 995 WIHT 99.5 FM Washington - 0 - The United States Of America - hits - hot adult contemporary - pop - top 40
 https://22673.live.streamtheworld.com/HOTDANCERADIO2.mp3
 #EXTINF:-1,Hot Country 103.5
@@ -4522,9 +4338,9 @@ https://kathy.torontocast.com:2695/stream
 #EXTINF:-1,Indie X FM - 320 - The United States Of America - alternative rock - alternative wave - edm - indie - indie pop - indie rock
 http://kathy.torontocast.com:2690/stream
 #EXTINF:-1,Indie88
-https://localradio.streamb.live/SB00349?args=web_01&starttime=1739444075
-#EXTINF:-1,Indie88
 https://localradio.streamb.live/SB00348?args=tunein_01
+#EXTINF:-1,Indie88
+https://localradio.streamb.live/SB00349?args=web_01&starttime=1739444075
 #EXTINF:-1,inetmusic.ca | The Big 70s
 http://s3.free-shoutcast.com:18172/?n=95a4c5ff8fa67bb9a703
 #EXTINF:-1,iNews 880
@@ -4538,9 +4354,9 @@ https://cast.zuperdns.net/8014/stream
 #EXTINF:-1,Insane Realm Radio
 https://radio.streemlion.com:3670/stream
 #EXTINF:-1,Inspired Choices Network
-https://icn.out.airtime.pro/icn_a
-#EXTINF:-1,Inspired Choices Network
 http://icn.out.airtime.pro:8000/icn_a?_ga=1.240949962.897922294.1478728865
+#EXTINF:-1,Inspired Choices Network
+https://icn.out.airtime.pro/icn_a
 #EXTINF:-1,Instrumental Hop Radio
 https://cheetah.streemlion.com:2670/stream
 #EXTINF:-1,Instrumental Hop Radio - 128 - The United States Of America -
@@ -4608,9 +4424,9 @@ http://radio.canstream.co.uk:8075/live.mp3
 #EXTINF:-1,Jazz Vespers (update 2025) - 256 - The United States Of America -
 http://fluxfm.streamabc.net/flx-vocaljazz-mp3-320-8988692?sABC=6nr052q6%230%2331r7r00993r602774r30r84392po2631%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1793086166
 #EXTINF:-1,Jazz.FM91
-https://jazzfm91.streamb.live/SB00009?disc=thenonstopradio.com
-#EXTINF:-1,Jazz.FM91
 https://jazzfm91.streamb.live/SB00009?args=tunein_01
+#EXTINF:-1,Jazz.FM91
+https://jazzfm91.streamb.live/SB00009?disc=thenonstopradio.com
 #EXTINF:-1,JAZZ.FM91 CJRT-FM
 https://jazzfm91.streamb.live/SB00009?args=web_02&player_type=popup?n=70c37c4dcbd9b253be77
 #EXTINF:-1,Jazzgroove.org Mix 1 - 128 - The United States Of America -
@@ -4752,9 +4568,9 @@ http://stream.abacast.net/playlist/townsquare-kmmsfmaac-ibc3.pls
 #EXTINF:-1,KMMS 1450 AM Bozeman -  MT - 64 - The United States Of America - news - talk
 http://stream.abacast.net/playlist/townsquare-kmmsamaac-ibc3.pls
 #EXTINF:-1,KMP3 Cumberland Classics
-https://s40.myradiostream.com:13002/stream.mp3
-#EXTINF:-1,KMP3 Cumberland Classics
 http://s40.myradiostream.com:13002/
+#EXTINF:-1,KMP3 Cumberland Classics
+https://s40.myradiostream.com:13002/stream.mp3
 #EXTINF:-1,KMRD - 192 - The United States Of America - community radio
 https://kmrd.broadcasttool.stream/listen
 #EXTINF:-1,KNCE 93.5 True Taos Radio - 128 - The United States Of America -
@@ -4763,8 +4579,6 @@ https://shoutcast.brownrice.com:8002/stream
 http://54.162.119.165/audacy-knddfmaac-imc?session-id=54f619ebb504c40fd4c87d723bddba2f
 #EXTINF:-1,KOMB - All Hit 103.9 FM - 128 - The United States Of America - classic hits
 http://jenny.torontocast.com:9002/stereo
-#EXTINF:-1,KONA Stream
-https://jenny.torontocast.com:9002/stereo
 #EXTINF:-1,Kool 98
 https://mbsradio-ais.leanstream.co/CJYCFM-MP3?args=web_01?n=3d7a727c937aba1e3321
 #EXTINF:-1,Kool Fusion Radio
@@ -4973,10 +4787,10 @@ https://vm.motionfm.com/motionthree_aacp
 http://b2.stream05.radiohost.de/b2-loungeplus_mp3-192?addradio&upd-meta&upd-scheme=http&_art=dD0xNzkzMDg2NTg0JmQ9NzdlNWVjMGY2ZDAxN2Y0NDY0ODc
 #EXTINF:-1,LoungeRadio (MRG.fm) - 128 - The United States Of America - background - cafe background music - cool jazz - lounge - lounge music - relax - relaxation music - smooth jazz
 http://s3.onweb.gr:8472/stream?type=http&nocache=204111
-#EXTINF:-1,Love Moments Radio
-https://strw3.openstream.co/2447?aw_0_1st.collectionid%3D6390%26stationId%3D6390%26publisherId%3D2471%26k%3D1793085180
 #EXTINF:-1,LOVE MOMENTS RADIO
 https://strw3.openstream.co/2447?aw_0_1st.collectionid%3D6390%26stationId%3D6390%26publisherId%3D2471%26k%3D1712037422
+#EXTINF:-1,Love Moments Radio
+https://strw3.openstream.co/2447?aw_0_1st.collectionid%3D6390%26stationId%3D6390%26publisherId%3D2471%26k%3D1793085180
 #EXTINF:-1,love radio - 256 - The Russian Federation - classical
 https://drive.uber.radio/uber/lr2000s/icecast.audio
 #EXTINF:-1,LOVE RADIO - LOVE.radio - 192 - Spain - amor sólo música romántica - love - love songs - lovesongs - musica romantica - romantic
@@ -5057,8 +4871,6 @@ https://www.maxradio.ca/UHD/xMaxRadio/128k/Max.m3u8
 https://www.maxradio.ca/UHD/MaxRadioSurround/512k/Max.m3u8
 #EXTINF:-1,Mazda Zoom-Zoom Radio - 0 - Italy - electronica - hiphop - instore radio - pop - recco - top 40
 http://serpent0.duckdns.org:8088/mbcatm.pls
-#EXTINF:-1,MBC Network
-https://ais-sa1.streamon.fm/7182_32k.aac
 #EXTINF:-1,MC Anime Radio - 64 - The Dominican Republic -
 https://cast.mcanimeradio.com/public/mcradio/playlist.pls
 #EXTINF:-1,MCR- Megaton Radio Cafe - 128 - The United States Of America - 1940s - big band
@@ -5109,12 +4921,12 @@ https://stm16.xcast.com.br:9496/stream
 https://fsn-ais-relay3.leanstream.co/goldenwest/CJAWFM.stream/playlist.m3u8
 #EXTINF:-1,Mix 94.1
 https://newcap.leanstream.co/CKECFM
-#EXTINF:-1,Mix 96.7
-https://live.leanstream.co/CHYRFM
-#EXTINF:-1,MIX 96.7
-https://fsn-ais-relay2.leanstream.co/goldenwest/CILTFM.stream/playlist.m3u8?
 #EXTINF:-1,MIX 96.7
 https://blackburn-ais.leanstream.co/CHYRFM-MP3
+#EXTINF:-1,MIX 96.7
+https://fsn-ais-relay2.leanstream.co/goldenwest/CILTFM.stream/playlist.m3u8?
+#EXTINF:-1,Mix 96.7
+https://live.leanstream.co/CHYRFM
 #EXTINF:-1,MIX ROCK METAL RADIO
 https://s3.myradiostream.com:4202/listen.mp3
 #EXTINF:-1,Mix97
@@ -5185,10 +4997,10 @@ http://andromeda.shoutca.st:8148/;
 https://nanbanfm-unicast2u.radioca.st/stream
 #EXTINF:-1,Native Radio - Pow Wow and Traditional - 128 - The United States Of America -
 https://cast1.asurahosting.com:2199/tunein/nativer1.pls
-#EXTINF:-1,NATURE RADIO OCEAN
-https://strw3.openstream.co/890?aw_0_1st.collectionid%3D6503%26stationId%3D6503%26publisherId%3D914%26k%3D1793085257
 #EXTINF:-1,Nature Radio Ocean
 https://strw3.openstream.co/890?aw_0_1st.collectionid%3D6503%26stationId%3D6503%26publisherId%3D914%26k%3D1710242645
+#EXTINF:-1,NATURE RADIO OCEAN
+https://strw3.openstream.co/890?aw_0_1st.collectionid%3D6503%26stationId%3D6503%26publisherId%3D914%26k%3D1793085257
 #EXTINF:-1,Nature Radio Rain
 https://maggie.torontocast.com:2020/stream/natureradiorain
 #EXTINF:-1,Nature Radio Rain
@@ -5263,8 +5075,6 @@ http://icecast.omroep.nl/radio1-sb-aac
 https://icecast.omroep.nl/radio4-sb-aac
 #EXTINF:-1,NPO Radio 4 - Concerten - 192 - The Netherlands - classic - classical - opera
 http://icecast.omroep.nl/radio4-eigentijds-mp3
-#EXTINF:-1,NPO Radio 4 Concerten - 192 - The Netherlands - classical - non-stop
-https://icecast.omroep.nl/radio4-eigentijds-mp3
 #EXTINF:-1,NPR Newscast - 0 - The United States Of America - news - world news
 http://pd.npr.org/anon.npr-mp3/npr/news/newscast.mp3
 #EXTINF:-1,NR "La Que gusta más" - 89.1 FM - XHENR-FM - Nueva Rosita -  Coahuila - 0 - Mexico - 89.1 fm - américa - coahuila - entretenimiento - español - estación - fm - grupera - grupero - latinoamérica - mexican music - moi merino - méxico - música mexicana - música popular mexicana - música regional - música regional mexicana - música tradicional mexicana - norteamérica - norteña - norteño - nueva rosita - radio - regional - regional mexican - regional mexicana - regional music - traditional mexican music
@@ -5285,8 +5095,6 @@ http://stream.statsradio.com:8020/
 https://18213.live.streamtheworld.com/CHEQ_FM.mp3?dist=radioly
 #EXTINF:-1,O 95,3 Matane
 https://26313.live.streamtheworld.com/CHOE_FM.mp3
-#EXTINF:-1,O97.3
-https://stream.statsradio.com:8012/stream
 #EXTINF:-1,O97.3
 https://26313.live.streamtheworld.com/CFJO_FM.mp3
 #EXTINF:-1,Oamaru Heritage Radio - 64 - New Zealand - alternative - canterbury - community - oldies - otago - southland
@@ -5417,10 +5225,6 @@ https://s42.maxcast.com.br:8343/live
 http://s6.nexuscast.com/tunein/plasticage.pls
 #EXTINF:-1,Plateau Community Radio
 https://kathy.torontocast.com:2045/stream
-#EXTINF:-1,Play 107.1
-https://ais-sa1.streamon.fm/7260_64k.aac
-#EXTINF:-1,Play 92.1
-https://ais-sa1.streamon.fm/7257_64k.aac
 #EXTINF:-1,Plenty Valley FM - Mill Park -  Melbourne - 88.6 FM (MP3) - 96 - Australia - community radio - local - miscellaneous
 https://media.dominiocreativo.com:9006/;?type=http&nocache=1693284624
 #EXTINF:-1,Plzeň TV - 0 - Czechia - local news - news - regional - tv
@@ -5437,8 +5241,6 @@ http://stream.laut.fm/poploungecafe.pls
 http://popadelica.stream.laut.fm/popadelica?t302=2026-10-27_08-33-26&uuid=e90da22b-2667-7040-a023-71e63a9aaccc
 #EXTINF:-1,Portland Christian Radio: Radio Light - 128 - The United States Of America - christian
 https://unlimited4-us.dps.live/positiva/aac/icecast.audio
-#EXTINF:-1,Positiva FM - 128 - Chile - música
-http://unlimited4-us.dps.live/positiva/aac/icecast.audio
 #EXTINF:-1,Positively Baroque - 320 - The United States Of America -
 https://streaming.positivity.radio/pr/calm/icecast.audio
 #EXTINF:-1,Positively Classical -om - 0 - The United Arab Emirates - classic
@@ -5522,17 +5324,17 @@ http://newcap.leanstream.co/CFRQFM-MP3?args=tunein 01
 #EXTINF:-1,Q107
 https://live.leanstream.co/CFGQFM-MP3?tuneinhttps://live.leanstream.co/CILQFM-MP3?
 #EXTINF:-1,Q107
-https://live.leanstream.co/CILQFM-MP3?
-#EXTINF:-1,Q107
 https://live.leanstream.co/CILQFM-MP3
+#EXTINF:-1,Q107
+https://live.leanstream.co/CILQFM-MP3?
 #EXTINF:-1,Qamişlo - 128 - Afghanistan - classical
 https://radio-streams.kaztrk.kz/qazradio/qazradio/icecast.audio
 #EXTINF:-1,QCIndie.com
 https://stream.qcindie.com/
-#EXTINF:-1,QUB radio
-https://17803.live.streamtheworld.com/QUB_RADIO_SC
 #EXTINF:-1,QUB Radio
 http://playerservices.streamtheworld.com/pls/QUB_RADIOAAC.pls?n=6075376f3c3e2c84be24
+#EXTINF:-1,QUB radio
+https://17803.live.streamtheworld.com/QUB_RADIO_SC
 #EXTINF:-1,Querfunk Freies Radio Karlsruhe (HLS) - 72 - Germany - alternative - indie - jazz - political - pop - rock
 https://ams-pioneer02.dedicateware.com:1735/stream
 #EXTINF:-1,Quiet Village Radio - 64 - The United States Of America -
@@ -5655,18 +5457,16 @@ https://stm2.xcast.com.br:11264/stream
 https://stm23.xcast.com.br:11284/stream
 #EXTINF:-1,Radio Bautzen - 128 - Germany - dance - edm - house - local news - party hits - schlager
 http://str20.creacast.com/bazarnaom
-#EXTINF:-1,Radio Beethoven FM - 0 - Chile - classical music
-http://unlimited4-us.dps.live/beethovenfm/aac/icecast.audio
 #EXTINF:-1,Radio Bellissima
 https://strw3.openstream.co/2177?aw_0_1st.collectionid%3D6094%26stationId%3D6094%26publisherId%3D2201%26k%3D1710826078
 #EXTINF:-1,Radio Bellissima Classic
 https://strw3.openstream.co/1123?aw_0_1st.collectionid%3D4113%26stationId%3D4113%26publisherId%3D1147%26k%3D1736331040
 #EXTINF:-1,Radio Bellissima Hits
-https://strw3.openstream.co/2177?aw_0_1st.collectionid%3D6094%26stationId%3D6094%26publisherId%3D2201%26k%3D1793085442
-#EXTINF:-1,Radio Bellissima Hits
 https://strw3.openstream.co/2177?aw_0_1st.collectionid%3D6094%26stationId%3D6094%26publisherId%3D2201%26k%3D1709975490
 #EXTINF:-1,Radio Bellissima Hits
 https://strw3.openstream.co/2177?aw_0_1st.collectionid%3D6094%26stationId%3D6094%26publisherId%3D2201%26k%3D1793055370
+#EXTINF:-1,Radio Bellissima Hits
+https://strw3.openstream.co/2177?aw_0_1st.collectionid%3D6094%26stationId%3D6094%26publisherId%3D2201%26k%3D1793085442
 #EXTINF:-1,Radio Bellissima Jazz
 https://strw3.openstream.co/2174?aw_0_1st.collectionid%3D6091%26stationId%3D6091%26publisherId%3D2198%26k%3D1793085235
 #EXTINF:-1,Radio Bellissima Jazz
@@ -5676,9 +5476,9 @@ https://strw3.openstream.co/1213?aw_0_1st.collectionid%3D4233%26stationId%3D4233
 #EXTINF:-1,Radio Bellissima Metal
 https://strw3.openstream.co/211
 #EXTINF:-1,Radio Bellissima Relax
-https://strw3.openstream.co/816?aw_0_1st.collectionid%3D3607%26stationId%3D3607%26publisherId%3D840%26k%3D1793085232
-#EXTINF:-1,Radio Bellissima Relax
 https://strw3.openstream.co/816?aw_0_1st.collectionid%3D3607%26stationId%3D3607%26publisherId%3D840%26k%3D1793055163
+#EXTINF:-1,Radio Bellissima Relax
+https://strw3.openstream.co/816?aw_0_1st.collectionid%3D3607%26stationId%3D3607%26publisherId%3D840%26k%3D1793085232
 #EXTINF:-1,Radio Bendicion - 128 - The Dominican Republic - christian - gospel
 https://radioberg.stream45.radiohost.de/radioberg-live_mp3-192?addradio&ar-distributor=ffa0&upd-meta&upd-scheme=https&ref=ffa0&amsparams=ffa0&_art=dD0xNzkzMDg2NzcyJmQ9M2U2OTNiZGVlMmVhN2YwNWRiNTI
 #EXTINF:-1,Radio Bielefeld - 128 - Germany - bielefeld - local radio
@@ -5937,8 +5737,6 @@ https://shout.radiocountryacadienne.com:8004/?n=1cf787d3ea743504996b
 http://shout.radiocountryacadienne.com:8004/index.html?sid=1
 #EXTINF:-1,Radio Country Acadienne - 128 - Canada -
 https://shout.radiocountryacadienne.com:8004/
-#EXTINF:-1,Radio Country Acadienne - 128 - Canada - country
-https://shout.radiocountryacadienne.com:8004/index.html?sid=1
 #EXTINF:-1,Radio Courtoisie - 128 - France - classical
 https://ice.creacast.com/radio-courtoisie
 #EXTINF:-1,Radio Crasna  - 128 - Romania - latino - manele - muzica populara - pop dance
@@ -6065,8 +5863,6 @@ http://ukbeatz.radioca.st:8293/stream
 https://wvtf.streamguys1.com/wvtf-edge/radioiq-aac-64/icecast.audio
 #EXTINF:-1,Radio Italy Live - 128 - The United States Of America - italian pop - new york city - rsl
 http://cast.radiu.live:9300/stream
-#EXTINF:-1,Rádio Itapoan FM 97.5 - 128 - Brazil - axé - local music - local radio - pagode
-https://cast.radiu.live:9300/stream
 #EXTINF:-1,Rádio Jacuí FM - 128 - Brazil - eclética - sobradinho
 https://casthttps.suaradionanet.net/10700/stream
 #EXTINF:-1,Radio Jauense - 128 - Brazil - local news - news
@@ -6278,9 +6074,9 @@ https://s35.maxcast.com.br:8002/live
 #EXTINF:-1,Radio Piterpan - 64 - Italy - electronica - pop - top 40
 https://mesradiosweb.ca/radio/8010/radio.mp3
 #EXTINF:-1,Radio Plaisirs Country
-http://45.79.68.166:8010/?1491411990198.mp3
-#EXTINF:-1,Radio Plaisirs Country
 http://45.79.68.166:8010/
+#EXTINF:-1,Radio Plaisirs Country
+http://45.79.68.166:8010/?1491411990198.mp3
 #EXTINF:-1,Ràdio Platja dAro
 http://stream.internetgirona.com:8008/onair?n=0ea0d079fb292de78d21
 #EXTINF:-1,Radio Pobla
@@ -6561,8 +6357,6 @@ https://newcap.leanstream.co/CJPRFM-MP3
 https://newcap.leanstream.co/CKGYFM-MP3?
 #EXTINF:-1,Real Country 95.9
 https://newcap.leanstream.co/CKSAFM?args=tunein_02
-#EXTINF:-1,Real Country 97.9 FM
-https://newcap.leanstream.co/CKWBFM
 #EXTINF:-1,REAL PUNK RADIO - 128 - The United States Of America - punk - rock - ska
 https://s2.nexuscast.com/tunein/realpunkradio.pls
 #EXTINF:-1,Rebel 101.7
@@ -6576,9 +6370,9 @@ http://radio.canstream.co.uk:8111/live.mp3
 #EXTINF:-1,Regal Radio - 128 - The United Kingdom Of Great Britain And Northern Ireland - blues - community radio - interview - local music - local radio - music - pop - rock - scotland - west lothian
 http://yp.shoutcast.com/sbin/tunein-station.m3u?id=99596916
 #EXTINF:-1,REGGAE CHILL CAFE
-https://maggie.torontocast.com:8104/stream
-#EXTINF:-1,REGGAE CHILL CAFE
 https://maggie.torontocast.com:2020/stream/reggaechillcafe?n=a7d986c3c2db4df1c556
+#EXTINF:-1,REGGAE CHILL CAFE
+https://maggie.torontocast.com:8104/stream
 #EXTINF:-1,REGGAE CHILL CAFE - 128 - Canada - chill - chillout - dancehall - reggae - relax - relaxation - relaxing - tropical
 https://maggie.torontocast.com:2020/stream/reggaechillcafe
 #EXTINF:-1,Regio FM - 256 - The Netherlands - local news - local radio - news - various music
@@ -6629,16 +6423,12 @@ https://newcap.leanstream.co/CHNIFM?args=tunein_02
 https://rawlco.leanstream.co/CJDJFM?
 #EXTINF:-1,Rock 103
 https://das-edge62-live365-dal03.cdnstream.com/a41309
-#EXTINF:-1,Rock 103
-http://das-edge62-live365-dal03.cdnstream.com/a41309
 #EXTINF:-1,Rock 104.5
 https://cabk.streamb.live/SB00163/playlist.m3u8
 #EXTINF:-1,Rock 107
-https://live.leanstream.co/CJTNFM-MP3?quinte_web
-#EXTINF:-1,Rock 107
 https://ais-sa1.streamon.fm/7247_48k.aac
-#EXTINF:-1,Rock 94
-https://ais-sa1.streamon.fm/7097_32k.aac
+#EXTINF:-1,Rock 107
+https://live.leanstream.co/CJTNFM-MP3?quinte_web
 #EXTINF:-1,Rock 95
 https://cob-ais.leanstream.co/CFJBFM
 #EXTINF:-1,Rock 95
@@ -6814,9 +6604,9 @@ https://fastcast4u.com/player/smoothgr/?pl=wmp&c=Smooth%20Groove%20Radio%20The%2
 #EXTINF:-1,Smooth Jazz and More Radio - 192 - The United States Of America -
 http://cast1.torontocast.com:1480/stream
 #EXTINF:-1,SMOOTH JAZZ DELUXE
-https://mpc1.mediacp.eu/stream/smoothjazzdeluxe
-#EXTINF:-1,SMOOTH JAZZ DELUXE
 https://cast1.torontocast.com:4490/?type=http&nocache=1745926743
+#EXTINF:-1,SMOOTH JAZZ DELUXE
+https://mpc1.mediacp.eu/stream/smoothjazzdeluxe
 #EXTINF:-1,SMOOTH JAZZ DELUXE
 https://mpc1.mediacp.eu/stream/smoothjazzdeluxe?n=0419d9128f695d80eebc
 #EXTINF:-1,SMOOTH JAZZ DELUXE - 320 - Canada - acid jazz - canada - fusion jazz - guirar - instrumental - jazz - lounge - sax - sensual - smooth jazz - soft - soft jazz - trumpeth
@@ -6877,8 +6667,6 @@ https://s09.maxcast.com.br:8046/live
 https://kmgp.broadcasttool.stream/xstream.mp3
 #EXTINF:-1,SpearFM
 https://rblxfmthebeat.stream.laut.fm/rblxfmthebeat
-#EXTINF:-1,SPIRIT FM
-https://ais-sa1.streamon.fm/7155_48k.aac
 #EXTINF:-1,Spirit FM
 https://ais-sa1.streamon.fm/7155_48k.aac?n=156055b02e1e1bca0843
 #EXTINF:-1,spiritual Christian radio - 0 - The United States Of America - classical
@@ -7071,14 +6859,12 @@ https://hits-lynxradio.radioca.st/stream?n=2ceee4e928355d29be15
 http://rock-lynxradio.radioca.st/stream?n=44a6a6313010a0e5ea22
 #EXTINF:-1,THE LYNX DISCO CLASSICS
 https://disco-lynxradio.radioca.st/stream?n=d7c955815a79aae058bc
-#EXTINF:-1,The Lynx Retro 80s
-https://80s-lynxradio.radioca.st/stream
 #EXTINF:-1,The Lynx Retro 80s - 128 - Canada - 80s - canada 80s
 http://80s-lynxradio.radioca.st/stream
-#EXTINF:-1,The Lynx Super 70s
-https://70s-lynxradio.radioca.st/stream
 #EXTINF:-1,THE LYNX SUPER 70S
 http://70s-lynxradio.radioca.st/stream?n=88be20f5593028e07d50
+#EXTINF:-1,The Lynx Super 70s
+https://70s-lynxradio.radioca.st/stream
 #EXTINF:-1,The Mix 98.6 FM - 320 - The United States Of America -
 https://tmr80s.radioca.st/stream
 #EXTINF:-1,The Moose Smithers
@@ -7111,8 +6897,6 @@ https://listen.radioking.com/radio/512161/stream/570022
 https://ais-sa1.streamon.fm/7227_128k.aac/playlist.m3u8
 #EXTINF:-1,The Wave 94.7 (CIWV)
 https://17643.live.streamtheworld.com/CIWVFM_SC
-#EXTINF:-1,The Wolf
-https://ais-sa1.streamon.fm/7255_64k.aac
 #EXTINF:-1,TheGoosh Radio - 2000 - 128 - The United States Of America -
 http://eu2.fastcast4u.com:3662/stream/stream/
 #EXTINF:-1,TheGoosh Radio - Deep House - 128 - The United States Of America -
@@ -7289,8 +7073,6 @@ https://stream.wbez.org/vocalo128
 https://curiosity.shoutca.st/tunein/vocaloid.pls
 #EXTINF:-1,VOCM
 https://newcap.leanstream.co/VOCMAM?
-#EXTINF:-1,VOCM-AM
-https://newcap.leanstream.co/VOCMAM
 #EXTINF:-1,VOCM-AM 590 St. John's -  NL - 57 - Canada - commercial - local news
 http://newcap.leanstream.co/VOCMAM
 #EXTINF:-1,VOCM-AM 590 St. Johns, NL
@@ -7459,8 +7241,6 @@ http://13.220.202.216/townsquare-wzadfmaac-ibc3?session-id=35c1c8862e045c1dca1b3
 https://s36.myradiostream.com:21972/;?type=http&nocache=1724304982?0.11771160321318064
 #EXTINF:-1,X 100.7 FM
 https://ais-sa1.streamon.fm/7264_64k.aac
-#EXTINF:-1,X 92.9 FM
-https://ais-sa1.streamon.fm/7251_64k.aac
 #EXTINF:-1,X Radio - 192 - The United States Of America - international
 http://cast.radiohost.ovh:8850/stream?
 #EXTINF:-1,X977 - 131 - Iceland - local music - rock
@@ -7472,9 +7252,9 @@ http://noasrv.caster.fm:10182/live
 #EXTINF:-1,XHUIA-FM-HD2 Ibero 90.9.2 -  Universidad Iberoamericana -  Ciudad de México - 128 - Mexico - cdmx - ciudad de méxico - college radio - mexico city - music - universitaria - university radio
 http://shaincast.caster.fm:20866/listen.mp3
 #EXTINF:-1,XL Gurbani Radio
-http://rosetta.shoutca.st:8554/&type=mp3
-#EXTINF:-1,XL Gurbani Radio
 http://rosetta.shoutca.st:8554/
+#EXTINF:-1,XL Gurbani Radio
+http://rosetta.shoutca.st:8554/&type=mp3
 #EXTINF:-1,XRDS.fm - 128 - The United States Of America -
 https://cast.radiohost.ovh:9031/live
 #EXTINF:-1,Xtra FM
@@ -7496,27 +7276,27 @@ http://icecast.yerevannights.com/YerevanNights
 #EXTINF:-1,YFM - 0 - South Africa -
 http://streaming.fabrik.fm/yfm/echocast/audio/index.m3u8
 #EXTINF:-1,Yimago 1 : Country Music Radio
-https://strw3.openstream.co/867?aw_0_1st.collectionid%3D3661%26stationId%3D3661%26publisherId%3D891%26k%3D1793085320
-#EXTINF:-1,Yimago 1 : Country Music Radio
 https://strw3.openstream.co/867?aw_0_1st.collectionid%3D3661%26stationId%3D3661%26publisherId%3D891%26k%3D1793055132
+#EXTINF:-1,Yimago 1 : Country Music Radio
+https://strw3.openstream.co/867?aw_0_1st.collectionid%3D3661%26stationId%3D3661%26publisherId%3D891%26k%3D1793085320
 #EXTINF:-1,Yimago 5 : American Sixties Radio
 https://strw3.openstream.co/877?aw_0_1st.collectionid%3D3671%26stationId%3D3671%26publisherId%3D901%26k%3D1793085303
 #EXTINF:-1,Yimago 5: American Sixties Radio
 https://strw3.openstream.co/877?aw_0_1st.collectionid%3D3671%26stationId%3D3671%26publisherId%3D901%26k%3D1793055132
 #EXTINF:-1,Yimago 6 : British Sixties Radio
-https://strw3.openstream.co/878?aw_0_1st.collectionid%3D3672%26stationId%3D3672%26publisherId%3D902%26k%3D1793085292
-#EXTINF:-1,Yimago 6 : British Sixties Radio
 https://strw3.openstream.co/878?aw_0_1st.collectionid%3D3672%26stationId%3D3672%26publisherId%3D902%26k%3D1793055113
-#EXTINF:-1,Yimago 7 : Classic Composers Radio
-https://strw3.openstream.co/868?aw_0_1st.collectionid%3D3662%26stationId%3D3662%26publisherId%3D892%26k%3D1793085370
+#EXTINF:-1,Yimago 6 : British Sixties Radio
+https://strw3.openstream.co/878?aw_0_1st.collectionid%3D3672%26stationId%3D3672%26publisherId%3D902%26k%3D1793085292
 #EXTINF:-1,Yimago 7 : Classic Composers Radio
 https://strw3.openstream.co/868?aw_0_1st.collectionid%3D3662%26stationId%3D3662%26publisherId%3D892%26k%3D1711960500
 #EXTINF:-1,Yimago 7 : Classic Composers Radio
 https://strw3.openstream.co/868?aw_0_1st.collectionid%3D3662%26stationId%3D3662%26publisherId%3D892%26k%3D1793055274
-#EXTINF:-1,Yimago 9 : World Music & Jazz Radio
-https://strw3.openstream.co/873?aw_0_1st.collectionid%3D3667%26stationId%3D3667%26publisherId%3D897%26k%3D1793085380
+#EXTINF:-1,Yimago 7 : Classic Composers Radio
+https://strw3.openstream.co/868?aw_0_1st.collectionid%3D3662%26stationId%3D3662%26publisherId%3D892%26k%3D1793085370
 #EXTINF:-1,Yimago 9 : World Music & Jazz Radio
 https://strw3.openstream.co/873?aw_0_1st.collectionid%3D3667%26stationId%3D3667%26publisherId%3D897%26k%3D1793055188
+#EXTINF:-1,Yimago 9 : World Music & Jazz Radio
+https://strw3.openstream.co/873?aw_0_1st.collectionid%3D3667%26stationId%3D3667%26publisherId%3D897%26k%3D1793085380
 #EXTINF:-1,Yimago Radio 1 | Country Music
 https://strw3.openstream.co/867?aw_0_1st.collectionid%3D3661%26stationId%3D3661%26publisherId%3D891%26k%3D1711089961
 #EXTINF:-1,YL Country
@@ -7563,8 +7343,6 @@ http://server2.ejeserver.com:8076/stream
 https://icecast-sibinformburo.cdnvideo.ru/dipolfm
 #EXTINF:-1,Zucca - 128 - Cyprus -
 https://stream.zuccaradio.com/stream?
-#EXTINF:-1,Zucca - 128 - Greece -
-http://stream.zuccaradio.com/stream?
 #EXTINF:-1,Zucca Radio - 128 - Greece -
 https://stream.zuccaradio.com/stream
 #EXTINF:-1,Zефир FM - 192 - Belarus - local news - mainstream - top 40

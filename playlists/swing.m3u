@@ -37,8 +37,6 @@ https://strw3.openstream.co/2174?aw_0_1st.collectionid%3D6091%26stationId%3D6091
 https://strw3.openstream.co/816?aw_0_1st.collectionid%3D3607%26stationId%3D3607%26publisherId%3D840%26k%3D1792964321
 #EXTINF:-1,Best Jazz Radio
 https://c5.auracast.net/listen/best_jazz_radio/radio.mp3
-#EXTINF:-1,Big R Radio - Christmas Rock
-https://bigrradio.cdnstream1.com/5192_128
 #EXTINF:-1,BigR - Christmas Rock
 https://bigrradio.cdnstream1.com/5192_48
 #EXTINF:-1,bluegrassjamboree
@@ -67,8 +65,6 @@ https://classicempire-radio.stream.laut.fm/classicempire-radio?ref=web-app&ampst
 https://classicempire-radio.stream.laut.fm/classicempire-radio?ref=radiode&uuid=3c6e6d96-a1fb-b14d-fa75-334bcd6e9a08&t302=2026-10-25_22-37-41
 #EXTINF:-1,Couleurs Jazz Radio
 https://listen.radioking.com/radio/127546/stream/167344
-#EXTINF:-1,Couleurs Jazz Radio
-http://listen.radioking.com/radio/127546/stream/167344
 #EXTINF:-1,Country Road Radio
 http://hyades.shoutca.st:8960/http:/stream/1
 #EXTINF:-1,Crooner Radio Barbra Streisand
@@ -116,11 +112,11 @@ http://51.255.8.139:8064/stream.nsv
 #EXTINF:-1,Gdynia Radio
 http://51.255.8.139:8064/;
 #EXTINF:-1,Gdynia Radio
-http://51.255.8.139:8064/stream/1/
+http://51.255.8.139:8064/;stream.nsv
 #EXTINF:-1,Gdynia Radio
 http://51.255.8.139:8064/stream
 #EXTINF:-1,Gdynia Radio
-http://51.255.8.139:8064/;stream.nsv
+http://51.255.8.139:8064/stream/1/
 #EXTINF:-1,genreswitch
 http://genreswitch.stream.laut.fm/genreswitch
 #EXTINF:-1,GotRadio - Big Band Land
@@ -283,8 +279,6 @@ http://radio-schabernack.stream.laut.fm/radio-schabernack
 https://ice7.securenetsystems.net/WMKVFM
 #EXTINF:-1,Radio WOBO (Batavia)
 http://ice64.securenetsystems.net/WOBO
-#EXTINF:-1,radio1920
-http://radio1920.stream.laut.fm/radio1920
 #EXTINF:-1,RadioArt: Swing
 https://swingtime.stream.laut.fm/swingtime?ref=radiode&uuid=4a60e0cb-52dc-d8aa-0c12-076fbaa6ab31&t302=2026-10-25_22-39-55
 #EXTINF:-1,RadioSky-Music Jazz
@@ -337,14 +331,10 @@ https://politismedia-sec.live24.gr/streameesalt
 http://sugarshock.stream.laut.fm/sugarshock
 #EXTINF:-1,swing
 http://swing.stream.laut.fm/swing
-#EXTINF:-1,Swing FM
-https://swingfm.ice.infomaniak.ch/swingfm-128.mp3
 #EXTINF:-1,Swing FM - La radio du Hot-Club de Limoges
 http://swingfm.ice.infomaniak.ch/swingfm-128.mp3
 #EXTINF:-1,Swing Salon
 https://swingsalon.stream.laut.fm/swingsalon
-#EXTINF:-1,swingsalon
-http://swingsalon.stream.laut.fm/swingsalon
 #EXTINF:-1,swingsalon - 128 - Germany - charleston - jazz - lindy - swing
 http://stream.laut.fm/swingsalon.m3u
 #EXTINF:-1,swingsalon Listen live
@@ -385,8 +375,6 @@ https://das-edge13-live365-dal02.cdnstream.com/a82829
 https://ice7.securenetsystems.net/WMKVM?
 #EXTINF:-1,WOBO (Batavia)
 https://aphilia.stream.laut.fm/aphilia?t302=2020-04-23_12-18-13&uuid=b334afdb-b647-42c9-8222-7ff281115fef
-#EXTINF:-1,WOBO 88.7 FM
-https://ice64.securenetsystems.net/WOBO
 #EXTINF:-1,WOKEmemories
 https://puma.streemlion.com:3825/stream
 #EXTINF:-1,WRJR Real Jamz Radio
@@ -405,8 +393,6 @@ http://youngpirateradio.stream.laut.fm/youngpirateradio
 https://stream.zuccaradio.com/stream
 #EXTINF:-1,Zucca Radio
 https://stream.zuccaradio.com/stream/1/
-#EXTINF:-1,Zucca Radio
-http://stream.zuccaradio.com:80/stream
 #EXTINF:-1,Винтаж Электро Свинг
 https://stream03.pcradio.app/Vintage-hi
 #EXTINF:-1,Радио Голос Бирмы Listen live

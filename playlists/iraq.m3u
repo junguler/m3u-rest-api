@@ -17,6 +17,8 @@ https://mbningestworld-i.akamaihd.net/hls/live/586122/worldsafe/master.m3u8
 http://eu4.fastcast4u.com:5672/1/
 #EXTINF:-1,Alseraj Radio Quran
 http://192.99.170.8:5550/stream
+#EXTINF:-1,Alseraj Radio Quran
+http://192.99.170.8:5550/stream?n=c139a1f28c14eca6c020
 #EXTINF:-1,AUIB FM 101.5 - Iraq - Baghdad
 https://stream.auibfm.iq/radio
 #EXTINF:-1,BBC Arabic radio
@@ -73,8 +75,6 @@ https://s2.radio.co/sd3c7f8539/listen
 https://a1.asurahosting.com/listen/parzink/radio.mp3
 #EXTINF:-1,Parzink Radio
 https://a1.asurahosting.com:8240/radio.mp3
-#EXTINF:-1,Radio Al Bilad
-http://streamer.radio.co/sb38bf6e66/listen
 #EXTINF:-1,Radio Al Rasheed
 https://streaming.shoutcast.com/alrasheed-fm
 #EXTINF:-1,Radio Al-Salam
@@ -107,8 +107,6 @@ https://liveradio.co.il:9040/
 https://rautemusik.stream43.radiohost.de/solopiano?upd-meta&upd-scheme=https&_art=dD0xNzkyOTYxMjc5JmQ9ZjgzOWJhNWZlZWY4ZDI5YjY2NDM
 #EXTINF:-1,Rudaw TV
 http://svs.itworkscdn.net/rudawlive/rudawlive.smil/chunklist_b2000000.m3u8
-#EXTINF:-1,Shafaaq Radio
-http://radio.shafaq.com/radio
 #EXTINF:-1,Sumer FM
 http://audiostreaming.itworkscdn.com:9012/*.nsv
 #EXTINF:-1,Sumer FM (سومر اف ام) – 99.9 FM – Baghdad – Mayorality of Baghdad – IQ

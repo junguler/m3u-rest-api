@@ -99,8 +99,6 @@ http://sx.alhasmedia.com:8140/radio
 https://pureplay.cdnstream1.com/6018_64.aac
 #EXTINF:-1,Guitar Calm Radio
 http://streams.calmradio.com:2728/;
-#EXTINF:-1,Guitar Genius
-http://pureplay.cdnstream1.com/6018_64.aac
 #EXTINF:-1,HIT FM Acoustic Hits Radio
 https://radio7.dixi.md/listen/hit_fm_acoustic_hits/hitfm_acoustichits128.aac
 #EXTINF:-1,Hotmixradio Acoustic Chill
@@ -165,12 +163,10 @@ https://das-edge93-live365-dal05.cdnstream.com/a51903
 https://netlabelorg.stream.laut.fm/netlabel_org?t302=2023-04-25_19-39-09&uuid=39296429-9bcc-4022-8182-e5c1f23d932e
 #EXTINF:-1,NRJ Acoustic Hits Radio
 https://streaming.nrjaudio.fm/ou3iqcuizv6i
-#EXTINF:-1,OUI FM Acoustic
-https://ouifmacoustic.ice.infomaniak.ch/ouifmacoustic.mp3
 #EXTINF:-1,OUI FM ACOUSTIC
 https://gitarrenradio.stream.laut.fm/gitarrenradio?t302=2026-10-25_23-03-06&uuid=582b3e42-4edf-6724-358e-13fdae36541e
 #EXTINF:-1,OUI FM Acoustic
-http://ouifmacoustic.ice.infomaniak.ch:80/ouifmacoustic.mp3
+https://ouifmacoustic.ice.infomaniak.ch/ouifmacoustic.mp3
 #EXTINF:-1,Peaceful Currents Radio
 https://cast1.torontocast.com:2665/stream
 #EXTINF:-1,Petőfi Rádió
@@ -208,9 +204,9 @@ https://karadenizakustik.radyotvonline.net/;?type=httpu0026nocache=3230
 #EXTINF:-1,Radio Monte Carlo – Acoustic
 http://icy.unitedradio.it/rmcweb016
 #EXTINF:-1,Radio Regenbogen Unplugged
-https://audiotainment-sw.streamabc.net/atsw-unplugged-mp3-128-6929247?sABC=6nqr7p8o%230%237s00sr71s506532pp64o899956o6326q%23enqvbfcvaare&aw_0_1st.playerid=radiospinner&amsparams=playerid:radiospinner;skey:1792965771
-#EXTINF:-1,Radio Regenbogen Unplugged
 https://audiotainment-sw.streamabc.net/atsw-unplugged-aac-128-4241587?sABC=6nqr7p92%230%237s00sr71s506532pp64o899956o6326q%23gjy&aw_0_1st.playerid=twl&amsparams=playerid:twl;skey:1792965778
+#EXTINF:-1,Radio Regenbogen Unplugged
+https://audiotainment-sw.streamabc.net/atsw-unplugged-mp3-128-6929247?sABC=6nqr7p8o%230%237s00sr71s506532pp64o899956o6326q%23enqvbfcvaare&aw_0_1st.playerid=radiospinner&amsparams=playerid:radiospinner;skey:1792965771
 #EXTINF:-1,Radio stereo canaan
 https://tecnoservix.stream/proxy/stereocanaan?mp=/stream
 #EXTINF:-1,Radio stratford
@@ -238,9 +234,9 @@ https://s4-webradio.rockantenne.de/lagerfeuer-rock/stream/mp3
 #EXTINF:-1,rova - Acoustic Chill
 http://18243.live.streamtheworld.com/ROVA_ACOUSTICCHILL_S01.aac
 #EXTINF:-1,RPR1. Acoustic
-https://audiotainment-sw.streamabc.net/atsw-acoustic-mp3-128-3066974?sABC=6nqr7o5q%230%237s00sr71s506532pp64o899956o6326q%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1792965469
-#EXTINF:-1,RPR1. Acoustic
 https://audiotainment-sw.streamabc.net/atsw-acoustic-aac-128-2984818
+#EXTINF:-1,RPR1. Acoustic
+https://audiotainment-sw.streamabc.net/atsw-acoustic-mp3-128-3066974?sABC=6nqr7o5q%230%237s00sr71s506532pp64o899956o6326q%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1792965469
 #EXTINF:-1,RPR1. Acoustic - 0 - Germany - acoustic - lounge - soft pop
 https://audiotainment-sw.streamabc.net/atsw-acoustic-mp3-128-3066974?sABC=6nqr7p84%230%237s00sr71s506532pp64o899956o6326q%23enqvboebjfre&aw_0_1st.playerid=radiobrowser&amsparams=playerid:radiobrowser;skey:1792965764
 #EXTINF:-1,RPR1. Acoustic - 0 - Germany - acoustic - regional radio - relax
@@ -289,12 +285,8 @@ http://107.150.36.50:8025/acoustic
 http://s2.stationplaylist.com:7028/listen.mp3
 #EXTINF:-1,WUMB Radio - Studio Archive
 https://wumb.streamguys1.com/wumb919od
-#EXTINF:-1,WUMB Radio - Studio Archive
-http://wumb.streamguys1.com/wumb919od
 #EXTINF:-1,WUMB Radio - Summer acoustic students
 https://wumb.streamguys1.com/wumb919samw
-#EXTINF:-1,WUMB Radio - Summer acoustic students
-http://wumb.streamguys1.com/wumb919samw
 #EXTINF:-1,youngpirateradio
 http://youngpirateradio.stream.laut.fm/youngpirateradio
 #EXTINF:-1,Радио JAZZ

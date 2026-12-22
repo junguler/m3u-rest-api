@@ -4,9 +4,9 @@ https://drive.uber.radio/uber/lrbollywood/icecast.audio#
 #EXTINF:-1,94.9 FM
 https://14133.live.streamtheworld.com/949FM_ADP/HLS/playlist.m3u8?n=12933559c0d6588fce28
 #EXTINF:-1,Actitud
-https://ss.redradios.net:8002/stream?type=.mp3
-#EXTINF:-1,Actitud
 https://ss.redradios.net:8002/stream
+#EXTINF:-1,Actitud
+https://ss.redradios.net:8002/stream?type=.mp3
 #EXTINF:-1,Actitud 100.9
 https://ss.redradios.net:8002/stream?type=.mp3?n=f2df8cb2c5e93c86b66e
 #EXTINF:-1,Adoracion Guate
@@ -26,9 +26,9 @@ https://server.radiogs.net/8480/stream
 #EXTINF:-1,Circuito San Juan
 http://200.6.211.210:8000/
 #EXTINF:-1,Clasica
-https://18063.live.streamtheworld.com/CLASICA_1065AAC.aac?dist=onlineradiobox
-#EXTINF:-1,Clasica
 https://14543.live.streamtheworld.com/CLASICA_1065AAC.aac
+#EXTINF:-1,Clasica
+https://18063.live.streamtheworld.com/CLASICA_1065AAC.aac?dist=onlineradiobox
 #EXTINF:-1,Clásica 102.5 Guatemala
 https://18313.live.streamtheworld.com/CLASICA_1065AAC.aac?n=199f69554cb63860c76d
 #EXTINF:-1,Computer Forensic Radio
@@ -38,9 +38,9 @@ https://conred.gob.gt/radio-conred/
 #EXTINF:-1,Dasa radio
 https://server.radiogs.net/8124/stream
 #EXTINF:-1,Diamante
-http://live.myradioserver.net:7510/;
-#EXTINF:-1,Diamante
 http://live.myradioserver.net:7510/
+#EXTINF:-1,Diamante
+http://live.myradioserver.net:7510/;
 #EXTINF:-1,Dinamica FM
 https://cloudstream2032.conectarhosting.com/8312/stream
 #EXTINF:-1,Dios De Pacto
@@ -109,10 +109,10 @@ https://hoth.alonhosting.com:2135/stream
 https://radio014.gt.gt/radio/8110/radio.mp3
 #EXTINF:-1,La Era de Oro HD
 https://on.rstreaming.net/8042/stream
-#EXTINF:-1,La Indomable De La Costa
-https://s2.mexside.net/9052/stream
 #EXTINF:-1,LA INDOMABLE DE LA COSTA
 http://s2.mexside.net:9052/stream.mp3
+#EXTINF:-1,La Indomable De La Costa
+https://s2.mexside.net/9052/stream
 #EXTINF:-1,La Masheñita
 http://server.aacplus.com.gt:7558/
 #EXTINF:-1,La Mega 107.7 FM
@@ -142,9 +142,9 @@ https://cloudstream2036.conectarhosting.com/8058/stream?1620729801116
 #EXTINF:-1,LaVoz 887
 http://www.listen2myradio.com/
 #EXTINF:-1,Marimba de Guatemala Radio
-https://jm8n.net/8066/stream
-#EXTINF:-1,Marimba de Guatemala Radio
 https://jm8n.net:8066/stream
+#EXTINF:-1,Marimba de Guatemala Radio
+https://jm8n.net/8066/stream
 #EXTINF:-1,Marimba de Guatemala Radio - 88.5 FM
 https://jm8n.net:7033/
 #EXTINF:-1,Master FM
@@ -176,9 +176,9 @@ https://sonicpanel.globalstream.pro/8136/stream
 #EXTINF:-1,Perla fm Huehue
 https://host1.audioestandarhd.com/perlafm/stream
 #EXTINF:-1,Planeta Radio
-https://server.radiogs.net:7026/
-#EXTINF:-1,Planeta Radio
 https://radioplaneta.emitironline.com/?listening-from-radio-garden=1661407146
+#EXTINF:-1,Planeta Radio
+https://server.radiogs.net:7026/
 #EXTINF:-1,Presencia Radio - 102.3 FM
 https://ss.redradios.net:8051/stream
 #EXTINF:-1,Pura Candela
@@ -210,9 +210,9 @@ https://jm8n.net:7005/stream
 #EXTINF:-1,Radio Cristo Vive
 https://cloudstream2036.conectarhosting.com/8056/stream
 #EXTINF:-1,Radio Cultural TGN
-https://stream.infinityhdstream.com/7054/stream
-#EXTINF:-1,Radio Cultural TGN
 https://stream.infinityhdstream.com:7054/stream
+#EXTINF:-1,Radio Cultural TGN
+https://stream.infinityhdstream.com/7054/stream
 #EXTINF:-1,Radio Dios De Pacto
 http://edmenstudio.net:8001/;
 #EXTINF:-1,Radio Eben Ezer
@@ -255,18 +255,16 @@ http://live.myradioserver.net:7558/
 http://live.myradioserver.net:7508/
 #EXTINF:-1,Radio La No Que No
 http://cloudstream2036.conectarhosting.com/8098/stream
-#EXTINF:-1,Radio La No Que No
-https://cloudstream2036.conectarhosting.com/8098/stream
 #EXTINF:-1,Radio La Nueva
 http://live.myradioserver.net:7616/;
-#EXTINF:-1,Radio La Nueva 107.7 Fm
-https://server.radiogs.net:7008/stream
 #EXTINF:-1,Radio La Nueva 107.7 FM
 https://server.radiogs.net:7008/
-#EXTINF:-1,Radio La Nueva Fm
-http://radio.hostlagarto.com:9960/stream/;
+#EXTINF:-1,Radio La Nueva 107.7 Fm
+https://server.radiogs.net:7008/stream
 #EXTINF:-1,Radio La Nueva FM
 http://radio.hostlagarto.com:9960/stream
+#EXTINF:-1,Radio La Nueva Fm
+http://radio.hostlagarto.com:9960/stream/;
 #EXTINF:-1,Radio La Puerta es Cristo
 https://cloudstream2032.conectarhosting.com/8288/stream
 #EXTINF:-1,Radio La Voz del Valle
@@ -281,8 +279,6 @@ http://dreamsiteradiocp.com:8072/
 http://dreamsiteradiocp.com:8072/stream?n=5c416ab9ca0648362308
 #EXTINF:-1,Radio Mass
 https://sh1.radioonlinehd.com:8017/stream
-#EXTINF:-1,Radio Mass
-http://sh1.radioonlinehd.com:8017/stream
 #EXTINF:-1,Radio Mass Soloma
 http://live.myradioserver.net:7506/
 #EXTINF:-1,Radio Maya
@@ -338,9 +334,9 @@ https://stream1.srvnetplus.com:18122/stream
 #EXTINF:-1,Radio Tacaná
 https://cloudstream2032.conectarhosting.com/8344/stream
 #EXTINF:-1,Radio Tecomate
-http://live.myradioserver.net:7544/;
-#EXTINF:-1,Radio Tecomate
 http://live.myradioserver.net:7544/
+#EXTINF:-1,Radio Tecomate
+http://live.myradioserver.net:7544/;
 #EXTINF:-1,Radio Tulan AEMG 101.1
 https://sh2.radioonlinehd.com:8058/stream
 #EXTINF:-1,Radio Uncion Mataquescuintla

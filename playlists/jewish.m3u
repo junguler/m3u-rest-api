@@ -37,16 +37,16 @@ https://liveradio.co.il:7050/stream
 https://msradio.huji.ac.il/wwwroot/basics/48Kmancreation.mp3
 #EXTINF:-1,Radio 2000, Tel Aviv
 https://cdn.cybercdn.live/Radio2000/MP3/icecast.audio
-#EXTINF:-1,RADIO 5
-https://liveradio.co.il/radio5
-#EXTINF:-1,RADIO 5
-https://liveradio.co.il:8070/stream
 #EXTINF:-1,Radio 5
 https://liveradio.co.il:8070/
-#EXTINF:-1,Radio B.B Bukharian Jewish Music
-https://liveradio.co.il:1100/?type=http&ampnocache=1641830637
+#EXTINF:-1,RADIO 5
+https://liveradio.co.il:8070/stream
+#EXTINF:-1,RADIO 5
+https://liveradio.co.il/radio5
 #EXTINF:-1,Radio B.B Bukharian Jewish Music
 https://liveradio.co.il:1100/?type=http&ampampnocache=1641830637
+#EXTINF:-1,Radio B.B Bukharian Jewish Music
+https://liveradio.co.il:1100/?type=http&ampnocache=1641830637
 #EXTINF:-1,Radio B.B Bukharian Jewish Music
 https://liveradio.co.il:1100/?type=http&nocache=1641830637
 #EXTINF:-1,Radio B.B Bukharian Jewish Music radio
@@ -72,9 +72,9 @@ https://icecast.kab.tv/rus.mp3
 #EXTINF:-1,Radio keazvmizrchit (רדיו קצב מזרחית)
 https://liveradio.co.il:9040/
 #EXTINF:-1,Radio keazvmizrchit (רדיו קצב מזרחית)
-https://liveradio.co.il:9089/stream
-#EXTINF:-1,Radio keazvmizrchit (רדיו קצב מזרחית)
 https://liveradio.co.il:9089/;stream.nsv
+#EXTINF:-1,Radio keazvmizrchit (רדיו קצב מזרחית)
+https://liveradio.co.il:9089/stream
 #EXTINF:-1,Radio Kol-Chai Music
 https://live.kcm.fm/livemusic
 #EXTINF:-1,Radio Lev Hayam Hatichon (רדיו לב הים התיכון)
@@ -97,8 +97,6 @@ https://cdn88.mediacast.co.il/102-tlv-live/102fm_aac/icecast.audio
 https://listen.radioking.com/radio/29503/stream/77929
 #EXTINF:-1,Radio-J.com
 http://208.93.20.18:80/radioj
-#EXTINF:-1,Radio-J.com
-http://208.93.20.18/radioj
 #EXTINF:-1,RadioJ
 https://stream.rcs.revma.com/138w9xn95tuvv
 #EXTINF:-1,RKH Radio Kol Hachalom

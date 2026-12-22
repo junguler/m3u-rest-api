@@ -575,10 +575,10 @@ https://likeradiostream.com/likeanthems
 http://likeradiostream.com/likexmasaac
 #EXTINF:-1,Lisburn's 98FM
 http://radio.canstream.co.uk:8050/live.mp3.m3u
-#EXTINF:-1,Lite Radio
-https://ais-sa2.cdnstream1.com/2382_128.mp3?rp_source=1&=&&___cb=212916936695709
 #EXTINF:-1,Lite RADIO
 https://ais-sa2.cdnstream1.com/2382_128.mp3
+#EXTINF:-1,Lite Radio
+https://ais-sa2.cdnstream1.com/2382_128.mp3?rp_source=1&=&&___cb=212916936695709
 #EXTINF:-1,London Soul Radio
 http://londonsoulradio.out.airtime.pro:8000/londonsoulradio_a
 #EXTINF:-1,Longplayer
@@ -797,8 +797,6 @@ http://s45.myradiostream.com:13784/
 https://stream.regalradio.net/stream.mp3
 #EXTINF:-1,REPLAY NEWS - English News radio every 5 minutes
 https://replaynewsen.ice.infomaniak.ch/replaynewsen-128.mp3
-#EXTINF:-1,Reprezent
-http://radio.canstream.co.uk:8022/live.mp3
 #EXTINF:-1,Reprezent 107.3 FM
 https://radio.canstream.co.uk:8022/live.mp3
 #EXTINF:-1,Revolution Radio One

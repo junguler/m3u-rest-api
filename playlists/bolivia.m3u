@@ -83,24 +83,22 @@ http://sp.totalstreaming.net:8046/;
 http://sp.totalstreaming.net:8046/
 #EXTINF:-1,Eres Radio
 https://sp5.servidorrprivado.com/8789/stream
-#EXTINF:-1,EsLatino Radio
-https://ssl.xcast.com.br:11296/stream?ver=899801
 #EXTINF:-1,esLatino Radio
 https://ssl.xcast.com.br:11296/stream
+#EXTINF:-1,EsLatino Radio
+https://ssl.xcast.com.br:11296/stream?ver=899801
 #EXTINF:-1,esLatino Radio 100.3 FM - Bolivia - La Paz
 https://spanel.gcomstreaming.com:8030/stream
 #EXTINF:-1,Exa FM
-https://27063.live.streamtheworld.com/XHPSFMAAC.aac
-#EXTINF:-1,Exa FM
 http://classicafm.scbbs.net:8000/;?type=httpu0026nocache=839969
+#EXTINF:-1,Exa FM
+https://27063.live.streamtheworld.com/XHPSFMAAC.aac
 #EXTINF:-1,Exclusively George Benson Listen live
 https://streaming.exclusive.radio/er/georgebenson/icecast.audio
 #EXTINF:-1,Exclusively Thin Lizzy Listen live
 https://streaming.exclusive.radio/er/thinlizzy/icecast.audio
 #EXTINF:-1,FM La Paz 96.7 radio
 https://spanel.gcomstreaming.com/8018/stream
-#EXTINF:-1,FM Rock
-http://radio.yoemito.net:8010/stream
 #EXTINF:-1,Free FM 80s
 https://freefm80.radioca.st/stream?sid=1
 #EXTINF:-1,Free FM Classics
@@ -171,8 +169,6 @@ https://radio.yoemito.net:8010/stream
 http://fr3.1mix.co.uk:8000/320/
 #EXTINF:-1,Radio Acer
 https://live.turadiotv.com/8004/stream
-#EXTINF:-1,Radio Aclo Chuquisaca AM
-https://cloudstream2030.conectarhosting.com/8192/stream
 #EXTINF:-1,Radio ACLO Chuquisaca AM
 http://cloudstream2030.conectarhosting.com:8192/stream/
 #EXTINF:-1,Radio ACLO Chuquisaca AM 600
@@ -181,8 +177,6 @@ http://cloudstream2030.conectarhosting.com/8192/stream
 http://cloudstream2030.conectarhosting.com:8228/stream/
 #EXTINF:-1,Radio ACLO Chuquisaca FM 101.5
 http://cloudstream2030.conectarhosting.com/8228/stream
-#EXTINF:-1,Radio Aclo Potosi
-https://cloudstream2030.conectarhosting.com/8254/stream
 #EXTINF:-1,Radio Aclo Potosi
 https://cloudstream2032.conectarhosting.com/8168/stream
 #EXTINF:-1,Radio ACLO Potosí AM 680
@@ -197,10 +191,10 @@ http://cloudstream2030.conectarhosting.com/8242/stream
 https://radio02.com/7002/stream
 #EXTINF:-1,RADIO ACTIVA BOLIVIA
 https://sonic1.transmissaodigital.com:7056/
-#EXTINF:-1,Radio AfroBolivia
-https://stream20.usastreams.com/8054/stream
 #EXTINF:-1,Radio Afrobolivia
 http://stream20.usastreams.com:8054/stream
+#EXTINF:-1,Radio AfroBolivia
+https://stream20.usastreams.com/8054/stream
 #EXTINF:-1,Radio Altiplano Red ADvenir – 820 AM – BO-L
 https://stream.eleden.com/altiplano.aac/altiplano.aac.stream/playlist.m3u8
 #EXTINF:-1,Radio Ambaná Bolivia
@@ -251,8 +245,6 @@ https://fm.awanahost.com/8058/lpz
 https://radio.cimaspeed.com/8072/stream
 #EXTINF:-1,Radio Ciudad 91.3
 https://streamingenbolivia.com:7000/
-#EXTINF:-1,Radio Ciudad 91.3 FM
-http://streamingenbolivia.com/8002/stream
 #EXTINF:-1,Radio Ciudad 91.3 FM - Bolivia - La Paz
 https://streamingenbolivia.com:7000/;
 #EXTINF:-1,Radio Clasica
@@ -270,9 +262,9 @@ http://classicafm.scbbs.net:8000/
 #EXTINF:-1,Radio Corocoro
 https://server1.fex.red:8208/stream
 #EXTINF:-1,Radio del Chaco
-https://ssl.xcast.com.br:11310/index.html?sid=1
-#EXTINF:-1,Radio del Chaco
 https://live.turadiotv.com/8008/stream;stream.nsv
+#EXTINF:-1,Radio del Chaco
+https://ssl.xcast.com.br:11310/index.html?sid=1
 #EXTINF:-1,Radio Deseo 103.3
 https://conectperu.com/8396/stream
 #EXTINF:-1,Radio Deseo 103.3 FM – 103.3 FM – BO-L
@@ -302,15 +294,15 @@ https://stm2.srvstm.com:7134/listen.pls?sid=1
 #EXTINF:-1,Radio Fides Cbba
 http://149.56.175.167:5654/
 #EXTINF:-1,Radio Fides Cochabamba
-http://149.56.175.167:5654/stream
-#EXTINF:-1,Radio Fides Cochabamba
 http://149.56.175.167:5654/;
+#EXTINF:-1,Radio Fides Cochabamba
+http://149.56.175.167:5654/stream
 #EXTINF:-1,Radio Fides Cochabamba 94.9 FM
 http://usa14.fastcast4u.com:5654/stream
 #EXTINF:-1,Radio Fides La Paz
-http://usa7.fastcast4u.com:6358/stream
-#EXTINF:-1,Radio Fides La Paz
 http://192.95.23.89:6358/stream
+#EXTINF:-1,Radio Fides La Paz
+http://usa7.fastcast4u.com:6358/stream
 #EXTINF:-1,Radio Fides Tarija
 http://149.56.175.167:5008/
 #EXTINF:-1,Radio Fides Tarija
@@ -324,9 +316,9 @@ https://sonic.globalstreaming.net/8122/stream
 #EXTINF:-1,Radio FM La Paz
 https://ssl.xcast.com.br:11300/stream.nsv
 #EXTINF:-1,Radio FmBolivia
-https://ssl.xcast.com.br:11300/index.html?sid=1
-#EXTINF:-1,Radio FmBolivia
 https://ssl.xcast.com.br:11300/;;stream.nsv
+#EXTINF:-1,Radio FmBolivia
+https://ssl.xcast.com.br:11300/index.html?sid=1
 #EXTINF:-1,Radio FmBolivia radio
 https://stm11.xcast.com.br:11300/stream
 #EXTINF:-1,Radio Futbol
@@ -377,16 +369,16 @@ https://stm15.painelcast.com:7180/stream
 https://player.painelcast.com/proxy/7414/stream
 #EXTINF:-1,Radio la Joya La Paz
 https://stm19.painelcast.com:7278/stream/
-#EXTINF:-1,radio la paz en linea
-https://sonicpanel.oficialserver.com/8362/stream
 #EXTINF:-1,Radio la paz en linea
 https://sonicpanel.oficialserver.com:7189/;
+#EXTINF:-1,radio la paz en linea
+https://sonicpanel.oficialserver.com/8362/stream
 #EXTINF:-1,Radio la paz en linea radio
 https://sonicpanel.oficialserver.com:7189/
 #EXTINF:-1,Radio La Paz web live
-https://stream1.svrdedicado.org:7055/stream?type=http&nocache=4
-#EXTINF:-1,Radio La Paz web live
 https://stream1.svrdedicado.org:7055/stream?type=http&ampampnocache=4
+#EXTINF:-1,Radio La Paz web live
+https://stream1.svrdedicado.org:7055/stream?type=http&nocache=4
 #EXTINF:-1,Radio La Paz web live
 https://stream1.svrdedicado.org:7055/stream?type=httpu0026nocache=4
 #EXTINF:-1,Radio La Poderosa 100.3 FM Bolivia
@@ -406,9 +398,9 @@ https://server1.fex.red/letanias/stream
 #EXTINF:-1,RADIO LIBERTAD ACHACACHI
 https://sonic1.transmissaodigital.com:7055/
 #EXTINF:-1,Radio Luis de Fuentes
-http://stm8.xcast.com.br:10180/
-#EXTINF:-1,Radio Luis de Fuentes
 http://stm8.streaming.profesional.bo:10180/;
+#EXTINF:-1,Radio Luis de Fuentes
+http://stm8.xcast.com.br:10180/
 #EXTINF:-1,Radio Magazine AM 1580
 http://mallotze.stream.laut.fm/mallotze
 #EXTINF:-1,RADIO MARIA BOLIVIA
@@ -437,8 +429,6 @@ https://ares.disfrutaenlared.com:6020/stream
 https://player.stmstremus.com.br/proxy/7124
 #EXTINF:-1,RADIO MULTI NOTAS 24 – Sucre – BO-H
 http://stm5.netstreambolivia.com:7032
-#EXTINF:-1,Radio NASA
-https://azura1.bitstreaming.net:8000/radio.mp3
 #EXTINF:-1,Radio NASA radio
 http://azura1.bitstreaming.net:8000/radio.mp3
 #EXTINF:-1,radio online oruro
@@ -556,9 +546,9 @@ https://us-b4-p-e-ml19-audio.cdn.mdstrm.com/live-audio/5c255b6a2856d158a734dba3/
 #EXTINF:-1,WKM Radio
 http://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio/5c255b6a2856d158a734dba3/5df7cf305396b836ef541c12/icecast.audio?aid=5c255b6a2856d158a734dba3&pid=W5iHfK1KP8PkNaoOszpp71T6WdxpmLpC&sid=h3NHtWIvrttYDaYksFiEiFgscNUipF8L&uid=NCkmaIdUaSjNOvq11cWC8V7BEusvXPZA&es=us-b4-p-e-qg12-audio.cdn.mdstrm.com&ote=1793180686156&ot=XC60tUBLo_0aVF0WHCP35w&proto=http&pz=us&cP=128000
 #EXTINF:-1,WKM Radio
-https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio/5c255b6a2856d158a734dba3/5df7cf305396b836ef541c12/icecast.audio?aid=5c255b6a2856d158a734dba3&pid=eqGrILq1mdLKDlUUCUCD0b0ab6nHwQl3&sid=hNu0o7i0YNaQt24n6ySTbRCkXO5miLdv&uid=LFRIC0YmKvqYXg6sMnjtTEKixakMXvQx&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1793180716487&ot=8RAUSbBWwQPKLKhh0nhLPg&proto=https&pz=us&cP=128000
-#EXTINF:-1,WKM Radio
 https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio/5c255b6a2856d158a734dba3/5df7cf305396b836ef541c12/icecast.audio?aid=5c255b6a2856d158a734dba3&pid=vGDAfqNCDcHjNsK3HVIcPL32oaS9hF5I&sid=v1fnAknUjh6B5zYmyeUMIcV1Wb95hLxB&uid=7PSOzxzTMVqzqfAHCGm3rZKedKvwzwEq&es=us-b4-p-e-jn18-audio.cdn.mdstrm.com&ote=1792996067888&ot=_N5d8ni4DEvoSpwnQCl8Ow&proto=https&pz=us&cP=128000
+#EXTINF:-1,WKM Radio
+https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio/5c255b6a2856d158a734dba3/5df7cf305396b836ef541c12/icecast.audio?aid=5c255b6a2856d158a734dba3&pid=eqGrILq1mdLKDlUUCUCD0b0ab6nHwQl3&sid=hNu0o7i0YNaQt24n6ySTbRCkXO5miLdv&uid=LFRIC0YmKvqYXg6sMnjtTEKixakMXvQx&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1793180716487&ot=8RAUSbBWwQPKLKhh0nhLPg&proto=https&pz=us&cP=128000
 #EXTINF:-1,WPSU 91.5 FM Listen live
 https://wpsu-ice.streamguys1.com/wpsu1
 #EXTINF:-1,www.LaPaz.Fm

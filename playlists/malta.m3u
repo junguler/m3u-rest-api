@@ -22,7 +22,11 @@ http://stream.bkr.mt:90/
 #EXTINF:-1,BKR Radio – 94.5 FM – Birkirkara – MT
 http://stream.bkr.mt:90/?type=http
 #EXTINF:-1,Calypso Radio
+https://s4.radio.co/sf3aa4c25a/listen?n=e116aa5609935f7a9dbb
+#EXTINF:-1,Calypso Radio 101.8FM
 https://s4.radio.co/sf3aa4c25a/listen
+#EXTINF:-1,Campus FM
+https://mytuner-radio.com/radio/country/malta-stations
 #EXTINF:-1,Christmas Radio Malta
 http://philae.shoutca.st:8402/stream?type=http&nocache=165
 #EXTINF:-1,Christmas Radio Malta – MT
@@ -47,16 +51,14 @@ http://s38.myradiostream.com:6982/listen.mp3?nocache=1792957189
 https://s37.myradiostream.com/:9088/listen.mp3/;
 #EXTINF:-1,Lehen il-Belt Gorgjana radio
 http://s37.myradiostream.com:9088/listen.mp3
-#EXTINF:-1,Lehen il-Belt Gorgjana Radio
-https://s37.myradiostream.com:9088/listen.mp3
 #EXTINF:-1,Like One Malta – MT
 https://likeradiostream.com/likeonemalta
 #EXTINF:-1,Like One Malta radio
 https://likeradiostream.com/likeoneuk
 #EXTINF:-1,Magic Malta
 http://s46.myradiostream.com:6076/listen.mp3
-#EXTINF:-1,Magic Malta 91.7
-http://s46.myradiostream.com:6076/
+#EXTINF:-1,Magic Malta - 91.7 FM
+http://s46.myradiostream.com:6076
 #EXTINF:-1,Magic Malta FM 91.7 - Malta - Pieta
 https://s46.myradiostream.com/:6076/listen.mp3/;
 #EXTINF:-1,Magic Malta Radio
@@ -65,18 +67,20 @@ https://s46.myradiostream.com/:6076/
 https://tvmi.mt/live/5
 #EXTINF:-1,Mediterranea Radio
 https://stream2.xdevel.com/audio6s194-49/stream/icecast.audio
+#EXTINF:-1,ONE Radio
+https://station.voscast.com/546b83d7db185/
 #EXTINF:-1,Pure Radio
 http://65.109.97.137:8010/stream
 #EXTINF:-1,Pure Radio, Balzan
 https://sp1.19cloudsnetwork.gr/8010/stream
+#EXTINF:-1,Radio 101 FM
+https://s25.maxcast.com.br:8126/live?listening-from-radio-garden=1659522024
 #EXTINF:-1,Radio 105
 http://station.voscast.com/5ed0e7635a47c/
 #EXTINF:-1,Radio 105
-https://s5.voscast.com/cdn/?k=6399952aa9965&m=stream1671009573496/1
-#EXTINF:-1,Radio 105
 https://radio105-radio105network.radioca.st/;
-#EXTINF:-1,Radio 105 - Christmas
-http://halo.streamerr.co/radio/8220/radio.mp3
+#EXTINF:-1,Radio 105
+https://s5.voscast.com/cdn/?k=6399952aa9965&m=stream1671009573496/1
 #EXTINF:-1,Radio 105 (105 FM) radio
 https://radio105-radio105network.radioca.st/
 #EXTINF:-1,Radio 105 Christmas
@@ -95,6 +99,8 @@ https://cuore-radio105network.radioca.st/;
 https://halo.streamerr.co/radio/8220/radio.mp3
 #EXTINF:-1,Radio 105 FM Malta
 http://ca7.rcast.net:8056/stream.mp3
+#EXTINF:-1,Radio 105 FM Retro
+http://ca9.rcast.net:8040/
 #EXTINF:-1,Radio 105 Mellow
 https://mellow-radio105network.radioca.st/
 #EXTINF:-1,Radio 105 Mellow
@@ -131,14 +137,12 @@ https://az.wannastream.com/radio/8050/radjubambina
 http://ca7.rcast.net:8056/;stream.mp3
 #EXTINF:-1,Radio Galaxy 105 FM
 http://ca7.rcast.net:8056/
+#EXTINF:-1,Radio Joystick | laut.fm/joy
+http://joy.stream.laut.fm/joy?t302=2023-04-25_19-38-45&uuid=d1969181-eb46-4718-a39f-adc9931611f0
 #EXTINF:-1,Radio Magic Malta
 http://s46.myradiostream.com:6076/;
-#EXTINF:-1,Radio Malta
-http://s38.myradiostream.com:6982/
 #EXTINF:-1,Radio Malta 2
 http://s11.myradiostream.com:4954/listen.mp3
-#EXTINF:-1,Radio Malta 2
-https://s11.myradiostream.com:4954/
 #EXTINF:-1,Radio Malta 2 – 105.9 FM – Għargħur – Ħal Għargħur – MT
 http://s11.myradiostream.com:4954/
 #EXTINF:-1,Radio Malta 2 radio
@@ -157,16 +161,14 @@ http://s11.myradiostream.com:4954/listen.mp3?nocache=1792957212
 http://dreamsiteradiocp2.com:8096/;
 #EXTINF:-1,Radio Radju Marija Malta
 http://dreamsiteradiocp.com:8102/;stream.nsv
-#EXTINF:-1,Radio RTK
-https://s2.radio.co/s955b1ced9/listen
 #EXTINF:-1,Radio101 FM
 https://as1.radioserveri.com:8090/radio.mp3
-#EXTINF:-1,Radju Lehen il-Belt
-https://az.wannastream.com/radio/8010/radjulehenil-beltvictoria?1585159351
 #EXTINF:-1,Radju Lehen il-Belt Radio
 https://az.wannastream.com/radio/8010/radjulehenil-beltvictoria
 #EXTINF:-1,Radju Leħen il-Belt Victoria
 http://az.wannastream.com:8010/radjulehenil-beltvictoria
+#EXTINF:-1,Radju Lehen il-Belt Victoria
+https://az.wannastream.com/radio/8010/radjulehenil-beltvictoria?1585159351
 #EXTINF:-1,Radju Lehen il-Qala
 http://az.wannastream.com/radio/8020/radjulehenil-qala
 #EXTINF:-1,Radju Luminaria radio
@@ -175,20 +177,30 @@ https://az.wannastream.com/radio/8000/radjuluminaria
 http://s38.myradiostream.com:6982/listen.mp3
 #EXTINF:-1,Radju Malta - Malta - Pieta
 https://s38.myradiostream.com:6982/;
+#EXTINF:-1,Radju Malta 1
+http://5.135.154.91:6982/
+#EXTINF:-1,Radju Malta 1
+http://s38.myradiostream.com:6982/listen.mp3?nocache=1787508590
+#EXTINF:-1,Radju Malta 1 - 93.7 FM
+http://s38.myradiostream.com:6982/listen.mp3?nocache=1787508592
 #EXTINF:-1,Radju Malta 2
 https://s11.myradiostream.com/:4954/listen.mp3
 #EXTINF:-1,Radju Malta 2 - Malta - Pieta
 https://s11.myradiostream.com/:4954/;
 #EXTINF:-1,Radju Maria Malta
-http://dreamsiteradiocp.com:8102/
+http://dreamsiteradiocp.com:8102/?n=18a9d3ac16ce14bd807d
 #EXTINF:-1,Radju Marija
 http://dreamsiteradiocp.com:8102/stream
+#EXTINF:-1,Radju Marija Malta
+http://dreamsiteradiocp.com:8102/
+#EXTINF:-1,RADJU MARIJA MALTA
+http://dreamsiteradiocp.com:8102/stream?n=167ebe2d77be6c536e63
 #EXTINF:-1,RADJU MARIJA MALTA
 http://philae.shoutca.st:8402/stream?type=httpu0026nocache=165
+#EXTINF:-1,Radju Marija Malta - 102.3 MHz FM, Rabat, Malta
+https://generationfm-underground.ice.infomaniak.ch/generationfm-underground-high.mp3
 #EXTINF:-1,Radju Marija Malta radio
 http://dreamsiteradiocp.com:8102/stream.nsv
-#EXTINF:-1,RTK 103 FM
-http://s2.radio.co/s955b1ced9/listen
 #EXTINF:-1,RTK Radio
 http://s46.myradiostream.com:6076/stream/1/
 #EXTINF:-1,Trance Radio Malta

@@ -1,8 +1,8 @@
 #EXTM3U
 #EXTINF:-1,92.1 Capital FM
-http://cfm.albaservers.com:8010/live
-#EXTINF:-1,92.1 Capital FM
 http://cfm.albaservers.com:8010/
+#EXTINF:-1,92.1 Capital FM
+http://cfm.albaservers.com:8010/live
 #EXTINF:-1,92.1 Capital FM radio
 https://cfm.albaservers.com:8012/live.m4a
 #EXTINF:-1,Antena 1 Radio
@@ -33,10 +33,6 @@ https://moondigitalmaster.radyotvonline.net/kentfm/playlist.m3u8
 http://s4.radio.co/sd1d1904dc/listen.m3u
 #EXTINF:-1,Klan Kosova FM
 https://s4.radio.co/sd1d1904dc/listen
-#EXTINF:-1,KLAN Kosova FM
-http://s4.radio.co/sd1d1904dc/listen
-#EXTINF:-1,KLAN Kosova FM
-http://s4.radio.co:80/sd1d1904dc/listen
 #EXTINF:-1,Kolektiv Radio
 https://kolektivstudio.com/listen/kolektiv_radio/radio.mp3
 #EXTINF:-1,Kosovos Independence
@@ -86,51 +82,51 @@ https://radio.dukahosting.com:7005/;*.mp3
 #EXTINF:-1,Radio Kontakt Plus Listen live
 https://radio.dukahosting.com:7005/*.mp3
 #EXTINF:-1,Radio Kosova 1
-http://radio.rtklive.com:8088/
-#EXTINF:-1,Radio Kosova 1
-https://radio.1dhe1.com:8090/radio.mp3
-#EXTINF:-1,Radio Kosova 1
 http://82.114.72.2:8088/;
+#EXTINF:-1,Radio Kosova 1
+http://82.114.72.2:8088/?n=6c915f3d3c13693a63a3
+#EXTINF:-1,Radio Kosova 1
+http://radio.rtklive.com:8088/
+#EXTINF:-1,Radio Kosova 2
+http://82.114.72.2:8098/
 #EXTINF:-1,Radio Kosova 2
 http://82.114.72.2:8098/;
 #EXTINF:-1,Radio Kosova 2
+http://82.114.72.2:8098/?n=95eaceac4a3eb45b0e85
+#EXTINF:-1,Radio Kosova 2
 http://radio.rtklive.com:8098/
-#EXTINF:-1,Radio Kosova e lirë
-https://radiokos.radioca.st/
 #EXTINF:-1,Radio Kosova E Lire
 http://quasar.shoutca.st:8018/
 #EXTINF:-1,Radio Kosova e Lirë 94.2 FM
 http://quasar.shoutca.st:8018/stream
+#EXTINF:-1,Radio Kosova e Lirë 94.2 FM
+https://radiokos.radioca.st/
 #EXTINF:-1,Radio Kosova e Lirë 94.2 FM - Kosovo - Prishtina
 https://radiokos.radioca.st/;
 #EXTINF:-1,Radio Kosova Net
 http://82.114.72.2:8088/
-#EXTINF:-1,Radio Kosovo 2
-http://82.114.72.2:8098/
 #EXTINF:-1,Radio Kosv
 https://s38.radiolize.com/radio/8210/radio.mp3
 #EXTINF:-1,Radio Llapi
 http://radio.1dhe1.com:8555/
 #EXTINF:-1,Radio Llapi
 http://radio.1dhe1.com:8555/;
-#EXTINF:-1,RADIO MARIA KOSOVO
-http://dreamsiteradiocp2.com:8124/stream
 #EXTINF:-1,Radio Maria Kosovo
 http://dreamsiteradiocp2.com:8124/
+#EXTINF:-1,RADIO MARIA KOSOVO
+http://dreamsiteradiocp2.com:8124/stream
 #EXTINF:-1,Radio Maria Kosovo – Prizren – Kosovo
 http://dreamsiteradiocp.com:8110/
 #EXTINF:-1,Radio Peja
-http://radio.1dhe1.com:8555/stream.mp3
-#EXTINF:-1,Radio Peja
 http://ns5.albaservers.com:8020/;?1516996701669.mp3
+#EXTINF:-1,Radio Peja
+http://radio.1dhe1.com:8555/stream.mp3
 #EXTINF:-1,Radio Peja (Peć)
 http://ns5.albaservers.com:8020/
 #EXTINF:-1,Radio Peja radio
 http://ns5.albaservers.com:8020/?1516996701669.mp3
 #EXTINF:-1,Radio Pendimi Kanali 2 – Pristina – Kosovo
 http://rtvpendimi.com:8020/&type=mp3
-#EXTINF:-1,Radio Prishtina
-https://stream.radio.co/sbe73908d2/listen
 #EXTINF:-1,Radio Prishtina 89.8
 http://stream.radio.co/sbe73908d2/listen
 #EXTINF:-1,Radio Shqip Folklor
@@ -140,23 +136,23 @@ https://radio.1dhe1.com:2020/stream/radiostar
 #EXTINF:-1,Radio Vala 98.3
 http://185.82.109.71:8080/
 #EXTINF:-1,Radio Vala Rinore
-http://ca3.rcast.net:8024/stream.mp3
-#EXTINF:-1,Radio Vala Rinore
 http://ca3.rcast.net:8024/;
+#EXTINF:-1,Radio Vala Rinore
+http://ca3.rcast.net:8024/stream.mp3
 #EXTINF:-1,Radio Vala Rinore – 94.7 FM – Pristina – Kosovo
 http://ca3.rcast.net:8024/
 #EXTINF:-1,Radio Vicianum Vushtrri Listen live
 https://s3.free-shoutcast.com/stream/18218
 #EXTINF:-1,Radio Vizioni
-http://live.rcast.net:8864/stream.mp3
-#EXTINF:-1,Radio Vizioni
 http://live.rcast.net:8864/;stream.mp3
+#EXTINF:-1,Radio Vizioni
+http://live.rcast.net:8864/stream.mp3
 #EXTINF:-1,Radio Zëri i Shtimes
 http://radio.1dhe1.com:8090/listen.pls
+#EXTINF:-1,Radio Zëri i Shtimes
+https://radio.1dhe1.com:8090/radio.mp3
 #EXTINF:-1,Radio Zeri i Shtimes
 https://radio.1dhe1.com:8090/stream
-#EXTINF:-1,Radio Zëri i Shtimes
-http://radio.1dhe1.com:8090/radio.mp3
 #EXTINF:-1,Radio Zëri radio
 https://mars.streamerr.co/8278/stream
 #EXTINF:-1,Radyo Hisar
@@ -166,11 +162,15 @@ http://82.114.72.2:8098/;stream.mp3/;
 #EXTINF:-1,RTK Radio Kosova
 http://richmedia.lse.ac.uk/publicLecturesAndEvents/20090218_1830_kosovosIndependenceOneYearOn.mp3?type=.mp3
 #EXTINF:-1,RTK Radio Kosova 1
+http://82.114.72.2:8088/;.mp3
+#EXTINF:-1,RTK Radio Kosova 1
 http://82.114.72.2:8088/.mp3
 #EXTINF:-1,RTK Radio Kosova 1
-http://82.114.72.2:8088/;.mp3
+http://82.114.72.2:8088/.mp3?n=cf5786b2e0dbf222dcd0
 #EXTINF:-1,RTK Radio Kosova 2
 http://82.114.72.2:8098/stream.mp3
+#EXTINF:-1,RTK Radio Kosova 2
+http://82.114.72.2:8098/stream.mp3?n=25d27b2ee5c091709fb8
 #EXTINF:-1,RTK1 – Radio Kosova – Pristina – Kosovo
 http://82.114.72.2:8088/stream.mp3
 #EXTINF:-1,Urban FM 103.5

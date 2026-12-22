@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1,A Net Station
 http://www.anetstation.com/MP3/ANETSTATIONDOTCOM.m3u
+#EXTINF:-1,A Net Station
+https://anetstation.com/MP3/ANETSTATIONDOTCOM.m3u?n=4a6c3a34bf6b4b6409dd
 #EXTINF:-1,Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
 #EXTINF:-1,FFH Top 40 Listen live
@@ -17,10 +19,14 @@ https://freefmrock.radioca.st/stream
 https://rocafmadrid.radioca.st/stream
 #EXTINF:-1,kbs
 http://serpent0.duckdns.org:8088/kbs1fm.pls
+#EXTINF:-1,kbs
+http://serpent0.duckdns.org:8088/kbs1fm.pls?n=7f4f78cdb45e73a40fd2
 #EXTINF:-1,lasota Listen live
 https://lasota.stream.laut.fm/lasota?ref=radiode&uuid=1826a9f1-459e-c0d4-e8ae-a182b0c21c47&t302=2026-10-25_07-18-56
 #EXTINF:-1,lassulus radio
 http://radio.lassul.us/radio.mp3
+#EXTINF:-1,lassulus radio
+http://radio.lassul.us/radio.mp3?n=a7f37a6161700d9b36e0
 #EXTINF:-1,pastacast
 https://radio.nudel.cc/listen/pastacast/radio.mp3
 #EXTINF:-1,Radio Buenísima Listen live

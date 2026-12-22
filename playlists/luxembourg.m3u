@@ -37,14 +37,10 @@ https://stream.eldo.lu/data/live/radio/eldo/playlist.m3u8
 http://sc.bce.lu/eldoalt
 #EXTINF:-1,ELDORADIO - Alternative Channel
 https://edge01.streamonkey.net/radioc-live
-#EXTINF:-1,ELDORADIO - Chill Channel
-http://sc.bce.lu/eldochill
 #EXTINF:-1,EldoRadio 25 Joer Chartbreaker
 https://sc.bce.lu/eldo30years
 #EXTINF:-1,Eldoradio 80s
 https://stream.eldo.lu/data/live/radio/eldo80s/playlist.m3u8
-#EXTINF:-1,EldoRadio 80s
-http://sc.bce.lu/eldo80s
 #EXTINF:-1,EldoRadio 80s Listen live
 https://sc.bce.lu/eldo80s
 #EXTINF:-1,EldoRadio 90s
@@ -53,18 +49,14 @@ https://sc.bce.lu/eldo90s
 https://stream.eldo.lu/data/live/radio/eldo90s/playlist.m3u8
 #EXTINF:-1,Eldoradio Alternative
 https://stream.eldo.lu/data/live/radio/eldoalt/playlist.m3u8
-#EXTINF:-1,EldoRadio Alternative
-https://sc.bce.lu/eldoalt
 #EXTINF:-1,Eldoradio Chill
 https://stream.eldo.lu/data/live/radio/eldochill/playlist.m3u8
-#EXTINF:-1,EldoRadio Live
-http://sc.bce.lu/eldo
 #EXTINF:-1,Eldoradio radio
 https://stream.eldo.lu/data/live/tele/eldotv/playlist.m3u8
-#EXTINF:-1,Eldoradio Top 25
-https://stream.eldo.lu/data/live/radio/eldotop25/playlist.m3u8
 #EXTINF:-1,EldoRadio Top 25
 https://sc.bce.lu/eldotop25
+#EXTINF:-1,Eldoradio Top 25
+https://stream.eldo.lu/data/live/radio/eldotop25/playlist.m3u8
 #EXTINF:-1,Eros Radio Europe
 http://51.255.235.165:5164/stream/
 #EXTINF:-1,Espressivo - Luxembourg - Clervaux
@@ -85,8 +77,6 @@ https://freefmrock.radioca.st/stream
 https://rocafmadrid.radioca.st/stream
 #EXTINF:-1,Free Radio Luxembourg - Luxembourg - Luxembourg City
 https://listen.radioking.com/radio/66160/stream/137599
-#EXTINF:-1,Free Radio Luxembourg (FRL)
-http://listen.radioking.com/radio/66160/stream/103807
 #EXTINF:-1,FRL - Free Radio Luxembourg Listen live
 https://listen.radioking.com/radio/66160/stream/103807
 #EXTINF:-1,Generation Dance
@@ -103,8 +93,6 @@ https://listen.radioking.com/radio/700430/stream/765575
 http://caster05.streampakket.com:8992/
 #EXTINF:-1,L’Essentiel Radio
 https://lessentielradio.ice.infomaniak.ch/lessentielradio-128.mp3
-#EXTINF:-1,L'Essentiel Radio
-http://lessentielradio.ice.infomaniak.ch/lessentielradio-128.mp3
 #EXTINF:-1,L'essentiel Radio
 https://rtlberlin.streamabc.net/rtlb-rtldeukw-aacplus-64-4212467?sABC=6nqr614o%230%237s00sr71s506532pp64o899956o6326q%23EnqvbQR&aw_0_1st.playerid=RadioDE&amsparams=playerid:RadioDE;skey:1792958795
 #EXTINF:-1,laut.fm / ni_haody
@@ -133,10 +121,10 @@ http://panachee.stream.laut.fm/panachee?t302=2026-10-25_21-07-17&uuid=67f2160e-f
 https://radio-jodlerwirt.stream.laut.fm/radio-jodlerwirt
 #EXTINF:-1,radio 100,7
 http://100komma7.stream11.radiohost.de/100komma7-100komma7_mp3-128?addradio&agend=true&upd-meta&upd-scheme=http&_art=dD0xNzkyOTU5MDM5JmQ9NDM1ZWFlMGM5YWQ1ZDIwZjA0ZjI
-#EXTINF:-1,Radio 100,7
-https://100komma7.stream11.radiohost.de/100komma7-100komma7_mp3-320?agend=true&upd-meta&upd-scheme=https&ref=mp3&amsparams=mp3&_art=dD0xNzkyOTU5MDkxJmQ9NGQwMzlhOGRlOGRlNjYzM2NhNDM
 #EXTINF:-1,radio 100,7
 http://100komma7.stream38.radiohost.de/100komma7-100komma7_mp3-128?addradio&agend=true&upd-meta&upd-scheme=http&_art=dD0xNzkyOTE1MTc2JmQ9YzA2YTdjNTRmNDQxNDNlODExYjE
+#EXTINF:-1,Radio 100,7
+https://100komma7.stream11.radiohost.de/100komma7-100komma7_mp3-320?agend=true&upd-meta&upd-scheme=https&ref=mp3&amsparams=mp3&_art=dD0xNzkyOTU5MDkxJmQ9NGQwMzlhOGRlOGRlNjYzM2NhNDM
 #EXTINF:-1,Radio 100,7
 https://100komma7.stream38.radiohost.de/100komma7-100komma7_mp3-128?addradio&agend=true&upd-meta&upd-scheme=https&_art=dD0xNzkyOTE1MTgwJmQ9MGM3YTFhMzIwZWEyNGU1OGYzOTE
 #EXTINF:-1,Radio 100.7 FM
@@ -158,9 +146,9 @@ https://stream.rbv.lu/index.html
 #EXTINF:-1,Radio C
 https://edge68.streamonkey.net/radioc-live
 #EXTINF:-1,Radio Cents
-http://onairradio.dyndns.org:8000/live
-#EXTINF:-1,Radio Cents
 http://onairradio.dyndns.org:8000/
+#EXTINF:-1,Radio Cents
+http://onairradio.dyndns.org:8000/live
 #EXTINF:-1,Radio Cents
 http://onairradio.dyndns.org:8000/stream
 #EXTINF:-1,Radio Cor Dos Teus Olhos
@@ -171,8 +159,6 @@ https://sslradio.servsonic.com/8008/stream
 http://streams.radio.co/sa631ff66a/listen
 #EXTINF:-1,Radio Family 90.7FM Listen live
 https://stream.pinedahost.com/radio/8050/
-#EXTINF:-1,Radio Gutt Laun
-https://streams.radio.co/sa631ff66a/listen
 #EXTINF:-1,Radio Jeansgeneration
 https://listen.radioking.com/radio/301645/stream/348328
 #EXTINF:-1,Rádio Larochete
@@ -182,9 +168,9 @@ http://zeus.lrb.lu:8000/lrb.live
 #EXTINF:-1,Radio Lusa
 https://sp0.redeaudio.com/8232/stream
 #EXTINF:-1,Radio Lux
-https://lux.stream.laut.fm/lux?t302=2026-10-25_21-05-53&uuid=4854efa2-573e-41cb-3c06-4ffb6cb0572c
-#EXTINF:-1,Radio Lux
 https://lux.stream.laut.fm/lux
+#EXTINF:-1,Radio Lux
+https://lux.stream.laut.fm/lux?t302=2026-10-25_21-05-53&uuid=4854efa2-573e-41cb-3c06-4ffb6cb0572c
 #EXTINF:-1,Radio Luxembourg
 http://s8.mediastreaming.it:7050
 #EXTINF:-1,Radio Luxembourg 208
@@ -213,10 +199,10 @@ http://s2.stmxp.net:7252/;
 http://s2.stmxp.net:7252/
 #EXTINF:-1,RadioPuls radio
 https://cmr-hosting.com/8312/stream
-#EXTINF:-1,Reddrockradio
-https://reddrock.stream.laut.fm/reddrock?t302=2026-10-25_21-05-56&uuid=c540579d-14bd-edde-6e48-7ea6286d97e5
 #EXTINF:-1,REDDROCKRADIO
 http://reddrock.stream.laut.fm/reddrock?uuid=3d8d8c16-7e72-e33c-90b4-1a429017c86a&t302=2026-10-25_21-06-18
+#EXTINF:-1,Reddrockradio
+https://reddrock.stream.laut.fm/reddrock?t302=2026-10-25_21-05-56&uuid=c540579d-14bd-edde-6e48-7ea6286d97e5
 #EXTINF:-1,RetroSonic Alternative radio
 https://retrosonic.online:8030/alternative.mp3
 #EXTINF:-1,RetroSonic Grooves radio
@@ -267,8 +253,6 @@ https://rtlberlin.streamabc.net/rtlb-rtldeukw-mp3-128-2318218
 http://grundig.radiosetup.com/pls/pls32004.m3u
 #EXTINF:-1,RTL Radio Lëtzebuerg
 https://sc.rtl.lu/rtl
-#EXTINF:-1,RTL Radio Lëtzebuerg
-http://sc.rtl.lu/rtl
 #EXTINF:-1,RTL Radio Lëtzebuerg
 https://stream.rtl.lu/data/live/tele/rtlradiowebtv/playlist.m3u8
 #EXTINF:-1,RTL Schlagerliebe

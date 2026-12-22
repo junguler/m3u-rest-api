@@ -25,6 +25,8 @@ https://ice42.securenetsystems.net/KQBK?playSessionID=893715E2-D578-F731-09E75DF
 https://server25530.streamplus.de/stream.mp3
 #EXTINF:-1,Falastini Radio
 https://palradio.radioca.st/
+#EXTINF:-1,Falastini Radio
+https://palradio.radioca.st/;
 #EXTINF:-1,Free FM 80s
 https://freefm80.radioca.st/stream?sid=1
 #EXTINF:-1,Free FM Classics
@@ -35,10 +37,16 @@ https://gaita.radioca.st/stream
 https://freefmrock.radioca.st/stream
 #EXTINF:-1,Free FM World
 https://rocafmadrid.radioca.st/stream
+#EXTINF:-1,Hayat FM 100.8
+https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,Mohammed Rateb Al-Nabulsi Channel – Al Bīrah – West Bank – Palestine
 http://104.7.66.64:8091/?icy=http
 #EXTINF:-1,Nas FM ( راديو ناس) – East Jerusalem – West Bank – Palestine
 https://streaming.zaytonatube.com/NasRadio.aac?type=http&nocache=64437
+#EXTINF:-1,Plenty Valley FM - Mill Park, Melbourne - 88.6 FM (AAC+)
+http://28853.live.streamtheworld.com/3PVRAAC.aac
+#EXTINF:-1,Plenty Valley FM - Mill Park, Melbourne - 88.6 FM (MP3)
+http://14533.live.streamtheworld.com/3PVR.mp3
 #EXTINF:-1,Positively Successful Listen live
 https://streaming.positivity.radio/pr/posisuccessful/icecast.audio
 #EXTINF:-1,Quran Radio Station-Nablus
@@ -49,6 +57,8 @@ http://radio.r4fm.ps:8044/stream.mp3
 http://213.6.105.235:8000/broadwave.mp3
 #EXTINF:-1,Radio Klaket
 http://live.radioklaket.ps/radio/8000/radio.mp3
+#EXTINF:-1,Radio راديو تُراث
+https://sawtelghad.org:7002/;
 #EXTINF:-1,radio-kolka Listen live
 https://radio-kolka.stream.laut.fm/radio-kolka?ref=radiode&uuid=a31181e8-3f02-638b-8470-a8642bc0f360&t302=2026-10-25_19-12-11
 #EXTINF:-1,Rap Fm | راب إف إم
@@ -93,21 +103,25 @@ https://icy.unitedradio.it/Virgin_03.mp3
 https://pbc.furrera.ps/voiceofpalestine/tracks-a1/mono.m3u8
 #EXTINF:-1,Watani FM | راديو وطني
 https://sawtelghad.org:7005/
+#EXTINF:-1,إذاعة القرآن الكريم
+https://sawtelghad.org:7001/;
 #EXTINF:-1,إذاعة صوت الغد - راديو ترانس
 http://sawtelghad.org:8002/stream
 #EXTINF:-1,إذاعة صوت الغد - راديو راب
 http://sawtelghad.org:8555/stream
 #EXTINF:-1,إذاعة صوت الغد - راديو وطني
 https://sawtelghad.org:7005/stream.mp3/
+#EXTINF:-1,راديو ألحان
+https://sawtelghad.org:7003/;
 #EXTINF:-1,راديو الناس
 https://cdna.streamgates.net/RadioNas/Live-Audio/icecast.audio
 #EXTINF:-1,راديو ترانس radio
 http://sawtelghad.org:8002/
-#EXTINF:-1,راديو ترانس Radio
-https://sawtelghad.org:8002/
 #EXTINF:-1,راديو زمان radio
 http://sawtelghad.org:8010/
 #EXTINF:-1,راديو فيروز radio
 http://sawtelghad.org:8008/
 #EXTINF:-1,راديو كوكب الشرق radio
 http://sawtelghad.org:8006/
+#EXTINF:-1,راديو وطني
+https://sawtelghad.org:7005/;

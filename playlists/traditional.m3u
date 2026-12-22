@@ -235,8 +235,6 @@ http://cast2.hoost.com.br:8000/stream
 http://caster04.streampakket.com:8888/stream/stream/1
 #EXTINF:-1,BestNetRadio - Christmas Classics
 https://bigrradio.cdnstream1.com/5150_128
-#EXTINF:-1,BestNetRadio – Christmas Classics
-http://bigrradio.cdnstream1.com/5150_128
 #EXTINF:-1,Beyond Radio
 https://stream.beyondradio.co.uk/radio/8000/med
 #EXTINF:-1,Beyond Words
@@ -273,8 +271,6 @@ http://stream.radio.co/s9e1625f13/listen
 http://uk4-vn.mixstream.net:8018/listen.mp3/stream/1
 #EXTINF:-1,Bluegrass Country - 88.5-WAMU2
 http://ice24.securenetsystems.net/WAMU2
-#EXTINF:-1,Bluegrass Country - WAMU-HD2
-https://ice24.securenetsystems.net/WAMU2
 #EXTINF:-1,Blues Radio
 http://i4.streams.ovh:8352/stream
 #EXTINF:-1,BMMG Radio
@@ -362,9 +358,9 @@ http://caster04.streampakket.com:8982/1_mp3_192?type=http&ampnocache=7/
 #EXTINF:-1,CeltCast Radio
 https://caster04.streampakket.com/proxy/8982/CeltCast/;type=mp3
 #EXTINF:-1,Celtic Music Radio
-https://ukwestb.streaming.broadcast.radio/celtic
-#EXTINF:-1,Celtic Music Radio
 https://uksoutha.streaming.broadcast.radio/celtic
+#EXTINF:-1,Celtic Music Radio
+https://ukwestb.streaming.broadcast.radio/celtic
 #EXTINF:-1,Celtic Roots Radio
 http://51.255.235.165:5340/;
 #EXTINF:-1,Celtic Trad Radio
@@ -487,8 +483,6 @@ http://listen.radioking.com/radio/345235/stream/393970
 https://panel.retrolandigital.com/listen/cumbias_inmortales_radio/listen
 #EXTINF:-1,Dagr8fm Latino
 https://streamdb6web.securenetsystems.net/v5/WQRXDB
-#EXTINF:-1,Damar Türk FM
-http://live.radyositesihazir.com/7000/stream
 #EXTINF:-1,DamarTürk FM 97
 https://live.radyositesihazir.com/7000/stream
 #EXTINF:-1,Dance And More Fm Radio
@@ -677,8 +671,6 @@ http://s1.vpsradio.com:8068/;
 https://cast1.torontocast.com:1440/stream
 #EXTINF:-1,FUNK2DISCO
 http://funk2disco.stream.laut.fm/funk2disco?t302=2020-06-26_19-01-04&ampuuid=fee69172-3c40-4b37-a399-258d38bc9475
-#EXTINF:-1,Funky Corner Radio
-https://ais-sa2.cdnstream1.com/2447_192.mp3
 #EXTINF:-1,Funky Corner Radio (Australia)
 http://ais-sa2.cdnstream1.com/2447_192.mp3
 #EXTINF:-1,GANORIUM Radio
@@ -709,8 +701,6 @@ http://live8.livemus.com.br:27610/;stream.nsv
 http://listen.goldenyearsradio.net
 #EXTINF:-1,Good Rock Radio
 https://stream.goodrockradio.com:8000/
-#EXTINF:-1,Gospel 860AM
-https://ice64.securenetsystems.net:80/G860
 #EXTINF:-1,Gospel 860AM – KMVP
 http://ice64.securenetsystems.net:80/G860
 #EXTINF:-1,Gospel Grind Radio
@@ -777,10 +767,10 @@ https://s3.radio.co/seb34a4784/listen
 http://stm21.conectastm.com:9140/;stream.nsv
 #EXTINF:-1,Hitz106.ca
 http://ais-sa2.wdc01.cdnstream.com/2102_128.mp3
-#EXTINF:-1,Ho'olohe Hou Radio
-https://das-edge93-live365-dal05.cdnstream.com/a19573
 #EXTINF:-1,Ho’olohe Hou Radio
 http://das-edge16-live365-dal02.cdnstream.com/a31434
+#EXTINF:-1,Ho'olohe Hou Radio
+https://das-edge93-live365-dal05.cdnstream.com/a19573
 #EXTINF:-1,HOH Gospel
 https://das-edge15-live365-dal02.cdnstream.com/a31434
 #EXTINF:-1,Holy Culture Radio
@@ -869,8 +859,6 @@ http://intamixx.no-ip.com:8000/stream/1/
 https://01.megadinamica.com:7000/stream
 #EXTINF:-1,Interativa FM
 https://5a57bda70564a.streamlock.net/interativafmab/interativafmab.stream/playlist.m3u8
-#EXTINF:-1,International Missionary Baptist Radio (IMBR)
-http://s2.radio.co/sdb9086b76/listen
 #EXTINF:-1,InTheMixRadio
 https://inthemixradio.stream.laut.fm/inthemixradio?t302=2021-09-03_15-31-29&ampuuid=24de8cc3-7a77-40ba-be9c-a70018fc7044
 #EXTINF:-1,Irie Vibes Radio Detroit
@@ -963,8 +951,6 @@ https://01.megadinamica.com:7148/stream
 http://s9.reliastream.com:9055/stream/
 #EXTINF:-1,KBRG-DB The Bridge
 http://das-edge15-live365-dal02.cdnstream.com/a28997
-#EXTINF:-1,KBRG-DB The Bridge
-https://das-edge15-live365-dal02.cdnstream.com/a28997
 #EXTINF:-1,KCAM Radio
 https://audio-edge-3mayu.fra.h.radiomast.io/kcam
 #EXTINF:-1,KDKT SPORTSRADIO
@@ -1295,8 +1281,6 @@ https://macslons-irish-pub-radio.stream.laut.fm/macslons-irish-pub-radio
 https://streaming.radio.co/s8a8d7b49a/listen
 #EXTINF:-1,Made Sounds Media
 http://149.56.157.81:8842/stream/stream/1
-#EXTINF:-1,Madelinot Radio Web
-https://streaming.radio.co/s513d4e3ca/listen
 #EXTINF:-1,Magic 106.5
 https://ais-sa1.streamon.fm/7171_48k.aac
 #EXTINF:-1,Magyar Rádió Zrt. - Dankó Rádió
@@ -1351,8 +1335,6 @@ https://streaming.radiosenlinea.com.ar:10865/stream
 http://das-edge93-live365-dal05.cdnstream.com/a53326
 #EXTINF:-1,Mikrasiatis Radio
 http://stream.radio.co/s584f20f45/listen
-#EXTINF:-1,Mikrasiatis Radio
-https://stream.radio.co/s584f20f45/listen
 #EXTINF:-1,Milestone Radio
 http://cupcake.citrus3.com:8380/stream
 #EXTINF:-1,Military Broadcast radio
@@ -1759,10 +1741,10 @@ https://26343.live.streamtheworld.com/SAM08AAC013_SC
 http://158.69.119.6:8095/stream/1/
 #EXTINF:-1,Radio Deep
 https://s2.radio.co/s098f4886e/listen
-#EXTINF:-1,Radio del Cofrade
-https://sonic.sistemahost.es/8040/stream
 #EXTINF:-1,Radio Del Cofrade
 http://sonic.sistemahost.es:8040/stream
+#EXTINF:-1,Radio del Cofrade
+https://sonic.sistemahost.es/8040/stream
 #EXTINF:-1,Rádio Difusora
 https://ssl.xcast.com.br:13246/stream
 #EXTINF:-1,Rádio Difusora Bondespachense
@@ -2385,8 +2367,6 @@ https://cast.zuperdns.net/8006/stream/;stream.mp3
 http://s1.onweb.gr:8408/;
 #EXTINF:-1,Studio Dance
 http://studiodance.stream.laut.fm/studiodance?t302=2018-07-06_00-14-34&ampuuid=ffb88085-1e01-4e04-914c-83635ff6cf0c
-#EXTINF:-1,Studio FM 94.4
-https://i3.streams.ovh:13145/live
 #EXTINF:-1,Studio FM Radio
 http://i3.streams.ovh:13145/live
 #EXTINF:-1,Studio Ρέθυμνο 980
@@ -2667,8 +2647,6 @@ https://s36.myradiostream.com:21972/listen.mp3?nocache=1793051407
 https://streamer.radio.co/s3001cdde2/listen
 #EXTINF:-1,XEU  (Veracruz) - 98.1 FM - XHU-FM - Grupo Pazos Radio - Veracruz, VE
 http://sgaudio.centrocibernetico.com/xeu
-#EXTINF:-1,XEU (Veracruz) - 98.1 FM - XHU-FM - Grupo Pazos Radio - Veracruz, VE
-https://sgaudio.centrocibernetico.com/xeu
 #EXTINF:-1,Xradio
 http://cast.radiohost.ovh:8850/stream/stream/1
 #EXTINF:-1,Xtra Musica

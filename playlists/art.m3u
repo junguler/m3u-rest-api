@@ -153,8 +153,6 @@ https://edge08.radio.antennevorarlberg.at/av-top40
 https://listen7.myradio24.com/artcity
 #EXTINF:-1,art FM - 128 - Greece - slow - soft
 https://cast.artfmradio.com/radio/8000/radio.mp3?1579455658
-#EXTINF:-1,ArtSound FM - 128 - Australia - arts - blues - canberra - classical - folk - jazz - world music
-https://stream.artsound.fm/mp3
 #EXTINF:-1,ArtSound FM - Canberra - 92.7 FM (MP3) - 128 - Australia - arts - blues - classical - folk - jazz - world music
 http://stream.artsound.fm/mp3
 #EXTINF:-1,Australian Digital Radio Network - 2010s Pop Charting (MP3) - 128 - Australia - 2010s - pop
@@ -203,8 +201,6 @@ http://bravefmparty.stream.laut.fm/bravefmparty?t302=2023-04-25_19-39-44&uuid=6a
 http://bravefmparty.stream.laut.fm/bravefmparty?t302=2026-10-26_10-38-13&uuid=c759ba14-695a-4f6c-b93d-536f2ad29371
 #EXTINF:-1,BreakZ.FM - Charts & Remixe - 192 - Germany - #mashup - charts - club house - dance top40 - deep house - dj - dj mix - dj mixes - dj remix - dj sets - edm - electro - electronic - electronic dance music - funky house - house - latin - latinoamérica - mashup - minimal - minimal techno - moombahton - pop dance - progressive house - promodj - radiocharts - rap - reggaeton - remix - remixes - tech house - techno - top charts - top hits - top100 - top40 - urban
 https://brexit.stream.laut.fm/brexit?ref=web-app&start time=1702103555811&t302=2023-12-09 07-32-35&uuid=4db366ed-fe79-45d1-a858-be3945ba5b7f
-#EXTINF:-1,C.R - Mozart - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crmozart/icecast.audio
 #EXTINF:-1,Capital FM Nottinghamshire
 http://icecast.thisisdax.com/CapitalNottinghamshire
 #EXTINF:-1,Capital FM Nottinghamshire - 128 - The United Kingdom Of Great Britain And Northern Ireland - charts - english - hits - pop
@@ -342,9 +338,9 @@ https://streaming.exclusive.radio/er/paulmccartney/icecast.audio
 #EXTINF:-1,Exclusively Rod Stewart - 0 -  -
 https://streaming.exclusive.radio/er/rodstewart/icecast.audio
 #EXTINF:-1,Exclusively Simple Minds
-https://streaming.exclusive.radio/er/simpleminds/icecast.audio
-#EXTINF:-1,Exclusively Simple Minds
 https://nl4.mystreaming.net/er/simpleminds/icecast.audio
+#EXTINF:-1,Exclusively Simple Minds
+https://streaming.exclusive.radio/er/simpleminds/icecast.audio
 #EXTINF:-1,Exclusively Yes
 https://streaming.exclusive.radio/er/yes/icecast.audio
 #EXTINF:-1,Éxitos (Matamoros) - 91.3 FM - XHMLS-FM - Grupo Radio Avanzado - Matamoros, Tamaulipas
@@ -603,8 +599,6 @@ http://loveradio-her.live24.gr/loveradio-her2
 https://magia101.streaming.radiogrupo.com/
 #EXTINF:-1,Magic Party Mix
 https://live.magicfm.ro/magic.party.mix
-#EXTINF:-1,martinique 1er - 128 -  -
-https://martinique.ice.infomaniak.ch/martinique-128.mp3
 #EXTINF:-1,Martinique 1ère - 128 - Martinique -
 http://martinique.ice.infomaniak.ch/martinique-128.mp3
 #EXTINF:-1,Máxima Hermosillo - 96.3 FM - XHVS-FM - Grupo RADIOSA - Hermosillo, SO
@@ -1003,8 +997,6 @@ http://peridot.streamguys.com:5350/iheart
 https://stream2.cinradio.org/wguc-iheart.aac
 #EXTINF:-1,WHYY HD - WHYY-HD2
 https://whyy.streamguys1.com/whyy-mp3
-#EXTINF:-1,WHYY HD – WHYY-HD2
-http://whyy.streamguys1.com/whyy-mp3
 #EXTINF:-1,Wismar FM - 128 - Germany - charts - pop music
 https://start-witfm.ice.infomaniak.ch/start-witfm-high.mp3
 #EXTINF:-1,WKCR 89.9 Columbia University - New York, NY
@@ -1051,5 +1043,3 @@ http://radio95.radioca.st:9010/stream
 http://titan.shoutca.st:8264/stream/
 #EXTINF:-1,زمان الوصل راديو
 https://zamanalwaslradio.out.airtime.pro/zamanalwaslradio_a
-#EXTINF:-1,江苏文艺广播
-https://lzlive.vojs.cn/pL6NkZo/92/live.m3u8

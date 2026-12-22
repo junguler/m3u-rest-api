@@ -6,19 +6,25 @@ http://listen.livestreamingservice.com/181-buzz_128k.mp3
 #EXTINF:-1,202.fm 90&#039;s Alternative
 http://listen.livestreamingservice.com:8052/
 #EXTINF:-1,Abdulbasit Abdulsamad
-https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
-#EXTINF:-1,Abdulbasit Abdulsamad
 http://28513.live.streamtheworld.com:3690/AFNE_GMO_SC
+#EXTINF:-1,Abdulbasit Abdulsamad
+https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
 #EXTINF:-1,Actual Radio Listen live
 https://securestreams.autopo.st:1174/
 #EXTINF:-1,AFN 360 Guantanamo Bay
+http://27783.live.streamtheworld.com:3690/AFNE_GMO_SC
+#EXTINF:-1,AFN 360 Guantanamo Bay
 http://playerservices.streamtheworld.com/m3u/AFNE_GMO.m3u
 #EXTINF:-1,AFN 360 Guantanamo Bay
-http://27783.live.streamtheworld.com:3690/AFNE_GMO_SC
+https://29339.live.streamtheworld.com/AFNE_GMO_SC
+#EXTINF:-1,AFN 360 Guantanamo Bay
+https://afn-cms.s3.amazonaws.com/Geoblock+message+AFN+GO.mp3
 #EXTINF:-1,AFN 360 Guantanamo Bay – CU-14
 https://25633.live.streamtheworld.com/AFNE_GMO_SC
 #EXTINF:-1,Antenna Web Havana
 https://italiavera.radioca.st/stream
+#EXTINF:-1,Canal Radio Cruces Cienfuegos
+https://canalradio.stream.laut.fm/canalradio?n=a205cd81c4e1a5407b93&uuid=167faff9-bd48-4e51-e093-27c4cc8d739c&t302=2026-10-25_17-21-14
 #EXTINF:-1,Canal Radio Cruces Cienfuegos
 https://canalradio.stream.laut.fm/canalradio?t302=2026-10-25_22-02-17&uuid=6ab41421-dc93-f31e-3857-498b8b09c8cd
 #EXTINF:-1,Classic Alternative X (fadefm.com) 64k aac+
@@ -31,18 +37,24 @@ http://158.69.200.1:8030/stream/
 https://stream3.305stream.com/proxy/cubashec/stream
 #EXTINF:-1,Cuban Flow Radio
 http://nap.casthost.net:9194/stream.mp3
+#EXTINF:-1,Cuban Flow Radio
+http://nap.casthost.net:9194/stream.mp3?n=a7250f80ca1b82b0645d
 #EXTINF:-1,CubanDjsPro Radio
 https://servidor21.brlogic.com:7114/live
 #EXTINF:-1,CubanDjsPro Radio
 https://servidor21.brlogic.com/index.php/api/streaming/media/7114/radio.m3u8?identifier=CubanDjsPro%20Radio&source=10382
 #EXTINF:-1,CubanFlow Radio
-https://a7.asurahosting.com:7670/radio.mp3
-#EXTINF:-1,CubanFlow Radio
 http://nap.casthost.net:9194/
+#EXTINF:-1,CubanFlow Radio
+http://nap.casthost.net:9194/?n=fa6cac266fb7bee984d1
+#EXTINF:-1,CubanFlow Radio
+https://a7.asurahosting.com:7670/radio.mp3
 #EXTINF:-1,CubanFlow radio – Havana – CU-02
 http://nap.casthost.net:9194/stream
 #EXTINF:-1,DOC Radio - Christian Hits
 https://das-edge93-live365-dal05.cdnstream.com/a08828
+#EXTINF:-1,Emisora Avileña Radio Surco
+https://carina.streamerr.co:8032/surco?
 #EXTINF:-1,Emisora Salsa
 http://radio.domiplay.net:2002/stream/1/
 #EXTINF:-1,enationFM
@@ -53,6 +65,8 @@ https://29306.live.streamtheworld.com/XHPSFMAAC.aac
 https://streaming.exclusive.radio/er/steviewonder/icecast.audio
 #EXTINF:-1,FM Globo 93.3
 http://158.69.219.162:8026/radio.mp3/
+#EXTINF:-1,FM NEON-XL
+https://s12.myradiostream.com:16754/listen.mp3?nocache=1682763439
 #EXTINF:-1,Free FM 80s
 https://freefm80.radioca.st/stream?sid=1
 #EXTINF:-1,Free FM Classics
@@ -69,24 +83,28 @@ http://cdn-radio.elim.org.sv:8012/mp3_320/
 http://ec4.yesstreaming.net:3100/stream
 #EXTINF:-1,La Estaciòn de la Palabra
 http://cdn-radio.elim.org.sv:8022/mp3_320/
+#EXTINF:-1,La voz del Níquel
+https://www.radiocubana.cu/wp-content/uploads/2022/03/Radio-Cubana-sonido-para-ver.mp3
 #EXTINF:-1,LMAO (Comedy) (fadefm.com) 64k aac+
 https://ec1.yesstreaming.net:2530/stream
 #EXTINF:-1,maxFM – Emo Grunge (fadefm.com) 64k aac+
 http://ec4.yesstreaming.net:3070/stream
 #EXTINF:-1,Miami Beach Radio
 https://streaming.radiostreamlive.com/miamibeachradio_devices
-#EXTINF:-1,NeonRadioXL
-https://s12.myradiostream.com:16754/listen.mp3?nocache=1792962091
-#EXTINF:-1,neonradioxl
-https://s12.myradiostream.com:16754/listen.mp3?nocache=1682447226
 #EXTINF:-1,Neonradioxl
 http://s12.myradiostream.com:16754/listen.mp3
+#EXTINF:-1,neonradioxl
+https://s12.myradiostream.com:16754/listen.mp3?nocache=1682447226
+#EXTINF:-1,NeonRadioXL
+https://s12.myradiostream.com:16754/listen.mp3?nocache=1792962091
 #EXTINF:-1,Old School Throwbacks (fadefm.com) 64k aac+
 https://ec4.yesstreaming.net:3210/stream
 #EXTINF:-1,Pencho Duque FM
 https://streamer.radio.co/s3a3c12873/listen
 #EXTINF:-1,Plus 101.3 FM
 http://media.dominiocreativo.com:9006/monumental
+#EXTINF:-1,Radio 26
+https://radio26.stream.laut.fm/radio26?ref=web-app&t302=2019-05-23_10-39-22&uuid=a5e8ca06-9646-4f4c-b1aa-c6fd098a839a
 #EXTINF:-1,Radio Archipiélago
 http://radios.blumhost.es:8006/stream
 #EXTINF:-1,Radio Archipiélago Listen live
@@ -97,8 +115,12 @@ https://leo.streamerr.co/8028/stream
 https://s2.radio.co/s3a7dc3d82/listen
 #EXTINF:-1,Radio Cadena YSKL
 http://media.dominiocreativo.com:8000/radioyskl
+#EXTINF:-1,Radio Campesina Cubana
+https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,Radio Campesina Cubana – Havana – CU-02
 https://radiocampesinacubana.stream.laut.fm/radiocampesinacubana?t302=2022-10-11_16-20-10&uuid=ff3a781b-8812-4e8b-83b4-60196ae6b1af
+#EXTINF:-1,Radio Caster
+https://canalradio.stream.laut.fm/canalradio?n=c14ed52e498077b92369&uuid=983cc768-cd4b-72ed-b387-6a597b524059&t302=2026-10-25_17-21-17
 #EXTINF:-1,radio ciudad fm
 https://sonicpanel.oficialserver.com/8306/stream
 #EXTINF:-1,Radio ciudad fm en vivo
@@ -109,6 +131,8 @@ https://sonicpanel.oficialserver.com:7199/
 http://s12.myradiostream.com:16754/listen.m4a
 #EXTINF:-1,Radio Cuscatlán
 http://198.204.234.10:8298/
+#EXTINF:-1,Radio Glance
+https://radio.mediacp.eu/stream/glance
 #EXTINF:-1,Radio Glance La Nueva Era
 https://radio.mediacp.eu/stream/glance/stream
 #EXTINF:-1,Radio La Voz del Bayatabo
@@ -119,16 +143,18 @@ http://dreamsiteradiocp2.com:8086/stream/
 http://dreamsiteradiocp4.com:8054/;
 #EXTINF:-1,Radio Maya Visión
 http://media.dominiocreativo.com:8044/stream?type=.mp3
-#EXTINF:-1,Radio Plaza de la Revolución en línea
-https://stream1.svrdedicado.org:7165/;
+#EXTINF:-1,Radio Minas
+https://stm01.virtualcast.com.br:8350/stream
 #EXTINF:-1,Radio Plaza de la Revolución en línea
 https://stream1.svrdedicado.org:7165/
+#EXTINF:-1,Radio Plaza de la Revolución en línea
+https://stream1.svrdedicado.org:7165/;
 #EXTINF:-1,Radio Progreso 90.5
 http://streamingcontrol.com:9110/stream
 #EXTINF:-1,Radio rdmg line
-https://stream1.svrdedicado.org:7175/;
-#EXTINF:-1,Radio rdmg line
 https://stream1.svrdedicado.org:7175/
+#EXTINF:-1,Radio rdmg line
+https://stream1.svrdedicado.org:7175/;
 #EXTINF:-1,Radio Salsa
 http://radio.domiplay.net:2002/;
 #EXTINF:-1,Radio Salsa, Havana radio

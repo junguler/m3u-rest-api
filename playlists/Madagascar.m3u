@@ -1,8 +1,10 @@
 #EXTM3U
 #EXTINF:-1,Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
-#EXTINF:-1,Alefa Music
-http://listen.radioking.com/radio/20/stream/635
+#EXTINF:-1,Alefa Music WebRadio
+https://listen.radioking.com/radio/20/stream/635
+#EXTINF:-1,Alefamusic
+https://www.radioking.com/api/radio/alefamusic.pls
 #EXTINF:-1,Alefamusic - Madagascar - Antsiranana
 https://listen.radioking.com/radio/20/stream/70388
 #EXTINF:-1,Antenna Web Antananarivo Radio
@@ -15,6 +17,8 @@ https://listen.radioking.com/radio/331132/stream/379453
 https://emmanuel.jireh.ovh/
 #EXTINF:-1,ESDES Radio
 https://esdesradio.netpro.tv/listen/esdes_radio/radio.mp3
+#EXTINF:-1,Free FM 80s
+https://freefm80.radioca.st/stream?sid=1
 #EXTINF:-1,Free FM Classics
 https://xxdelgado.radioca.st/stream
 #EXTINF:-1,Free FM Gaita Venezuela
@@ -27,20 +31,18 @@ https://rocafmadrid.radioca.st/stream
 https://a2.asurahosting.com:6790/madagascar.mp3
 #EXTINF:-1,herzrasenfm Listen live
 https://herzrasenfm.stream.laut.fm/herzrasenfm?ref=radiode&uuid=a37e0e21-bb44-73c1-f0fe-604125560bfc&t302=2026-10-25_19-06-58
-#EXTINF:-1,HiFi Radio
-http://listen.radioking.com/radio/52108/stream/89122
+#EXTINF:-1,Hopefy Radio MG
+https://a9.asurahosting.com/listen/radio_mtv_madagacar/radio.mp3
 #EXTINF:-1,Hopefy Radio MG
 https://hopefy.fanantenanahoanao.org/hls/hopefy_radio_mg/live.m3u8
 #EXTINF:-1,Hopefy Radio MG
 https://hopefy.fanantenanahoanao.org/listen/hopefy_radio_mg/radio.mp3
-#EXTINF:-1,Hopefy Radio MG
-https://a9.asurahosting.com/listen/radio_mtv_madagacar/radio.mp3
 #EXTINF:-1,Kidona Radio
 https://a10.asurahosting.com:7770/radio.mp3
+#EXTINF:-1,Pelangi 91.4 FM
+https://d2kziuzkf9oizb.cloudfront.net/rd001/playlist.m3u8
 #EXTINF:-1,Radio 80s Listen live
 https://80s.stream.laut.fm/80s?t302=2026-10-25_19-06-58&uuid=57cb9724-c14c-4a42-b238-a4880f4c25fd
-#EXTINF:-1,Radio ALEFAMUSIC
-http://listen.radioking.com/radio/20/stream/70388
 #EXTINF:-1,Radio Antsiva
 http://rfimusiquemonde64k.ice.infomaniak.ch/rfimusiquemonde-64k.mp3
 #EXTINF:-1,Radio Bitsika – MG-T
@@ -51,6 +53,8 @@ https://billcarman.com/
 https://emiaradio.ice.infomaniak.ch/emiaradio-48.aac
 #EXTINF:-1,Radio Fahazavana – 88.6 FM – MG-T
 https://listen.radioking.com/radio/3657/stream/11144
+#EXTINF:-1,Radio Fanambarana
+http://serveur.wanastream.com:21300/
 #EXTINF:-1,Radio Fanambarana
 http://serveur.wanastream.com:21300/;
 #EXTINF:-1,Radio Feon'ny Filazantsara
@@ -63,6 +67,8 @@ https://listen.radioking.com/radio/52108/stream/89122
 https://a9.asurahosting.com:7630/radio.mp3
 #EXTINF:-1,Radio Oasis
 https://hopefy.fanantenanahoanao.org/listen/radiooasistana/radio.mp3
+#EXTINF:-1,Radio RNA Antalaha
+https://generationfm-underground.ice.infomaniak.ch/generationfm-underground-high.mp3
 #EXTINF:-1,Radio Rock Madagascar
 https://tanjona.radioca.st/stream
 #EXTINF:-1,Radio Tianamix
@@ -79,5 +85,7 @@ https://ice9.securenetsystems.net/KNUT
 https://tiakobe.ice.infomaniak.ch:8000/tiakobe-64.aac
 #EXTINF:-1,Tiako be... La radio
 https://tiakobe.ice.infomaniak.ch/tiakobe-64.aac
+#EXTINF:-1,Tiako be... La radio
+https://tiakobe.ice.infomaniak.ch/tiakobe-64.aac?
 #EXTINF:-1,Top Radio 102.8
 https://listen.radioking.com/radio/309053/stream/356036

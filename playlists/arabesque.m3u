@@ -23,10 +23,10 @@ https://radyo.yayin.com.tr:4090/mp3
 http://yayin.asymedya.com:8020/
 #EXTINF:-1,Can Fm
 https://live.radyo.in/8040/stream/stream?icy=http
-#EXTINF:-1,Damar FM
-http://yayin.damarfm.com:8080/stream/1
 #EXTINF:-1,Damar Fm
 http://yayin.damarfm.com:8080/
+#EXTINF:-1,Damar FM
+http://yayin.damarfm.com:8080/stream/1
 #EXTINF:-1,Damar Turk  97.0 FM
 https://live.radyositesihazir.com/7000/stream
 #EXTINF:-1,Damar Türk Fm
@@ -75,8 +75,6 @@ https://radyo.yayin.com.tr:4164/stream/
 https://sslyayin.radyoyayini.com:7009/default
 #EXTINF:-1,Radyo24 Arabesk
 https://24arabesk.80.yayin.com.tr/stream/1/
-#EXTINF:-1,Radyo34
-https://yayin.radyoarabesk.com.tr:8000/stream
 #EXTINF:-1,Reklamsız Radyo Arabesk
 https://radyo.yayin.com.tr:4078/mp3
 #EXTINF:-1,Star Artı

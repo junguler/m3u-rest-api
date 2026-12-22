@@ -42,13 +42,13 @@ http://172.93.237.106:8000/stream/
 #EXTINF:-1,i love radio - the sun
 http://ilm.stream35.radiohost.de/ilm_ilovethesun_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkyOTYyMzQ4JmQ9ZWFkYTBjMmY0MjlhNjMxYzFmMzQ
 #EXTINF:-1,Jay 101.9 Fm
-http://live2.rcast.net:8970/;
-#EXTINF:-1,Jay 101.9 Fm
 http://live2.rcast.net:8970/
-#EXTINF:-1,Jay 101.9 Fm radio
-http://live2.rcast.net:8970/stream.nsv
+#EXTINF:-1,Jay 101.9 Fm
+http://live2.rcast.net:8970/;
 #EXTINF:-1,Jay 101.9 Fm Radio
 http://live2.rcast.net:8970/stream
+#EXTINF:-1,Jay 101.9 Fm radio
+http://live2.rcast.net:8970/stream.nsv
 #EXTINF:-1,JUKA Radio
 http://juka-radio.stream.laut.fm/juka-radio?t302=2026-10-25_21-57-50&uuid=a8fd0ffe-1d8c-e437-b9e0-a4d19efc77e7
 #EXTINF:-1,Krystal 93 – KYSL
@@ -93,8 +93,6 @@ http://chanson.hostingradio.ru:8041/chanson128.mp3
 https://radio.cdn.xsg.ge/cld9-1050/chveneburi/index.m3u8
 #EXTINF:-1,Radio Commersant 95.5 FM
 https://radio.cdn.xsg.ge/fm-commersant-95.5/shoutcast
-#EXTINF:-1,Rádio Conservadores
-https://stm3.srvif.com:8366/stream
 #EXTINF:-1,Rádio Conservadores radio
 http://stm3.srvif.com:8366/stream
 #EXTINF:-1,radio FM4
@@ -116,9 +114,9 @@ https://nue01-edge01.itdc.ge/fm-obieqtivi-105.1/tracks-a1/playlist.m3u8
 #EXTINF:-1,Radio Rioni
 https://video.rionitv.com/s;stream
 #EXTINF:-1,Radio Vision US
-https://stream5.305stream.com/6246/;
-#EXTINF:-1,Radio Vision US
 https://stream5.305stream.com/6246/
+#EXTINF:-1,Radio Vision US
+https://stream5.305stream.com/6246/;
 #EXTINF:-1,Radio Yanasalam
 https://listen.radioking.com/radio/213058/stream/256153
 #EXTINF:-1,Radio Zenit
@@ -136,9 +134,9 @@ http://perseus.shoutca.st:8051/stream/
 #EXTINF:-1,Studio Cast One Radio
 https://mars.streamerr.co/8230/
 #EXTINF:-1,Ta Radio Solo
-https://c5.siar.us:8000/stream
-#EXTINF:-1,Ta Radio Solo
 http://taradio.onlivestreaming.net:10350/stream
+#EXTINF:-1,Ta Radio Solo
+https://c5.siar.us:8000/stream
 #EXTINF:-1,TJS Radio
 http://198.245.60.88:8076/stream
 #EXTINF:-1,TV Doktor

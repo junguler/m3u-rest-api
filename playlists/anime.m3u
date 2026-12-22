@@ -27,14 +27,10 @@ http://anime-radio-switzerland.stream.laut.fm/anime-radio-switzerland
 http://animealive.stream.laut.fm/animealive
 #EXTINF:-1,animealive - 128 - Germany - anime openings - anime radio
 https://animealive.stream.laut.fm/animealive?t302=2026-10-26_08-07-40&uuid=52e59577-7387-c1bf-ced3-ddcb69997890
-#EXTINF:-1,animefm
-http://animefm.stream.laut.fm/animefm
 #EXTINF:-1,AnimeRadio DE
 https://stream02.pcradio.biz/animeradio_de-med
 #EXTINF:-1,animklatu
 http://animklatu.stream.laut.fm/animklatu
-#EXTINF:-1,Anison FM
-https://pool.anison.fm:9000/AniSonFM(320)
 #EXTINF:-1,Anison FM Radio
 https://stream02.pcradio.biz/ansion_fm-med
 #EXTINF:-1,Anison.FM
@@ -114,19 +110,17 @@ http://newmusicfmanime.stream.laut.fm/newmusicfmanime
 #EXTINF:-1,Nightcore Beats
 https://tower.hayva.ru/fixy3-96
 #EXTINF:-1,Otaku Music Radio
-https://kathy.torontocast.com:2880/;?type=http&nocache=1606748882
-#EXTINF:-1,Otaku Music Radio
 http://relay.sonixcast.com/9840
 #EXTINF:-1,Otaku Music Radio
 https://kathy.torontocast.com:2880/;?type=http&amp;nocache=1606748882
+#EXTINF:-1,Otaku Music Radio
+https://kathy.torontocast.com:2880/;?type=http&nocache=1606748882
 #EXTINF:-1,Otaku MusicRadio
 http://kathy.torontocast.com:2880/;
 #EXTINF:-1,Otaku NTS
 https://audio-edge-qse4n.yyz.g.radiomast.io/7481798f-063c-42a2-8048-15ff98fe309e
 #EXTINF:-1,otaku world
 http://otaku-world.stream.laut.fm/otaku-world
-#EXTINF:-1,Otaku World
-https://otaku-world.stream.laut.fm/otaku-world
 #EXTINF:-1,Patchwork Archive - VTuber Songs and Covers
 https://a4.asurahosting.com:6930/radio.mp3
 #EXTINF:-1,purepure
@@ -148,9 +142,9 @@ http://91.232.4.33:7028/stream/
 #EXTINF:-1,Radio Anime Nexus - 128 - Mexico - anime - city pop - game - jpop - jrock - kpop
 http://radio.animenexus.mx:8000/animenexus
 #EXTINF:-1,Radio Anime24
-http://91.232.4.33:7028/?n=179ea3040544a443c52a
-#EXTINF:-1,Radio Anime24
 http://91.232.4.33:7028/;
+#EXTINF:-1,Radio Anime24
+http://91.232.4.33:7028/?n=179ea3040544a443c52a
 #EXTINF:-1,Rádio AnimeNight
 https://stm3.painelcast.com:7094/stream
 #EXTINF:-1,Radio AnimKLATU
@@ -174,9 +168,9 @@ https://listen.radiojhero.com/radio.mp3
 #EXTINF:-1,Radio JapanFans
 https://radyo1.radyo-dinle.tc/8126/stream
 #EXTINF:-1,Radio Prestige
-https://s3.slotex.pl:7076/stream/1/?sid=1
-#EXTINF:-1,Radio Prestige
 https://s3.slotex.pl:7076/stream/1/
+#EXTINF:-1,Radio Prestige
+https://s3.slotex.pl:7076/stream/1/?sid=1
 #EXTINF:-1,Rede Blast
 https://centova4.transmissaodigital.com:20143/principal;
 #EXTINF:-1,Ronin Radio
@@ -210,9 +204,9 @@ https://on.yamato.cl/radio/8010/play
 #EXTINF:-1,Yggdrasil Radio
 http://yggdrasilradio.net:8000/
 #EXTINF:-1,Yggdrasil Radio
-http://yggdrasilradio.net:8000/stream
-#EXTINF:-1,Yggdrasil Radio
 http://yggdrasilradio.net:8000/;stream.nsv
+#EXTINF:-1,Yggdrasil Radio
+http://yggdrasilradio.net:8000/stream
 #EXTINF:-1,Yumi Co. Radio
 http://s1.yumicoradio.net:8000/stream_aac64
 #EXTINF:-1,Вокалоид радио

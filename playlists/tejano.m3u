@@ -12,9 +12,9 @@ https://ice5.securenetsystems.net/BNETT
 #EXTINF:-1,Carana
 https://us1new.listen2myradio.com:2199/listen.php?port=8117&type=s2&mount=/stream
 #EXTINF:-1,Carana Radio
-https://us1new.listen2myradio.com:2199/listen.php?port=8117&amptype=s2&ampmount=/stream
-#EXTINF:-1,Carana Radio
 https://us1new.listen2myradio.com:2199/listen.php?port=8117&ampamptype=s2&ampampmount=/stream
+#EXTINF:-1,Carana Radio
+https://us1new.listen2myradio.com:2199/listen.php?port=8117&amptype=s2&ampmount=/stream
 #EXTINF:-1,Carana Radio
 https://us1new.listen2myradio.com:2199/listen.php?port=8117&amptype=s2&ampmount=%2Fstream
 #EXTINF:-1,Carana Radio
@@ -142,9 +142,9 @@ http://hestia.cdnstream.com/1530_128
 #EXTINF:-1,Radio Horizonte - WLEG-LP
 http://streaming.radio.co/sdd2d36b0f/listen
 #EXTINF:-1,Radio La GranD
-https://streamdb6web.securenetsystems.net/v5/KGDD
-#EXTINF:-1,Radio La GranD
 https://radio.securenetsystems.net/v5/KZML
+#EXTINF:-1,Radio La GranD
+https://streamdb6web.securenetsystems.net/v5/KGDD
 #EXTINF:-1,Radio La Unica217
 http://server6.hostradios.com:8076/stream/
 #EXTINF:-1,Radio Lobo
@@ -153,8 +153,6 @@ https://17643.live.streamtheworld.com/KIWIFM_SC?dist=onlineradiobox
 https://streamdb3web.securenetsystems.net/v5/KIWI
 #EXTINF:-1,Radio Lobo 98.7 - KLOQ-FM
 https://ice9.securenetsystems.net/KLOQ
-#EXTINF:-1,Radio Lobo 98.7 – KLOQ-FM
-http://ice9.securenetsystems.net/KLOQ
 #EXTINF:-1,Radio Lobo, McFarland
 https://24153.live.streamtheworld.com/KIWIFM_SC
 #EXTINF:-1,Radio Mega 94.3
@@ -198,9 +196,9 @@ http://stream1.srvnetplus.com:8018/stream
 #EXTINF:-1,Tejano Nation Radio
 https://tejanonation.net/tejanonationradio/
 #EXTINF:-1,Tejano Spotlight Radio
-https://15113.live.streamtheworld.com/SAM04AAC243.mp3?dist=onlineradiobox
-#EXTINF:-1,Tejano Spotlight Radio
 https://15113.live.streamtheworld.com/SAM04AAC243.mp3
+#EXTINF:-1,Tejano Spotlight Radio
+https://15113.live.streamtheworld.com/SAM04AAC243.mp3?dist=onlineradiobox
 #EXTINF:-1,Tejano Tas
 https://24293.live.streamtheworld.com/SAM05AAC281_SC
 #EXTINF:-1,Tejano Tas Radio

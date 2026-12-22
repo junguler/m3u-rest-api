@@ -120,9 +120,9 @@ http://stream.pulsfm.se:8908/stream
 #EXTINF:-1,Puls FM Varberg
 https://pulsfmvbg.radioca.st/stream
 #EXTINF:-1,Punto 105
-https://punto105-stream2muchgroup.radioca.st/stream
-#EXTINF:-1,Punto 105
 https://punto105-stream2muchgroup.radioca.st/
+#EXTINF:-1,Punto 105
+https://punto105-stream2muchgroup.radioca.st/stream
 #EXTINF:-1,Radio Avesta 103.5 FM
 http://test.radioavesta.se:8000/?n=64a18f8baa6af21ef049
 #EXTINF:-1,Radio Bautista
@@ -148,15 +148,13 @@ https://whmsonic.playerfullhd.com/9498/stream
 #EXTINF:-1,Radio Estereo Vision
 https://server2.watahosting.com/radio/8004/radio.mp3
 #EXTINF:-1,Radio Estereo Vision 90.5 FM
-https://server2.watahosting.com/radio/8018/radio.mp3
-#EXTINF:-1,Radio Estereo Vision 90.5 FM
 http://158.69.219.162:8018/
+#EXTINF:-1,Radio Estereo Vision 90.5 FM
+https://server2.watahosting.com/radio/8018/radio.mp3
 #EXTINF:-1,Radio Evangelica Internacional Renacer YSEA 90.5 FM
 https://whmsonic.playerfullhd.com/8006/stream
 #EXTINF:-1,Radio Fiesta
 https://sp4.colombiatelecom.com.co/8026/stream
-#EXTINF:-1,Radio Fiesta
-https://sp4.colombiatelecom.com.co/8026/stream#
 #EXTINF:-1,Radio Fuerza
 https://s22.myradiostream.com:8212/listen.mp3?n=23e51b419bef3c77dc7a?nocache=1792951030
 #EXTINF:-1,Radio Fuerza Zacatecoluca
@@ -192,9 +190,9 @@ https://sp4.colombiatelecom.com.co/8030/stream?n=289ddd076b14edb04522
 #EXTINF:-1,Radio Láser Inglés
 https://sp4.colombiatelecom.com.co/8032/stream?n=74877994d83e4a4f5bb0
 #EXTINF:-1,Radio Lemuel
-http://195.154.33.87:9308/stream.nsv
-#EXTINF:-1,Radio Lemuel
 http://195.154.33.87:9308/
+#EXTINF:-1,Radio Lemuel
+http://195.154.33.87:9308/stream.nsv
 #EXTINF:-1,Radio Luz y Verdad
 https://dattavolt.com/8354/stream
 #EXTINF:-1,Radio Maria Auxiliadora El Salvador (Oficial)
@@ -448,8 +446,8 @@ http://media.dominiocreativo.com:8000/radioyskl
 #EXTINF:-1,YSUCA
 https://fast.citrus3.com:8314/stream
 #EXTINF:-1,YXY 105.7
-http://158.69.200.1:8020/stream/
-#EXTINF:-1,YXY 105.7
 http://158.69.200.1:8020/stream?n=850e10ab4732071a8c9f
+#EXTINF:-1,YXY 105.7
+http://158.69.200.1:8020/stream/
 #EXTINF:-1,YXY 105.7 FM
 http://158.69.200.1:8020/start

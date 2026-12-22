@@ -1,24 +1,14 @@
 #EXTM3U
 #EXTINF:-1,۞ إذاعة القرآن ۞
 http://tijaniyyah.asuscomm.com:8000/stream/2/
-#EXTINF:-1,۞ إذاعة القرآن ۞
-https://tijaniyyah.asuscomm.com:8000/stream/2/
 #EXTINF:-1,۞ إذاعة المديح ۞
 https://tijaniyyah.asuscomm.com:8000/stream/3/
 #EXTINF:-1,۩ Alsiyada | Hausa ۩
 http://tijaniyyah.asuscomm.com:8000/stream/9/
-#EXTINF:-1,۩ Alsiyada | Hausa ۩
-https://tijaniyyah.asuscomm.com:8000/stream/9/
-#EXTINF:-1,۩ الزاوية التجانية ۩
-https://tijaniyyah.asuscomm.com:8000/stream/1/
 #EXTINF:-1,۩ الزاوية التجانية ۩ radio
 http://tijaniyyah.asuscomm.com:8000/stream/1/
 #EXTINF:-1,۩ السيادة ۩
 http://tijaniyyah.asuscomm.com:8000/stream/6/
-#EXTINF:-1,۩ السيادة ۩
-https://tijaniyyah.asuscomm.com:8000/stream/6/
-#EXTINF:-1,❦ أهل الصفا ❦ @ Clubhouse
-https://tijaniyyah.asuscomm.com:8000/stream/4/
 #EXTINF:-1,❦ أهل الصفا ❦ @ Clubhouse radio
 http://tijaniyyah.asuscomm.com:8000/stream/4/
 #EXTINF:-1,Abd al-Hamid Kishk Channel
@@ -78,9 +68,9 @@ http://66.45.232.131:9994/;stream/1/;
 #EXTINF:-1,Aljazeera Arabic
 https://live-hls-web-aja.getaj.net/AJA/index.m3u8
 #EXTINF:-1,Allahu Akbar Radio
-http://66.45.232.132:9996/;
-#EXTINF:-1,Allahu Akbar Radio
 http://66.45.232.132:9996/
+#EXTINF:-1,Allahu Akbar Radio
+http://66.45.232.132:9996/;
 #EXTINF:-1,AlNour Radio
 http://audiostreaming.itworkscdn.com:9066/
 #EXTINF:-1,Alseraj Radio Stream
@@ -97,8 +87,6 @@ http://yayin2.yayindakiler.com:4072/;
 http://yayin2.yayindakiler.com:4072/
 #EXTINF:-1,Baburrohmah FM 107.7 Mhz radio
 http://sv3.alhasmedia.com/radio/8270/radio
-#EXTINF:-1,Baburrohmah FM 107.7 Mhz Radio
-https://sv3.alhasmedia.com/radio/8270/radio
 #EXTINF:-1,Baiturrahman FM radio
 http://206.72.199.179:9992/
 #EXTINF:-1,Barakath Radio
@@ -117,8 +105,6 @@ http://live.mp3quran.net:9992/
 https://beratfm.80.yayin.com.tr/stream/1/?icy=http
 #EXTINF:-1,Berat FM radio
 https://beratfm.80.yayin.com.tr/stream/1/
-#EXTINF:-1,Birlik FM
-http://yayin2.canliyayin.org:7082/stream
 #EXTINF:-1,Birlik FM Radyo
 http://yayin2.canliyayin.org:7082/
 #EXTINF:-1,Birlik FM Radyo
@@ -145,8 +131,6 @@ https://anadolu.liderhost.com.tr/8170/stream
 https://yayin2.canliyayin.org:8248/*.mp3
 #EXTINF:-1,Channel Islam International
 http://edge.iono.fm/xice/109_medium.aac
-#EXTINF:-1,Channel Islam Radio
-https://edge.iono.fm/xice/109_medium.aac
 #EXTINF:-1,CREMM-Mayotte
 http://france16.coollabel-productions.com:8298/
 #EXTINF:-1,DAKTA
@@ -185,10 +169,6 @@ http://206.72.199.180:9990/
 https://ip154.radyotelekom.com.tr/9394/stream
 #EXTINF:-1,En Radyo radio
 http://yayin2.canliyayin.org:7222/
-#EXTINF:-1,Enderun FM
-http://yayin2.canliyayin.org:7052/stream.mp3
-#EXTINF:-1,Enderun FM
-https://yayin2.canliyayin.org:7052/;stream.mp3
 #EXTINF:-1,Enderun FM Radio
 https://yayin2.canliyayin.org:7052/stream.mp3
 #EXTINF:-1,Erkam Radyo
@@ -200,17 +180,17 @@ https://whmsonic.radio.gov.pk:7006/stream
 #EXTINF:-1,Fajri AM Bandung
 https://ars.mitradio.com:8020/radio.mp3
 #EXTINF:-1,Fm 100 Pakistan
-https://cast4.servcast.net/proxy/fm100islamabad/stream?ver=614923
-#EXTINF:-1,Fm 100 Pakistan
 http://162.244.80.118:3024/;stream.mp3
 #EXTINF:-1,FM 100 Pakistan
 http://162.244.80.118:4900/;stream.mp3
+#EXTINF:-1,Fm 100 Pakistan
+https://cast4.servcast.net/proxy/fm100islamabad/stream?ver=614923
 #EXTINF:-1,FM 100 Pakistan Islamabad
 http://162.244.80.118:4900/stream.mp3?ver=604498
-#EXTINF:-1,Fm 100 Pakistan radio
-http://162.244.80.118:4900/stream.mp3
 #EXTINF:-1,Fm 100 Pakistan Radio
 http://162.244.80.118:3024/stream.mp3
+#EXTINF:-1,Fm 100 Pakistan radio
+http://162.244.80.118:4900/stream.mp3
 #EXTINF:-1,Fm 100 Pakistan Radio
 https://cast4.servcast.net/proxy/karachi/stream
 #EXTINF:-1,Gaziantep Şafak radyo
@@ -262,11 +242,11 @@ http://104.7.66.64:8009/
 #EXTINF:-1,Islamic Voice Radio
 http://streamer3.rightclickitservices.com:9755/;
 #EXTINF:-1,Islamski Radio
-http://eu3.fastcast4u.com:5762/;stream.nsv
+http://eu3.fastcast4u.com:5762/
 #EXTINF:-1,Islamski Radio
 http://eu3.fastcast4u.com:5762/;
 #EXTINF:-1,Islamski Radio
-http://eu3.fastcast4u.com:5762/
+http://eu3.fastcast4u.com:5762/;stream.nsv
 #EXTINF:-1,Islamski Radio
 http://eu3.fastcast4u.com:5762/stream
 #EXTINF:-1,Isra FM
@@ -294,19 +274,19 @@ https://sv.rti.my.id:8020/radio.mp3
 #EXTINF:-1,Luton Central Mosque
 https://broadcast.shoutstream.co.uk:8024/mp3
 #EXTINF:-1,Marefa Radio
-http://philae.shoutca.st:8054/;
-#EXTINF:-1,Marefa Radio
 http://philae.shoutca.st:8054/
+#EXTINF:-1,Marefa Radio
+http://philae.shoutca.st:8054/;
 #EXTINF:-1,Masjid e Umer
 http://titan.shoutca.st:8150/stream/
 #EXTINF:-1,Masjid Live - Stream 1 Radio
 https://mars.streamerr.co/8034/stream
 #EXTINF:-1,Médina FM
 https://usa10.fastcast4u.com:3510/
-#EXTINF:-1,Mekke FM
-https://radyodinle.cansuyufm.com/17175/stream
 #EXTINF:-1,Mekke Fm
 http://radyodinle.cansuyufm.com:17175/
+#EXTINF:-1,Mekke FM
+https://radyodinle.cansuyufm.com/17175/stream
 #EXTINF:-1,Mera FM
 https://samaaisb107-itelservices.radioca.st/stream
 #EXTINF:-1,Mercy to Mankind
@@ -329,10 +309,10 @@ https://radio.al7eah.net/8032/stream
 https://radio.al7eah.net/8010/stream
 #EXTINF:-1,Motivational Series
 http://104.7.66.64:8010/
-#EXTINF:-1,MouslimRadio
-http://albireo.shoutca.st:8213/stream
 #EXTINF:-1,mouslimradio
 http://46.4.40.246:8213/stream
+#EXTINF:-1,MouslimRadio
+http://albireo.shoutca.st:8213/stream
 #EXTINF:-1,mouslimradio
 https://muslimradio.radioca.st/
 #EXTINF:-1,mouslimradio
@@ -355,18 +335,16 @@ https://22243.live.streamtheworld.com/MUTIARA_FMAAC.aac
 http://stereo.nasyidfm.com:8000/
 #EXTINF:-1,Nasyid FM
 http://stereo.nasyidfm.com:8000/;
-#EXTINF:-1,Nasyid FM radio
-http://stereo.nasyidfm.com:8000/stream.nsv
 #EXTINF:-1,Nasyid FM Radio
 http://stereo.nasyidfm.com:8000/stream
+#EXTINF:-1,Nasyid FM radio
+http://stereo.nasyidfm.com:8000/stream.nsv
 #EXTINF:-1,NCAC
 https://whmsonic.radio.gov.pk:7004/stream/;
 #EXTINF:-1,NCAC radio
 https://whmsonic.radio.gov.pk:7004/stream
 #EXTINF:-1,Nebi FM radio
 http://anadolu.liderhost.com.tr:9006/stream
-#EXTINF:-1,Nebi FM Radio
-https://anadolu.liderhost.com.tr:9006/stream
 #EXTINF:-1,NMRadio – Nida Al-Marifa Islamic Radio
 http://5.56.158.246:8000/stream
 #EXTINF:-1,Nur Ala Nur Radio Station Live in Arabic
@@ -384,9 +362,9 @@ https://22243.live.streamtheworld.com/PAHANG_FMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Pahang FM
 https://28103.live.streamtheworld.com/PAHANG_FMAAC.aac
 #EXTINF:-1,Paigham Radio
-https://shabir.radioca.st/;
-#EXTINF:-1,Paigham Radio
 https://shabir.radioca.st/
+#EXTINF:-1,Paigham Radio
+https://shabir.radioca.st/;
 #EXTINF:-1,Persada 97.2FM Lamongan - 96 - Indonesia - dangdut - islamic - music - religion
 https://islamicbulletin.site:8102/stream
 #EXTINF:-1,Pure Advanced Radio
@@ -396,9 +374,9 @@ http://206.72.199.179:9992/;
 #EXTINF:-1,Quran For The Soul
 http://104.7.66.64:8095/
 #EXTINF:-1,Quran in Vietnamese
-https://www.qurantranslations.net/sound/English/AbdulBaset_AbdulSamad/002.mp3?type=.mp3/;stream.mp3
-#EXTINF:-1,Quran in Vietnamese
 https://www.qurantranslations.net/sound/English/AbdulBaset_AbdulSamad/002.mp3
+#EXTINF:-1,Quran in Vietnamese
+https://www.qurantranslations.net/sound/English/AbdulBaset_AbdulSamad/002.mp3?type=.mp3/;stream.mp3
 #EXTINF:-1,Quran in Vietnamese radio
 https://www.qurantranslations.net/sound/English/AbdulBaset_AbdulSamad/002.mp3?type=.mp3/stream.mp3
 #EXTINF:-1,Quran in Vietnamese Radio
@@ -460,9 +438,9 @@ http://yayin2.canliyayin.org:7222/;
 #EXTINF:-1,Radio Enderun FM
 http://yayin2.canliyayin.org:7052/;stream.mp3
 #EXTINF:-1,Radio Faydatidianiya
-http://listen.senemultimedia.net:5526/;
-#EXTINF:-1,Radio Faydatidianiya
 http://listen.senemultimedia.net:5526/
+#EXTINF:-1,Radio Faydatidianiya
+http://listen.senemultimedia.net:5526/;
 #EXTINF:-1,Radio Gozyasi FM
 http://yayin1.canliyayin.org:8700/;
 #EXTINF:-1,Radio Hedef Radyo
@@ -498,11 +476,11 @@ http://66.45.232.134:9300/stream
 #EXTINF:-1,Radio Islamico radio
 http://66.45.232.134:9300/
 #EXTINF:-1,Radio Izlam
-http://66.45.232.133:9998/;stream.nsv
+http://66.45.232.133:9998/
 #EXTINF:-1,Radio Izlam
 http://66.45.232.133:9998/;
 #EXTINF:-1,Radio Izlam
-http://66.45.232.133:9998/
+http://66.45.232.133:9998/;stream.nsv
 #EXTINF:-1,Radio Izlam
 http://66.45.232.133:9998/stream
 #EXTINF:-1,Radio Izlam radio
@@ -522,9 +500,9 @@ https://fpsnew2.listen2myradio.com:2199/listen.php?ip=212.84.160.3u0026port=4099
 #EXTINF:-1,radio khadim radio
 https://fpsnew1.listen2myradio.com:2199/listen.php?ip=82.145.63.6\u0026port=8511\u0026type=ice\u0026mount=stream
 #EXTINF:-1,Radio Kita Cirebon
-http://s33.myradiostream.com:13872/
-#EXTINF:-1,Radio Kita Cirebon
 http://live.radiosunnah.net/
+#EXTINF:-1,Radio Kita Cirebon
+http://s33.myradiostream.com:13872/
 #EXTINF:-1,Radio La Voz del Corán
 https://shaincast.caster.fm:34984/listen.mp3?authn307b89eeadabadd91934a618b1fb4f92
 #EXTINF:-1,Radio La Voz del Corán radio
@@ -548,13 +526,13 @@ http://whmsonic.radio.gov.pk:8006/stream/
 #EXTINF:-1,Radio Pendimi - Kanali 2
 http://rtvpendimi.com:8020/stream
 #EXTINF:-1,Radio Pendimi Live Kanali-1
-https://www.rtvpendimi.com:8014/stream
-#EXTINF:-1,Radio Pendimi Live Kanali-1
 https://www.rtvpendimi.com:8000/stream
-#EXTINF:-1,Radio Pendimi Live Kanali-2
-https://www.rtvpendimi.com:8020/stream
+#EXTINF:-1,Radio Pendimi Live Kanali-1
+https://www.rtvpendimi.com:8014/stream
 #EXTINF:-1,Radio Pendimi Live Kanali-2
 http://rtvpendimi.com:8020/;stream.nsv
+#EXTINF:-1,Radio Pendimi Live Kanali-2
+https://www.rtvpendimi.com:8020/stream
 #EXTINF:-1,Radio Quraan
 http://66.45.232.131:9994/;
 #EXTINF:-1,Radio Quraan - Chinese
@@ -588,13 +566,13 @@ http://scg.streamingmurah.com:8197/stream.nsv
 #EXTINF:-1,Radio Thaha Sanchar
 http://streaming.softnep.net:8025/;stream.nsv&type=mp3&volume=60
 #EXTINF:-1,Radio Thaha Sanchar
+http://streaming.softnep.net:8025/;stream.nsvu0026type=mp3u0026volume=60
+#EXTINF:-1,Radio Thaha Sanchar
 http://streaming.softnep.net:8025/stream.nsv&amptype=mp3&ampvolume=60
 #EXTINF:-1,Radio Thaha Sanchar
 http://streaming.softnep.net:8025/stream&amptype=mp3&ampvolume=60
 #EXTINF:-1,Radio Thaha Sanchar
 http://streaming.softnep.net:8025/stream&type=mp3&volume=60
-#EXTINF:-1,Radio Thaha Sanchar
-http://streaming.softnep.net:8025/;stream.nsvu0026type=mp3u0026volume=60
 #EXTINF:-1,Radio Thaha Sanchar radio
 http://streaming.softnep.net:8025/stream.nsv\u0026type=mp3\u0026volume=60
 #EXTINF:-1,Radio The Voice of Ummah
@@ -616,9 +594,9 @@ https://waveshape.stream.laut.fm/waveshape?t302=2026-10-26_18-11-35&uuid=29e5d9f
 #EXTINF:-1,Radio القارئ علي حجاج السويسي
 http://live.mp3quran.net:9842/
 #EXTINF:-1,RADIO-QU
-https://live.radioqukuningan.com/stream.mp3
-#EXTINF:-1,RADIO-QU
 https://live.radioqukuningan.com/;stream.mp3
+#EXTINF:-1,RADIO-QU
+https://live.radioqukuningan.com/stream.mp3
 #EXTINF:-1,Radio1FM - 80's Listen live
 https://radio1fm.stream.laut.fm/radio1fm?t302=2026-10-26_18-11-37&uuid=ee01c85a-dfef-ce8f-3034-1c84ed458cb1
 #EXTINF:-1,Radyo Cihan
@@ -635,8 +613,6 @@ http://radyo.turkuradyo.net:4591/stream.mp3
 https://yayin2.canliyayin.org:10989/;*.mp3
 #EXTINF:-1,Radyo Gül
 https://yayin2.canliyayin.org:8866/%2A.mp3
-#EXTINF:-1,Radyo Gül
-https://yayin2.canliyayin.org:8866/;*.mp3
 #EXTINF:-1,Radyo Gül radio
 http://yayin2.canliyayin.org:8866/*.mp3
 #EXTINF:-1,Radyo Hayat
@@ -651,20 +627,12 @@ http://eu3.fastcast4u.com:5762/stream.nsv
 https://ssl4.radyotvonline.com/radyohome/kuranmeal.stream_aac/playlist.m3u8
 #EXTINF:-1,Radyo Mevlana
 http://radyomuz.medinefm.net:9786/;
-#EXTINF:-1,Radyo Mevlana
-https://radyo.radyomevlana.com:9786/stream.mp3
-#EXTINF:-1,Radyo Mevlana
-https://radyo.radyomevlana.com:9786/;stream.mp3
 #EXTINF:-1,Radyo Mevlana radio
 http://radyo.radyomevlana.com:9786/stream.mp3
 #EXTINF:-1,Radyo Seher Yeli
 http://anadolu.liderhost.com.tr:9320/stream
 #EXTINF:-1,Radyo Tulu
-http://yayin2.canliyayin.org:8248/*.mp3
-#EXTINF:-1,Radyo Tulu
 https://yayin2.canliyayin.org:8248/%2A.mp3
-#EXTINF:-1,Radyo Tulu
-https://yayin2.canliyayin.org:8248/;*.mp3
 #EXTINF:-1,Radyo Ukba
 https://radyo1.radyo-dinle.tc/8074/stream
 #EXTINF:-1,Radyo Ülkü
@@ -704,27 +672,27 @@ https://iceant.antfarm.co.za/Salaam
 #EXTINF:-1,Salah Boukhater
 http://live.mp3quran.net:9878/;stream.mp3
 #EXTINF:-1,Saut Ul Quran
-https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12
+https://whmsonic.radio.gov.pk:7002/stream?type=http&ampampnocache=12
 #EXTINF:-1,Saut Ul Quran
 https://whmsonic.radio.gov.pk:7002/stream?type=http&ampnocache=12
 #EXTINF:-1,Saut Ul Quran
-https://whmsonic.radio.gov.pk:7002/stream?type=http&ampampnocache=12
+https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12
 #EXTINF:-1,Saut Ul Quran radio
 https://whmsonic.radio.gov.pk:7002/stream?type=http\u0026nocache=12
 #EXTINF:-1,Semerkand Radyo
-https://mtisvwurbfcyslive.mediatriple.net/mtisvwurbfcyslive/broadcast_58e23cb112296.smil/Playlist.m3u8
-#EXTINF:-1,Semerkand Radyo
 http://semerkandshoutcast.mediatriple.net:1935/semerkandradyolive/semerkandshoutcast.stream/Playlist.m3u8
+#EXTINF:-1,Semerkand Radyo
+https://mtisvwurbfcyslive.mediatriple.net/mtisvwurbfcyslive/broadcast_58e23cb112296.smil/Playlist.m3u8
 #EXTINF:-1,Seyr FM
-https://sslyayin.netyayin.net/8024/stream
+https://sslyayin.netyayin.net:10907/
 #EXTINF:-1,Seyr Fm
 https://sslyayin.netyayin.net/8024/
 #EXTINF:-1,Seyr FM
-https://sslyayin.netyayin.net:10907/
-#EXTINF:-1,Seyr FM radio
-https://sslyayin.netyayin.net:10907/stream.nsv
+https://sslyayin.netyayin.net/8024/stream
 #EXTINF:-1,Seyr FM Radio
 https://sslyayin.netyayin.net:10907/stream
+#EXTINF:-1,Seyr FM radio
+https://sslyayin.netyayin.net:10907/stream.nsv
 #EXTINF:-1,Sirat Al – Mustaqim
 http://104.7.66.64:8091/
 #EXTINF:-1,Stimme des Islam
@@ -751,8 +719,6 @@ https://radio12.plathong.net/7234/;stream.mp3
 http://66.45.232.131:9994/
 #EXTINF:-1,The Voice of the Cape
 https://streaming.fabrik.fm/voc/echocast/audio/low/index.m3u8
-#EXTINF:-1,The Voice of the Cape
-http://streaming.fabrik.fm/voc/echocast/audio/low/index.m3u8
 #EXTINF:-1,Trendakwah Purwakarta Radio
 https://ars.mitradio.com:8090/radio.mp3
 #EXTINF:-1,Turkuvaz Musiki
@@ -765,12 +731,12 @@ http://yayin1.canliyayin.org:8888/stream
 http://yayin1.canliyayin.org:8888/
 #EXTINF:-1,Vav Radyo
 https://trkvz-radyolar.ercdn.net/radyovav/playlist.m3u8
-#EXTINF:-1,voice of Africa Radio
-http://s13.myradiostream.com:40212/;stream.nsv
-#EXTINF:-1,voice of Africa Radio
-http://s13.myradiostream.com:40212/;
 #EXTINF:-1,Voice of Africa Radio
 http://s13.myradiostream.com:40212/
+#EXTINF:-1,voice of Africa Radio
+http://s13.myradiostream.com:40212/;
+#EXTINF:-1,voice of Africa Radio
+http://s13.myradiostream.com:40212/;stream.nsv
 #EXTINF:-1,Watar FM 88.3 - وتر اف ام Listen live
 https://securestreams2.autopo.st:1243/live
 #EXTINF:-1,WOELFFCHEN Listen live
@@ -807,8 +773,6 @@ http://svs.itworkscdn.net/alrayyanlive/alrayyan.smil/playlist.m3u8
 https://sawtelghad.org:7001/;
 #EXTINF:-1,إذاعة القرآن الكريم من لبنان
 http://radio12.plathong.net:7234/
-#EXTINF:-1,إذاعة-المديح
-http://tijaniyyah.asuscomm.com:8000/stream/3/
 #EXTINF:-1,ابراهيم الدوسري - رواية ورش عن نافع
 https://Qurango.net/radio/ibrahim_aldosari
 #EXTINF:-1,الرقية الشرعية
@@ -893,8 +857,6 @@ https://Qurango.net/radio/ali_jaber
 https://Qurango.net/radio/ali_hajjaj_alsouasi
 #EXTINF:-1,عمر القزابري
 https://Qurango.net/radio/omar_alqazabri
-#EXTINF:-1,فارس عباد
-https://Qurango.net/radio/fares_abbad
 #EXTINF:-1,قناة الجزيرة
 https://live-hls-web-aja.getaj.net/AJA/06.m3u8
 #EXTINF:-1,محمد أبو سنينة - رواية قالون عن نافع

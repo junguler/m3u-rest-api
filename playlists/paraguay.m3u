@@ -15,18 +15,24 @@ http://streaming.camaronhosting.com:9866/
 https://radio.host.com.py:7000/
 #EXTINF:-1,94.3 FM del Este
 http://radio.cdehosting.net:8040/;
+#EXTINF:-1,94.3 FM del Este
+http://radio.cdehosting.net:8040/?n=82a0ea6a78a7327f3d26
+#EXTINF:-1,ABC Cardinal
+https://rds3.desdeparaguay.net/trans730/trans730/playlist.m3u8?k=4168b66c59db92ff9f809a54d5dc6050e1582dc43ffd8f63c410def14ad1ff2e&exp=1792948834
 #EXTINF:-1,ABC Cardinal 730 AM
 http://sc.abc.com.py:8000/
 #EXTINF:-1,ABC Cardinal 730AM
 http://200.3.249.91:8000/
+#EXTINF:-1,ABC FM
+https://rds3.desdeparaguay.net/transabcfm/transabcfm/playlist.m3u8?k=4168b66c59db92ff9f809a54d5dc6050e1582dc43ffd8f63c410def14ad1ff2e&exp=1792948834
 #EXTINF:-1,Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
 #EXTINF:-1,Activa, Caazapá
 https://server7.hostradios.com:7009/stream
 #EXTINF:-1,Agr Producciones
-https://Fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&ampport=9436&amptype=s1
-#EXTINF:-1,Agr Producciones
 https://Fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&ampampport=9436&ampamptype=s1
+#EXTINF:-1,Agr Producciones
+https://Fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&ampport=9436&amptype=s1
 #EXTINF:-1,Agr Producciones
 https://Fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&port=9436&type=s1
 #EXTINF:-1,Agr Producciones radio
@@ -53,6 +59,8 @@ https://streamsoymedios.com/8056/stream
 http://streaming.camaronhosting.com:9852/stream/
 #EXTINF:-1,Carayao Radio Tv Online
 https://Fps3.listen2myradio.com:2199/listen.php?ip=109.169.23.124\u0026port=8421\u0026type=s1
+#EXTINF:-1,Carayao Radio Tv Online
+https://Fps3.listen2myradio.com:2199/listen.php?ip=109.169.23.124&port=8421&type=s1
 #EXTINF:-1,CarBo Radio - Paraguay - Asunción
 https://stream.radiosenpy.net/8278/;
 #EXTINF:-1,CFA Radio
@@ -98,13 +106,15 @@ https://www.emisorasparaguay.com.py/envivo/
 #EXTINF:-1,Energy921
 http://streaming.radiosenlinea.com.ar:8558/stream/
 #EXTINF:-1,Enlaon Radio Online
-https://radio.host.com.py:7100/stream.nsv
-#EXTINF:-1,Enlaon Radio Online
 https://radio.host.com.py:7100/
+#EXTINF:-1,Enlaon Radio Online
+https://radio.host.com.py:7100/;stream.nsv
 #EXTINF:-1,Enlaon Radio Online
 https://radio.host.com.py:7100/stream
 #EXTINF:-1,Enlaon Radio Online
-https://radio.host.com.py:7100/;stream.nsv
+https://radio.host.com.py:7100/stream.nsv
+#EXTINF:-1,Estación 101.3
+https://v.orlandohugo.com:10910/
 #EXTINF:-1,Estación 101.3 - ZPV532 - Paraguay - Mayor Otaño
 https://v.orlandohugo.com/8028/stream
 #EXTINF:-1,Estación 101.3 radio
@@ -113,6 +123,8 @@ https://v.orlandohugo.com:10939/
 http://radio.host.com.py:9460/
 #EXTINF:-1,Estacion 105 105.1 FM
 http://radio.host.com.py:9460/;
+#EXTINF:-1,Estacion 40
+https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/62d81cfbbfbcee0837ba1b60/playlist.m3u8?aid=62d818a924cf7908229cd029&pid=ElBQbQGS2MhrMmBcM1zMcf8M30290aOD&sid=7bpGq8uFgEX7y1AVX0BikDs9UCjmW5Vx&uid=yz2TBC2YQjKJqu1A3UwnLj9hwKKzpiZ6&es=us-b4-p-e-jn18-audio.cdn.mdstrm.com&ote=1793040405855&ot=Vo9OUAQiOmN31Fv8rTZJpg&proto=https&pz=us&cP=128000&awCollectionId=62d818a924cf7908229cd029&liveId=62d81cfbbfbcee0837ba1b60&listenerId=yz2TBC2YQjKJqu1A3UwnLj9hwKKzpiZ6
 #EXTINF:-1,Estacion 40 radio
 https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/62d81cfbbfbcee0837ba1b60/playlist.m3u8?aid=62d818a924cf7908229cd029&pid=rYJiZtaeeUs54E7gbCpBzSa8Z8ZZxVz9&sid=z457t4dTb4fRvQn62f8bMi2HfqMuEQoF&uid=pOmnjx5Vu7A2NsraTW1dxgjCQ7SjYqJV&es=us-b4-p-e-qg12-audio.cdn.mdstrm.com&ote=1793142927615&ot=YebM5Cl1MG5UGlh3cedAqg&proto=https&pz=us&cP=128000&awCollectionId=62d818a924cf7908229cd029&liveId=62d81cfbbfbcee0837ba1b60&listenerId=pOmnjx5Vu7A2NsraTW1dxgjCQ7SjYqJV
 #EXTINF:-1,Exa FM
@@ -133,10 +145,10 @@ http://streaming.camaronhosting.com:9570/;
 http://streaming.radio.co/se326fb378/listen
 #EXTINF:-1,FM 100.1 Repatriación - Paraguay - Repatriación
 https://stream.radiosenpy.net/3050/;
-#EXTINF:-1,FM Del Este
-https://proxy01.servidorenlinea.net/cdehosting/8040/
 #EXTINF:-1,FM del Este
 http://radio.cdehosting.net:8040/stream
+#EXTINF:-1,FM Del Este
+https://proxy01.servidorenlinea.net/cdehosting/8040/
 #EXTINF:-1,FM Frutillar 101.7 - Paraguay - Areguá
 https://radio.host.com.py:7144/;
 #EXTINF:-1,Fm Integracion 104.3
@@ -156,9 +168,9 @@ https://rocafmadrid.radioca.st/stream
 #EXTINF:-1,Global Mix
 https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/62d81d48f5ef320830c8becf/playlist.m3u8
 #EXTINF:-1,Go Radio
-https://rds3.desdeparaguay.net:8002/go
-#EXTINF:-1,Go Radio
 https://goradio.com.py/
+#EXTINF:-1,Go Radio
+https://rds3.desdeparaguay.net:8002/go
 #EXTINF:-1,Graneros del Sur FM 90.3 - Paraguay - Carmen del Paraná
 https://v.orlandohugo.com/8162/stream
 #EXTINF:-1,Guyrá Campana
@@ -189,6 +201,8 @@ https://stream.radiosenpy.net/8830/
 https://radio.host.com.py:7269/
 #EXTINF:-1,Kokue Poty
 http://streaming.camaronhosting.com:9302/
+#EXTINF:-1,Kokue Poty
+https://radio.host.com.py:7089/
 #EXTINF:-1,Kokue Poty FM 97.9 - Paraguay - María Auxiliadora
 https://radio.host.com.py:7089/;
 #EXTINF:-1,La Clave 103.9
@@ -199,14 +213,12 @@ https://servidor14-1.brlogic.com:7126/live?source=website
 https://rr5100.globalhost1.com/8298/stream
 #EXTINF:-1,La Nueva 107.5 FM – 107.5 FM – Ciudad del Este – Alto Paraná – PY
 https://radio.host.com.py:7085/
-#EXTINF:-1,La Paz radio
-https://v.orlandohugo.com:10910/
+#EXTINF:-1,La Paz
+https://v.orlandohugo.com:10916/
 #EXTINF:-1,La Poderosa Radio Online Viejoteca Listen live
 https://sonicpanel.totalstreaming.net/8016/server
 #EXTINF:-1,La Radio de Mariano 87.9 FM - Paraguay - Mariano Roque Alonso
 https://radio.host.com.py:7192/;
-#EXTINF:-1,La Unin R 800 AM
-https://rds3.desdeparaguay.net/mov800/mov800.stream/playlist.m3u8
 #EXTINF:-1,La Unión R 800 AM radio
 https://www.launion.com.py/
 #EXTINF:-1,La Voz de la Cordillera AM – Caacupé – PY-3
@@ -220,9 +232,9 @@ https://streamsoymedios.com/8112/stream
 #EXTINF:-1,Manantial 96.1 Fm Radio
 https://streamsoymedios.com/8102/stream
 #EXTINF:-1,Manantial de Vida Online
-https://fps5.listen2myradio.com:2199/listen.php?ip=78.129.139.48&port=8319&type=s1
-#EXTINF:-1,Manantial de Vida Online
 https://fps5.listen2myradio.com:2199/listen.php?ip=78.129.139.48&ampampport=8319&ampamptype=s1
+#EXTINF:-1,Manantial de Vida Online
+https://fps5.listen2myradio.com:2199/listen.php?ip=78.129.139.48&port=8319&type=s1
 #EXTINF:-1,Manantial de Vida Online radio
 https://fps5.listen2myradio.com:2199/listen.php?ip=78.129.139.48\u0026port=8319\u0026type=s1
 #EXTINF:-1,Manantial de Vida Online Radio
@@ -247,10 +259,10 @@ http://streaming.camaronhosting.com:9444/
 https://radio.host.com.py:7188/;
 #EXTINF:-1,Monte Horeb Fm radio
 https://streamsoymedios.com/8042/stream
-#EXTINF:-1,Montecarlo
-https://rds3.desdeparaguay.net/movmontecarlo/movmontecarlo.stream/playlist.m3u8
 #EXTINF:-1,Monumental
 https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/62d81ca6a459e4082203c95b/playlist.m3u8
+#EXTINF:-1,Monumental AM
+https://us-b4-p-e-ml19-audio.cdn.mdstrm.com/live-audio-aw/62d81ca6a459e4082203c95b/playlist.m3u8?aid=62d818a924cf7908229cd029&pid=xPIey2L1gDE1vwU1YlBGnvDmsuYBo6W9&sid=5pEjCR1sbHe38acZWWYUPfJRSNct1R54&uid=FrgMmLwhyv1Iyy1nm5fe5wZ1WNhoNJ0N&es=us-b4-p-e-ml19-audio.cdn.mdstrm.com&ote=1793040406744&ot=0I4lzVxP_v9AidCNOo35bw&proto=https&pz=us&cP=128000&awCollectionId=62d818a924cf7908229cd029&liveId=62d81ca6a459e4082203c95b&listenerId=FrgMmLwhyv1Iyy1nm5fe5wZ1WNhoNJ0N
 #EXTINF:-1,moxfm Listen live
 https://moxfm.stream.laut.fm/moxfm?t302=2026-10-27_00-07-48&ref=radiode&uuid=187ea2a8-9644-840b-edd9-8c34ada8ed8d
 #EXTINF:-1,Mundo Del Folklore Radio
@@ -270,17 +282,21 @@ http://streaming.camaronhosting.com:9910/;
 #EXTINF:-1,Night club Radio
 https://fpsnew1.listen2myradio.com:2199/listen.php?ip=82.145.63.6&port=4914&type=ice&mount=stream
 #EXTINF:-1,OH Radio - OrlandoHugo
-https://v.orlandohugo.com:10900/stream.nsv
-#EXTINF:-1,OH Radio - OrlandoHugo
 https://v.orlandohugo.com:10900/
+#EXTINF:-1,OH Radio - OrlandoHugo
+https://v.orlandohugo.com:10900/stream.nsv
 #EXTINF:-1,OH Radio - OrlandoHugo
 https://v.orlandohugo.com/8174/stream
 #EXTINF:-1,Onda Cero Vip radio
 http://163.172.70.223:8146/stream
+#EXTINF:-1,Onda Verde
+https://s2.shoutitaly.com/listen/radioondaverde/radio.mp3
 #EXTINF:-1,Onda Verde radio
 https://stream.radiosenpy.net/8812/
 #EXTINF:-1,Ordentlig Radio
 http://oradio-live.telenorcdn.net/oradio_mp3_m
+#EXTINF:-1,Palma FM
+https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/62d81d48f5ef320830c8becf/playlist.m3u8?aid=62d818a924cf7908229cd029&pid=6R2jNYbjJrrrWg2Ko2dmivncRK3vfFbd&sid=XsXzkjOGwcDtsC6ES0SLNQXyaWnp65uC&uid=FMZMWUkOOe7QTMcJNR5bD1MgBaP2asAu&es=us-b4-p-e-cg11-audio.cdn.mdstrm.com&ote=1793040422912&ot=vzZORVm7tyqnGP5qPLd9aw&proto=https&pz=us&cP=128000&awCollectionId=62d818a924cf7908229cd029&liveId=62d81d48f5ef320830c8becf&listenerId=FMZMWUkOOe7QTMcJNR5bD1MgBaP2asAu
 #EXTINF:-1,Palma FM – PY-ASU
 https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/62d81d48f5ef320830c8becf/playlist.m3u8?aid=62d818a924cf7908229cd029&dnt=true&uid=AIq790MzWY59qxUAgQkYArOTm3y9CcRZ&sid=S4xAURE36MxnCTmgmVvIxF9NXuQUETbe&pid=FJg9rc9Rdml5Oj8y3AnsZzYtGKkThrlj&es=us-b4-p-e-qg12-audio.cdn.mdstrm.com&ote=1793142907842&ot=A1FA0fCpy3ZL6PEmZo3ROw&proto=https&pz=us&cP=128000&awCollectionId=62d818a924cf7908229cd029&aw_0_1st.playerId=Palma-vivo&liveId=62d81d48f5ef320830c8becf&propertyName=Palma-vivo&propertyType=web-app&listenerId=AIq790MzWY59qxUAgQkYArOTm3y9CcRZ
 #EXTINF:-1,Palma FM radio
@@ -306,11 +322,9 @@ http://streaming.camaronhosting.com:9882/
 #EXTINF:-1,Progreso Fm 88.3
 http://streaming.camaronhosting.com:9522
 #EXTINF:-1,Que Suerte Py
-https://fps5.listen2myradio.com:2199/listen.php?ip=78.129.139.48&port=8276&type=s1
-#EXTINF:-1,Que Suerte Py
 https://Fps5.listen2myradio.com:2199/listen.php?ip=78.129.139.48&ampampport=8276&ampamptype=s1
 #EXTINF:-1,Que Suerte Py
-https://Fps5.listen2myradio.com:2199/listen.php?ip=78.129.139.48&port=8276&type=s1
+https://fps5.listen2myradio.com:2199/listen.php?ip=78.129.139.48&port=8276&type=s1
 #EXTINF:-1,Que Suerte Py radio
 https://Fps5.listen2myradio.com:2199/listen.php?ip=78.129.139.48\u0026port=8276\u0026type=s1
 #EXTINF:-1,Que Suerte Py Radio
@@ -323,6 +337,8 @@ https://stm01.dialpy.com:8010/radio102
 https://streamsoymedios.com/8022/stream
 #EXTINF:-1,Radio ABC Cardinal 730 AM
 http://sc.abc.com.py:8000/stream
+#EXTINF:-1,Radio ABC Cardinal 730 AM
+http://sc.abc.com.py:8000/stream?n=31f9781279a7f13fc11e
 #EXTINF:-1,Radio ABC Cardinal AM
 http://108.161.131.200:8004//
 #EXTINF:-1,Radio ABC Digital
@@ -341,6 +357,8 @@ http://streaming.camaronhosting.com:9570/listen.pls
 https://Fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17u0026port=9436u0026type=s1
 #EXTINF:-1,Radio Albatros Digital
 http://streaming.camaronhosting.com:9822/;
+#EXTINF:-1,Radio Alquimia 89.5 FM
+https://stream.radiosenpy.net/8198/?n=95874bfb4853cd23c7b9
 #EXTINF:-1,Radio Amambay 100.5 FM
 http://cp9.serverse.com:7221/stream
 #EXTINF:-1,Radio America
@@ -351,10 +369,14 @@ https://radiodifusionamerica.com.py/
 https://stream.radiosenpy.net/9332/
 #EXTINF:-1,Radio Aquidaban
 https://www.desdeparaguay.com/aquidaban
+#EXTINF:-1,Radio Ara FM 96.9
+https://stream.radiosenpy.net/8352/?n=3595a4692643a3a659c2
 #EXTINF:-1,Radio Arandu
 https://rds3.desdeparaguay.net/movarandu/movarandu.stream/chunklist_w1253316930.m3u8
 #EXTINF:-1,Radio Arandú
 https://rds3.desdeparaguay.net/movarandu/movarandu.stream/chunklist_w1493617121.m3u8
+#EXTINF:-1,Radio Arandú
+https://rds3.desdeparaguay.net/movarandu/movarandu.stream/playlist.m3u8
 #EXTINF:-1,Radio Arandú radio
 https://www.desdeparaguay.com/arandu
 #EXTINF:-1,Radio Aranduka 87.9 FM - 32 - Paraguay - music - pop - talk - world
@@ -367,10 +389,10 @@ https://streamsoymedios.com/8104/stream
 https://rds3.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8
 #EXTINF:-1,Radio Aspen 102.7 FM – 102.7 FM – PY-ASU
 https://rds3.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8?k=c0bb781791c1322fb51cc3e8ac7a4d05895ec4b5d9050c6950c1b39c2a02aae6&exp=1622023977
-#EXTINF:-1,Radio Aspen FM
-http://rds3.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8
 #EXTINF:-1,Radio Aspen Paraguay
 https://tigocloud.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8?k=cab33b6f9bb8d7e340d2a8ce8d4476e4576ce92fbc993b81666e7db795dc1da7&exp=1664206557
+#EXTINF:-1,Radio Aspen Paraguay
+https://tigocloud.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8?k=cab33b6f9bb8d7e340d2a8ce8d4476e4576ce92fbc993b81666e7db795dc1da7&exp=1664206557?n=2e0ee70da6b1d85b3360
 #EXTINF:-1,Radio Babilonia 97.7 Fm
 https://radio.host.com.py:7132/;
 #EXTINF:-1,RADIO BAHIA FM - LUIS VARGAS
@@ -379,6 +401,8 @@ https://masstreaming.online/8586/;
 https://stream.radiosenpy.net/8246/
 #EXTINF:-1,Radio Belén 89.3 FM - Paraguay - Belén
 https://stream.radiosenpy.net/8246/;
+#EXTINF:-1,Radio Bendicion
+https://radio.host.com.py:7204/?n=03322f502d77bf4dae23
 #EXTINF:-1,Radio Caacupé RSM
 https://radio.host.com.py/8040/stream
 #EXTINF:-1,Radio Caaguazú Digital - Paraguay - Coronel Oviedo
@@ -401,6 +425,8 @@ http://streaming.camaronhosting.com:9852/;
 http://rds3.desdeparaguay.net/transcamara/transcamara/playlist.m3u8
 #EXTINF:-1,Radio Cámara de Diputados
 https://rds3.desdeparaguay.net/transcamara/transcamara/chunklist.m3u8
+#EXTINF:-1,Radio Capital
+https://rds3.desdeparaguay.net/movcapital/movcapital.stream/playlist.m3u8
 #EXTINF:-1,Radio Capital 101.7 FM
 http://ic2489.c1788.fastserv.com/stream
 #EXTINF:-1,Radio Capital 101.7 FM radio
@@ -411,14 +437,14 @@ https://rds3.desdeparaguay.net/movcaraguatay/movcaraguatay.stream/playlist.m3u8
 https://streamsoymedios.com/8012/stream
 #EXTINF:-1,Radio Celestial FM
 https://server5.hostipy.com:8022/;
-#EXTINF:-1,Radio Cero
-https://radio.host.com.py:7136/
+#EXTINF:-1,Radio Centro
+https://rds3.desdeparaguay.net/movcentro/movcentro.stream/playlist.m3u8
 #EXTINF:-1,Radio Cero
 http://streaming.camaronhosting.com:9712/;
+#EXTINF:-1,Radio Cero
+https://radio.host.com.py:7136/
 #EXTINF:-1,Radio Cerro Cora 91.5 FM
 http://135.181.103.10:8018/stream
-#EXTINF:-1,Radio Chacho Boreal
-http://rds3.desdeparaguay.net/mov1330/mov1330.stream/playlist.m3u8
 #EXTINF:-1,Radio Chaco Boreal – PY-ASU
 https://rds3.desdeparaguay.net/mov1330/mov1330.stream/playlist.m3u8
 #EXTINF:-1,Radio Chaco Boreal AM
@@ -471,6 +497,8 @@ https://radio.host.com.py/8036/;
 http://streaming.camaronhosting.com:8036/
 #EXTINF:-1,Radio Digital 88.5 Fm Paraguay
 http://streaming.camaronhosting.com:8036/;
+#EXTINF:-1,Radio Digital 88.5 Fm Paraguay
+http://streaming.camaronhosting.com:8036/?n=936f8e6793004f667087
 #EXTINF:-1,Radio Digital 88.5 FM Paraguay
 https://radio.host.com.py:7226/
 #EXTINF:-1,Radio Digital FM
@@ -479,6 +507,8 @@ http://radio.host.com.py:8036/stream/
 https://radio.host.com.py:7044/
 #EXTINF:-1,Radio Disney Paraguay FM 96.5
 https://24493.live.streamtheworld.com/DISNEY_PAR_ASAAC/HLS/playlist.m3u8?dist=web-radiodisney
+#EXTINF:-1,Radio Disney Paraguay FM 96.5
+https://24493.live.streamtheworld.com/DISNEY_PAR_ASAAC/HLS/playlist.m3u8?dist=web-radiodisney?n=2d4284fe4f8334f4c92a
 #EXTINF:-1,Radio Disney Paraguay FM 96.5
 https://27573.live.streamtheworld.com/DISNEY_PAR_ASAAC/HLS/playlist.m3u8?dist=web-radiodisney
 #EXTINF:-1,Radio Educación
@@ -493,10 +523,12 @@ http://s23.myradiostream.com:6646/;
 https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/62d81cfbbfbcee0837ba1b60
 #EXTINF:-1,Radio Estación 40 91.1 FM - 33 - Paraguay - latino - música - pop - varios
 http://rds3.desdeparaguay.net/transestacion40/transestacion40/playlist.m3u8
-#EXTINF:-1,Radio Evenezer FM 107.1
-https://server5.hostipy.com:8034/;stream.nsv
+#EXTINF:-1,Radio Evenecer FM 107.1
+https://server5.hostipy.com:2020/stream/8012
 #EXTINF:-1,Radio Evenezer FM 107.1
 https://server5.hostipy.com:8034/
+#EXTINF:-1,Radio Evenezer FM 107.1
+https://server5.hostipy.com:8034/;stream.nsv
 #EXTINF:-1,Radio Evenezer FM 107.1
 https://server5.hostipy.com:8034/stream
 #EXTINF:-1,Radio Evenezer FM 107.1 radio
@@ -527,8 +559,6 @@ https://radio.host.com.py:7137/
 https://radio.host.com.py:7137/;
 #EXTINF:-1,Radio Impacto 95.3 FM
 http://radio.host.com.py:9714/stream
-#EXTINF:-1,Radio Impacto 95.3 FM
-http://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/62d81cfbbfbcee0837ba1b60
 #EXTINF:-1,Radio Integración
 https://proxy01.servidorenlinea.net/cdehosting/8022/?ver=589439
 #EXTINF:-1,Radio Interacción
@@ -545,12 +575,12 @@ http://radio.cdehosting.net:8002/stream
 https://proxy01.servidorenlinea.net/cdehosting/8004/
 #EXTINF:-1,Radio Itapirú 96.1 FM - Paraguay - Ciudad del Este
 https://proxy01.servidorenlinea.net/cdehosting/8002/;
-#EXTINF:-1,Radio Itapirú FM
-http://radio.cdehosting.net:8004/
 #EXTINF:-1,Radio Itapiru Fm
 http://radio.cdehosting.net:8002/
 #EXTINF:-1,Radio Itapirú FM
 http://radio.cdehosting.net:8002/;
+#EXTINF:-1,Radio Itapirú FM
+http://radio.cdehosting.net:8004/
 #EXTINF:-1,Radio Itaybumi Fm
 https://streaming01.radiosenlinea.com.ar/9356/stream
 #EXTINF:-1,Radio Iturbe 102.5 Fm
@@ -591,8 +621,6 @@ https://stream.radiosenpy.net/8188/
 http://server2.ejeserver.com:8646/live
 #EXTINF:-1,Radio Libertad FM (San Estanislao)
 https://streamsoymedios.com:7003/stream?icy=http
-#EXTINF:-1,Radio Libre
-https://rds3.desdeparaguay.net/mov1200/mov1200.stream/playlist.m3u8
 #EXTINF:-1,Radio Libre 1200 AM
 http://rds3.desdeparaguay.net/mov1200/mov1200.stream/playlist.m3u8
 #EXTINF:-1,Radio Libre 1200 AM radio
@@ -600,13 +628,11 @@ https://www.desdeparaguay.com/1200
 #EXTINF:-1,Radio Mainumby FM 99.1
 https://streamsoymedios.com/8020/stream
 #EXTINF:-1,Radio Manantial 90.5 Fm
-https://fps3.listen2myradio.com:2199/listen.php?ip=109.169.23.124&port=8041&type=s1
-#EXTINF:-1,Radio Manantial 90.5 Fm
 https://Fps3.listen2myradio.com:2199/listen.php?ip=109.169.23.124&ampampport=8041&ampamptype=s1
 #EXTINF:-1,Radio Manantial 90.5 Fm
 https://Fps3.listen2myradio.com:2199/listen.php?ip=109.169.23.124&ampport=8041&amptype=s1
-#EXTINF:-1,Radio Manantial 90.5 FM
-https://Fps3.listen2myradio.com:2199/listen.php?ip=109.169.23.124&port=8041&type=s1
+#EXTINF:-1,Radio Manantial 90.5 Fm
+https://fps3.listen2myradio.com:2199/listen.php?ip=109.169.23.124&port=8041&type=s1
 #EXTINF:-1,Radio Manantial 90.5 Fm
 https://Fps3.listen2myradio.com:2199/listen.php?ip=109.169.23.124u0026port=8041u0026type=s1
 #EXTINF:-1,Radio Manantial 90.5 Fm radio
@@ -623,10 +649,12 @@ https://streampy.radiosparaguay.com/8006/stream
 https://radios.solumedia.com/6508/stream
 #EXTINF:-1,Radio Maria
 http://dreamsiteradiocp2.com:8068/streaming.mp3
-#EXTINF:-1,Radio María Paraguay
-http://dreamsiteradiocp2.com:8068/stream.mp3
 #EXTINF:-1,RADIO MARIA PARAGUAY
 http://dreamsiteradiocp.com:8090/stream
+#EXTINF:-1,RADIO MARIA PARAGUAY
+http://dreamsiteradiocp.com:8090/stream?n=ef670ca61ab38076d171
+#EXTINF:-1,Radio María Paraguay
+http://dreamsiteradiocp2.com:8068/stream.mp3
 #EXTINF:-1,Radio Maria Paraguay
 http://dreamsiteradiocp2.com:8068/stream/
 #EXTINF:-1,Radio Maria Paraguay – San Lorenzo – PY-11
@@ -653,22 +681,24 @@ https://radio.host.com.py/8110/stream
 http://radio.host.com.py:8110/stream/
 #EXTINF:-1,Radio Mix 90.1 FM - 250 - Paraguay - music - pop - rock - soft
 https://rds3.desdeparaguay.net/movmix/movmix.stream/playlist.m3u8
+#EXTINF:-1,Radio Montecarlo
+https://rds3.desdeparaguay.net/movmontecarlo/movmontecarlo.stream/playlist.m3u8
 #EXTINF:-1,Radio Montecarlo FM
 https://rds3.desdeparaguay.net/transmontecarlo/transmontecarlo/chunklist.m3u8
-#EXTINF:-1,Radio Monumental 1080 am
-https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/62d81ca6a459e4082203c95b?aid=62d818a924cf7908229cd029
 #EXTINF:-1,Radio Monumental 1080 AM
 http://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/62d81ca6a459e4082203c95b
+#EXTINF:-1,Radio Monumental 1080 am
+https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/62d81ca6a459e4082203c95b?aid=62d818a924cf7908229cd029
 #EXTINF:-1,Radio Monumental 1080 Asuncion
 https://provisioning.streamtheworld.com/pls/MONUMENTALAAC.pls
+#EXTINF:-1,Radio Mundial
+https://usa10.fastcast4u.com/gdsradio?listening-from-radio-garden=1667467108
 #EXTINF:-1,Radio Mundial FM
 https://servidor13.brlogic.com:7262/live
 #EXTINF:-1,Radio Mundo Del Folklore
 https://radio.host.com.py:7264/;
 #EXTINF:-1,Radio Nacional del Paraguay ZP1
 http://radio.host.com.py/8058/stream
-#EXTINF:-1,Radio Ñanduti
-https://radio.host.com.py/8058/stream
 #EXTINF:-1,Radio Naranjaty
 https://naranjaty.com/listen/radio_naranjaty/player.mp3
 #EXTINF:-1,Radio Ñopotyvo 89.3 Fm
@@ -689,16 +719,24 @@ https://stream.radiosenpy.net/8360/;
 https://streamsoymedios.com/8086/stream
 #EXTINF:-1,Radio Palma 106.5 FM
 https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/62d81d48f5ef320830c8becf
+#EXTINF:-1,Radio Panamericana de Carapegua
+https://v.orlandohugo.com:10915/
+#EXTINF:-1,Radio Paraná
+https://rds3.desdeparaguay.net/movparana/movparana.stream/playlist.m3u8
 #EXTINF:-1,Radio Paraná radio
 https://www.desdeparaguay.com/parana
 #EXTINF:-1,Radio Parque 102.5 FM - Paraguay - Ciudad del Este
 https://proxy01.servidorenlinea.net/cdehosting/8032/;
+#EXTINF:-1,Radio Parque 550 AM
+http://radio.cdehosting.net:8030/
 #EXTINF:-1,Radio Parquecde
 https://proxy01.servidorenlinea.net/cdehosting/8032/
 #EXTINF:-1,Radio PILAR MUSIC
 http://streaming.camaronhosting.com:9880/;
 #EXTINF:-1,Radio Pionera 95.3 FM - Paraguay - San Alberto
 https://server3.webradios.com.br:9396/9396
+#EXTINF:-1,RADIO PIONERA FM
+http://server3.webradios.com.br:9396/
 #EXTINF:-1,RADIO PIONERA FM – San Alberto – Alto Paraná – PY
 https://server3.webradios.com.br:19396/9396
 #EXTINF:-1,Radio Pirapó FM 93.7
@@ -725,6 +763,8 @@ https://radio.host.com.py:7152/
 https://fps4.listen2myradio.com:2199/listen.php?ip=109.169.23.123u0026port=9310u0026type=s1
 #EXTINF:-1,Radio Red Católica Online
 https://fpsnew2.listen2myradio.com:2199/listen.php?ip=212.84.160.3u0026port=5382u0026type=s2u0026mount=1
+#EXTINF:-1,Radio Regi Gospel
+https://stm28.srvaudio.com.br:9718/stream
 #EXTINF:-1,Radio Regional
 https://rds3.desdeparaguay.net/mov660/mov660.stream/chunklist_w2001945090.m3u8?k=248a14002aaa95e128dd4ae798dc3a95479261b1777eac142e42b5ed9c534803&ampexp=1629720472
 #EXTINF:-1,Radio Regional 660 AM – 660 AM – PY-1
@@ -735,8 +775,6 @@ http://streaming.camaronhosting.com:9520/
 http://streaming.camaronhosting.com:9520/;
 #EXTINF:-1,Radio Renacer Paraguay
 http://streaming.camaronhosting.com:9576/;
-#EXTINF:-1,Radio Renacer Paraguay radio
-http://streaming.camaronhosting.com:9576
 #EXTINF:-1,Radio Repatriación Py 100.1 Fm
 https://stream.radiosenpy.net/3050/
 #EXTINF:-1,Radio Rj Music Py
@@ -757,6 +795,8 @@ https://fps1.listen2myradio.com:2199/listen.php?ip=95.154.228.120&ampport=8017&a
 https://stream.radiosenpy.net/8362/
 #EXTINF:-1,Radio Sancho Panza Bar
 http://streaming.camaronhosting.com:9536/;
+#EXTINF:-1,Radio Santa Helena
+https://rds3.desdeparaguay.net/movsantahelena/movsantahelena.stream/playlist.m3u8
 #EXTINF:-1,Radio Santa Helena radio
 https://www.desdeparaguay.com/santahelena
 #EXTINF:-1,Radio Santa Rosa 92.7
@@ -795,8 +835,6 @@ http://sonic.host-live.com:8398/stream
 https://Fps3.listen2myradio.com:2199/listen.php?ip=109.169.23.124u0026port=8646u0026type=s1
 #EXTINF:-1,Radio Transcontinental
 https://radio.host.com.py:7266/
-#EXTINF:-1,Radio Triunfo
-https://stm28.srvaudio.com.br:9718/stream
 #EXTINF:-1,Radio Triunfo radio
 https://panel.wilhost.com:8078/stream
 #EXTINF:-1,Radio Tropicana FM 91.1 ZPC342 - Paraguay - Concepción
@@ -813,6 +851,8 @@ https://sonicpanel.totalstreaming.net/8006/
 https://proxy01.servidorenlinea.net/cdehosting/8042/
 #EXTINF:-1,Radio Universo 92.5
 http://radio.cdehosting.net:8042/stream
+#EXTINF:-1,Radio Universo 92.5 Fm
+http://radio.cdehosting.net:8042/stream?n=7601a4f32647af99a1d8
 #EXTINF:-1,Radio Uno Paraguay
 http://108.161.131.200:8004/stream/1/
 #EXTINF:-1,Radio Urbana 106.9 FM
@@ -826,11 +866,11 @@ https://www.venus.com.py/en-vivo-mira-el-lanzamiento-de-blue-origin-en-donde-el-
 #EXTINF:-1,Radio Victoria Online
 https://streamsoymedios.com/8006/stream
 #EXTINF:-1,Radio Vida
-https://ssl.streaming.com.py:7014//index.html?sid=1
-#EXTINF:-1,Radio Vida
 https://ssl.streaming.com.py:7014/;/
 #EXTINF:-1,Radio Vida
 https://ssl.streaming.com.py:7014/;/;?1638629186485
+#EXTINF:-1,Radio Vida
+https://ssl.streaming.com.py:7014//index.html?sid=1
 #EXTINF:-1,Radio Vida FM 93.5 - Paraguay - San Lorenzo
 https://ssl.streaming.com.py:7014/;/;
 #EXTINF:-1,Radio Vintage Paraguay
@@ -844,11 +884,11 @@ https://radio.host.com.py:7171//stream
 #EXTINF:-1,Radio Web Virtual Internacional
 https://stm1.aovivodigital.com.br:11214/stream
 #EXTINF:-1,Radio Yacare
+https://radioyacare.stream.laut.fm/radio_yacare?t302=2026-10-25_19-47-31&uuid=a923ca89-bf81-487e-5b88-d757138bce34
+#EXTINF:-1,Radio Yacare
 https://radioyacare.stream.laut.fm/radio_yacare?t302=2026-10-27_00-08-53&uuid=8d90a176-acb7-8a88-a447-2ac3f2470b68
 #EXTINF:-1,Radio Ybyturuzu – Villarrica – PY-4
 https://fps4.listen2myradio.com:2199/listen.php?ip=109.169.23.123&port=8024&type=ice&mount=stream&1622033956363
-#EXTINF:-1,Radio Yeruti FM
-https://stream.radiosenpy.net/10390/
 #EXTINF:-1,Radio Yeruti FM 103.9
 http://stream.radiosenpy.net/10390/
 #EXTINF:-1,Radio Ysapy
@@ -862,8 +902,6 @@ https://rds3.desdeparaguay.net/movyvytu/movyvytu.stream/playlist.m3u8
 #EXTINF:-1,Radio Yvytu radio
 https://www.desdeparaguay.com/yvytu
 #EXTINF:-1,Radio Yvytyruzu 100.7 Fm
-https://fps4.listen2myradio.com:2199/listen.php?ip=109.169.23.123&ampport=8024&amptype=ice&ampmount=stream&amp1619148632207
-#EXTINF:-1,Radio Yvytyruzu 100.7 Fm
 https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&ampampport=8030&ampamptype=ice&ampampmount=stream&ampamp1693254762254
 #EXTINF:-1,Radio Yvytyruzu 100.7 Fm
 https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&ampport=8030&amptype=ice&ampmount=stream
@@ -871,6 +909,10 @@ https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&ampport=8030&am
 https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&port=8030&type=ice&mount=stream
 #EXTINF:-1,Radio Yvytyruzu 100.7 Fm
 https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17u0026port=8030u0026type=iceu0026mount=streamu00261693254762254
+#EXTINF:-1,Radio Yvytyruzu 100.7 Fm
+https://fps3.listen2myradio.com:2199/listen.php?ip=109.169.23.124&port=8288&type=ice&mount=stream&1670624254727
+#EXTINF:-1,Radio Yvytyruzu 100.7 Fm
+https://fps4.listen2myradio.com:2199/listen.php?ip=109.169.23.123&ampport=8024&amptype=ice&ampmount=stream&amp1619148632207
 #EXTINF:-1,Radio Yvytyruzu 100.7 Fm radio
 https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17\u0026port=8030\u0026type=ice\u0026mount=stream\u00261693254762254
 #EXTINF:-1,radio-signal-beat Listen live
@@ -913,8 +955,6 @@ http://s32.radiolize.com:8010/radio.mp3
 https://s32.radiolize.com/radio/8010/radio.mp3
 #EXTINF:-1,Rock Nacional Paraguayo - Paraguay - Asunción
 https://s114.radiolize.com:8000/radio.mp3
-#EXTINF:-1,Rock&Pop Paraguay
-http://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/62d81d48f5ef320830c8becf
 #EXTINF:-1,Rosa Mistica Radio Online
 https://Fps1.listen2myradio.com:2199/listen.php?ip=95.154.228.120\u0026port=8329\u0026type=s1
 #EXTINF:-1,Rosa Mistica Radio Online
@@ -925,6 +965,8 @@ https://Fps1.listen2myradio.com:2199/listen.php?ip=95.154.228.120&port=8329&type
 https://Fps1.listen2myradio.com:2199/listen.php?ip=95.154.228.120u0026port=8329u0026type=s1
 #EXTINF:-1,RQP 94.3 FM Paraguay - 33 - Paraguay - classic hits - pop - talk
 http://tigocloud.desdeparaguay.net/transrqp/transrqp/playlist.m3u8
+#EXTINF:-1,RSP ( Radio San Pablo ) 94.9 FM
+http://streaming.camaronhosting.com:9576/
 #EXTINF:-1,Rtv Center radio
 http://stream.radiios.com:8396/
 #EXTINF:-1,San Ignacio FM - Paraguay - San Ignacio
@@ -934,9 +976,9 @@ http://streaming.camaronhosting.com:9536/
 #EXTINF:-1,Santa Rita FM 93.9 - Paraguay - Santa Rita
 https://stm14.voxhd.com.br:11674/stream
 #EXTINF:-1,Santa Rosa 92.7
-https://Fps1.listen2myradio.com:2199/listen.php?ip=95.154.228.120&ampport=9338&amptype=s1
-#EXTINF:-1,Santa Rosa 92.7
 https://Fps1.listen2myradio.com:2199/listen.php?ip=95.154.228.120&ampampport=9338&ampamptype=s1
+#EXTINF:-1,Santa Rosa 92.7
+https://Fps1.listen2myradio.com:2199/listen.php?ip=95.154.228.120&ampport=9338&amptype=s1
 #EXTINF:-1,Santa Rosa 92.7
 https://Fps1.listen2myradio.com:2199/listen.php?ip=95.154.228.120&port=9338&type=s1
 #EXTINF:-1,Santa Rosa 92.7 radio
@@ -950,13 +992,13 @@ https://radio.host.com.py/8102/stream
 #EXTINF:-1,Sin Fronteras 98.5 FM - 28 - Paraguay - disco - latino - music - pop
 http://tigocloud.desdeparaguay.net/movsinfronteras/movsinfronteras.stream/playlist.m3u8
 #EXTINF:-1,Stereo Pop
-https://laradiossl.online:10740/stream.nsv
-#EXTINF:-1,Stereo Pop
 https://laradiossl.online:10740/
-#EXTINF:-1,Stilo Fm 88.5
-https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&port=8333&type=s1
+#EXTINF:-1,Stereo Pop
+https://laradiossl.online:10740/stream.nsv
 #EXTINF:-1,Stilo Fm 88.5
 https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&ampampport=8333&ampamptype=s1
+#EXTINF:-1,Stilo Fm 88.5
+https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&port=8333&type=s1
 #EXTINF:-1,Stilo Fm 88.5 radio
 https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17\u0026port=8333\u0026type=s1
 #EXTINF:-1,Stilo Fm 88.5 Radio
@@ -972,19 +1014,21 @@ https://server.radiostreaming.com.ar/8618/stream
 #EXTINF:-1,Top Milenium Radio
 https://sonic.host-live.com/8398/stream
 #EXTINF:-1,Tradición Online
-https://fps3.listen2myradio.com:2199/listen.php?ip=109.169.23.124&port=8646&type=s1
-#EXTINF:-1,Tradición Online
 https://Fps3.listen2myradio.com:2199/listen.php?ip=109.169.23.124&ampampport=8646&ampamptype=s1
 #EXTINF:-1,Tradición Online
-https://Fps3.listen2myradio.com:2199/listen.php?ip=109.169.23.124&port=8646&type=s1
+https://fps3.listen2myradio.com:2199/listen.php?ip=109.169.23.124&port=8646&type=s1
 #EXTINF:-1,Tradición Online radio
 https://Fps3.listen2myradio.com:2199/listen.php?ip=109.169.23.124\u0026port=8646\u0026type=s1
 #EXTINF:-1,Tradición Online Radio
 https://Fps3.listen2myradio.com:2199/listen.php?ip=109.169.23.124&ampport=8646&amptype=s1
+#EXTINF:-1,Tuparendá 88.9 FM
+https://radio.host.com.py/9478/
 #EXTINF:-1,Universo 92.5 FM - Paraguay - Ciudad del Este
 https://proxy01.servidorenlinea.net/cdehosting/8042/;
 #EXTINF:-1,Urban Radio
 https://p.scdn.co/mp3-preview/3cac3e9af03602ef56e312b1e01864c42b869915
+#EXTINF:-1,Urbana
+https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/62d81cdabff0bc082f8f1a24/playlist.m3u8?aid=62d818a924cf7908229cd029&pid=AsEwLc2JNZxdeGXdUSSrMHFswRJ1gudr&sid=O5z4lUyvhuN8VvI4SXJNp7ZB4kj5sHXS&uid=48V7fM3u61XLfT0RIcRvPO1PWIan5V9A&es=us-b4-p-e-cg11-audio.cdn.mdstrm.com&ote=1793040449938&ot=Oc3lXgN_iQ65AIdW1BxJBQ&proto=https&pz=us&cP=128000&awCollectionId=62d818a924cf7908229cd029&liveId=62d81cdabff0bc082f8f1a24&listenerId=48V7fM3u61XLfT0RIcRvPO1PWIan5V9A
 #EXTINF:-1,Urbana 106.9
 https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/62d81cdabff0bc082f8f1a24/playlist.m3u8
 #EXTINF:-1,Urbana radio
@@ -1003,12 +1047,12 @@ https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&port=9153&type=
 https://stream.radiosenpy.net/10390/;
 #EXTINF:-1,Yeshua Online
 https://streamsoymedios.com/8010/stream
-#EXTINF:-1,Ysapy 90.7 FM
-http://streamsoymedios.com/8014/stream/
 #EXTINF:-1,YVYPYTA
 https://v.orlandohugo.com:10929/;
 #EXTINF:-1,YVYPYTA radio
 https://v.orlandohugo.com:10929/
+#EXTINF:-1,Yvyty Rokê
+https://v.orlandohugo.com:10911/
 #EXTINF:-1,Yvyty Rokê
 https://v.orlandohugo.com:10911/;
 #EXTINF:-1,Yvyty Rokẽ FM 94.4 - Paraguay - Sapucai

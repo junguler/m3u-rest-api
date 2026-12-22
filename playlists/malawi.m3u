@@ -25,6 +25,8 @@ https://streams.radio.co/sd1bcd1376/listen?
 https://streams.radio.co/sd1bcd1376/listen
 #EXTINF:-1,Dziko FM radio
 https://play.streamafrica.net/dziko
+#EXTINF:-1,Eagle FM
+https://18193.live.streamtheworld.com/EAGLE_FMAAC_SC
 #EXTINF:-1,EBS Radio
 https://c38.radioboss.fm/stream/253
 #EXTINF:-1,Ei Radio
@@ -50,9 +52,9 @@ https://play.streamafrica.net/hosanna
 #EXTINF:-1,Jesus 24/7 FM
 https://radio.exclusivemw.live/listen/jesus_247/radio.mp3
 #EXTINF:-1,Kasupe Radio
-https://play.streamafrica.net/kradio
-#EXTINF:-1,Kasupe Radio
 https://host2.streamafrica.net/listen/kasupe_radio/radio.mp3
+#EXTINF:-1,Kasupe Radio
+https://play.streamafrica.net/kradio
 #EXTINF:-1,Kukaya Radio
 https://radio.exclusivemw.live/listen/kukaya_radio/radio.mp3
 #EXTINF:-1,Kuwala FM
@@ -93,10 +95,10 @@ https://play.streamafrica.net/ndirande
 https://play.streamafrica.net/nyungwefm
 #EXTINF:-1,Police Fm radio
 http://c20.radioboss.fm:8493/stream
-#EXTINF:-1,Police Fm Radio
-https://c20.radioboss.fm:8493/stream
 #EXTINF:-1,Power FM 101 Malawi
 https://play.streamafrica.net/101
+#EXTINF:-1,Power FM101
+https://ssl.gstatic.com/dictionary/static/sounds/20200429/revoke--_gb_1.mp3
 #EXTINF:-1,Power Global Media
 https://a10.asurahosting.com:7270/radio.mp3
 #EXTINF:-1,Radio Alinafe of Lilongwe Archdiocese
@@ -109,6 +111,8 @@ https://radio.exclusivemw.live/listen/radio_bembeke_fm/radio.mp3
 http://dreamsiteradiocp.com:8040/;
 #EXTINF:-1,RADIO MARIA MALAWI
 http://dreamsiteradiocp.com:8040/stream
+#EXTINF:-1,RADIO MARIA MALAWI
+http://dreamsiteradiocp.com:8040/stream?n=04dec34185abb52904b7
 #EXTINF:-1,Radio Maria Malawi
 http://dreamsiteradiocp2.com:8064/stream/
 #EXTINF:-1,Radio Maria Malawi – MW-LI
@@ -125,8 +129,6 @@ https://play.streamafrica.net/story
 https://streamdb00web.securenetsystems.net/cirrusencore/TIMESFM
 #EXTINF:-1,Times Radio Listen live
 https://ice31.securenetsystems.net/TIMESFM
-#EXTINF:-1,Times Radio Malawi
-http://ice31.securenetsystems.net/TIMESFM
 #EXTINF:-1,Timveni Online radio
 https://strw3.openstream.co/495?aw_0_1st.collectionid%3D7374%26stationId%3D7374%26publisherId%3D519%26k%3D1792955907
 #EXTINF:-1,Timveni Radio
@@ -147,9 +149,13 @@ https://host2.streamafrica.net/listen/yetu_radio/radio.mp3
 https://radio.exclusivemw.live/listen/z_radio/radio.mp3
 #EXTINF:-1,ZBS Zodiak FM
 https://ice31.securenetsystems.net/0079
+#EXTINF:-1,ZBS Zodiak FM
+https://ice31.securenetsystems.net/0079?n=1c7ddac442a7dee920bd
 #EXTINF:-1,Zodiak Broadcasting Station
 https://ice31.securenetsystems.net/0079?playSessionID=B2017489-854B-4400-896E1B66D79B237A
 #EXTINF:-1,Zodiak Radio
-http://ice31.securenetsystems.net/0079
+https://ice31.securenetsystems.net/0079?playSessionID=85BF8828-87A3-416B-8147538B369B71BB
+#EXTINF:-1,Zodiak Radio 95.1 FM
+https://ice31.securenetsystems.net/0079?playSessionID=F10F181F-9205-45D6-AA9C8B477ABC4A64
 #EXTINF:-1,Zodiak Radio Listen live
 https://ice31.securenetsystems.net/0079?playSessionID=557740FF-CEB7-FBAB-CD40BB04B3A24811

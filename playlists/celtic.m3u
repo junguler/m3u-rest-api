@@ -17,10 +17,10 @@ http://radio-aena.stream.laut.fm/radio-aena?autoplay=1&uuid=ab2b4014-1c68-bf42-e
 http://pureplay.cdnstream1.com/6058_128.mp3
 #EXTINF:-1,boon
 http://boon.stream.laut.fm/boon
-#EXTINF:-1,bretagneblog
-https://bretagneblog.stream.laut.fm/bretagneblog?t302=2020-04-23_06-43-12&uuid=fc1e40ba-cd0f-4e14-a835-36976e1e2ea9
 #EXTINF:-1,Bretagneblog
 http://bretagneblog.stream.laut.fm/bretagneblog?t302=2026-10-25_21-36-47&uuid=5e3e6181-a922-0276-4a2e-ea9c6b13cecc
+#EXTINF:-1,bretagneblog
+https://bretagneblog.stream.laut.fm/bretagneblog?t302=2020-04-23_06-43-12&uuid=fc1e40ba-cd0f-4e14-a835-36976e1e2ea9
 #EXTINF:-1,Calm Radio - Celtic
 http://streams.calmradio.com:3028/stream/
 #EXTINF:-1,Calm Radio - Classical Guitar
@@ -44,29 +44,23 @@ http://streams.calmradio.com:30728/stream
 #EXTINF:-1,Calm Radio – Movieola
 http://streams.calmradio.com:3128/stream
 #EXTINF:-1,Calm Radio Celtic
-https://streams.calmradio.com:3028/stream
-#EXTINF:-1,Calm Radio Celtic
 https://calmradio.com/channel-guide/world-music
 #EXTINF:-1,CeltCast
 https://caster04.streampakket.com/proxy/8982/CeltCast
 #EXTINF:-1,CeltCast Radio
-https://caster04.streampakket.com/proxy/8982/CeltCast/type=mp3
-#EXTINF:-1,CeltCast Radio
 https://caster04.streampakket.com/proxy/8982/CeltCast/;type=mp3
+#EXTINF:-1,CeltCast Radio
+https://caster04.streampakket.com/proxy/8982/CeltCast/type=mp3
 #EXTINF:-1,Celtic Music Radio
 https://uksoutha.streaming.broadcast.radio/celtic
 #EXTINF:-1,Celtic Music Radio 95
 https://streaming.broadcastradio.com:11130/celtic
-#EXTINF:-1,celtic rock
-http://celtic-rock.stream.laut.fm/celtic-rock
 #EXTINF:-1,Celtic Rock
 http://celtic-rock.stream.laut.fm/celtic-rock?ref=vtuner&uuid=7f07fc04-64c9-53e6-4b75-e7364075cd7c&t302=2026-10-25_21-36-00
 #EXTINF:-1,Celtic Rock laut.fm
 http://celtic-rock.stream.laut.fm/celtic-rock?ref=vtuner
 #EXTINF:-1,celtic sound
 http://celtic-sound.stream.laut.fm/celtic-sound
-#EXTINF:-1,celtic sounds
-http://celtic-sounds.stream.laut.fm/celtic-sounds
 #EXTINF:-1,Celtic Sounds laut.fm
 http://celtic-sounds.stream.laut.fm/celtic-sounds?ref=vtuner
 #EXTINF:-1,celtic-rock
@@ -123,8 +117,6 @@ http://eins.stream.laut.fm/eins
 http://stream.streamaudio.de:8000/forest-green
 #EXTINF:-1,Global Irish Radio
 http://s3.radio.co/s05b500bb8/listen
-#EXTINF:-1,Global Irish Radio
-https://s3.radio.co/s05b500bb8/listen
 #EXTINF:-1,GotRadio - Celtic Crossing
 http://gr02.cdnstream.com:8010/
 #EXTINF:-1,GotRadio Celtic Crossing
@@ -139,8 +131,6 @@ http://hilaria.stream.laut.fm/hilaria
 http://hilaria.stream.laut.fm/hilaria?ref=vtuner
 #EXTINF:-1,Indy Live Radio
 http://indylive.radioca.st/stream
-#EXTINF:-1,irish folk
-http://irish-folk.stream.laut.fm/irish-folk
 #EXTINF:-1,Irish Folk Radio
 https://irish-folk.stream.laut.fm/irish-folk
 #EXTINF:-1,Irish Radio
@@ -173,8 +163,6 @@ http://server9.streamserver24.com:43638//stream
 https://macslons-irish-pub-radio.stream.laut.fm/macslons-irish-pub-radio?t302=2026-10-25_21-35-48&uuid=4b60c3a6-b174-cb02-29e1-8f508b8b4316
 #EXTINF:-1,macslons irish pub radio
 http://macslons-irish-pub-radio.stream.laut.fm/macslons-irish-pub-radio
-#EXTINF:-1,Macslons-Irish-Pub Radio
-https://macslons-irish-pub-radio.stream.laut.fm/macslons-irish-pub-radio
 #EXTINF:-1,Marktkalendarium
 https://marktkalendarium.stream.laut.fm/marktkalendarium
 #EXTINF:-1,marktkalendarium
@@ -199,8 +187,6 @@ https://na-radio.stream.laut.fm/na-radio?t302=2026-10-25_21-35-40&uuid=54d95016-
 http://mittelalter-net.stream.laut.fm/mittelalter-net?t302=2026-10-25_21-35-52&uuid=847c5c3c-fc22-471e-083f-289f1d6b7502
 #EXTINF:-1,Native Radio – Contemporary Music
 http://streaming.radio.co/sbbdfc8d3d/listen
-#EXTINF:-1,New Contemporary Music
-https://streaming.radio.co/sbbdfc8d3d/listen
 #EXTINF:-1,Newfoundland and Labrador&#039;s Pioneer Radio Station
 https://c21.radioboss.fm/stream/193
 #EXTINF:-1,rabenwind
@@ -240,9 +226,9 @@ https://monacensis.stream.laut.fm/monacensis?t302=2026-10-25_21-35-50&uuid=9b3ad
 #EXTINF:-1,Radio Praetoria
 http://s5.citrus3.com:8186/stream
 #EXTINF:-1,Radio Rabenwind
-https://rabenwind.stream.laut.fm/rabenwind?t302=2026-10-25_21-36-51&uuid=147d7ff7-1811-5bbb-f344-6cb7c77beaa5
-#EXTINF:-1,Radio Rabenwind
 http://rabenwind.stream.laut.fm/rabenwind?t302=2026-10-25_21-37-02&uuid=879fee80-d950-5206-6187-7d4805863302
+#EXTINF:-1,Radio Rabenwind
+https://rabenwind.stream.laut.fm/rabenwind?t302=2026-10-25_21-36-51&uuid=147d7ff7-1811-5bbb-f344-6cb7c77beaa5
 #EXTINF:-1,Radio RockTheFolk
 http://rockthefolk.stream.laut.fm/rockthefolk?t302=2026-10-25_07-31-54&uuid=960c7db2-40ff-cf1e-9d81-def235146f0f
 #EXTINF:-1,Radio Siamsa
@@ -299,12 +285,8 @@ https://ice2.somafm.com/thistle-128-aac
 https://ice2.somafm.com/thistle-32-aac
 #EXTINF:-1,SomaFM: ThistleRadio
 http://ice5.somafm.com/thistle-64-aac
-#EXTINF:-1,SomaFM: ThistleRadio
-https://ice3.somafm.com/thistle-128-mp3
 #EXTINF:-1,The Musical Box Radio
 http://tmbradio.radioca.st/stream
-#EXTINF:-1,Thistle Radio
-http://ice2.somafm.com:80/thistle-128-mp3
 #EXTINF:-1,tiwaz camp
 http://tiwaz-camp.stream.laut.fm/tiwaz-camp
 #EXTINF:-1,Toutes les couleurs du trad
@@ -327,8 +309,6 @@ http://wfuv-onair.streamguys.org/onair-hi
 http://wumb.streamguys1.com/wumb919fast
 #EXTINF:-1,WUMB Radio - Celtic Music
 http://wumb.streamguys1.com/wumb919cj
-#EXTINF:-1,WUMB Radio - Celtic Music
-https://wumb.streamguys1.com/wumb919cj
 #EXTINF:-1,Ye Ol Celtic Pub
 http://relay.sonixcast.com:80/9179/stream/1
 #EXTINF:-1,Yimago Earth (Relaxation Music) radio

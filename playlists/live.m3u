@@ -23,8 +23,6 @@ http://100radio-musikkiste.stream.laut.fm/100radio-musikkiste
 http://cromwell-ice.streamguys1.com/WPRTFM
 #EXTINF:-1,102.5 The Game – WPRT-FM
 http://media-ice.musicradio.com:80/CapitalDerbyshire
-#EXTINF:-1,102.8 Capital FM
-http://media-ice.musicradio.com/CapitalDerbyshire
 #EXTINF:-1,103.5 ESPN Southern Illinois – WXLT
 http://ice23.securenetsystems.net/WXLT
 #EXTINF:-1,103.5 The Arrow - KRSP-FM
@@ -129,8 +127,6 @@ https://allesfm.stream.laut.fm/allesfm?t302=2026-10-26_18-43-34&uuid=86c440e2-50
 http://kea.cdnstream.com:80/1295_128
 #EXTINF:-1,Allzic Radio Fitness
 http://allzic13.ice.infomaniak.ch/allzic13.mp3
-#EXTINF:-1,AllzicRadio Live FR
-https://allzic44.ice.infomaniak.ch/allzic44.aac
 #EXTINF:-1,AllzicRadio Live Gold
 https://allzic45.ice.infomaniak.ch/allzic45.aac
 #EXTINF:-1,Alpes 1 – Live FR by Allzic
@@ -331,14 +327,10 @@ http://ice23.securenetsystems.net:80/KQDJ
 http://ice8.securenetsystems.net:80/KQTM
 #EXTINF:-1,ESPN Radio 1570 - KVTK
 https://ice6.securenetsystems.net/KVTK
-#EXTINF:-1,ESPN Radio 1570 – KVTK
-http://ice6.securenetsystems.net/KVTK
 #EXTINF:-1,ESPN SportsRadio 1300 – WLXG
 http://ice9.securenetsystems.net/WLXG
 #EXTINF:-1,ESPN Superstation - KXPN
 https://platteriverradio.broadcasttool.com/kxpn-aac
-#EXTINF:-1,ESPN Superstation – KXPN
-http://platteriverradio.broadcasttool.com/kxpn-aac
 #EXTINF:-1,Estacion XLW - Frida 99.1
 http://radio.solumedia.com.ar:7066/stream
 #EXTINF:-1,eurotruckradio
@@ -581,8 +573,6 @@ https://statslive.infomaniak.ch/playlist/lyon1ere/lyon1ere-high.mp3/playlist.m3u
 https://lyon1ere.ice.infomaniak.ch/lyon1ere-high.mp3
 #EXTINF:-1,M Radio 100% Live
 http://mfmwr-008.ice.infomaniak.ch/mfmwr-008.mp3
-#EXTINF:-1,M Radio Live
-https://mfmwr-008.ice.infomaniak.ch/mfmwr-008.mp3
 #EXTINF:-1,Majapca Radio
 https://server2.inetcast.nl:2275/stream
 #EXTINF:-1,mallappally-live - 0 - India -
@@ -919,8 +909,6 @@ http://radio-zweipunktnull.stream.laut.fm/radio-zweipunktnull
 http://emisja.radio17.pl:8000/R17/
 #EXTINF:-1,Radio230
 https://listen.radio230.com/radio.mp3
-#EXTINF:-1,Radio2day
-https://radio2day.ip-streaming.net/radio2day
 #EXTINF:-1,RadioAcacia
 https://securestream3.digipal.nl:2259/192kbs.mp3
 #EXTINF:-1,radioaltekneipe
@@ -961,8 +949,6 @@ http://ro1.reformatorischeomroep.nl:8003/live
 http://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S74363317/iS9nek7QkZLI/icecast
 #EXTINF:-1,RDL - Artois 99.2 FM
 https://radiobruaysis.ice.infomaniak.ch/radiobruaysis-128.mp3
-#EXTINF:-1,RDL – Artois 99.2 FM
-http://radiobruaysis.ice.infomaniak.ch/radiobruaysis-128.mp3
 #EXTINF:-1,RDP Internacional (Portugal) - 167 - Portugal - antena 1 - live sports - noticias - portugal - talk & speech
 https://streaming-live.rtp.pt/liveradio/rdpint80a/playlist.m3u8
 #EXTINF:-1,reinsapoprock
@@ -1011,14 +997,12 @@ https://live.zuperdns.net/6961/stream/;stream.mp3
 http://schuelerradio-mps-hilders.stream.laut.fm/schuelerradio-mps-hilders
 #EXTINF:-1,Schwarzwaldradio - Live
 https://edge85.streamonkey.net/fho-schwarzwaldradiolive/stream/aacp
-#EXTINF:-1,Schwendermarkt
-http://schwendermarkt.stream.laut.fm/schwendermarkt?t302=2026-10-26_18-42-32&uuid=4ba51529-1271-aadd-bd5b-1d49ab1f9661
 #EXTINF:-1,schwendermarkt
 http://schwendermarkt.stream.laut.fm/schwendermarkt
+#EXTINF:-1,Schwendermarkt
+http://schwendermarkt.stream.laut.fm/schwendermarkt?t302=2026-10-26_18-42-32&uuid=4ba51529-1271-aadd-bd5b-1d49ab1f9661
 #EXTINF:-1,score fm
 http://score_fm.stream.laut.fm/score_fm
-#EXTINF:-1,Seattle Sports 710 AM - KIRO
-https://bonneville.cdnstream1.com/2642_48.aac
 #EXTINF:-1,SER Catalunya
 https://25553.live.streamtheworld.com/SER_CATAAC.aac
 #EXTINF:-1,simmixradio
@@ -1035,10 +1019,10 @@ https://a1.asurahosting.com:10000/radio.mp3
 https://az11.yesstreaming.net:8020/radio.mp3
 #EXTINF:-1,SomaFM Live (128k MP3) - 128 - The United States Of America - live
 https://somafm.com/live.pls
-#EXTINF:-1,somaFM SF 10-33
-http://somafm.com/sf103332.pls
 #EXTINF:-1,SomaFM SF 10-33
 http://somafm.com/sf1033.pls
+#EXTINF:-1,somaFM SF 10-33
+http://somafm.com/sf103332.pls
 #EXTINF:-1,SomaFM SF 10-33 (32k AAC) - 32 - The United States Of America - ambient - experimental - fire scanner - live - mix
 https://sophiecafferadio.live/sophie.mp3
 #EXTINF:-1,Southern Gospel Radio – KCOX

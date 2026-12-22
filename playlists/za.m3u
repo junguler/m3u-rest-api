@@ -26,9 +26,9 @@ https://25703.live.streamtheworld.com/FM947_SC?n=1068e8f753de1f1d2249
 #EXTINF:-1,947
 https://25553.live.streamtheworld.com/FM947_SC?dist=onlineradiobox
 #EXTINF:-1,947
-https://28563.live.streamtheworld.com/FM947_SC?dist=radioly
-#EXTINF:-1,947
 https://25693.live.streamtheworld.com/FM947_SC?dist=radioly
+#EXTINF:-1,947
+https://28563.live.streamtheworld.com/FM947_SC?dist=radioly
 #EXTINF:-1,African Praise Radio
 https://fastcast4u.com/player/africanpraiserad/?pl=winamp&c=African%20Praise%20Radio?n=3304094724612db36a83
 #EXTINF:-1,AGANANG FM
@@ -75,8 +75,6 @@ https://29334.live.streamtheworld.com/CA247AAC.aac?dist=onlineradiobox
 http://edge.iono.fm/xice/109_medium.aac?n=24a1cea8ce1fc1bc1312
 #EXTINF:-1,Channel Islam Radio
 https://edge.iono.fm/xice/109_medium.aac
-#EXTINF:-1,Cii Radio
-http://edge.iono.fm/xice/109_medium.aac
 #EXTINF:-1,Classic FM
 https://edge.iono.fm/xice/49_medium.mp3?p=embed
 #EXTINF:-1,Classic FM 1027
@@ -134,9 +132,9 @@ http://edge.iono.fm/xice/57_medium.mp3?n=5715e9c61ba0f74705e6
 #EXTINF:-1,Hot 91.9 FM
 https://edge.iono.fm/xice/57_medium.mp3?p=embed
 #EXTINF:-1,Ikwekwezi FM
-https://29345.live.streamtheworld.com/IKWEKWEZIAAC.aac?dist=onlineradiobox
-#EXTINF:-1,Ikwekwezi FM
 https://29340.live.streamtheworld.com/IKWEKWEZIAAC_SC
+#EXTINF:-1,Ikwekwezi FM
+https://29345.live.streamtheworld.com/IKWEKWEZIAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Impact Radio
 https://edge.iono.fm/xice/204_medium.aac
 #EXTINF:-1,Izwi LoMzansi
@@ -149,14 +147,14 @@ https://live.jacarandafm.com/jacarandalow.aac
 https://live.jacarandafm.com/jacarandahigh.mp3
 #EXTINF:-1,Jouradio 91.0 FM
 https://audio-edge-sb7rk.ams.i.radiomast.io/a425e29b-a485-4b55-9e77-a501be8d1ee7
-#EXTINF:-1,JOY GOSPEL RADIO
-https://servidor17.brlogic.com:7012/live?n=f133dcbf9c1a2fd793b6
 #EXTINF:-1,Joy Gospel Radio
 https://servidor17.brlogic.com:7012/live
-#EXTINF:-1,Jozi FM
-https://edge.iono.fm/xice/51_medium.aac?p=embed
+#EXTINF:-1,JOY GOSPEL RADIO
+https://servidor17.brlogic.com:7012/live?n=f133dcbf9c1a2fd793b6
 #EXTINF:-1,Jozi FM
 https://edge.iono.fm/xice/51_medium.aac
+#EXTINF:-1,Jozi FM
+https://edge.iono.fm/xice/51_medium.aac?p=embed
 #EXTINF:-1,Jozi FM HiFi aac
 https://edge.iono.fm/xice/51_high.aac?n=f02ad340c8e2b33bb98b
 #EXTINF:-1,K8TLEGO Fm
@@ -164,13 +162,11 @@ https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,Kasi FM
 https://s44.myradiostream.com/:9128/listen.mp3?nocache=1792958901
 #EXTINF:-1,Katlego Fm
-https://das-edge93-live365-dal05.cdnstream.com/a26642?n=683716a16e6476024226
-#EXTINF:-1,Katlego Fm
 https://das-edge93-live365-dal05.cdnstream.com/a26642
+#EXTINF:-1,Katlego Fm
+https://das-edge93-live365-dal05.cdnstream.com/a26642?n=683716a16e6476024226
 #EXTINF:-1,Kaya FM
 https://edge.iono.fm/xice/82_medium.aac#
-#EXTINF:-1,Kaya FM
-https://edge.iono.fm/xice/82_medium.aac
 #EXTINF:-1,KAYA FM 95.9
 http://edge.iono.fm/xhls/82_high.m3u8?n=e8aadef4ba87d853500b
 #EXTINF:-1,KeithNgesiRadio
@@ -194,17 +190,17 @@ https://25653.live.streamtheworld.com/LESEDIAAC.aac
 #EXTINF:-1,Life&Style 88FM
 https://edge.iono.fm/xice/165_medium.aac
 #EXTINF:-1,Ligwalagwala FM
-https://28563.live.streamtheworld.com/LIGWALAGWALAAAC.aac?dist=onlineradiobox
-#EXTINF:-1,Ligwalagwala FM
 https://27863.live.streamtheworld.com/LIGWALAGWALAAAC.aac
+#EXTINF:-1,Ligwalagwala FM
+https://28563.live.streamtheworld.com/LIGWALAGWALAAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Link FM
 http://116.202.241.212:8080/stream
 #EXTINF:-1,Lotus FM
-https://colonya.antfarm.co.za/login
+https://25603.live.streamtheworld.com/LOTUSFMAAC.aac?dist=radioly
 #EXTINF:-1,Lotus FM
 https://29334.live.streamtheworld.com/LOTUSFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Lotus FM
-https://25603.live.streamtheworld.com/LOTUSFMAAC.aac?dist=radioly
+https://colonya.antfarm.co.za/login
 #EXTINF:-1,Magic 828
 https://streaming.fabrik.fm/magic828/echocast/audio/low/index.m3u8
 #EXTINF:-1,Mapholi Fm
@@ -214,9 +210,9 @@ https://29103.live.streamtheworld.com/METROFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Metro FM
 https://29339.live.streamtheworld.com/METROFMAAC_SC
 #EXTINF:-1,MFM
-https://edge.iono.fm/xice/46_medium.aac?n=3443d83ce5a794ba92f6
-#EXTINF:-1,MFM
 https://edge.iono.fm/xice/46_medium.aac
+#EXTINF:-1,MFM
+https://edge.iono.fm/xice/46_medium.aac?n=3443d83ce5a794ba92f6
 #EXTINF:-1,MFM 92.6
 https://edge.iono.fm/xice/46_medium.aac?p=embed
 #EXTINF:-1,Mix 93.8 FM
@@ -224,9 +220,9 @@ https://edge.iono.fm/xice/113_medium.aac?n=4fea00996c8d11fc239b
 #EXTINF:-1,Motsweding FM
 https://29083.live.streamtheworld.com/MOTSWEDINGAAC.aac
 #EXTINF:-1,Munghana Lonene FM
-https://27943.live.streamtheworld.com/MUNGANALONENEAAC.aac?dist=onlineradiobox
-#EXTINF:-1,Munghana Lonene FM
 https://22183.live.streamtheworld.com/MUNGANALONENEAAC_SC
+#EXTINF:-1,Munghana Lonene FM
+https://27943.live.streamtheworld.com/MUNGANALONENEAAC.aac?dist=onlineradiobox
 #EXTINF:-1,New Vision Radio
 https://ice7.securenetsystems.net/WXML
 #EXTINF:-1,OFM
@@ -259,8 +255,6 @@ https://29345.live.streamtheworld.com/RADIO2000AAC.aac
 http://stream.krypton.co.za:8040/stream/?n=8dbb56d776096c4276b4
 #EXTINF:-1,Radio 702
 https://25643.live.streamtheworld.com/FM702AAC_SC
-#EXTINF:-1,Radio Cape Pulpit
-https://edge.iono.fm/xice/110_medium.aac
 #EXTINF:-1,Radio Cape Pulpit 729 AM
 http://edge.iono.fm/xice/110_medium.aac
 #EXTINF:-1,Radio Hallelujah
@@ -286,9 +280,9 @@ https://rt1485.out.airtime.pro/rt1485_b
 #EXTINF:-1,Radio X5 Stereo
 https://c32.radioboss.fm:18317/stream
 #EXTINF:-1,Radio Zibonele
-https://edge.iono.fm/xice/74_medium.aac?p=embed
-#EXTINF:-1,Radio Zibonele
 https://edge.iono.fm/xice/74_medium.aac
+#EXTINF:-1,Radio Zibonele
+https://edge.iono.fm/xice/74_medium.aac?p=embed
 #EXTINF:-1,Rainbow FM
 https://edge.iono.fm/xice/237_low.aac?n=6afb10857c90500a4cc7
 #EXTINF:-1,Rainbow Gospel Radio
@@ -333,12 +327,12 @@ https://28993.live.streamtheworld.com/THOBELAAAC_SC
 https://27873.live.streamtheworld.com/TRUFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,TruLight Radio XM
 https://s18.myradiostream.com/:9438/listen.mp3
-#EXTINF:-1,TUKS FM
-https://edge.iono.fm/xice/tuksfm_live_medium.aac?p=embed
 #EXTINF:-1,Tuks FM
 http://edge.iono.fm/xice/tuksfm_live_medium.aac?n=561d7296800daba3de49
 #EXTINF:-1,Tuks FM
 https://edge.iono.fm/xice/tuksfm_live_medium.aac
+#EXTINF:-1,TUKS FM
+https://edge.iono.fm/xice/tuksfm_live_medium.aac?p=embed
 #EXTINF:-1,TUT FM 96.2
 https://edge.iono.fm/xice/92_medium.aac
 #EXTINF:-1,TWR Africa
@@ -370,9 +364,9 @@ https://edge.iono.fm/xice/85_medium.aac
 #EXTINF:-1,Ukhozi FM
 https://22673.live.streamtheworld.com/UKHOZIFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Ukhozi FM
-https://27793.live.streamtheworld.com/UKHOZIFMAAC.aac
-#EXTINF:-1,Ukhozi FM
 https://23613.live.streamtheworld.com/UKHOZIFMAAC_SC
+#EXTINF:-1,Ukhozi FM
+https://27793.live.streamtheworld.com/UKHOZIFMAAC.aac
 #EXTINF:-1,Ultimate Radio Lesotho National Broadcasting Service
 https://5c50a1c26792b.streamlock.net/LNBS/ngrp:ULTIMATE_all/playlist.m3u8?DVR?n=970b11e236e5857f38d1
 #EXTINF:-1,Umhlobo Wenene FM
@@ -398,9 +392,9 @@ https://s23.myradiostream.com/:17458/listen.mp3
 #EXTINF:-1,Wild Coast 98.6 FM
 http://116.202.241.212:8090/
 #EXTINF:-1,X-K FM
-https://29341.live.streamtheworld.com/XKFMAAC.aac?dist=onlineradiobox
-#EXTINF:-1,X-K FM
 https://27823.live.streamtheworld.com/XKFMAAC.aac
+#EXTINF:-1,X-K FM
+https://29341.live.streamtheworld.com/XKFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,YFM
 http://streaming.fabrik.fm/yfm/echocast/audio/index.m3u8?n=b40657fb9d2150e4ab4a
 #EXTINF:-1,Zone Radio

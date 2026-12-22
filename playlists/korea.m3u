@@ -11,22 +11,26 @@ https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
 http://217.79.181.61:8000/;
 #EXTINF:-1,ADBT Radio
 http://217.79.181.61:8000/listen.pls
+#EXTINF:-1,ADBT Radio
+http://217.79.181.61:8000/listen.pls?n=e8dc93fb7cfab6565ee1
 #EXTINF:-1,AFN 360 - Daegu
 http://18433.live.streamtheworld.com/AFNP_DGU_SC
 #EXTINF:-1,AFN 360 - Kunsan
 http://27783.live.streamtheworld.com/AFNP_KSN_SC
-#EXTINF:-1,AFN 360 - Osan
-http://14943.live.streamtheworld.com/AFNP_OSN_SC
 #EXTINF:-1,AFN Casey(동두천)
 https://provisioning.streamtheworld.com/pls/AFNP_CSYAAC.pls
 #EXTINF:-1,AFN Daegu
 https://13743.live.streamtheworld.com/AFNP_DGU_SC
 #EXTINF:-1,AFN Daegu-The Eagle
+http://15233.live.streamtheworld.com/AFNP_DGU.mp3
+#EXTINF:-1,AFN Daegu-The Eagle
 http://18243.live.streamtheworld.com/AFNP_DGU.mp3
-#EXTINF:-1,AFN Humphreys
-https://14943.live.streamtheworld.com/AFNP_OSN_SC
 #EXTINF:-1,AFN Humphreys - The Eagle
 http://14923.live.streamtheworld.com/AFNP_OSN.mp3
+#EXTINF:-1,AFN Humphreys - The Eagle
+http://18253.live.streamtheworld.com/AFNP_OSN.mp3
+#EXTINF:-1,AFN Humphreys (Korea Only)
+https://14943.live.streamtheworld.com/AFNP_OSN_SC
 #EXTINF:-1,AFN Humphreys (Korea Only)
 https://15263.live.streamtheworld.com/AFNP_OSN_SC
 #EXTINF:-1,AFN Kunsan
@@ -35,6 +39,8 @@ https://29053.live.streamtheworld.com/AFNP_KSN_SC
 https://29345.live.streamtheworld.com/AFNP_KSN_SC
 #EXTINF:-1,AFN Kunsan-The Eagle
 http://29053.live.streamtheworld.com/AFNP_KSN.mp3
+#EXTINF:-1,AFN Kunsan-The Eagle
+http://29345.live.streamtheworld.com/AFNP_KSN.mp3
 #EXTINF:-1,AM 1660 K-Radio
 https://streams.radio.co/s839c1142b/listen
 #EXTINF:-1,Amur River Korean Radio
@@ -44,15 +50,19 @@ http://andong.webcasting.co.kr:1935/live/fmlive/chunklist_w379939268.m3u8
 #EXTINF:-1,ARA FM
 http://141.164.38.238/listen/ara_fm/radio.mp3
 #EXTINF:-1,Arirang Radio
-https://amdlive-ch03-ctnd-com.akamaized.net/arirang_3ch/arirang_3ch_audio/chunklist_b128000.m3u8
+http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
 #EXTINF:-1,Arirang Radio
 http://amdlive.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/chunklist_b3256000_sleng.m3u8
+#EXTINF:-1,Arirang Radio
+https://amdlive-ch03-ctnd-com.akamaized.net/arirang_3ch/arirang_3ch_audio/chunklist_b128000.m3u8
 #EXTINF:-1,Arirang TV
 http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1,BBN - Korean
 https://audio-edge-sb7rk.ams.i.radiomast.io/678de728-1691-4eb7-bf37-057bcc9b12f5
 #EXTINF:-1,BBN Radio Korean
 https://us1new.listen2myradio.com:2199/listen.php?port=10095&type=s2&mount=/stream
+#EXTINF:-1,BBN 성경방송네트워크
+https://audio-edge-vqwx4.yyz.g.radiomast.io/678de728-1691-4eb7-bf37-057bcc9b12f5
 #EXTINF:-1,BBN 성경방송네트워크
 https://www.bbnradio.org/WindowsMediaDotComASXLinks/wmkorean.asx
 #EXTINF:-1,BBS불교방송 Listen live
@@ -65,8 +75,12 @@ https://boxradio-edge-00.streamafrica.net/kpop
 https://boxradio-edge-07.streamafrica.net/kpop
 #EXTINF:-1,Buddhist Broadcasting System TV
 http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
+#EXTINF:-1,Buddhist Broadcasting System TV
+http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8?n=8d6dfc825745f172a9f7
 #EXTINF:-1,Buddhist True Network TV
 http://btn.nowcdn.co.kr/btn/btnlive01/playlist.m3u8
+#EXTINF:-1,Buddhist True Network TV
+http://btn.nowcdn.co.kr/btn/btnlive01/playlist.m3u8?n=afa8bbe454f7f1c15486
 #EXTINF:-1,Busan e-FM 부산영어라디오 live
 http://befm905.live.smilecdn.com:1935/befm905_live/live/playlist.m3u8
 #EXTINF:-1,CBS Music FM
@@ -88,19 +102,19 @@ https://deutschrock-plus.stream.laut.fm/deutschrock-plus?t302=2026-10-25_21-21-2
 #EXTINF:-1,DiscoParty - Club
 https://s3.slotex.pl:7354/stream/1/?sid=1
 #EXTINF:-1,DKNET 730 AM
-https://us3new.listen2myradio.com:2199/listen.php?port=8167&type=s1&mount=/stream
-#EXTINF:-1,DKNET 730 AM
 https://us1new.listen2myradio.com:2199/listen.php?port=10095&type=s2&mount=%2Fstream
+#EXTINF:-1,DKNET 730 AM
+https://us3new.listen2myradio.com:2199/listen.php?port=8167&type=s1&mount=/stream
 #EXTINF:-1,DKNET 730 AM Radio
 https://us1new.listen2myradio.com:2199/listen.php?port=10095&amptype=s2&ampmount=%2Fstream
 #EXTINF:-1,EBS (Korea Educational Broadcasting System)
 http://ebsonairiosaod.ebs.co.kr/fm_kt_ai_hls/bandiappaac/playlist.m3u8
+#EXTINF:-1,EBS FM - Educational Broadcasting Service
+https://ebsonair.ebs.co.kr/fmradiofamilypc/familypc1m/playlist.m3u8
 #EXTINF:-1,EBS iRadio
 https://www.ebs.co.kr/onair?channelCodeString=iradio
 #EXTINF:-1,EBS Radio
 https://www.ebs.co.kr/onair?channelCodeString=radio
-#EXTINF:-1,ebs tune in
-https://ebsonair.ebs.co.kr/fmradiofamilypc/familypc1m/playlist.m3u8
 #EXTINF:-1,EBS TV-1
 http://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8
 #EXTINF:-1,EBS TV-2
@@ -117,6 +131,8 @@ https://ebsonair.ebs.co.kr/fmradiofamilypc/familypc1m/chunklist.m3u8
 https://satellitepull.cnr.cn/live/wx32hljcygb/playlist.m3u8?wsSession=a919bd0baf31a1a6f3966f08-174778330216034&wsIPSercert=2683acdad9e689f89519c7ec3f7e218b
 #EXTINF:-1,Febc 광주극동방송 93.1FM
 http://mlive2.febc.net:1935/live/gjlive/playlist.m3u8
+#EXTINF:-1,Fm Azul
+https://c15.radioboss.fm/stream/449
 #EXTINF:-1,Free FM 80s
 https://freefm80.radioca.st/stream?sid=1
 #EXTINF:-1,Free FM 94.3 radio
@@ -133,18 +149,14 @@ https://generationfm-underground.ice.infomaniak.ch/generationfm-underground-high
 https://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/playlist.m3u8
 #EXTINF:-1,GugakFM
 https://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/chunklist_w253831608.m3u8
-#EXTINF:-1,gukak
-http://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/playlist.m3u8
 #EXTINF:-1,Gukak TV
 http://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
+#EXTINF:-1,HLAD - Febc 대전극동방송 93.3 FM
+http://mlive2.febc.net:1935/live/djlive/playlist.m3u8
 #EXTINF:-1,HLAZ - FEBC 제주극동방송 1566 AM
 http://mlive2.febc.net:1935/live/jejuam/playlist.m3u8
 #EXTINF:-1,HLAZ-FEBC Jeju Far East Broadcasting 104.7 AM
 http://mlive2.febc.net:1935/live/jejufm/playlist.m3u8
-#EXTINF:-1,HLKX-FM - FEBC 극동방송 FM 106.9
-http://mlive2.febc.net:1935/live/seoulfm/playlist.m3u8
-#EXTINF:-1,HLQQ - FEBC 부산극동방송 93.3 FM
-http://mlive2.febc.net:1935/live/bsfebc/playlist.m3u8
 #EXTINF:-1,HLQR-FM - FEBC 울산극동방송 107.3 FM
 http://mlive2.febc.net:1935/live/uslive/playlist.m3u8
 #EXTINF:-1,HLSF 국방FM 별사탕
@@ -157,48 +169,70 @@ http://123.111.139.103:1935/live/hmall.stream/playlist.m3u8
 https://japanimradio.be:8000/stream
 #EXTINF:-1,Jazz Heart Radio
 https://amdlive-ch03-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
+#EXTINF:-1,JIBS 제주국제자유도시방송
+http://123.140.197.22/stream/2/play.m3u8
 #EXTINF:-1,JIBS 제주국제자유도시방송 – 101.5 FM – Jeju City – Jeju-do – Republic of Korea
 http://123.140.197.22/stream/31/play.m3u8
-#EXTINF:-1,JIBS 제주방송
-http://123.140.197.22/stream/2/play.m3u8
 #EXTINF:-1,Jonghap Top 20
 https://me.sayclub.com/bdcst/bdcst-home?bdcstDomainId=ch01
 #EXTINF:-1,K-Drama OST's Radio
 https://s67.radiolize.com/radio/8130/radio.mp3
+#EXTINF:-1,K-POP 1
+https://s96.radiolize.com:8030/radio.mp3
 #EXTINF:-1,K-RADIO
 https://s5.radio.co/s0a9796fe3/listen
 #EXTINF:-1,KBS - 1Radio
 https://onair.kbs.co.kr/index.html?sname=onair&stype=live&ch_code=21&ch_type=radioList
 #EXTINF:-1,KBS 1FM
 https://radio.bsod.kr/stream?stn=kbsu0026ch=1fm
+#EXTINF:-1,KBS 1R
+http://serpent0.duckdns.org:8088/kbs1radio.pls?n=c008997159a3e589e3e1
+#EXTINF:-1,KBS 1Radio
+http://serpent0.duckdns.org:8088/kbs2radio.pls?n=f1dc4772e9bfd4499877
 #EXTINF:-1,KBS 1RADIO
 https://radio.bsod.kr/stream?stn=kbs&ch=1radio
 #EXTINF:-1,KBS 2FM
 https://radio.bsod.kr/stream?stn=kbsu0026ch=2fm
+#EXTINF:-1,KBS Classic FM
+http://serpent0.duckdns.org:8088/kbsfm.pls?n=a3591e74b6af72acae44
 #EXTINF:-1,KBS Cool FM
 http://serpent0.duckdns.org:8088/kbs2fm.pls
+#EXTINF:-1,KBS Cool FM
+http://serpent0.duckdns.org:8088/kbs2fm.pls?n=d561d753d82de1d2330b
 #EXTINF:-1,KBS HappyFM
 https://radio.bsod.kr/stream?stn=kbsu0026ch=2radiou0026bora=true
+#EXTINF:-1,KBS World - نشرة الأخبار (updated Mon thru Sat)
+https://worldvod.gscdn.kbs.co.kr/podcast/Podcast/News/a240502.mp3
 #EXTINF:-1,KBS World Radio Korean
 http://world.kbs.co.kr/service/index.htm?lang=k
+#EXTINF:-1,KBS_kor
+http://serpent0.duckdns.org:8088/kbs1radio.pls?n=0d5dc613c51408a7e933
 #EXTINF:-1,KCBS 조선중앙방송
 https://stream.intchoson.com/kcbs/main_stream.m3u8
 #EXTINF:-1,KFN-FM 국방홍보원 – 94.1 FM – Jeju City – Jeju-do – Republic of Korea
 http://mediaworks.dema.mil.kr:1935/live_edge/audio.sdp/playlist.m3u8
-#EXTINF:-1,KGBN
-https://streamer.radio.co/scb2948df3/listen
+#EXTINF:-1,KGBN GBC 1190 AM
+http://streamer.radio.co/scb2948df3/listen
 #EXTINF:-1,KOREA LOVE RADIO MIAMI
 https://das-edge93-live365-dal05.cdnstream.com/a09466
 #EXTINF:-1,Korean city pop
 http://65.21.61.215:8000/citypoptwo
 #EXTINF:-1,Kpop Girls Club
 https://streaming.brol.tech/rtfmlounge
+#EXTINF:-1,Kpop Radio PN
+https://www.radiojar.com/g/404/
+#EXTINF:-1,Listen.moe K-Pop
+https://listen.moe/kpop/fallback?n=48c862938a0920eab8ac
 #EXTINF:-1,Listen.moe Kpop
 https://listen.moe/kpop/stream
+#EXTINF:-1,Listen.moe Kpop
+https://listen.moe/kpop/stream?n=f0465d65400621beb174
 #EXTINF:-1,Listen.moe Kpop (MP3)
 https://listen.moe/kpop/fallback
 #EXTINF:-1,Love Lamp
 https://me.sayclub.com/bdcst/bdcst-home?bdcstDomainId=ch02
+#EXTINF:-1,M4UCast
+https://me.sayclub.com/bdcst/bdcst-home?bdcstDomainId=m4u
 #EXTINF:-1,Mapo 100.7 FM
 http://115.85.182.39/mapofm
 #EXTINF:-1,MapoFM
@@ -209,20 +243,28 @@ https://ns1.tjmbc.co.kr/live_fm/live_fm.stream/playlist.m3u8
 https://5ddfd163bd00d.streamlock.net:443/FM4U/FM4U/playlist.m3u8
 #EXTINF:-1,MBC FM
 http://serpent0.duckdns.org:8088/mbcsfm.pls
+#EXTINF:-1,MBC FM
+http://serpent0.duckdns.org:8088/mbcsfm.pls?n=4a8b2689812a042e8bd9
+#EXTINF:-1,MBC FM for you
+http://serpent0.duckdns.org:8088/mbcfm.pls?n=bdb6aec051d3f1f0a37b
 #EXTINF:-1,MBC FM4U
 http://mini.imbc.com/v2/index.html?src=http://mini.imbc.com/&ref=http://www.imbc.com/broadhttp:/adio/index.html#./datas/pagedata_home.js
 #EXTINF:-1,MBC FM4U
 http://serpent0.duckdns.org:8088/mbcfm.pls
-#EXTINF:-1,MBC 라디오
-http://mini.imbc.com/v2/index.html?src=http://mini.imbc.com/&ref=http://www.imbc.com/broadhttp:/adio/index.html#./datas/pagedata_home.js;stream.nsv;stream.nsv;stream.nsv
+#EXTINF:-1,MBC FM4U
+http://serpent0.duckdns.org:8088/mbcfm.pls?n=8bc1b0087dd04cfbdde1
 #EXTINF:-1,MBC 라디오
 http://mini.imbc.com/v2/index.html?src=http://mini.imbc.com/&ampampref=http://www.imbc.com/broad/radio/index.html#./datas/pagedata_home.jsstream.nsvstream.nsv
 #EXTINF:-1,MBC 라디오 radio
 http://mini.imbc.com/v2/index.html?src=http://mini.imbc.com/\u0026ref=http://www.imbc.com/broad/radio/index.html#./datas/pagedata_home.jsstream.nsvstream.nsvstream.nsv
 #EXTINF:-1,MBC충북 FM4U
 http://211.33.246.4:32954/radio_fm/myStream.sdp/chunklist_w348337231.m3u8
+#EXTINF:-1,MBC충북 FM4U
+http://211.33.246.4:32954/radio_fm/myStream.sdp/chunklist_w348337231.m3u8?n=394a7d6a4e3c35429fb3
 #EXTINF:-1,MBC충북 표준FM
 http://211.33.246.4:32954/radio_stfm/myStream.sdp/chunklist_w392819215.m3u8
+#EXTINF:-1,MBC충북 표준FM
+http://211.33.246.4:32954/radio_stfm/myStream.sdp/chunklist_w392819215.m3u8?n=79f56bea19239cde12aa
 #EXTINF:-1,Musictour24
 https://me.sayclub.com/bdcst/bdcst-home?bdcstDomainId=musictour1
 #EXTINF:-1,Nanpasun Radio
@@ -233,10 +275,12 @@ https://master.nhkworld.jp/nhkworld-radio/playlist/rs1/live.m3u8
 https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8
 #EXTINF:-1,OkBS RADIO
 https://me.sayclub.com/bdcst/bdcst-home?bdcstDomainId=okbs
-#EXTINF:-1,Old's Pop Memory
+#EXTINF:-1,Old Pop's Memory - 위대한 올드팝
 https://me.sayclub.com/bdcst/bdcst-home?bdcstDomainId=maky3010
 #EXTINF:-1,Oldpop Cafe
 http://cast.oldpopcafe.net:7080/
+#EXTINF:-1,Oldpop Cafe
+http://cast.oldpopcafe.net:7080/?n=f7e7d0f4e8acad5ac756
 #EXTINF:-1,Oldpop cafe
 http://cast.page2.kr:7080
 #EXTINF:-1,OnlyHit K-Pop
@@ -275,8 +319,6 @@ https://onair.radiokorea.com
 https://onair.radiokorea.com/;
 #EXTINF:-1,Radio MBC FM4U
 http://mini.imbc.com/v2/index.html?src=http://mini.imbc.com/u0026ref=http://www.imbc.com/broad/radio/index.html#./datas/pagedata_home.js
-#EXTINF:-1,Radio MBC 라디오
-http://mini.imbc.com/v2/index.html?src=http://mini.imbc.com/u0026ref=http://www.imbc.com/broad/radio/index.html#./datas/pagedata_home.js;stream.nsv;stream.nsv;stream.nsv
 #EXTINF:-1,Radio Media Cooperative National TV
 http://stream.kukmin.tv/channel/gnnsc
 #EXTINF:-1,Radio Progreso, 103.3 FM Listen live
@@ -287,10 +329,14 @@ https://listen4.myradio24.com/60315
 https://radiolandau3.stream.laut.fm/radiolandau3?ref=radiode&uuid=91fc7d11-53af-b4b9-9330-233894c2d785&t302=2026-10-25_21-21-25
 #EXTINF:-1,REPLAY NEWS - 한국어   5분마다 뉴스 라디오
 https://replaynewskr.ice.infomaniak.ch/replaynewskr-128.mp3
-#EXTINF:-1,SBS PopAsia
-https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web
+#EXTINF:-1,SBS Love FM
+http://serpent0.duckdns.org:8088/sbs2fm.pls?n=a5e2b08c556c60be03a7
 #EXTINF:-1,SBS PopAsia
 https://sbs-ice.streamguys1.com/sbs-popasia
+#EXTINF:-1,SBS PopAsia
+https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web
+#EXTINF:-1,SBS Power FM
+http://serpent0.duckdns.org:8088/sbsfm.pls?n=7bd149ed23adbb060ac8
 #EXTINF:-1,SCN(Sungseo Community FM) FM
 http://115.85.182.39/scnfm
 #EXTINF:-1,Semeando o Amor de Deus Listen live
@@ -357,12 +403,10 @@ http://wowccm.iptime.org:8000/stream/1/
 http://wowccm.iptime.org:8000/
 #EXTINF:-1,WQGR - Cougar 93.7 FM Listen live
 https://ice24.securenetsystems.net/WQGR
-#EXTINF:-1,YAHWEH CHRISTIAN RADIO
-https://s3.radio.co/s22189b87c/low
 #EXTINF:-1,Yahweh Christian Radio
 https://s3.radio.co/s22189b87c/listen
 #EXTINF:-1,YAHWEH CHRISTIAN RADIO
-http://s3.radio.co/s22189b87c/listen
+https://s3.radio.co/s22189b87c/low
 #EXTINF:-1,Yiruma Radio
 https://stream03.pcradio.app/Yurima-med
 #EXTINF:-1,YTN News FM radio
@@ -377,28 +421,32 @@ http://123.254.72.24:1935/fmlive/livestream/playlist.m3u8
 https://stream.ifm.kr/live/aod1/playlist.m3u8
 #EXTINF:-1,국악방송 (Gugak FM) – Gangneung – Gangwon-do – Republic of Korea
 http://mgugaklive.nowcdn.co.kr:1935/gugakradio/gugakradio.stream/playlist.m3u8
-#EXTINF:-1,대전극동방송FM
-http://mlive2.febc.net:1935/live/djlive/playlist.m3u8
 #EXTINF:-1,마포FM
 http://115.85.182.39/mapofm?type=.mp3
 #EXTINF:-1,마포FM
-http://115.85.182.39:80/mapofm
+http://115.85.182.39/mapofm?type=.mp3?n=860cebea75d82329bf54
 #EXTINF:-1,목포 MBC AM
 https://vod.mpmbc.co.kr/live/encoder-am/playlist.m3u8
 #EXTINF:-1,목포 MBC FM FM4U
 http://vod.mpmbc.co.kr:1935/live/encoder-fm/playlist.m3u8
+#EXTINF:-1,부산극동방송FM 93.3 (FEBC Busan HLQQ-FM)
+http://mlive2.febc.net:1935/live/bsfebc/playlist.m3u8
 #EXTINF:-1,서울극동방송AM 1188 (FEBC Seoul HLKX-AM) – 1188 AM – Seoul – Republic of Korea
 http://mlive2.febc.net:1935/live/seoulam/playlist.m3u8
-#EXTINF:-1,아리랑 제주FM
-http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
+#EXTINF:-1,서울극동방송FM 106.9 (FEBC Seoul HLKX-FM)
+http://mlive2.febc.net:1935/live/seoulfm/playlist.m3u8
 #EXTINF:-1,안동MBC AM
 http://andong.webcasting.co.kr:1935/live/amlive/playlist.m3u8
+#EXTINF:-1,안동MBC AM
+http://andong.webcasting.co.kr:1935/live/amlive/playlist.m3u8?n=d1e2560db76417db2cd4
+#EXTINF:-1,올드팝카페
+http://cast.oldpopcafe.net:7080/?n=4009e010f3755e53c291
 #EXTINF:-1,와우씨씨엠 (WOWCCM) – Seoul – Republic of Korea
 https://wowccm.net/listen.pls
 #EXTINF:-1,창원극동방송FM
 http://mlive2.febc.net:1935/live/cwlive/playlist.m3u8
-#EXTINF:-1,평양FM105.2
-http://listen7.myradio24.com/69366
+#EXTINF:-1,평양FM
+https://listen7.myradio24.com/69366?n=d1c55998b996a04cfc83
 #EXTINF:-1,포항 MBC FM
 http://stream.yubinet.com:1935/live/_definst_/Radio_Am/playlist.m3u8
 #EXTINF:-1,포항극동방송FM

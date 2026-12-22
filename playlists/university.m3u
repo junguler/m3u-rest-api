@@ -15,8 +15,6 @@ https://streaming.radio.co/sf74aab051/listen
 https://ice10.securenetsystems.net/KTTK
 #EXTINF:-1,91.1 KGWB
 https://ice5.securenetsystems.net/KGWB
-#EXTINF:-1,91.3 KNCT-FM
-https://ice41.securenetsystems.net/KNCT
 #EXTINF:-1,91.5 FM WBJC
 https://ice64.securenetsystems.net/WBJC
 #EXTINF:-1,94.1 Uam Radio (CDMX) - 94.1 FM - XHUAM-FM - UAM (Universidad Autónoma Metropolitana) - Ciudad de México
@@ -84,9 +82,9 @@ http://ckluradio.laurentian.ca:88/broadwave.mp3
 #EXTINF:-1,CKUT 90.3 FM
 https://ckut.out.airtime.pro/ckut_a
 #EXTINF:-1,CKUW 95.9 University of Winnipeg, MB
-http://shout.mtl.gameservers.com:9025/;
-#EXTINF:-1,CKUW 95.9 University of Winnipeg, MB
 http://shout.mtl.gameservers.com:9025/
+#EXTINF:-1,CKUW 95.9 University of Winnipeg, MB
+http://shout.mtl.gameservers.com:9025/;
 #EXTINF:-1,Cool FM
 http://mediagw.e-tiger.net/stream/cfmhq
 #EXTINF:-1,Cool FM - Goldie'S
@@ -95,8 +93,6 @@ http://mediagw.e-tiger.net:8000/stream/goldhq
 http://mediagw.e-tiger.net/stream/krehq
 #EXTINF:-1,Cool FM - XBEAT
 https://mediagw.e-tiger.net/stream/xbeathq
-#EXTINF:-1,Cool FM - Xbeat
-http://mediagw.e-tiger.net/stream/xbeathq
 #EXTINF:-1,Coyote Radio
 https://crbroadcast.csusb.edu/cr_live
 #EXTINF:-1,CU Radio
@@ -155,8 +151,6 @@ https://streamingecuador.net:8287/hcjb
 https://ice7.securenetsystems.net/WVHF
 #EXTINF:-1,Holy Spirit Radio
 http://quasar.shoutca.st:8444/.mp3
-#EXTINF:-1,IBERO.2: Música Para Pensar
-https://shaincast.caster.fm:20866/listen.mp3
 #EXTINF:-1,Inspira 88.1 FM
 https://smioradio.com:1045/stream
 #EXTINF:-1,Islamic Voice Radio
@@ -264,9 +258,9 @@ https://ais-sa1.streamon.fm/7013_64k.aac/playlist.m3u8
 #EXTINF:-1,Lobos FM
 http://streamingcwsradio10.com:9300/;stream.mp3
 #EXTINF:-1,Lobos FM (Laguna) - 88.7 FM - XHLUAD-FM - Universidad Autónoma de Durango - Gómez Palacio, DG
-http://streamingcwsradio10.com:9302/;
-#EXTINF:-1,Lobos FM (Laguna) - 88.7 FM - XHLUAD-FM - Universidad Autónoma de Durango - Gómez Palacio, DG
 http://streamingcwsradio10.com:9302/
+#EXTINF:-1,Lobos FM (Laguna) - 88.7 FM - XHLUAD-FM - Universidad Autónoma de Durango - Gómez Palacio, DG
+http://streamingcwsradio10.com:9302/;
 #EXTINF:-1,Lone Star Internet Radio
 https://ice6.securenetsystems.net/LSIR
 #EXTINF:-1,Loyola Radio
@@ -290,9 +284,9 @@ https://sonic.portalfoxmix.cl/9902/stream
 #EXTINF:-1,Radio Ariana
 https://streams.radio.co/sa3345aaa8/listen
 #EXTINF:-1,Radio Bolivariana FM (HJA94, 92.4 MHz FM, Medellín) Universidad Pontificia Bolivariana
-http://streaming.radiobolivarianavirtual.com:7630/;
-#EXTINF:-1,Radio Bolivariana FM (HJA94, 92.4 MHz FM, Medellín) Universidad Pontificia Bolivariana
 http://streaming.radiobolivarianavirtual.com:7630/
+#EXTINF:-1,Radio Bolivariana FM (HJA94, 92.4 MHz FM, Medellín) Universidad Pontificia Bolivariana
+http://streaming.radiobolivarianavirtual.com:7630/;
 #EXTINF:-1,Radio BUAP
 http://148.228.50.32:8000/;
 #EXTINF:-1,Radio BUAP (Puebla) - 96.9 FM - XHBUAP-FM - Benemérita Universidad Autónoma de Puebla (BUAP) - Puebla, PU
@@ -318,9 +312,9 @@ https://sonicstream-puntual.grupozgh.cl/8040/radioua
 #EXTINF:-1,Radio Fraszka
 https://s3.slotex.pl:7132/;
 #EXTINF:-1,Radio Frequenza
-https://ssl1.mediastreaming.it:9000/;
-#EXTINF:-1,Radio Frequenza
 http://s6.mediastreaming.it:9000/stream.mp3
+#EXTINF:-1,Radio Frequenza
+https://ssl1.mediastreaming.it:9000/;
 #EXTINF:-1,Radio Humber
 https://humber.leanstream.co/CKHCFM-MP3
 #EXTINF:-1,Radio IsyKarima 99.9 FM
@@ -352,15 +346,15 @@ https://xhudo-megacaster.radioca.st/stream
 #EXTINF:-1,Radio UDEM (Monterrey) - 90.5 FM - XHUDEM-FM - Universidad de Monterrey - Monterrey, NL
 http://c3.radioboss.fm:8161/stream
 #EXTINF:-1,Radio UJAT - 107.3 FM - XHUJAT-FM - UJAT (Universidad Juárez Autónoma de Tabasco) - Villahermosa, TB
-https://streamingcwsradio30.com/8212/;
-#EXTINF:-1,Radio UJAT - 107.3 FM - XHUJAT-FM - UJAT (Universidad Juárez Autónoma de Tabasco) - Villahermosa, TB
 https://streamingcwsradio30.com/8212/
+#EXTINF:-1,Radio UJAT - 107.3 FM - XHUJAT-FM - UJAT (Universidad Juárez Autónoma de Tabasco) - Villahermosa, TB
+https://streamingcwsradio30.com/8212/;
 #EXTINF:-1,RADIO UNAM 860 (CDMX) - 860 AM - XEUN-AM - UNAM (Universidad Autónoma de México) - Ciudad de México
 http://18373.live.streamtheworld.com/KACUFM_SC
-#EXTINF:-1,RADIO UNAM 96.1 (CDMX) - 96.1 FM - XEUN-FM - UNAM (Universidad Autónoma de México) - Ciudad de México
-http://new-webstream.wmfo.org/;
 #EXTINF:-1,Radio UNAM 96.1 (CDMX) - 96.1 FM - XEUN-FM - UNAM (Universidad Autónoma de México) - Ciudad de México
 http://live.umfm.com:8005/stream/2;
+#EXTINF:-1,RADIO UNAM 96.1 (CDMX) - 96.1 FM - XEUN-FM - UNAM (Universidad Autónoma de México) - Ciudad de México
+http://new-webstream.wmfo.org/;
 #EXTINF:-1,Radio UNAM AM (Ciudad de México) - 860 AM - XEUN-AM - UNAM (Universidad Autónoma de México) - Ciudad de México
 https://tv.radiohosting.online:9486/stream
 #EXTINF:-1,Radio UNAM FM (Ciudad de México) - 96.1 FM - XEUN-FM - UNAM (Universidad Autónoma de México) - Ciudad de México
@@ -415,8 +409,6 @@ http://peridot.streamguys.com:7620/live
 http://ice2.somafm.com/indiepop-128-mp3
 #EXTINF:-1,Studentenfunk
 https://studentenfunk.out.airtime.pro/studentenfunk_a
-#EXTINF:-1,The Bronc
-https://ice5.securenetsystems.net/WRRC
 #EXTINF:-1,The Light
 https://shinefm.streamguys1.com/cjca
 #EXTINF:-1,The Living Word
@@ -430,9 +422,9 @@ https://ice24.securenetsystems.net/WBGWAM
 #EXTINF:-1,UAM Radio
 https://stream5.mexiserver.com:1124/stream?icy=http
 #EXTINF:-1,UAM Radio (Ciudad de México) - 94.1 FM - XHUAM-FM - UAM (Universidad Autónoma Metropolitana) - Ciudad de México
-https://stream5.mexiserver.com:1124/;
-#EXTINF:-1,UAM Radio (Ciudad de México) - 94.1 FM - XHUAM-FM - UAM (Universidad Autónoma Metropolitana) - Ciudad de México
 https://stream5.mexiserver.com:1124/
+#EXTINF:-1,UAM Radio (Ciudad de México) - 94.1 FM - XHUAM-FM - UAM (Universidad Autónoma Metropolitana) - Ciudad de México
+https://stream5.mexiserver.com:1124/;
 #EXTINF:-1,UAM RADIO 94.1 (CDMX) - 94.1 FM - XHUAM-FM - UAM (Universidad Autónoma Metropolitana) - Ciudad de México
 http://18443.live.streamtheworld.com/KTTZHD1_SC
 #EXTINF:-1,UMFM 101.5 (CJUM)
@@ -513,8 +505,6 @@ https://ais-sa1.streamon.fm/7115_64k.aac
 https://s4.radio.co/sbeba14c92/listen
 #EXTINF:-1,WHCM 88.3 &quot;Hawk Radio&quot; - Harper College - Palatine, IL
 http://ice3.securenetsystems.net/WHCM
-#EXTINF:-1,WHSN 89.3 FM
-https://ice7.securenetsystems.net/WHSN
 #EXTINF:-1,WHSN 89.3 Husson University - Bangor, ME
 http://ice7.securenetsystems.net/WHSN
 #EXTINF:-1,WHUR-HD3 &quot;96.3 WHBC&quot; Howard University - Washington, DC
@@ -603,8 +593,6 @@ http://stream.wusb.stonybrook.edu:8090/;.mp3
 http://stream.wusb.stonybrook.edu:8090/.mp3
 #EXTINF:-1,WVCR 88.3 - Siena College Loudonville, NY
 http://stream.revma.ihrhls.com/zc6306
-#EXTINF:-1,WVCR 88.3 FM Siena University
-https://stream.revma.ihrhls.com/zc6306
 #EXTINF:-1,WVSU 91.1 Samford University - Birmingham, AL
 http://ice7.securenetsystems.net/WVSU
 #EXTINF:-1,WVUD  91.3 FM

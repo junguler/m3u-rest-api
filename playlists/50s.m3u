@@ -11,14 +11,14 @@ https://listen.011fm.com/stream14
 https://listen.011fm.com/stream03
 #EXTINF:-1,0nlineradio - 50s
 http://0nlineradio.stream13.radiohost.de/0r-50s?ref=streema&upd-meta&upd-scheme=http&_art=dD0xNzkzMDM1NjkwJmQ9N2Y0OTQzMjY4YjM5NWFlMTY1OTY
-#EXTINF:-1,0nlineradio 50s
-https://0nlineradio.stream39.radiohost.de/0r-50s?upd-meta&upd-scheme=https&_art=dD0xNzkyOTU2MjczJmQ9N2JkZTE0OGY3MzVjZWY2OTI2Yzg
+#EXTINF:-1,0nlineradio 50S
+https://0nlineradio.stream13.radiohost.de/0r-50s?ref=streammitter&upd-meta&upd-scheme=https&_art=dD0xNzkzMDM2MDIwJmQ9OTljZTFkMmQ1MTA5NTI0M2Q3MTg
 #EXTINF:-1,0nlineradio 50s
 https://0nlineradio.stream13.radiohost.de/0r-50s?upd-meta&upd-scheme=https&_art=dD0xNzkzMDM1NjIwJmQ9YzAwYTI4NGQwMmY4MzhlNGJjMzY
 #EXTINF:-1,0nlineradio 50S
 https://0nlineradio.stream39.radiohost.de/0r-50s?ref=liveonlineradionet&upd-meta&upd-scheme=https&_art=dD0xNzkzMDM1OTYwJmQ9MzlmYTE2MDdmZWUyYTA1YzA1NWM
-#EXTINF:-1,0nlineradio 50S
-https://0nlineradio.stream13.radiohost.de/0r-50s?ref=streammitter&upd-meta&upd-scheme=https&_art=dD0xNzkzMDM2MDIwJmQ9OTljZTFkMmQ1MTA5NTI0M2Q3MTg
+#EXTINF:-1,0nlineradio 50s
+https://0nlineradio.stream39.radiohost.de/0r-50s?upd-meta&upd-scheme=https&_art=dD0xNzkyOTU2MjczJmQ9N2JkZTE0OGY3MzVjZWY2OTI2Yzg
 #EXTINF:-1,0nlineradio 50s - 192 - Germany - 50s - 60s - classic rock oldies soul - discofox oldies - golden oldies - goldies - oldies - oldies 50's/60's
 https://0nlineradio.stream13.radiohost.de/0r-50s?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMDM1OTg4JmQ9MGYwMDMwNDAyN2Q4Y2Q1OTQxM2M
 #EXTINF:-1,0nlineradio 70s
@@ -29,8 +29,6 @@ http://c4.auracast.net:8010/stream/stream/1
 http://c4.auracast.net:8020/stream/stream/1
 #EXTINF:-1,1 Oldies
 https://1-oldies.stream.laut.fm/1-oldies
-#EXTINF:-1,1 oldies
-http://1-oldies.stream.laut.fm/1-oldies
 #EXTINF:-1,1 Splash 50s
 http://c4.auracast.net:8010/stream
 #EXTINF:-1,1.FM - Back To The 50's & 60's Radio
@@ -39,8 +37,6 @@ http://strm112.1.fm/60s_70s_mobile_mp3
 https://strmreg.1.fm/60s_70s_mobile_mp3
 #EXTINF:-1,1.FM - Back To The 50s & 60s Radio
 http://strm112.1.fm/60s_70s_mobile_mp3?n=44d5490997dc94e461ac
-#EXTINF:-1,1.FM - Back to the 50s and 60s
-https://strm112.1.fm/60s_70s_mobile_mp3
 #EXTINF:-1,1.fm Back To The 50&#039;s
 https://strm112.1.fm/60s_70s_mobile_mp3?
 #EXTINF:-1,100.1 Radio Tormenta
@@ -55,10 +51,10 @@ http://c2.auracast.net:8022/stream
 http://c3.auracast.net:8010/stream
 #EXTINF:-1,1000 HITS Sweet Radio
 https://makri.cdnstream.com/1898_128
-#EXTINF:-1,1000 Oldies
-https://c3.auracast.net/listen/oldies/radio.mp3
 #EXTINF:-1,1000 OLDIES
 https://ais-sa2.cdnstream1.com/2209_128.mp3
+#EXTINF:-1,1000 Oldies
+https://c3.auracast.net/listen/oldies/radio.mp3
 #EXTINF:-1,1000 Oldies Hits
 https://c3.auracast.net/radio/8010/radio.mp3?1582135572
 #EXTINF:-1,1000 Oldies radio
@@ -121,8 +117,6 @@ https://streamdb7web.securenetsystems.net/cirrusencore/WREN
 https://26433.live.streamtheworld.com/977_OLDIES.mp3
 #EXTINF:-1,A.M. America&#x27;s OTR Comedy Channel Radio
 https://hemnos.cdnstream.com/1666_32?cb=948732.mp3
-#EXTINF:-1,A.M. America&amp#39s OTR Comedy Channel
-http://hemnos.cdnstream.com/1666_32?cb=948732.mp3
 #EXTINF:-1,Abc 50s
 http://relay.sonixcast.com:80/9261/stream/1
 #EXTINF:-1,Ace Cafe Radio
@@ -153,12 +147,10 @@ http://kea.cdnstream.com:80/1295_64
 http://naxos.cdnstream.com:80/1296_128
 #EXTINF:-1,Allzic Radio - Années 50
 http://allzic29.ice.infomaniak.ch/allzic29.mp3
-#EXTINF:-1,Allzic Radio 50s
-https://allzic29.ice.infomaniak.ch/allzic29.mp3
-#EXTINF:-1,Always ELVIS Radio
-https://radioserver.dk/alwayselvisradio?n=62ba1c43c72eac8ac9eb
 #EXTINF:-1,Always ELVIS Radio
 https://radioserver.dk/alwayselvisradio
+#EXTINF:-1,Always ELVIS Radio
+https://radioserver.dk/alwayselvisradio?n=62ba1c43c72eac8ac9eb
 #EXTINF:-1,AM America’s OTR Comedy Channel
 http://hemnos.cdnstream.com/1666_32
 #EXTINF:-1,America's OTR - 24/7 Gunsmoke
@@ -205,10 +197,10 @@ http://das-edge15-live365-dal02.cdnstream.com/a33946
 http://usa3.fastcast4u.com:2048/;stream.nsv
 #EXTINF:-1,Baby Boomers Top 40
 http://usa3.fastcast4u.com:2048/stream.nsv
-#EXTINF:-1,Backbeatradio
-https://backbeatradio.stream.laut.fm/backbeatradio?t302=2023-04-25_20-04-46&uuid=03b6d541-6e61-40c7-91e7-6cbb439bb34d
 #EXTINF:-1,backbeatradio
 http://backbeatradio.stream.laut.fm/backbeatradio
+#EXTINF:-1,Backbeatradio
+https://backbeatradio.stream.laut.fm/backbeatradio?t302=2023-04-25_20-04-46&uuid=03b6d541-6e61-40c7-91e7-6cbb439bb34d
 #EXTINF:-1,Backbeatradio radio
 https://backbeatradio.stream.laut.fm/backbeatradio?t302=2026-10-26_18-26-15&uuid=2922644f-2008-e5f0-3f7c-c2d192d64cc6
 #EXTINF:-1,battifm
@@ -227,10 +219,6 @@ https://a8.asurahosting.com:8090/radio.mp3
 https://a7.asurahosting.com/listen/best_oldies_radio/radio.mp3
 #EXTINF:-1,Big R Radio - Golden Oldies
 https://bigrradio.cdnstream1.com/5198_128
-#EXTINF:-1,Big R Radio – Golden Oldies
-http://bigrradio.cdnstream1.com/5198_128
-#EXTINF:-1,Boerne Radio 103.9 FM
-https://ice42.securenetsystems.net/KBRN
 #EXTINF:-1,Boerne Radio 103.9 FM
 https://streamdb8web.securenetsystems.net/cirruscontent/KBRN
 #EXTINF:-1,Boerne Radio 103.9FM/AM1500 - KBRN
@@ -269,16 +257,14 @@ https://manager7.streamradio.fr:2850/stream
 http://chartbreaker.stream.laut.fm/chartbreaker
 #EXTINF:-1,Chesil Radio
 https://stream.radio.co/s660bd6438/listen
-#EXTINF:-1,Ciel Bleu
-https://radiocielbleu.ice.infomaniak.ch/radiocielbleu.mp3
 #EXTINF:-1,CKJR 1440 W1440 Wetaskiwin, AB
 http://newcap.leanstream.co/CKJRAM?n=b5c4875384e8f2bd790b
 #EXTINF:-1,CKON Radio
 https://29308.live.streamtheworld.com/CKONFM_SC
 #EXTINF:-1,Classic Hits 104.1
-https://18513.live.streamtheworld.com/WHTTFMAAC.aac?dist=onlineradiobox
-#EXTINF:-1,Classic Hits 104.1
 https://18513.live.streamtheworld.com/WHTTFMAAC.aac
+#EXTINF:-1,Classic Hits 104.1
+https://18513.live.streamtheworld.com/WHTTFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Classic Hits 104.1 radio
 http://us2.internet-radio.com:8443/stream
 #EXTINF:-1,Classic Hits Forest Gold Radio
@@ -286,9 +272,9 @@ https://c2.prostream365.com:8000/live
 #EXTINF:-1,Classic Hits WTOB
 https://ice23.securenetsystems.net/WTOB
 #EXTINF:-1,Classic Hits WTOB
-https://streamdb5web.securenetsystems.net/cirrusencore/WTOB
-#EXTINF:-1,Classic Hits WTOB
 https://ice23.securenetsystems.net/WTOB?playSessionID=9AD2517B-976B-1E67-13E500FBCBEDB559
+#EXTINF:-1,Classic Hits WTOB
+https://streamdb5web.securenetsystems.net/cirrusencore/WTOB
 #EXTINF:-1,Classic Oldies Radio
 https://streaming.radio.co/s88a0bddf2/listen
 #EXTINF:-1,Classic R&B from Star104
@@ -305,8 +291,6 @@ https://srv11.ipstm.net:7038/stream
 http://hemnos.cdnstream.com/1464_128
 #EXTINF:-1,Cleansing 50\'s
 https://das-edge11-live365-dal03.cdnstream.com/a12599?dist=theonestopradio
-#EXTINF:-1,CleansingMusic
-http://sl-2396.cdnstream.com/1464_128
 #EXTINF:-1,CleansingMusic Radio
 https://sl-2396.cdnstream.com/1464_128
 #EXTINF:-1,Click Your Radio Oldies
@@ -317,8 +301,6 @@ https://n08.rcs.revma.com/bzf2f8mpshruv
 https://das-edge14-live365-dal02.cdnstream.com/a49595
 #EXTINF:-1,Cool Oldies radio
 http://c8.radioboss.fm:8114/stream
-#EXTINF:-1,Cool Oldies Radio
-https://c8.radioboss.fm:8114/stream
 #EXTINF:-1,Cool Radio Gold
 https://coolradiospain.radioca.st/stream?nocache=271&amptype=http
 #EXTINF:-1,Cool Radio Gold
@@ -373,10 +355,10 @@ http://www.doowopradio.com:8000/;
 http://www.doowopradio.com:8000/?n=34577b1b70a187c222f8
 #EXTINF:-1,DooWop Café
 http://cp2.digistream.info:9094/;
-#EXTINF:-1,DooWop Café Radio
-http://cp2.digistream.info:9094/stream
 #EXTINF:-1,DooWop Café radio
 http://cp2.digistream.info:9094/
+#EXTINF:-1,DooWop Café Radio
+http://cp2.digistream.info:9094/stream
 #EXTINF:-1,Dublin's Q102
 https://assets.wireless.radio/audio/georestriction-barkers/onic.mp3
 #EXTINF:-1,Easy 50&#039;s
@@ -403,26 +385,24 @@ https://axarquia.emisiononline.es/radio/8020/radio.mp3
 https://axarquia.emisiononline.es/radio/8000/radio.mp3
 #EXTINF:-1,Europa Radio Jazz
 https://audio-edge-vqwx4.yyz.g.radiomast.io/818607ce-8815-42fb-8dfc-344234a0ff83
-#EXTINF:-1,evergreen oldies
-http://evergreen-oldies.stream.laut.fm/evergreen-oldies
 #EXTINF:-1,Evergreen-Oldies
-https://evergreen-oldies.stream.laut.fm/evergreen-oldies?pl=m3u&t302=2021-04-28_09-48-48&uuid=93153597-f99e-4b49-bae0-c8fa94a736bf
+https://evergreen-oldies.stream.laut.fm/evergreen-oldies?pl=m3u&ampampt302=2021-04-28_09-48-48&ampampuuid=93153597-f99e-4b49-bae0-c8fa94a736bf
 #EXTINF:-1,Evergreen-Oldies
 https://evergreen-oldies.stream.laut.fm/evergreen-oldies?pl=m3u&ampt302=2021-04-28_09-48-48&ampuuid=93153597-f99e-4b49-bae0-c8fa94a736bf
 #EXTINF:-1,Evergreen-Oldies
-https://evergreen-oldies.stream.laut.fm/evergreen-oldies?pl=m3u&ampampt302=2021-04-28_09-48-48&ampampuuid=93153597-f99e-4b49-bae0-c8fa94a736bf
-#EXTINF:-1,Evergreen-Oldies radio
-https://evergreen-oldies.stream.laut.fm/evergreen-oldies?pl=m3u\u0026t302=2021-04-28_09-48-48\u0026uuid=93153597-f99e-4b49-bae0-c8fa94a736bf
+https://evergreen-oldies.stream.laut.fm/evergreen-oldies?pl=m3u&t302=2021-04-28_09-48-48&uuid=93153597-f99e-4b49-bae0-c8fa94a736bf
 #EXTINF:-1,Evergreen-Oldies Radio
 https://evergreen-oldies.stream.laut.fm/evergreen-oldies
+#EXTINF:-1,Evergreen-Oldies radio
+https://evergreen-oldies.stream.laut.fm/evergreen-oldies?pl=m3u\u0026t302=2021-04-28_09-48-48\u0026uuid=93153597-f99e-4b49-bae0-c8fa94a736bf
 #EXTINF:-1,ExpatRadio24
 https://expat24.radioca.st/
 #EXTINF:-1,Familieradio Enjoy FM
 http://live.radiostudio.be/enjoyfm
 #EXTINF:-1,Fantasy Radio UK
-https://fantasyradionew.radioca.st/;
-#EXTINF:-1,Fantasy Radio UK
 https://fantasyradionew.radioca.st/
+#EXTINF:-1,Fantasy Radio UK
+https://fantasyradionew.radioca.st/;
 #EXTINF:-1,Fantasy Radio UK
 https://server.fantasyradio.co.uk/fantasyradio?rp_source=1&=&&___cb=429388646733734
 #EXTINF:-1,Fifth Dimension Radio
@@ -453,8 +433,6 @@ https://streaming.radio.co/s297e618a7/listen
 https://ice8.securenetsystems.net/WTZNAM?playSessionID=1BAFEFEA-B04C-237D-3A07195569755434
 #EXTINF:-1,Golden Oldies - WTZN
 https://ice8.securenetsystems.net/WTZNAM
-#EXTINF:-1,Golden Oldies – WTTC
-http://ice8.securenetsystems.net/WTZNAM
 #EXTINF:-1,Golden Oldies Radio
 https://sonic.magicdragon.nl/8034/stream
 #EXTINF:-1,Golden Oldies radio
@@ -469,10 +447,6 @@ http://pureplay.cdnstream1.com/6005_128.mp3
 https://pureplay.cdnstream1.com/6005_64.aac
 #EXTINF:-1,GotRadio – Forever Fifties
 http://gr02.cdnstream.com:8440/
-#EXTINF:-1,GotRadio The 50's
-http://pureplay.cdnstream1.com/6005_64.aac
-#EXTINF:-1,GotRadio The 50s
-https://pureplay.cdnstream1.com/6005_128.mp3
 #EXTINF:-1,Greatest Hits 1950s
 https://drive.uber.radio/uber/boomerang1950s/icecast.audio?n=355f0e48d2b6b68cf519
 #EXTINF:-1,GTcreteGreekRetroWebRadioTV
@@ -497,8 +471,6 @@ https://hfr1.stream.laut.fm/hfr1?t302=2026-10-26_18-22-27&ref=radiode&uuid=54886
 http://hfr1.stream.laut.fm/hfr1
 #EXTINF:-1,hillbilly cat
 http://hillbilly-cat.stream.laut.fm/hillbilly-cat
-#EXTINF:-1,Hitbox
-http://hitbox.stream.laut.fm/hitbox
 #EXTINF:-1,Hitbox radio
 https://hitbox.stream.laut.fm/hitbox
 #EXTINF:-1,Hitradio NRH
@@ -514,9 +486,9 @@ https://17573.live.streamtheworld.com/977_OLDIES_SC
 #EXTINF:-1,Hitsville America
 https://das-edge13-live365-dal02.cdnstream.com/a91760
 #EXTINF:-1,Hospital Radio Norwich
-https://hospita1.radioca.st/;
-#EXTINF:-1,Hospital Radio Norwich
 https://hospita1.radioca.st/
+#EXTINF:-1,Hospital Radio Norwich
+https://hospita1.radioca.st/;
 #EXTINF:-1,Hospital Radio Reading
 https://samson.streamerr.co:8024/stream
 #EXTINF:-1,Howling Radio
@@ -526,15 +498,15 @@ https://streamdb3web.securenetsystems.net/cirrusencore/ICM
 #EXTINF:-1,Idolos del Pueblo
 http://173.208.177.90:7480/
 #EXTINF:-1,iHeart50s Radio
-http://stream.revma.ihrhls.com/zc6882/hls.m3u8?n=f530be24706774e61987
-#EXTINF:-1,iHeart50s Radio
 http://stream.revma.ihrhls.com/zc6882/hls.m3u8
+#EXTINF:-1,iHeart50s Radio
+http://stream.revma.ihrhls.com/zc6882/hls.m3u8?n=f530be24706774e61987
 #EXTINF:-1,iHeartRadio 50s y 60s Hits
 https://29318.live.streamtheworld.com/977_OLDIES_SC
-#EXTINF:-1,Illerkanal
-http://illerkanal.stream.laut.fm/illerkanal?t302=2023-04-25_19-45-36&uuid=6aa3aa1e-bf70-461f-960d-10c30674d0ba
 #EXTINF:-1,illerkanal
 http://illerkanal.stream.laut.fm/illerkanal
+#EXTINF:-1,Illerkanal
+http://illerkanal.stream.laut.fm/illerkanal?t302=2023-04-25_19-45-36&uuid=6aa3aa1e-bf70-461f-960d-10c30674d0ba
 #EXTINF:-1,In My Dreams Radio
 https://das-edge15-live365-dal02.cdnstream.com/a78232
 #EXTINF:-1,Indiana Dunes Old Time Radio
@@ -578,9 +550,9 @@ https://ice10.securenetsystems.net/KGVY?playSessionID=32F49146-096C-60A0-00267C4
 #EXTINF:-1,KHGV-LP 99.7 FM Houston, TX
 http://76.204.94.60:8000/1
 #EXTINF:-1,KHTZ-DB
-https://das-edge63-live365-dal03.cdnstream.com/a33292
-#EXTINF:-1,KHTZ-DB
 https://das-edge13-live365-dal02.cdnstream.com/a33292
+#EXTINF:-1,KHTZ-DB
+https://das-edge63-live365-dal03.cdnstream.com/a33292
 #EXTINF:-1,KISN Good Guys - 32 - The United States Of America - 50s - oldies - retro
 https://klassikr.streamabc.net/klassikr-rockclassic-mp3-192-9679992?sABC=665p472q%230%23647o295r56o050s608s8p58671sr21p4%23gharva&aw 0 1st.playerid=tunein&amsparams=playerid:tunein;skey:1717323565
 #EXTINF:-1,Kitten D’Amour Radio
@@ -589,10 +561,10 @@ http://www.streamvortex.com:10120/stream/
 https://sonic.onlineaudience.co.uk/8036/stream
 #EXTINF:-1,KOOL FM 100.7
 https://streamdb4web.securenetsystems.net/cirruscontent/KOOH
-#EXTINF:-1,KOOL FM 100.7 radio
-https://streaming1.kkdjfresno.com:9010/stream.nsv
 #EXTINF:-1,KOOL FM 100.7 Radio
 https://streaming1.kkdjfresno.com:9010/stream
+#EXTINF:-1,KOOL FM 100.7 radio
+https://streaming1.kkdjfresno.com:9010/stream.nsv
 #EXTINF:-1,Kool Oldies Radio
 http://65.108.198.245:7299/stream
 #EXTINF:-1,KRR - Kandos - 98.7 FM
@@ -618,11 +590,11 @@ https://a1.asurahosting.com:8990/radio.mp3
 #EXTINF:-1,La Dorada (Córdoba) - 107.5 FM - XHKG-FM - Radio Cañón / NTR Medios de Comunicación - Córdoba, Veracruz
 https://streaming.servicioswebmx.com/8260/stream
 #EXTINF:-1,Laut.FM 1000 Oldies
+http://1000oldies.stream.laut.fm/1000oldies?t302=2018-01-16_15-40-29&amp;uuid=37780fea-d865-4439-9a4a-66f3ec1715a0
+#EXTINF:-1,Laut.FM 1000 Oldies
 http://1000oldies.stream.laut.fm/1000oldies?t302=2018-01-16_15-40-29&uuid=37780fea-d865-4439-9a4a-66f3ec1715a0
 #EXTINF:-1,Laut.FM 1000 Oldies
 http://1000oldies.stream.laut.fm/1000oldies?t302=2018-01-16_15-40-29&uuid=37780fea-d865-4439-9a4a-66f3ec1715a0?n=a80a3ce8bc9e94759b63
-#EXTINF:-1,Laut.FM 1000 Oldies
-http://1000oldies.stream.laut.fm/1000oldies?t302=2018-01-16_15-40-29&amp;uuid=37780fea-d865-4439-9a4a-66f3ec1715a0
 #EXTINF:-1,laut.fm Sound
 http://sound.stream.laut.fm/sound?t302=2026-10-26_18-24-44&n=528cc4e353d0fb087ddd&uuid=2849d0ee-a94d-f59a-fa3a-9f5435789706
 #EXTINF:-1,Laut.FM Teddyboys 1983
@@ -637,8 +609,6 @@ https://stm4.xcast.com.br:10320/stream
 https://lickit.stream.laut.fm/lickit
 #EXTINF:-1,Light Boom Radio
 https://listen-boomradio.sharp-stream.com/65_boom_light_128_mp3?website&_=727825
-#EXTINF:-1,LM
-http://manager7.streamradio.fr:2850/stream
 #EXTINF:-1,LM Radio
 https://ukwesta.streaming.broadcast.radio/lmradio
 #EXTINF:-1,Lost And Found
@@ -662,17 +632,17 @@ https://melodie-exklusiv.stream.laut.fm/melodie-exklusiv
 #EXTINF:-1,Memory Lane
 http://sirius.shoutca.st:9607/stream
 #EXTINF:-1,Memory Lane Radio
-https://memorylaneradio.radioca.st/;
-#EXTINF:-1,Memory Lane Radio
 https://memorylaneradio.radioca.st/
-#EXTINF:-1,Memory Radio 1
-http://www.memoryradio.de:4000/;
+#EXTINF:-1,Memory Lane Radio
+https://memorylaneradio.radioca.st/;
 #EXTINF:-1,Memory Radio 1
 http://www.memoryradio.de:4000/
-#EXTINF:-1,Memory Radio 2
-http://www.memoryradio.de:5000/;stream.nsv
+#EXTINF:-1,Memory Radio 1
+http://www.memoryradio.de:4000/;
 #EXTINF:-1,Memory Radio 2
 http://www.memoryradio.de:5000/;
+#EXTINF:-1,Memory Radio 2
+http://www.memoryradio.de:5000/;stream.nsv
 #EXTINF:-1,Memory Radio 2
 http://www.memoryradio.de:5000/stream
 #EXTINF:-1,memoryradio 1
@@ -724,9 +694,9 @@ https://oldie-box.stream.laut.fm/oldie-box?t302=2023-04-25_20-22-59&uuid=2ab782d
 #EXTINF:-1,Oldie Box
 https://oldie-box.stream.laut.fm/oldie-box?t302=2026-10-26_18-22-01&uuid=270be679-7fac-b069-e36d-fc997ddf24bb
 #EXTINF:-1,Oldie-Street
-https://oldie-street.stream.laut.fm/oldie-street
-#EXTINF:-1,Oldie-Street
 http://backbeatradio.stream.laut.fm/backbeatradio?t302=2026-10-26_18-27-31&uuid=b5e7118a-ed0a-d744-93b6-1c8e182a8e77
+#EXTINF:-1,Oldie-Street
+https://oldie-street.stream.laut.fm/oldie-street
 #EXTINF:-1,Oldiemania
 https://oldiemania.stream.laut.fm/oldiemania?t302=2018-08-01_10-44-01&uuid=7a938e8e-74c6-471b-85b9-53b91d874749
 #EXTINF:-1,oldiemania
@@ -755,8 +725,6 @@ https://das-edge14-live365-dal02.cdnstream.com/a87029
 https://das-edge62-live365-dal03.cdnstream.com/a17787
 #EXTINF:-1,oldiewelle roding
 http://oldiewelle-roding.stream.laut.fm/oldiewelle-roding
-#EXTINF:-1,OldieWelle Roding
-https://oldiewelle-roding.stream.laut.fm/oldiewelle-roding
 #EXTINF:-1,oldiewelle-roding
 http://oldiewelle-roding.stream.laut.fm/oldiewelle-roding?t302=2026-10-26_18-24-30&uuid=cbeb1e2c-21cf-7377-a7dd-61a08ef02cba
 #EXTINF:-1,Online Pharmacy
@@ -777,10 +745,10 @@ https://s36.maxcast.com.br:8189/live
 https://streamdb4web.securenetsystems.net/v5/WKYW
 #EXTINF:-1,Passport Radio
 https://ice10.securenetsystems.net/WKYW?playSessionID=5B1DEEF3-155D-C0F3-03932A3135F95CF3
-#EXTINF:-1,Petticoat
-https://petticoat.stream.laut.fm/petticoat?t302=2023-04-25_20-19-35&uuid=b4ea4d9e-b0aa-45e2-9de5-407109cd6e0f
 #EXTINF:-1,petticoat
 http://petticoat.stream.laut.fm/petticoat
+#EXTINF:-1,Petticoat
+https://petticoat.stream.laut.fm/petticoat?t302=2023-04-25_20-19-35&uuid=b4ea4d9e-b0aa-45e2-9de5-407109cd6e0f
 #EXTINF:-1,Petticoat
 https://petticoat.stream.laut.fm/petticoat?t302=2026-10-26_18-21-22&uuid=9b0755bb-da96-65bf-d2b4-d246aa1f51e2
 #EXTINF:-1,Philly Gold Radio
@@ -846,9 +814,9 @@ http://rsa.streamabc.net/regc-rsasachsenoldies7771147-mp3-192-7903832?sABC=6nqs8
 #EXTINF:-1,R.SA Live
 https://rsa.streamabc.net/regc-rsalive-mp3-128-4032278?sABC=6nqs8or7%230%237s9nor35sqs26922qn82156pn20n2o24%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793035239
 #EXTINF:-1,R.SA LIVE Dresden
-http://streams.rsa-sachsen.de/rsa-live-sn-ddn/mp3-192/streams.rsa-sachsen.de/play.m3u?n=04343d389932f28d3f9c
-#EXTINF:-1,R.SA LIVE Dresden
 http://rsa.streamabc.net/regc-rsalivesnddn-mp3-192-4941659?sABC=69687037%230%23r30o443r1929r059s085628511796n57%23fgernzf.efn-fnpufra.qr&amp;aw_0_1st.playerid=streams.rsa-sachsen.de&amp;amsparams=playerid:streams.rsa-sachsen.de;skey:1768452151
+#EXTINF:-1,R.SA LIVE Dresden
+http://streams.rsa-sachsen.de/rsa-live-sn-ddn/mp3-192/streams.rsa-sachsen.de/play.m3u?n=04343d389932f28d3f9c
 #EXTINF:-1,R.SA Ostrock
 https://rsa.streamabc.net/regc-rsasachsenostrock7923745-mp3-192-1162842?sABC=6nqs8p04%230%237s9nor35sqs26922qn82156pn20n2o24%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793035268
 #EXTINF:-1,R.SA Ostrock Radio
@@ -879,8 +847,6 @@ https://www.stream4you.nl:8050/stream
 https://edge84.stream.radioarabella.de/radioarabella-goldenoldies
 #EXTINF:-1,Radio Big L
 https://s2.streamer1.com/listen/bigl/biglTEST.mp3
-#EXTINF:-1,Radio Bop
-http://das-edge93-live365-dal05.cdnstream.com/a19930
 #EXTINF:-1,Radio car tunes radio
 http://198.199.71.224:5000/1/
 #EXTINF:-1,Radio Ciel Bleu (Béziers)
@@ -888,9 +854,9 @@ http://radiocielbleu.ice.infomaniak.ch/radiocielbleu.mp3
 #EXTINF:-1,Radio Clássicos e Relíquias Rock
 http://srv11.ipstm.net:7038/;stream.nsv
 #EXTINF:-1,Rádio Classics
-http://sv11.hdradios.net:7234/;
-#EXTINF:-1,Rádio Classics
 http://sv11.hdradios.net:7234/
+#EXTINF:-1,Rádio Classics
+http://sv11.hdradios.net:7234/;
 #EXTINF:-1,Rádio Classics
 https://sv11.hdradios.net:7234/stream
 #EXTINF:-1,Rádio Classics radio
@@ -901,8 +867,6 @@ https://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3
 https://ecuamedios.net/7024/stream
 #EXTINF:-1,Radio Core de Roma
 https://sr14.inmystream.it/stream/corederoma
-#EXTINF:-1,Radio Crime Fighter Detectives OTR Channel
-http://hemnos.cdnstream.com/1665_32?cb=996561.mp3
 #EXTINF:-1,Radio CT World Service
 http://streaming.streamonomy.com/ctworldserviceradio
 #EXTINF:-1,Radio Cubelles
@@ -939,8 +903,6 @@ https://sp3.servidorrprivado.com:8218/stream
 http://radio-linsengericht.stream.laut.fm/radio-linsengericht
 #EXTINF:-1,radio memories
 http://radio-memories.stream.laut.fm/radio-memories
-#EXTINF:-1,Radio Memories
-https://radio-memories.stream.laut.fm/radio-memories
 #EXTINF:-1,Radio Montmartre
 https://montmartre.ice.infomaniak.ch/montmartre.mp3
 #EXTINF:-1,Radio Noise Retro
@@ -966,13 +928,13 @@ http://sv11.hdradios.net:7234/;stream.nsv
 #EXTINF:-1,Radio Readymix - De beste Geheime zender muziek, Polka's en Piratenhits
 https://server-26.stream-server.nl:8522/stream
 #EXTINF:-1,Rádio Recordar Faz Bem
-https://hts02.brascast.com:10330/live?1734085877930
-#EXTINF:-1,Rádio Recordar Faz Bem
 https://hts02.brascast.com:10330/live
-#EXTINF:-1,Radio Regenbogen Oldies
-https://audiotainment-sw.streamabc.net/atsw-oldies-mp3-128-2804077?sABC=6nqs8qq9%230%237s9nor35sqs26922qn82156pn20n2o24%23enqvbfcvaare&aw_0_1st.playerid=radiospinner&amsparams=playerid:radiospinner;skey:1793035737
+#EXTINF:-1,Rádio Recordar Faz Bem
+https://hts02.brascast.com:10330/live?1734085877930
 #EXTINF:-1,Radio Regenbogen Oldies
 https://audiotainment-sw.streamabc.net/atsw-oldies-aac-128-9511176?sABC=6nqs8qs5%230%237s9nor35sqs26922qn82156pn20n2o24%23gjy&aw_0_1st.playerid=twl&amsparams=playerid:twl;skey:1793035765
+#EXTINF:-1,Radio Regenbogen Oldies
+https://audiotainment-sw.streamabc.net/atsw-oldies-mp3-128-2804077?sABC=6nqs8qq9%230%237s9nor35sqs26922qn82156pn20n2o24%23enqvbfcvaare&aw_0_1st.playerid=radiospinner&amsparams=playerid:radiospinner;skey:1793035737
 #EXTINF:-1,Radio Rehoboth
 https://audio.rehoboth.no/rehoboth_mq
 #EXTINF:-1,Radio Rehoboth radio
@@ -1075,8 +1037,6 @@ https://server3755.streamplus.de/stream.mp3
 http://raus.stream.laut.fm/raus?t302=2026-10-26_18-24-30&uuid=15e555ba-7cee-c091-9788-380e1ce3cb8c
 #EXTINF:-1,RCS Network Story
 https://ice12.fluidstream.net/fluid1202.mp3
-#EXTINF:-1,Rcs Network Story
-http://ice12.fluidstream.net/fluid1202.mp3
 #EXTINF:-1,Regina Rádió Győr
 http://65.108.124.70:7542/autodj
 #EXTINF:-1,Remember Then Radio
@@ -1088,27 +1048,25 @@ https://das-edge93-live365-dal05.cdnstream.com/a31383
 #EXTINF:-1,RetroSouvenirs
 https://listen.radioking.com/radio/108/stream/61183?n=876245acfcfb2b64450f
 #EXTINF:-1,Ride Radio
-https://das-edge63-live365-dal03.cdnstream.com/a75084
-#EXTINF:-1,Ride Radio
 http://das-edge63-live365-dal03.cdnstream.com/a75084?n=8f8f26cffadb3a31f75c
 #EXTINF:-1,Ride Radio
-http://das-edge63-live365-dal03.cdnstream.com/a75084
+https://das-edge63-live365-dal03.cdnstream.com/a75084
 #EXTINF:-1,Right On Radio
 https://securenetg.com/listen/right_on_radio_/stream.aac
-#EXTINF:-1,RMF 50S
-https://rs101-krk.rmfstream.pl/50S
 #EXTINF:-1,RMF 50s
 https://app.rmfon.pl/tunein/50s.pls
+#EXTINF:-1,RMF 50S
+https://rs101-krk.rmfstream.pl/50S
 #EXTINF:-1,RMF ON – RMF 50s
 http://195.150.20.242:8000/rmf_50s
 #EXTINF:-1,RNI Radio
 https://listentomystream.com:8008/
 #EXTINF:-1,RocaFM Clasicos Caracas
+http://protostar.shoutca.st:8370/
+#EXTINF:-1,RocaFM Clasicos Caracas
 http://protostar.shoutca.st:8370/;
 #EXTINF:-1,RocaFM Clasicos Caracas
 http://protostar.shoutca.st:8370/?n=3540029e630e560c1686
-#EXTINF:-1,RocaFM Clasicos Caracas
-http://protostar.shoutca.st:8370/
 #EXTINF:-1,Rock 'N' Roll Oldies Radio
 https://ice64.securenetsystems.net/WKHR
 #EXTINF:-1,Rock ‘N’ Roll Years
@@ -1117,10 +1075,10 @@ https://radio.streemlion.com:1745/stream
 https://das-edge15-live365-dal02.cdnstream.com/a63650
 #EXTINF:-1,Rock-it
 https://rockitradio.net/
-#EXTINF:-1,rockabilly radio
-http://rockabilly-radio.stream.laut.fm/rockabilly-radio
 #EXTINF:-1,Rockabilly Radio
 http://lin3.ash.fast-serv.com:6026/stream_96
+#EXTINF:-1,rockabilly radio
+http://rockabilly-radio.stream.laut.fm/rockabilly-radio
 #EXTINF:-1,ROCKABILLY ROCKIN626.COM
 http://hemnos.cdnstream.com/1881_128
 #EXTINF:-1,Rockabilly-Beats
@@ -1129,10 +1087,6 @@ https://sonicpanel.vmakerhost.com/8194/stream
 https://server02.srvsh.com.br:6716/stream
 #EXTINF:-1,ROCKIN 247 RADIO
 https://s4.radio.co/s0f3a44a66/listen
-#EXTINF:-1,Rockin 247 Radio
-http://s4.radio.co/s0f3a44a66/listen
-#EXTINF:-1,Rockin50s Radio
-https://eu10.fastcast4u.com/rockin50s/
 #EXTINF:-1,Rockin50s Radio - 128 - The United Kingdom Of Great Britain And Northern Ireland -
 http://eu10.fastcast4u.com/rockin50s
 #EXTINF:-1,rocknroll party
@@ -1203,10 +1157,10 @@ https://listen.soulradio.uk/uk
 https://listen.soulradio.uk/uk?n=b3bb49f8a7877e56b753
 #EXTINF:-1,Souldies Radio
 https://das-edge11-live365-dal03.cdnstream.com/a80809
-#EXTINF:-1,Sound
-https://sound.stream.laut.fm/sound
 #EXTINF:-1,sound
 http://sound.stream.laut.fm/sound?t302=2026-10-26_18-24-31&uuid=460b6fa2-be0a-6f26-1341-bc15ff8eb1ba
+#EXTINF:-1,Sound
+https://sound.stream.laut.fm/sound
 #EXTINF:-1,Splash Radio - 50s
 http://c4.auracast.net:8010/radio.mp3
 #EXTINF:-1,Splash Radio - Oldies
@@ -1232,13 +1186,13 @@ http://www.streamvortex.com:10230/
 #EXTINF:-1,Steve Michael&amp#39s All Request Show
 http://www.streamvortex.com:10230/;
 #EXTINF:-1,Sun Radio
-https://ssl-proxy.icastcenter.com/get.php?type=Shoutcast2&server=199.180.75.58&port=9139&mount=&data=mp3Steaming
-#EXTINF:-1,Sun Radio
-https://ssl-proxy.icastcenter.com/get.php?type=Shoutcast2&ampserver=199.180.75.58&ampport=9139&ampmount=&ampdata=mp3Steaming
-#EXTINF:-1,Sun Radio
 https://ssl-proxy.icastcenter.com/get.php?type=Shoutcast2&ampampserver=199.180.75.58&ampampport=9139&ampampmount=&ampampdata=mp3Steaming
 #EXTINF:-1,Sun Radio
 https://ssl-proxy.icastcenter.com/get.php?type=Shoutcast2&ampserver=199.180.75.58&ampport=9139&ampdata=mp3Steaming
+#EXTINF:-1,Sun Radio
+https://ssl-proxy.icastcenter.com/get.php?type=Shoutcast2&ampserver=199.180.75.58&ampport=9139&ampmount=&ampdata=mp3Steaming
+#EXTINF:-1,Sun Radio
+https://ssl-proxy.icastcenter.com/get.php?type=Shoutcast2&server=199.180.75.58&port=9139&mount=&data=mp3Steaming
 #EXTINF:-1,Sun Radio
 https://ssl-proxy.icastcenter.com/get.php?type=Shoutcast2u0026server=199.180.75.58u0026port=9139u0026mount=u0026data=mp3Steaming
 #EXTINF:-1,sunsetpalace
@@ -1250,9 +1204,9 @@ http://myradiostream.com/supa95radio
 #EXTINF:-1,Suspense Radio USA - Old Time Radio
 https://ais-sa3.cdnstream1.com/2608_128.mp3
 #EXTINF:-1,Sveriges Radio - P4 Plus
-https://www.sverigesradio.se/topsy/direkt/4951-hi-aac.pls?n=976ffe301a424854339f
-#EXTINF:-1,Sveriges Radio - P4 Plus
 https://edge1.sr.se/p4plus-aac-320
+#EXTINF:-1,Sveriges Radio - P4 Plus
+https://www.sverigesradio.se/topsy/direkt/4951-hi-aac.pls?n=976ffe301a424854339f
 #EXTINF:-1,Swell FM
 https://ny.mysonicserver.com/8018/stream
 #EXTINF:-1,Tamil Panpalai Africa
@@ -1277,16 +1231,12 @@ https://das-edge11-live365-dal03.cdnstream.com/a42192
 https://bms.x1023.fm/BMS
 #EXTINF:-1,The Oldies Broadcaster 208 1440 MW radio
 http://s5.myradiostream.com:41036/listen.mp3
-#EXTINF:-1,The Oldies Broadcaster Radio
-https://s5.myradiostream.com:41036/listen.mp3
 #EXTINF:-1,The Retro Attic
 https://securestreams.autopo.st:1197/stream/1/
 #EXTINF:-1,The Wolf
 https://streamdb8web.securenetsystems.net/cirrusencore/index.cfm?stationCallSign=KWVFFM
 #EXTINF:-1,The Zephyr - WZPH-LP
 https://ice66.securenetsystems.net/WZPH
-#EXTINF:-1,The Zephyr – WZPH-LP
-http://ice66.securenetsystems.net/WZPH
 #EXTINF:-1,TheLex
 http://das-edge93-live365-dal05.cdnstream.com/a51813
 #EXTINF:-1,Time Capsule Audio Network radio
@@ -1309,8 +1259,6 @@ https://ais-edge89-dal02.cdnstream.com/b92108_128mp3
 https://das-edge14-live365-dal02.cdnstream.com/a80402
 #EXTINF:-1,United Music – Rock – 50 Rock ‘N’ Roll
 http://icy.unitedradio.it/um050.mp3
-#EXTINF:-1,United Music 50 Rock ‘n’ Roll
-https://icy.unitedradio.it/um050.mp3
 #EXTINF:-1,Valley Heritage Radio
 http://178.obj.netromedia.com:8000/6
 #EXTINF:-1,Vibe Country
@@ -1335,8 +1283,6 @@ https://cast1.torontocast.com:3305/stream
 https://s10.myradiostream.com/:15272/
 #EXTINF:-1,VOX FM - Wollongong - 106.9 FM
 http://s10.myradiostream.com:15272/;
-#EXTINF:-1,W 1440  AM
-https://newcap.leanstream.co/CKJRAM
 #EXTINF:-1,W1440 – CKJR
 http://newcap.leanstream.co/CKJRAM
 #EXTINF:-1,wa radio
@@ -1345,8 +1291,6 @@ http://wa-radio.stream.laut.fm/wa-radio
 https://want-fm.streamguys1.com/live-mp3
 #EXTINF:-1,Wayback Radio
 http://s5.citrus3.com:8244/stream
-#EXTINF:-1,Wayback Radio
-https://s5.citrus3.com:8244/stream
 #EXTINF:-1,WBIC
 https://das-edge93-live365-dal05.cdnstream.com/a88743
 #EXTINF:-1,WBRS 107.9
@@ -1364,11 +1308,11 @@ http://das-edge12-live365-dal02.cdnstream.com/a89361
 #EXTINF:-1,Web Radio Classics - WRC
 https://das-edge62-live365-dal03.cdnstream.com/a89361
 #EXTINF:-1,Web Radio Germany
+https://webradiogermany.stream.laut.fm/webradiogermany
+#EXTINF:-1,Web Radio Germany
 https://webradiogermany.stream.laut.fm/webradiogermany?t302=2023-04-25_20-07-49&uuid=9fe3514f-0e90-4a61-906f-80773ff41d54
 #EXTINF:-1,Web Radio Germany
 https://webradiogermany.stream.laut.fm/webradiogermany?t302=2026-10-26_18-21-22&uuid=681c049e-5622-dcd2-f569-16fdb65a0b30
-#EXTINF:-1,Web Radio Germany
-https://webradiogermany.stream.laut.fm/webradiogermany
 #EXTINF:-1,WEL 105.5
 https://wel105point5.stream.laut.fm/wel105point5?t302=2023-04-25_20-04-38&type=.mp3&uuid=27a696e0-d44f-437b-9446-e1592beabbbd
 #EXTINF:-1,WEL 105.5
@@ -1377,8 +1321,6 @@ https://wel105point5.stream.laut.fm/wel105point5?type=.mp3&uuid=36cd1c75-2298-51
 http://wel105point5.stream.laut.fm/wel105point5?t302=2026-10-26_18-24-31&uuid=23953495-b99c-cdf9-cab4-4fc7d1ec4424
 #EXTINF:-1,WGAY Internet Radio
 http://das-edge93-live365-dal05.cdnstream.com/a90726
-#EXTINF:-1,WGNY - Fox Oldies (Rosendale)
-https://ice64.securenetsystems.net/WGNYFM
 #EXTINF:-1,WGNY - Fox Oldies 98.9 FM
 http://ice64.securenetsystems.net/WGNYFM2
 #EXTINF:-1,WGNY - Fox Oldies 98.9 FM
@@ -1396,9 +1338,9 @@ https://streamdb7web.securenetsystems.net/v5/WKHR?CFID=e5e0cc50-b434-44bb-87e9-e
 #EXTINF:-1,WKXQ 92.5 FM
 https://ice23.securenetsystems.net/WKXQ
 #EXTINF:-1,WKXQ 92.5 FM
-https://streamdb5web.securenetsystems.net/v5/WKXQ?CFID=818b8c43-76b6-4763-9cad-0690a7a918a9&CFTOKEN=0
-#EXTINF:-1,WKXQ 92.5 FM
 https://ice23.securenetsystems.net/WKXQ?playSessionID=EE6FC7F7-A123-0816-C6F55E45F0DFDADA
+#EXTINF:-1,WKXQ 92.5 FM
+https://streamdb5web.securenetsystems.net/v5/WKXQ?CFID=818b8c43-76b6-4763-9cad-0690a7a918a9&CFTOKEN=0
 #EXTINF:-1,WMST - 1150 AM/106.9 FM
 https://streamdb7web.securenetsystems.net/v5/index.cfm?stationCallSign=WMST
 #EXTINF:-1,WNJHRadio.com
@@ -1421,8 +1363,6 @@ https://das-edge93-live365-dal05.cdnstream.com/a75141
 http://das-edge93-live365-dal05.cdnstream.com/a11254
 #EXTINF:-1,WROD - WROD
 https://ice7.securenetsystems.net/WROD
-#EXTINF:-1,WROD – WROD
-http://ice7.securenetsystems.net/WROD
 #EXTINF:-1,WRSR The Rooster
 http://das-edge13-live365-dal02.cdnstream.com/a26591
 #EXTINF:-1,WTEK Radio
@@ -1432,9 +1372,9 @@ https://ice7.securenetsystems.net/WZKY
 #EXTINF:-1,WZKY
 https://streamdb8web.securenetsystems.net/v5/WZKY?CFID=76d86170-0a3b-4f02-bea1-4b3497c79879&CFTOKEN=0
 #EXTINF:-1,WZQR Gold Big Band
-https://das-edge62-live365-dal03.cdnstream.com/a21353
-#EXTINF:-1,WZQR Gold Big Band
 https://das-edge12-live365-dal02.cdnstream.com/a21353
+#EXTINF:-1,WZQR Gold Big Band
+https://das-edge62-live365-dal03.cdnstream.com/a21353
 #EXTINF:-1,X101 Always Classic
 https://ice5.securenetsystems.net/WXHC
 #EXTINF:-1,X101 Always Classic
@@ -1450,6 +1390,6 @@ http://stream.salyutfm.ru:4020/stream
 #EXTINF:-1,Радио СССР
 https://stream06.pcradio.app/SSSR-hi
 #EXTINF:-1,Радіо Українська Пісня
-https://listen6.myradio24.com/50904
-#EXTINF:-1,Радіо Українська Пісня
 https://listen2.myradio24.com/50904
+#EXTINF:-1,Радіо Українська Пісня
+https://listen6.myradio24.com/50904

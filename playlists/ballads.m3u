@@ -116,9 +116,9 @@ https://webprod.sipse.com.mx:8080/amor
 #EXTINF:-1,AMOR 91.7 (Xalapa) - 91.7 FM - XHOZ-FM - Xalapa, Veracruz
 https://streaming.servicioswebmx.com/8126/stream
 #EXTINF:-1,Amor Ciudad de México - 95.3 FM - XHSH-FM - Grupo ACIR - Ciudad de México
-https://19273.live.streamtheworld.com/XHSHFMAAC.aac
-#EXTINF:-1,Amor Ciudad de México - 95.3 FM - XHSH-FM - Grupo ACIR - Ciudad de México
 https://18233.live.streamtheworld.com/XHSHFMAAC.aac
+#EXTINF:-1,Amor Ciudad de México - 95.3 FM - XHSH-FM - Grupo ACIR - Ciudad de México
+https://19273.live.streamtheworld.com/XHSHFMAAC.aac
 #EXTINF:-1,AMOR es (Aguascalientes) - 104.5 FM - XHDC-FM - Grupo Radiofónico ZER - Aguascalientes, AG
 https://cast.zuperdns.net/8026/stream/
 #EXTINF:-1,AMOR es (Zacatecas) - 99.3 FM - XHZAZ-FM - Grupo Radiofónico ZER - Zacatecas, ZA
@@ -138,13 +138,13 @@ https://29308.live.streamtheworld.com/XHPIFMAAC.aac
 #EXTINF:-1,Amor Latino Radio
 https://sonic.mediacp.eu/8064/stream
 #EXTINF:-1,Amor Puebla - 103.3 FM - XHRH-FM - Grupo ACIR - Puebla, PU
-https://14943.live.streamtheworld.com/XHRHFMAAC.aac
-#EXTINF:-1,Amor Puebla - 103.3 FM - XHRH-FM - Grupo ACIR - Puebla, PU
 https://14093.live.streamtheworld.com/XHRHFMAAC.aac
-#EXTINF:-1,Amor Querétaro - 97.9 FM - XHQTO-FM - Grupo ACIR - Querétaro, QT
-https://17653.live.streamtheworld.com/XHQTOAAC.aac
+#EXTINF:-1,Amor Puebla - 103.3 FM - XHRH-FM - Grupo ACIR - Puebla, PU
+https://14943.live.streamtheworld.com/XHRHFMAAC.aac
 #EXTINF:-1,Amor Querétaro - 97.9 FM - XHQTO-FM - Grupo ACIR - Querétaro, QT
 https://14613.live.streamtheworld.com/XHQTOAAC.aac
+#EXTINF:-1,Amor Querétaro - 97.9 FM - XHQTO-FM - Grupo ACIR - Querétaro, QT
+https://17653.live.streamtheworld.com/XHQTOAAC.aac
 #EXTINF:-1,Amor Solo Pop (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México
 https://24153.live.streamtheworld.com/ACIR03_S01AAC.aac
 #EXTINF:-1,Amor Solo Pop (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México
@@ -179,16 +179,14 @@ https://0nlineradio.stream13.radiohost.de/0r-trending-charts?ref=tiny&path=addra
 http://rnrw.stream48.radiohost.de/rnrw-deinlove_mp3-192?ar-distributor=f0a0&sid=01ba&kombi=Unna&upd-meta&upd-scheme=http&ref=f0a0&amsparams=f0a0&_art=dD0xNzkzMDU3NzEzJmQ9ZTc2YjYyMzExNGU5ZjBkMDZlNDU
 #EXTINF:-1,ANTENNE VORARLBERG Love Songs
 https://edge83.radio.antennevorarlberg.at/av-lovesongs?aggregator=radio.at
-#EXTINF:-1,arboleas
-http://arboleas.stream.laut.fm/arboleas
 #EXTINF:-1,Arboleas Radio
 https://arboleas.stream.laut.fm/arboleas
 #EXTINF:-1,Argovia 90's
 https://chmedia.streamabc.net/79-ffm-mp3-192-2470075?sABC=6nqsr27p%230%2395q64q64o5955spp88231s902311qo31%23netbivn90f-enqvbqr&aw_0_1st.playerid=argovia90s-radiode&amsparams=playerid:argovia90s-radiode;skey:1793057404
-#EXTINF:-1,ARIZSANTA FM STEREO
-http://163.172.77.142:8261/stream/1/
 #EXTINF:-1,Arizsanta FM Stereo
 http://163.172.77.142:8261/stream/
+#EXTINF:-1,ARIZSANTA FM STEREO
+http://163.172.77.142:8261/stream/1/
 #EXTINF:-1,Armonia Radio
 http://s3.onweb.gr:8500/;
 #EXTINF:-1,Armonia Radio
@@ -213,14 +211,14 @@ https://streamer.radio.co/s776d00065/listen
 https://streamer.radio.co/s776d00065/low
 #EXTINF:-1,Bates FM - Office Standards
 https://bigrradio.cdnstream1.com/5137_128
-#EXTINF:-1,Bavarias Best Ballads
-https://bavarias-best-ballads.stream.laut.fm/bavarias-best-ballads?t302=2026-10-27_00-25-56&ref=radiode&uuid=d441547e-ce32-9f80-4e3e-b422624ba96d
 #EXTINF:-1,bavarias best ballads
 http://bavarias-best-ballads.stream.laut.fm/bavarias-best-ballads
-#EXTINF:-1,Bavarias Rock Ballads
-https://bavarias-rock-ballads.stream.laut.fm/bavarias-rock-ballads?t302=2026-10-27_00-38-49&uuid=1d5704cc-6f49-3b7c-bb42-f14653ebf57f
+#EXTINF:-1,Bavarias Best Ballads
+https://bavarias-best-ballads.stream.laut.fm/bavarias-best-ballads?t302=2026-10-27_00-25-56&ref=radiode&uuid=d441547e-ce32-9f80-4e3e-b422624ba96d
 #EXTINF:-1,Bavarias Rock Ballads
 https://bavarias-rock-ballads.stream.laut.fm/bavarias-rock-ballads?t302=2023-04-25_19-39-21&uuid=6b55e2c7-16f4-4e01-8d3b-bfb34475d4d1
+#EXTINF:-1,Bavarias Rock Ballads
+https://bavarias-rock-ballads.stream.laut.fm/bavarias-rock-ballads?t302=2026-10-27_00-38-49&uuid=1d5704cc-6f49-3b7c-bb42-f14653ebf57f
 #EXTINF:-1,Bavarias Rock Ballads - 128 -  - metal ballads - rock ballads
 http://bavarias-rock-ballads.stream.laut.fm/bavarias-rock-ballads?t302=2026-10-26_11-19-17&uuid=0b194f94-ef88-7ce6-6476-4b23d2f847de
 #EXTINF:-1,Bavarias Rock Ballads - 128 -  - metal ballads - rock ballads
@@ -302,9 +300,9 @@ https://stream20.usastreams.com/8112/stream
 #EXTINF:-1,Cancionero Mexicano Radio
 https://media.streamingradiomx.com/listen/96.7_fm_radio_salinas/radio.mp3
 #EXTINF:-1,Candle Light
-https://22673.live.streamtheworld.com/CANDLELIGHT_SC
-#EXTINF:-1,Candle Light
 https://22603.live.streamtheworld.com/CANDLELIGHTAAC.aac
+#EXTINF:-1,Candle Light
+https://22673.live.streamtheworld.com/CANDLELIGHT_SC
 #EXTINF:-1,Candlelight Radio Listen live
 https://22333.live.streamtheworld.com/CANDLELIGHT.mp3
 #EXTINF:-1,Canica Radio
@@ -385,8 +383,6 @@ https://districtyou.stream.laut.fm/districtyou
 http://hoth.alonhosting.com:3080/stream
 #EXTINF:-1,Dj. NuN Radio
 http://servidor17.brlogic.com:7946/live
-#EXTINF:-1,Dj. NuN Radio
-https://servidor17.brlogic.com:7946/live
 #EXTINF:-1,Dost FM
 http://yayin.dostfm.com:8920/stream/1/
 #EXTINF:-1,Dublin's Q102
@@ -433,10 +429,10 @@ http://stream9.mexiserver.com:8246/stream
 https://c13.radioboss.fm:18187/stream
 #EXTINF:-1,Europa Plus Light
 https://emg02.hostingradio.ru/ep-light128.mp3
-#EXTINF:-1,Eurovision
-https://eurovision.stream.laut.fm/eurovision?t302=2026-10-27_00-25-36&ref=radiode&uuid=02ac79be-3709-91c5-b318-9b29dd8615fc
 #EXTINF:-1,eurovision
 http://eurovision.stream.laut.fm/eurovision
+#EXTINF:-1,Eurovision
+https://eurovision.stream.laut.fm/eurovision?t302=2026-10-27_00-25-36&ref=radiode&uuid=02ac79be-3709-91c5-b318-9b29dd8615fc
 #EXTINF:-1,Exa FM San Juan del Río - 99.1 FM - XHVI-FM - San Juan del Río, Querétaro
 https://tv.radiohosting.online:8352/stream
 #EXTINF:-1,Exclusively Barry White – HITS
@@ -488,13 +484,13 @@ https://29308.live.streamtheworld.com/XHPFFMAAC.aac
 #EXTINF:-1,FM Globo Poza Rica - 102.7 FM - XHPR-FM - Poza Rica, VE
 https://27053.live.streamtheworld.com/XHPRFMAAC.aac
 #EXTINF:-1,FM Globo Poza Rica - 102.7 FM / 1020 AM - XHPR-FM / XEPR-AM - Poza Rica, VE
-https://26313.live.streamtheworld.com/XHPRFM_SC
-#EXTINF:-1,FM Globo Poza Rica - 102.7 FM / 1020 AM - XHPR-FM / XEPR-AM - Poza Rica, VE
 https://18303.live.streamtheworld.com/XHPRFM_SC
-#EXTINF:-1,FM Globo Tijuana - 99.3 FM - XHOCL-FM - MVS Radio - Tijuana, BC
-https://26293.live.streamtheworld.com/XHOCLAAC.aac
+#EXTINF:-1,FM Globo Poza Rica - 102.7 FM / 1020 AM - XHPR-FM / XEPR-AM - Poza Rica, VE
+https://26313.live.streamtheworld.com/XHPRFM_SC
 #EXTINF:-1,FM Globo Tijuana - 99.3 FM - XHOCL-FM - MVS Radio - Tijuana, BC
 https://18513.live.streamtheworld.com/XHOCLAAC.aac
+#EXTINF:-1,FM Globo Tijuana - 99.3 FM - XHOCL-FM - MVS Radio - Tijuana, BC
+https://26293.live.streamtheworld.com/XHOCLAAC.aac
 #EXTINF:-1,FM Kompakt Listen live
 https://fmk-radio.stream.laut.fm/fmk-radio
 #EXTINF:-1,FM Siempre Listen live
@@ -554,9 +550,9 @@ https://hapes-traumexpress.stream.laut.fm/hapes-traumexpress?t302=2026-10-27_00-
 #EXTINF:-1,Heartbeat FM
 http://cast5.magicstreams.gr:8010/stream/1/
 #EXTINF:-1,Heaven Radio RD
-https://vpsradio.imperwin.com:7000/;
-#EXTINF:-1,Heaven Radio RD
 https://vpsradio.imperwin.com:7000/
+#EXTINF:-1,Heaven Radio RD
+https://vpsradio.imperwin.com:7000/;
 #EXTINF:-1,Hellweg Radio - Dein Love Radio
 https://rnrw.stream12.radiohost.de/rnrw-deinlove_mp3-192?ar-distributor=f0e3&sid=01a1&kombi=MMS&upd-meta&upd-scheme=https&ref=f0e3&amsparams=f0e3&_art=dD0xNzkzMDU3NzMwJmQ9YTBjMTM3MWZkMzJlYmIyYmIzMmU
 #EXTINF:-1,Hit Skyrock Listen live
@@ -627,10 +623,10 @@ https://25683.live.streamtheworld.com/JOY_FM.mp3
 https://stream20.usastreams.com/8052/;
 #EXTINF:-1,Juz Radio
 https://stream3.305stream.com/proxy/client06/stream
-#EXTINF:-1,JVM la Estación
-https://jvmlaestacion.stream.laut.fm/jvmlaestacion?t302=2023-09-19_12-45-54&uuid=4ccf8220-cba0-482c-93ff-7aab5626b49c
 #EXTINF:-1,JVM La Estación
 https://jvmlaestacion.stream.laut.fm/jvmlaestacion
+#EXTINF:-1,JVM la Estación
+https://jvmlaestacion.stream.laut.fm/jvmlaestacion?t302=2023-09-19_12-45-54&uuid=4ccf8220-cba0-482c-93ff-7aab5626b49c
 #EXTINF:-1,Kanali 5 Love Radio
 https://i5.streams.ovh:14036/live
 #EXTINF:-1,KAYL - Mix 101.7 FM
@@ -845,10 +841,10 @@ http://14103.live.streamtheworld.com/KMXXFM.mp3
 http://16603.live.streamtheworld.com/KMIXFM.mp3
 #EXTINF:-1,La Tricolor 105.1 – KQRT
 http://14553.live.streamtheworld.com/KQRTFM.mp3
-#EXTINF:-1,La Voz del Amor.Net
-https://radio30.virtualtronics.com/proxy/lavozdelamor?mp=%2Fstream
 #EXTINF:-1,La voz del amor.net
 https://radio30.virtualtronics.com/proxy/lavozdelamor?mp=/stream
+#EXTINF:-1,La Voz del Amor.Net
+https://radio30.virtualtronics.com/proxy/lavozdelamor?mp=%2Fstream
 #EXTINF:-1,La Voz del Yuna
 http://sp.sintonizapp.com:8016/stream
 #EXTINF:-1,La Zeta 98.5 – XHEB
@@ -857,8 +853,6 @@ http://streamingcwsradio30.com:8060/stream/
 http://s46.myradiostream.com:5346/
 #EXTINF:-1,LaJefa.net
 http://dj91.hostingnuclear.com:8042/stream/
-#EXTINF:-1,LaRadioDeLosLentos.com
-https://01.solumedia.com.ar:7828/stream
 #EXTINF:-1,LAS NOCHES CON ARNOLD RADIO
 https://as100.globalhost1.com/8042/stream
 #EXTINF:-1,Latina
@@ -943,8 +937,6 @@ https://uk22freenew.listen2myradio.com/live.mp3?typeportmount=s1_39427_stream_77
 http://65.108.124.70:9176/stream
 #EXTINF:-1,Magica 100.1 - XHHPC
 http://streamingcwsradio30.com:8124/stream/
-#EXTINF:-1,main
-http://main.stream.laut.fm/main
 #EXTINF:-1,malle-fm Listen live
 https://malle-fm.stream.laut.fm/malle-fm?t302=2026-10-27_00-28-43&ref=radiode&uuid=3a7f4ad1-4cea-123b-d8b3-b9be78d88404
 #EXTINF:-1,Más Flo - XHRST
@@ -1001,8 +993,6 @@ https://26563.live.streamtheworld.com/MOMENTOS_SC?dist=onlineradiobox
 https://moshhead-lovesongs.stream.laut.fm/moshhead-lovesongs
 #EXTINF:-1,Mousikos 98,6
 https://netradio.live24.gr/mousikos986
-#EXTINF:-1,Mousikos 98.6
-http://netradio.live24.gr/mousikos986
 #EXTINF:-1,Multimpactos Radio Digital
 https://visual.shoutca.st/stream/multimpactos
 #EXTINF:-1,Mundo (Cuernavaca) - 96.5 FM - XHJMG-FM - Grupo Mundo Comunicaciones - Cuernavaca, MO
@@ -1099,8 +1089,6 @@ http://www.power92fm.listen2myradio.com
 https://servidor27.brlogic.com:7050/live
 #EXTINF:-1,Power 97 8
 http://myradiostream.com/29/5378
-#EXTINF:-1,Power 97' D
-https://das-edge93-live365-dal05.cdnstream.com/a66257
 #EXTINF:-1,Power 97' D Radio
 http://das-edge93-live365-dal05.cdnstream.com/a66257
 #EXTINF:-1,Power FM Breda
@@ -1177,10 +1165,10 @@ https://media.streamingradiomx.com/radio/8050/radio.mp3
 https://radio.milivingradio.com/listen/baladas_viejas_romanticas_-_radio/radio.mp3
 #EXTINF:-1,Radio Baladas Viejitas Bonitas
 https://media.streamingradiomx.com/listen/radio_baladas_viejitas_bonitas/radio.mp3
-#EXTINF:-1,Radio Baladas Viejitas Romànticas
-https://media.streamingradiomx.com/listen/radio_baladas_viejitas_romànticas/radio.mp3
 #EXTINF:-1,Radio Baladas Viejitas Románticas
 https://media.streamingradiomx.com/listen/radio_baladas_viejitas_rom%C3%A0nticas/radio.mp3
+#EXTINF:-1,Radio Baladas Viejitas Romànticas
+https://media.streamingradiomx.com/listen/radio_baladas_viejitas_romànticas/radio.mp3
 #EXTINF:-1,Radio BarrioMix
 https://technoplayerserver.net/8202/stream
 #EXTINF:-1,Radio Beller 1000 am
@@ -1192,13 +1180,13 @@ https://stream9.mexiserver.com/8386/stream
 #EXTINF:-1,Radio Berg - Dein Love Radio
 https://rnrw.stream43.radiohost.de/rnrw-deinlove_mp3-192?ar-distributor=f0a0&sid=01a8&kombi=RKK&upd-meta&upd-scheme=https&ref=f0a0&amsparams=f0a0&_art=dD0xNzkzMDU3NDg1JmQ9Yjk2NjBmZGQ5YTUyZGE4ODg0MTA
 #EXTINF:-1,Radio Bésame
-https://27423.live.streamtheworld.com/BESAME_MANIZALESAAC.aac?dist=onlineradiobox
+https://24423.live.streamtheworld.com/BESAME_BARRANQUILLAAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Radio Bésame
 https://26503.live.streamtheworld.com/BESAME_CALIAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Radio Bésame
 https://26643.live.streamtheworld.com/BESAME_PEREIRA_FMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Radio Bésame
-https://24423.live.streamtheworld.com/BESAME_BARRANQUILLAAAC.aac?dist=onlineradiobox
+https://27423.live.streamtheworld.com/BESAME_MANIZALESAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Radio BestMusic 90.1 FM
 https://radioscanal10.radiosportstv.online/8148/stream
 #EXTINF:-1,Radio Blues - und Rock Garage Listen live
@@ -1239,8 +1227,6 @@ http://opportunity.shoutca.st:8094/stream/
 https://www.rcnradio.com/calidadcali
 #EXTINF:-1,Radio Caliente 97.3
 https://stream.alfasistemas.com:8040/status-json.xsl//stream
-#EXTINF:-1,Radio Cañón
-https://streaming.servicioswebmx.com/8286/stream
 #EXTINF:-1,Radio Cañón (Mexicali) - 101.3 FM / 820 AM - XHABCA-FM / XEABCA-AM - Radio Cañón / NTR Medios de Comunicación - Mexicali, BC
 http://streaming.servicioswebmx.com/8286/stream
 #EXTINF:-1,Radio Capital Soft
@@ -1270,9 +1256,9 @@ https://s17.myradiostream.com:10938/stream/1/
 #EXTINF:-1,Radio Charrua USA
 http://cast6.my-control-panel.com:9377/;
 #EXTINF:-1,Radio Cima 100 FM
-https://sonicpanel.streaming10.net/8100/stream
-#EXTINF:-1,Radio Cima 100 FM
 https://mars.streamerr.co/8122/stream
+#EXTINF:-1,Radio Cima 100 FM
+https://sonicpanel.streaming10.net/8100/stream
 #EXTINF:-1,Radio Cimarrona
 https://radiocimarrona.out.airtime.pro:8000/radiocimarrona_a
 #EXTINF:-1,Radio Cisneros Stereo 105.4 FM
@@ -1294,19 +1280,19 @@ https://server1.maxiradiofm.com:8010/radio.mp3
 #EXTINF:-1,Radio Conquístame Listen live
 https://sonic.streamingchilenos.com/8112/
 #EXTINF:-1,Radio Contacto Online
-https://streaming.viphosting.cl/8138/;
-#EXTINF:-1,Radio Contacto Online
 https://streaming.viphosting.cl/8138/
+#EXTINF:-1,Radio Contacto Online
+https://streaming.viphosting.cl/8138/;
 #EXTINF:-1,Radio Contigo Fm
 https://panel.innovatestream.pe:10852/;
 #EXTINF:-1,Radio Coqueta FM
 https://cloudstream2032.conectarhosting.com/8214/
 #EXTINF:-1,Radio Corazón
-https://www.hoy.com.py/radios/fm-corazon
+https://rds3.desdeparaguay.net/movcorazon/movcorazon.stream/playlist.m3u8
 #EXTINF:-1,Radio Corazón
 https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/5fada514fc16c006bd63370f/playlist.m3u8?aid=5faaeb72f92d7b07dfe10181&pid=zoi8n0ezx0GnfK2trB8jjShODXrzRXMV&sid=lLfWR7vKFuM3C0W00rztcoQDgxXbceCF&uid=nNtYXJpNnM4rgdglb4fJipbEONjF7OmL&es=us-b4-p-e-cg11-audio.cdn.mdstrm.com&ote=1793143812401&ot=C8BWXBmfdsn1pM8nWth6kQ&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fada514fc16c006bd63370f&listenerId=nNtYXJpNnM4rgdglb4fJipbEONjF7OmL
 #EXTINF:-1,Radio Corazón
-https://rds3.desdeparaguay.net/movcorazon/movcorazon.stream/playlist.m3u8
+https://www.hoy.com.py/radios/fm-corazon
 #EXTINF:-1,Radio Corazón (94.3 FM Lima)
 https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/5fada514fc16c006bd63370f?aid=5faaeb72f92d7b07dfe10181&pid=RPdlxUrTVJ87cOEaDesbFGwHgmsaJMyU&sid=mN2XMLA5ELXnRXiMl3H3tlaUlXM4jXuK&uid=JbujP71WwThmktPyyf15AkAZQRGjTHqd&es=us-b4-p-e-zs14-audio.cdn.mdstrm.com&ote=1793014960150&ot=6naecdCkvlClPJGIEtcZcg&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fada514fc16c006bd63370f&listenerId=JbujP71WwThmktPyyf15AkAZQRGjTHqd
 #EXTINF:-1,Radio Corazon Estereo
@@ -1317,8 +1303,6 @@ https://s02.svrdedicado.org:7440/stream
 https://s2.mexside.net/8184/stream
 #EXTINF:-1,Radio Costa - XELD
 http://streaming.shoutcast.com/xhld-radio-costa
-#EXTINF:-1,Radio Costa - XHLD
-https://streaming.shoutcast.com/xhld-radio-costa
 #EXTINF:-1,Radio Cristal Estereo Sevilla
 https://www.rcnradio.com/cristalestereosevilla
 #EXTINF:-1,Radio Cronoscopio Musical
@@ -1360,9 +1344,9 @@ https://technoplayerserver.net:8014/stream
 #EXTINF:-1,Radio Emscher Lippe - Dein Love Radio
 http://rnrw.stream48.radiohost.de/rnrw-deinlove_mp3-192?ar-distributor=f0a0&sid=0166&kombi=Westfunk&upd-meta&upd-scheme=http&ref=f0a0&amsparams=f0a0&_art=dD0xNzkzMDU3NzIyJmQ9Mzk3Mjg1ZjEwZTU3ZDlhYzJhNmM
 #EXTINF:-1,Radio Encantada
-https://s5.radio.co/sf63943b78/listen
-#EXTINF:-1,Radio Encantada
 https://music.wixstatic.com/preview/a6b72e_01aedb61a6c4429787697fe906f47222-128.mp3
+#EXTINF:-1,Radio Encantada
+https://s5.radio.co/sf63943b78/listen
 #EXTINF:-1,Radio EnergíaFm
 http://servers58.com:9840/stream/1/
 #EXTINF:-1,Radio Ennepe Ruhr - Dein Love Radio
@@ -1374,9 +1358,9 @@ https://miestacion.turadioonline.com.ar/8038/stream
 #EXTINF:-1,Rádio Escuta Aérea
 http://streaming17.hstbr.net:8118/live
 #EXTINF:-1,Radio Esfera
-https://mediastreamm.com/8058/stream
-#EXTINF:-1,Radio Esfera
 https://dattavolt.com/8008/stream
+#EXTINF:-1,Radio Esfera
+https://mediastreamm.com/8058/stream
 #EXTINF:-1,Radio Espacio Network FM
 https://acp2.lorini.net:28050/stream
 #EXTINF:-1,Radio Essen - Dein Love Radio
@@ -1553,8 +1537,6 @@ https://rnrw.stream33.radiohost.de/rnrw-deinlove_mp3-192?ar-distributor=f0a0&sid
 https://rnrw.stream48.radiohost.de/rnrw-deinlove_mp3-192?ar-distributor=f0e3&sid=016f&kombi=WWR&upd-meta&upd-scheme=https&ref=f0e3&amsparams=f0e3&_art=dD0xNzkzMDU4NTUwJmQ9OTEzOTM2NWVmNTljNTFhMTNiZjI
 #EXTINF:-1,Radio Lobo 98.7 - KLOQ-FM
 https://ice9.securenetsystems.net/KLOQ
-#EXTINF:-1,Radio Lobo 98.7 – KLOQ-FM
-http://ice9.securenetsystems.net/KLOQ
 #EXTINF:-1,Radio Lonely Heartbreaks
 https://lonely-heartbreaks.stream.laut.fm/lonely-heartbreaks
 #EXTINF:-1,Radio Love
@@ -1612,9 +1594,9 @@ https://tv.radiohosting.online:9456/stream
 #EXTINF:-1,Radio MK - Dein Love Radio
 https://rnrw.stream48.radiohost.de/rnrw-deinlove_mp3-192?ar-distributor=f0a0&sid=0192&kombi=WWR&upd-meta&upd-scheme=https&ref=f0a0&amsparams=f0a0&_art=dD0xNzkzMDU3NDkzJmQ9YzM5MDE4MmIwYTVhZDE2NjgyYWY
 #EXTINF:-1,Radio Moderna
-https://radio.transmite.pe/8020/stream/;type=mp3
-#EXTINF:-1,Radio Moderna
 https://provisioning.streamtheworld.com/pls/MODERNAAAC.pls
+#EXTINF:-1,Radio Moderna
+https://radio.transmite.pe/8020/stream/;type=mp3
 #EXTINF:-1,Radio Momentos
 https://27573.live.streamtheworld.com/MOMENTOS_SC?dist=onlineradiobox
 #EXTINF:-1,Radio MOMENTOS
@@ -1688,9 +1670,9 @@ https://streamingecuador.net:7500/stream
 #EXTINF:-1,Radio Pedraza Estereo
 https://sonic.paulatina.co/8098/stream
 #EXTINF:-1,Radio Peleusi
-https://c19.radioboss.fm:8039/stream
-#EXTINF:-1,Radio Peleusi
 https://c19.radioboss.fm:8039/live
+#EXTINF:-1,Radio Peleusi
+https://c19.radioboss.fm:8039/stream
 #EXTINF:-1,Radio Perla del Maule
 https://grupcomunicados.us:8084/;stream.nsv
 #EXTINF:-1,Radio Planeta Sur 106.1
@@ -1826,9 +1808,9 @@ https://vpsradio.imperwin.com/8002/stream/;
 #EXTINF:-1,Radio Suave
 https://app.sonicpanelradio.com/8526/stream
 #EXTINF:-1,Radio Suave FM
-https://sp.totalstreaming.net/8006/stream
-#EXTINF:-1,Radio Suave FM
 https://sp.totalstreaming.net:8156/;stream.nsv
+#EXTINF:-1,Radio Suave FM
+https://sp.totalstreaming.net/8006/stream
 #EXTINF:-1,Radio Super Amor
 http://panelautodj.innovatestream.pe:7950/;
 #EXTINF:-1,Radio Super Funk Melody
@@ -1888,9 +1870,9 @@ http://stream.rcs.revma.com/qp6w2wzrruhvv
 #EXTINF:-1,Radio VIP96.5FM
 https://sp.ajfnetwork.com.ve/8022/vipfm
 #EXTINF:-1,Radio Virus
-https://sp.onliveperu.com/8158/stream
-#EXTINF:-1,Radio Virus
 https://sp.onliveperu.com:7003/
+#EXTINF:-1,Radio Virus
+https://sp.onliveperu.com/8158/stream
 #EXTINF:-1,Radio Viva
 https://streamingecuador.net:8132/radioviva
 #EXTINF:-1,Radio Wasserfalle Iguazu
@@ -1989,10 +1971,10 @@ http://vivo.miradio.in:8048/stream
 http://edge.radiomontecarlo.net/rmcweb015
 #EXTINF:-1,RMF 5 Łagodne Przeboje Listen live
 https://rs101-krk.rmfstream.pl/RMF5
-#EXTINF:-1,RMF Ballady
-https://rs8-krk2.rmfstream.pl/NOSTALGIA
 #EXTINF:-1,Rmf Ballady
 https://rs203-krk.rmfstream.pl/rmf_nostalgia
+#EXTINF:-1,RMF Ballady
+https://rs8-krk2.rmfstream.pl/NOSTALGIA
 #EXTINF:-1,Rmf Ballady - 128 - Poland - ballady
 https://app.rmfon.pl/n/ballady.pls
 #EXTINF:-1,RMF Ballady + FAKTY
@@ -2021,8 +2003,6 @@ http://stream.rockradio.si:9036/;stream/1
 http://62.149.196.16:8080/stream/1/
 #EXTINF:-1,ROCKRADIO.com - Rock Ballads
 https://www.rockradio.com/rockballads
-#EXTINF:-1,rockvirus
-http://rockvirus.stream.laut.fm/rockvirus
 #EXTINF:-1,RockVirus Radio
 https://rockvirus.stream.laut.fm/rockvirus
 #EXTINF:-1,Romance
@@ -2111,8 +2091,6 @@ https://25223.live.streamtheworld.com/SRGSTR08.mp3?dist=radionet
 https://25243.live.streamtheworld.com/SRGSTR03.mp3?dist=radionet
 #EXTINF:-1,skyfm
 https://skyfm.stream.laut.fm/skyfm?t302=2026-10-27_00-27-07&ref=radiode&uuid=5704ec5a-2e56-95ed-cadc-99dc3c4e4d51
-#EXTINF:-1,Slow Radio
-https://1slowradio.stream.laut.fm/1_slowradio
 #EXTINF:-1,Slow Radio
 https://1slowradio.stream.laut.fm/1_slowradio?t302=2026-10-27_00-25-14&ref=radiode&uuid=a748194d-e70e-855a-dfec-dab5a0098de2
 #EXTINF:-1,Slow Radio Listen live
@@ -2325,14 +2303,8 @@ http://xradio.zone:9420
 http://solid1.streamupsolutions.com:14456/stream
 #EXTINF:-1,ZNS Pinoy Online Radio
 https://fast.citrus3.com:8484/stream
-#EXTINF:-1,Zuldemayda Radio
-https://server2.ejeserver.com:8144/live
 #EXTINF:-1,Zuldemayda Radio 106.9
 http://server2.ejeserver.com:8144/live
-#EXTINF:-1,Χρώμα
-https://hroma1058thess.live24.gr/hroma1058thess
-#EXTINF:-1,Χρώμα 91.9
-http://netradio.live24.gr/hroma918
 #EXTINF:-1,Χρώμα FM
 http://hroma1058thess.live24.gr/hroma1058thess
 #EXTINF:-1,Волшебный шансон
@@ -2347,5 +2319,3 @@ https://play.global.audio/radio1.opus
 http://listen.radioking.com/radio/37085/stream/73406
 #EXTINF:-1,Хорошее Радио
 http://hr.amgradio.ru/Horoshee
-#EXTINF:-1,פריז תל אביב מיוזיק
-https://listen.radioking.com/radio/37085/stream/73406

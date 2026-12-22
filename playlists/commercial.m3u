@@ -45,8 +45,6 @@ http://26113.live.streamtheworld.com/MAR_HOT91.mp3
 https://ogg.theradio.cc/
 #EXTINF:-1,93.9 KSOU
 https://ice24.securenetsystems.net/KSOU
-#EXTINF:-1,94.3 CKSY
-https://live.leanstream.co/CKSYFM
 #EXTINF:-1,95.5 Hits FM
 https://starboard.streamb.live/SB00160
 #EXTINF:-1,97.7 Max FM
@@ -62,9 +60,9 @@ https://das-edge93-live365-dal05.cdnstream.com/a97155
 #EXTINF:-1,Bob&#039;s SKA Radio
 http://51.255.235.165:5528/stream
 #EXTINF:-1,ByteFM
-http://bytefm.stream14.radiohost.de/bytefm-mainhq_aac-64?addradio&_art=dD0xNzkyOTY1MTQ3JmQ9YmRkNmZiYzQ1ZTdlMzIxYzliNTk&upd-meta&upd-scheme=http
-#EXTINF:-1,ByteFM
 http://bytefm.stream14.radiohost.de/bytefm-mainhq_aac-64?addradio&_art=dD0xNzkyOTQ4NTczJmQ9ZDU4ZGYxMTk1ODYzZTFkZWJiM2Y&upd-meta&upd-scheme=http
+#EXTINF:-1,ByteFM
+http://bytefm.stream14.radiohost.de/bytefm-mainhq_aac-64?addradio&_art=dD0xNzkyOTY1MTQ3JmQ9YmRkNmZiYzQ1ZTdlMzIxYzliNTk&upd-meta&upd-scheme=http
 #EXTINF:-1,ByteFM | HH-UKW
 http://bytefm.stream14.radiohost.de/bytefm-hamburg_mp3-128?addradio&_art=dD0xNzkyOTQ4NTc0JmQ9OGQ0YWRjNTIzNTgwNTI2ZWMwNjI&upd-meta&upd-scheme=http
 #EXTINF:-1,C91.3 FM - Macarthur's Radio Station
@@ -77,12 +75,8 @@ http://mbsradio.leanstream.co/CFANFM-MP3
 https://provisioning.streamtheworld.com/pls/CFAXAMAAC.pls
 #EXTINF:-1,CFCB 570 Corner Brook, NL
 http://newcap.leanstream.co/CFCBAM
-#EXTINF:-1,CFCO "Country 92.9 & 630" - Chatham, ON
-https://live.leanstream.co/CFCOFM
 #EXTINF:-1,CFCO "Country 92.9 && 630" - Chatham, ON
 http://live.leanstream.co/CFCOFM
-#EXTINF:-1,CFCY
-https://mbsradio.leanstream.co/CFCYFM-MP3
 #EXTINF:-1,CFCY 95.1 Charlottetown, PE
 http://mbsradio.leanstream.co/CFCYFM-MP3
 #EXTINF:-1,CFEX "X 92.9" Calgary, AB
@@ -109,8 +103,6 @@ http://rawlco.leanstream.co/CFMCFM-MP3
 http://live.leanstream.co/CFMIFM-MP3
 #EXTINF:-1,CFMK "Big 96.3" Kingston, ON
 http://live.leanstream.co/CFMKFM-MP3
-#EXTINF:-1,CFNO
-https://ais-sa1.streamon.fm/7032_32k.aac
 #EXTINF:-1,CFNO 93.1 Marathon, ON
 http://ais-sa1.streamon.fm/7032_32k.aac
 #EXTINF:-1,CFNY 102.1 "The Edge" Toronto, ON (MP3)
@@ -315,8 +307,6 @@ https://live.leanstream.co/CKNXAM-MP3?tunein
 http://live.leanstream.co/CKNXAM
 #EXTINF:-1,CKNX-FM 101.7 "The One" Wingham, ON
 http://live.leanstream.co/CKNXFM
-#EXTINF:-1,CKPR
-https://ais-sa1.streamon.fm/7096_32k.aac
 #EXTINF:-1,CKPR 91.5 Thunder Bay, ON
 http://ais-sa1.streamon.fm/7096_32k.aac
 #EXTINF:-1,CKQB "JUMP! 106.9" Ottawa, ON
@@ -365,8 +355,6 @@ https://provisioning.streamtheworld.com/pls/CKYLFMAAC.pls
 http://ec2.yesstreaming.net:1570/stream
 #EXTINF:-1,Cool
 https://starboard.streamb.live/SB00159
-#EXTINF:-1,Country 104.9
-https://bayshore.leanstream.co/CHWCFM
 #EXTINF:-1,Country 105
 https://ais-sa1.streamon.fm/7238_128k.aac/playlist.m3u8
 #EXTINF:-1,Flow FM Australia (MP3)
@@ -375,8 +363,6 @@ http://uksoutha.streaming.broadcast.radio/flow-fm
 https://live.leanstream.co/CFPLFM
 #EXTINF:-1,FM Constelación 98.1
 http://streaming.radiosenlinea.com.ar:8412/;
-#EXTINF:-1,Fox FM
-https://ais-sa1.streamon.fm/7252_64k.aac
 #EXTINF:-1,Free 98.1 - CKLO - FM
 https://live.leanstream.co/CKLOFM-MP3
 #EXTINF:-1,Free FM 80s
@@ -427,22 +413,14 @@ http://media-sov.musicradio.com/HeartTorbay
 http://ice-sov.musicradio.com/HeartWestWalesMP3
 #EXTINF:-1,Hits 99.1 - CKIX - FM
 https://newcap.leanstream.co/CKIXFM?args=3rdparty_02&uid=2f2ec1f5-f8de-46b2-81fb-c45b8a9632e4
-#EXTINF:-1,Hot 105.5 FM
-https://newcap.leanstream.co/CKQKFM
 #EXTINF:-1,Hot 91.1
 https://17853.live.streamtheworld.com/MAR_HOT91AAC/HLS/playlist.m3u8
-#EXTINF:-1,Hot 93.5 - CIGM-FM
-https://newcap.leanstream.co/CIGMFM
 #EXTINF:-1,Isla Negra Upbeat
 https://radioislanegra.org/radio/8030/basic.aac
 #EXTINF:-1,Joy Hits UK
 http://stream.joyhits.online:8070/joyhitshq.mp3
-#EXTINF:-1,Jump!
-https://live.leanstream.co/CKQBFM
 #EXTINF:-1,K 96.3 FM
 https://newcap.leanstream.co/CKKOFM-MP3?args=3rdparty_02
-#EXTINF:-1,K-Rock
-https://newcap.leanstream.co/CIJKFM
 #EXTINF:-1,KAYL 101.7
 https://ice23.securenetsystems.net/KAYL
 #EXTINF:-1,KCHE Classic Hits 92.1
@@ -455,8 +433,6 @@ http://18.220.54.199:8004/;stream.nsv
 http://18.220.54.199:8002/;
 #EXTINF:-1,KIDE Radio
 http://peridot.streamguys.com:7470/live-mp3
-#EXTINF:-1,Kixx Country
-https://newcap.leanstream.co/CHVOFM
 #EXTINF:-1,KIZN 92.3 "Kissin' 92" Boise, ID
 http://playerservices.streamtheworld.com/m3u/KIZNFM.m3u
 #EXTINF:-1,KMEZ "Old School 106.7" New Orleans, LA
@@ -497,18 +473,10 @@ https://madfm-gecko.radioca.st/stream
 https://live.leanstream.co/CIMJFM
 #EXTINF:-1,maxFM – Emo Grunge (fadefm.com) 64k aac+
 http://ec4.yesstreaming.net:3070/stream
-#EXTINF:-1,Mix 96.7
-https://live.leanstream.co/CHYRFM
-#EXTINF:-1,Mix 97.1 FM
-https://live.leanstream.co/CIGLFM-MP3
 #EXTINF:-1,Mustar FM
 http://193.138.125.14:8500/;
 #EXTINF:-1,New Country 103
 https://newcap.leanstream.co/CJKCFM
-#EXTINF:-1,New Country 930
-https://newcap.leanstream.co/CJYQAM
-#EXTINF:-1,New Country 96.9
-https://newcap.leanstream.co/CJXLFM
 #EXTINF:-1,Nova 100 - Melbourne - 100.3 FM (AAC+ 128k)
 http://23203.live.streamtheworld.com/NOVA_100_AAC128.aac
 #EXTINF:-1,Nova 100 - Melbourne - 100.3 FM (AAC+ 320k)
@@ -661,20 +629,14 @@ https://stream.radioparadise.com/world-etc-flac
 http://radio-paralax.de:8000/
 #EXTINF:-1,Radio Sans Pub
 https://stream1.jupinfo.fr:8443/play
-#EXTINF:-1,Real Country 97.9
-https://newcap.leanstream.co/CKWBFM
 #EXTINF:-1,RES.RADIO
 https://edge.mixlr.com/channel/zwtuo
-#EXTINF:-1,Rewind 103.9
-https://newcap.leanstream.co/CHNOFM
 #EXTINF:-1,River 1467 - Mildura - 1467 AM (AAC+)
 http://16643.live.streamtheworld.com/MIL_RIVER1467AAC.aac
 #EXTINF:-1,River 1467 - Mildura - 1467 AM (MP3)
 http://19273.live.streamtheworld.com/MIL_RIVER1467.mp3
 #EXTINF:-1,Rock 107
 https://live.leanstream.co/CJTNFM-MP3?quinte_web
-#EXTINF:-1,Rock 94
-https://ais-sa1.streamon.fm/7097_32k.aac
 #EXTINF:-1,Rundfunkautist
 https://rundfunkautist.stream.laut.fm/rundfunkautist?t302=2026-09-15_17-36-25&uuid=9a9aac97-64f3-4e50-dffe-ccccc2b8d5d3
 #EXTINF:-1,Shetland Islands Broadcasting Company (SIBC) 96.2 && 102.2
@@ -683,8 +645,6 @@ http://tx9.zetcast.net:8100/stream
 http://tx9.zetcast.net:8100/stream2
 #EXTINF:-1,Sioux Ritmo
 https://ice23.securenetsystems.net/KSOUAM
-#EXTINF:-1,Smooth FM 91.5
-https://23153.live.streamtheworld.com/SMOOTH915_AAC48.aac
 #EXTINF:-1,Smooth FM 91.5 - Melbourne - 91.5 FM (AAC+ 128k)
 http://28793.live.streamtheworld.com/SMOOTH915_AAC128.aac
 #EXTINF:-1,Smooth FM 91.5 - Melbourne - 91.5 FM (AAC+ 48k)
@@ -751,26 +711,14 @@ http://17853.live.streamtheworld.com/TOW_STAR1063.mp3
 http://18193.live.streamtheworld.com/MAC_STAR_907AAC.aac
 #EXTINF:-1,Star 90.7 - The Whitsundays - 90.7 FM (MP3)
 http://18193.live.streamtheworld.com/MAC_STAR_907.mp3
-#EXTINF:-1,Star 97.7 FM - WNSX
-https://ice7.securenetsystems.net/WNSX
 #EXTINF:-1,Steigi Radio 1
 https://movementathens.out.airtime.pro/movementathens_a
 #EXTINF:-1,Steigi Radio 2
 https://stegiradio3.out.airtime.pro/stegiradio3_a
-#EXTINF:-1,The Beach
-https://bayshore.leanstream.co/CFPSFM
-#EXTINF:-1,The Beat
-https://live.leanstream.co/CKBTFM-MP3
 #EXTINF:-1,The Beatles Now And Then (iHeartRadio United States) (AAC)
 https://stream.revma.ihrhls.com/zc10023
 #EXTINF:-1,The Fox
 https://live.leanstream.co/CFGXFM-MP3?tunein
-#EXTINF:-1,The Peak
-https://live.leanstream.co/CKCBFM-MP3
-#EXTINF:-1,The River
-https://newcap.leanstream.co/CKRVFM
-#EXTINF:-1,The Wolf
-https://ais-sa1.streamon.fm/7255_64k.aac
 #EXTINF:-1,TheRadio.CC [MP3]
 http://stream.theradio.cc:8000/trcc-stream.mp3
 #EXTINF:-1,TheRadio.CC [Ogg Vorbis]
@@ -825,8 +773,6 @@ https://provisioning.streamtheworld.com/pls/WDAIFMAAC.pls
 https://provisioning.streamtheworld.com/pls/WEDGFM.pls
 #EXTINF:-1,WGRF 96.9 "97 Rock" Buffalo, NY
 https://provisioning.streamtheworld.com/pls/WGRFFM.pls
-#EXTINF:-1,Windsor&#039;s Country
-https://live.leanstream.co/CJWFFM
 #EXTINF:-1,WJXB "B 97.5" Knoxville, TN
 https://provisioning.streamtheworld.com/pls/WJXBFMAAC.pls
 #EXTINF:-1,WKKY 104.7 Geneva, OH
@@ -851,8 +797,6 @@ http://stream.wtsq.org:7118/;
 https://wwoz-sc.streamguys1.com/wwoz-lo.mp3
 #EXTINF:-1,WWOZ 90.7 New Orleans, LA
 http://wwoz-sc.streamguys.com/wwoz-hi.mp3
-#EXTINF:-1,X 92.9 FM
-https://ais-sa1.streamon.fm/7251_64k.aac
 #EXTINF:-1,Y108 Rocks
 https://live.leanstream.co/CJXYFM
 #EXTINF:-1,Zinc 96.1

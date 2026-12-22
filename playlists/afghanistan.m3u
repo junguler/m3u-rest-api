@@ -204,9 +204,9 @@ http://s10.myradiostream.com:12238/
 #EXTINF:-1,Radio Salam Watandar radio
 https://s10.myradiostream.com/:12238/
 #EXTINF:-1,Radio Sedaye Zandegi
-http://sadayezindagi.com:8000/.mp3
-#EXTINF:-1,Radio Sedaye Zandegi
 http://sadayezindagi.com:8000/;.mp3
+#EXTINF:-1,Radio Sedaye Zandegi
+http://sadayezindagi.com:8000/.mp3
 #EXTINF:-1,Radio Srood
 https://stream.radiosrood.com/
 #EXTINF:-1,Radio Srood – Kabul – AF
@@ -222,9 +222,9 @@ https://edge-audio-02-gos1.sharp-stream.com/ssvcbfbs7.aac
 #EXTINF:-1,Sadaye Zindagi – Afghan Christian Radio – Kabul – AF
 http://afghanradio.org:8000/.mp3
 #EXTINF:-1,SalamWatandar Radio Station
-http://stream.radiosrood.com:8000/live
-#EXTINF:-1,SalamWatandar Radio Station
 http://s10.myradiostream.com:12238/;
+#EXTINF:-1,SalamWatandar Radio Station
+http://stream.radiosrood.com:8000/live
 #EXTINF:-1,SBS 파워 FM
 https://radiolive.sbs.co.kr/powerpc/powerfm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTMwMTYwMDAsInBhdGgiOiIvcG93ZXJmbS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6Ijk5MTU4NGMyLTI1NTktNDBjYi04NWM0LTkwMThjZDVjOGFlZCIsImlhdCI6MTc5Mjk3MjgwMH0.UR4QwiCFn6O4d35LCeT6frt_nIgPmdZKhySk4Xw_qa0
 #EXTINF:-1,selah
@@ -258,9 +258,9 @@ http://glzwizzlv.bynetcdn.com/glglz_hits_mp3?awCollectionId=misc&awEpisodeId=glg
 #EXTINF:-1,سلام وطندار Radio Salam Watandar FM 98.9 - Afghanistan - Kabul
 https://s10.myradiostream.com/:12238/;
 #EXTINF:-1,مختصر التفسير
-https://qurango.net/radio/mukhtasartafsir
-#EXTINF:-1,مختصر التفسير
 http://dengeqamishlo.stream.laut.fm/dengeqamishlo?pl=m3uu0026t302=2026-01-15_01-18-57u0026uuid=bdfe18ca-cad4-4ceb-bc20-998c5fb19855
+#EXTINF:-1,مختصر التفسير
+https://qurango.net/radio/mukhtasartafsir
 #EXTINF:-1,福建交通广播
 http://satellitepull.cnr.cn/live/wx32fjdnjtgb/playlist.m3u8
 #EXTINF:-1,福建新闻广播

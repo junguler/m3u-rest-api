@@ -9,6 +9,8 @@ https://bokradio.highquality.radiostream.co.za/
 http://capeant.antfarm.co.za:8000/Bosveld
 #EXTINF:-1,Cape Talk
 https://27913.live.streamtheworld.com/CAPE_TALK_SC
+#EXTINF:-1,CapeTalk
+http://29333.live.streamtheworld.com/CAPE_TALK.mp3
 #EXTINF:-1,Capricorn FM
 http://edge.iono.fm/xice/67_medium.aac
 #EXTINF:-1,Classic 1027
@@ -17,12 +19,24 @@ https://edge.iono.fm/xice/49_medium.aac?p=embed
 https://live.ecr.co.za/ecrgoldlow.aac
 #EXTINF:-1,East Coast Radio
 https://live.ecr.co.za/ecrlow.aac
+#EXTINF:-1,Express 106.6FM
+http://198.7.59.28:34235/stream
 #EXTINF:-1,Fashion District Radio
 http://sv2.famcast.co.za:8007/stream
 #EXTINF:-1,Fine Music Radio 101.3
 http://edge.iono.fm/xice/fmr_live_medium.mp3?p=embed
+#EXTINF:-1,Free FM Classics
+https://xxdelgado.radioca.st/stream
+#EXTINF:-1,Free FM Gaita Venezuela
+https://gaita.radioca.st/stream
+#EXTINF:-1,Free FM Rock
+https://freefmrock.radioca.st/stream
+#EXTINF:-1,Free FM World
+https://rocafmadrid.radioca.st/stream
 #EXTINF:-1,Gagasi FM
 https://streaming.fabrik.fm/gagasi/echocast/audio/low/index.m3u8
+#EXTINF:-1,Gagasi FM - 99.5 FM
+https://streaming.fabrik.fm/gagasi/echocast/audio/low/index.m3u8?session_id=2MdP5R2XCnoyi7h&device_id=OTg2K30a
 #EXTINF:-1,Gold FM
 http://88.198.119.244:8000/stream.mp3
 #EXTINF:-1,Heart 104.9 FM
@@ -31,8 +45,12 @@ https://albert.antfarm.co.za/heartfm/heartfm.stream/playlist.m3u8
 https://edge.iono.fm/xice/57_medium.aac?p=embed
 #EXTINF:-1,Izwelenala FM
 http://edge.iono.fm/xice/izwelenala_live_medium.aac
+#EXTINF:-1,Izwi LoMzansi
+https://streaming.fabrik.fm/izwi/echocast/audio/index.m3u8
 #EXTINF:-1,Jacaranda FM
 https://live.jacarandafm.com/jacarandahigh.mp3
+#EXTINF:-1,Jozi FM
+https://edge.iono.fm/xice/51_medium.aac
 #EXTINF:-1,Jozi FM
 https://edge.iono.fm/xice/51_medium.aac?p=embed
 #EXTINF:-1,Kaya FM
@@ -57,18 +75,24 @@ https://edge.iono.fm/xice/pukfm_live_medium.aac
 https://29344.live.streamtheworld.com/FM702_SC
 #EXTINF:-1,Radio Kragbron 93.1 FM
 http://shaincast.caster.fm:22994/listen.mp3
+#EXTINF:-1,Radio Zibonele
+https://edge.iono.fm/xice/74_medium.aac
 #EXTINF:-1,RMR - Rhodes Music Radio
 https://edge.iono.fm/xice/70_medium.aac
 #EXTINF:-1,SKM Radio Network
 https://s3.radio.co/sd93c3e159/listen
 #EXTINF:-1,The Eye Radio
 http://theeye.out.airtime.pro:8000/theeye_a
+#EXTINF:-1,Tshwane FM
+https://edge.iono.fm/xice/93_medium.aac?ref=https%3A%2F%2Fiono.fm%2Fs%2F93&adToken=
 #EXTINF:-1,UCT Radio 104.5 FM
 https://edge.iono.fm/xice/uctradio_live_medium.aac?p=embed
 #EXTINF:-1,Umhlobo Wenene FM
 https://colonya.antfarm.co.za/login
 #EXTINF:-1,Vuma FM
 https://edge.iono.fm/xice/77_medium.aac?p=embed
+#EXTINF:-1,VumaFM
+https://edge.iono.fm/xice/77_medium.aac
 #EXTINF:-1,Wild Coast 98.6 FM
 http://116.202.241.212:8090/
 #EXTINF:-1,YFM 99.2

@@ -1,12 +1,10 @@
 #EXTM3U
 #EXTINF:-1,1.FM - Otto's Classical Music Radio
 http://strm112.1.fm/classical_mobile_mp3
-#EXTINF:-1,1.FM - Otto's Opera House Music
-https://strm112.1.fm/opera_mobile_mp3
-#EXTINF:-1,1.FM - Otto&#039;s Opera House Music Radio
-https://strmreg.1.fm/opera_mobile_mp3
 #EXTINF:-1,1.FM - Otto&#039;s Opera House Music Radio
 http://strm112.1.fm/opera_mobile_mp3
+#EXTINF:-1,1.FM - Otto&#039;s Opera House Music Radio
+https://strmreg.1.fm/opera_mobile_mp3
 #EXTINF:-1,1.FM Opera
 https://www.1.fm/tunestream/opera/listen.pls
 #EXTINF:-1,1001 Classic Collection
@@ -27,8 +25,6 @@ http://26443.live.streamtheworld.com/CHUMFM.mp3
 https://stream.wqxr.org/wqxr
 #EXTINF:-1,105.9 Classical WQXR - WQXW
 http://stream.wqxr.org/wqxr.aac
-#EXTINF:-1,105.9 Classical WQXR – WQXR-FM
-http://stream.wqxr.org/wqxr
 #EXTINF:-1,202.FM - Classical @ 202
 http://listen.livestreamingservice.com/181-classical_128k.mp3
 #EXTINF:-1,889fmkultur
@@ -47,8 +43,6 @@ https://streaming.abc-cdn.net.au/audio/hls/classicwa.m3u8
 http://hi5.adagio.fm:80/
 #EXTINF:-1,Adagio Radio
 https://stream.tunerplay.com/listen/adagioradio/adagioradio.mp3
-#EXTINF:-1,AdagioRadio
-https://stream.tunerplay.com/radio/8010/adagioradio.mp3
 #EXTINF:-1,Afrocentric Sounds
 https://das-edge15-live365-dal02.cdnstream.com/a96259
 #EXTINF:-1,All Classical FM - KQAC
@@ -65,8 +59,6 @@ https://allzic48.ice.infomaniak.ch/allzic48.aac
 https://nl4.mystreaming.net/uber/crandreabocelli/icecast.audio
 #EXTINF:-1,Antena 2
 http://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8
-#EXTINF:-1,Antena 2 Opera
-https://streaming-live.rtp.pt/liveradio/antena2opera80a/playlist.m3u8
 #EXTINF:-1,Batuta Radio
 http://51.15.160.78:8192/stream/
 #EXTINF:-1,Best Opera FM
@@ -77,20 +69,12 @@ https://das-edge11-live365-dal03.cdnstream.com/a39578
 http://d111.rndfnk.com/ard/br/brklassik/live/mp3/128/stream.mp3?cid=01FBPVP3KY4W2XZ9KV8N032855&sid=3LDqRrsAsKItSl7xK5P4QVPGRHD&token=pf9wcuaHEloMY31oBBX57Ot-heEVOGvKagLBAYj2RXU&tvf=llFk1bcW4hhkMTExLnJuZGZuay5jb20
 #EXTINF:-1,Bryn Terfel - Classical Radio
 https://nl4.mystreaming.net/uber/crbrynterfel/icecast.audio
-#EXTINF:-1,C.R. - Andrea Bocelli
-http://drive.uber.radio/uber/crandreabocelli/icecast.audio
 #EXTINF:-1,C.R. - Jose Carreras
 http://drive.uber.radio/uber/crjosevarreras/icecast.audio
 #EXTINF:-1,C.R. - Kiri Te Kanawa
 http://drive.uber.radio/uber/crkiritekanawa/icecast.audio
-#EXTINF:-1,C.R. - Luciano Pavarotti
-http://drive.uber.radio/uber/crlucianopavarotti/icecast.audio
 #EXTINF:-1,C.R. - Maria Callas
 http://drive.uber.radio/uber/crmariacallas/icecast.audio
-#EXTINF:-1,C.R. - Monserrat Caballe
-http://drive.uber.radio/uber/crmonserratcaballe/icecast.audio
-#EXTINF:-1,C.R. - Placido Domingo
-http://drive.uber.radio/uber/crplacidodomingo/icecast.audio
 #EXTINF:-1,Calafell Radio 107.9
 https://streaming.enacast.com/calafellradio128.mp3?_=1
 #EXTINF:-1,Calm Radio - Beethoven
@@ -101,12 +85,10 @@ http://streams.calmradio.com:7628/stream/
 http://streams.calmradio.com:1128/stream/
 #EXTINF:-1,Calm Radio - Puccini
 http://streams.calmradio.com:13028/stream
-#EXTINF:-1,Calm Radio Opera
-https://streams.calmradio.com:1128/stream
-#EXTINF:-1,Calm Radio Oratorios
-https://streams.calmradio.com:16828/stream
 #EXTINF:-1,Calm Radio Oratorios
 https://calmradio.com/channel-guide/classical-music
+#EXTINF:-1,Calm Radio Oratorios
+https://streams.calmradio.com:16828/stream
 #EXTINF:-1,Canarias Music Radio
 https://radiostreaming.pro/8108/stream
 #EXTINF:-1,Caribe Clásico
@@ -202,9 +184,9 @@ https://icecast.radiofrance.fr/francemusiqueopera-hifi.aac
 #EXTINF:-1,France Musique Opéra Radio
 https://stream.radiofrance.fr/francemusiqueopera/francemusiqueopera_hifi.m3u8?id=radiofrance
 #EXTINF:-1,Henan Opera Radio
-https://stream.hndt.com/live/yule/playlist.m3u8
-#EXTINF:-1,Henan Opera Radio
 https://media2.hndt.com/data_02/1/2/2026/01/05/d7dbac25ee8a7c02af2073e4ec8e30e9.mp3
+#EXTINF:-1,Henan Opera Radio
+https://stream.hndt.com/live/yule/playlist.m3u8
 #EXTINF:-1,https://icecast-radioclassica.cdnvideo.ru/sberzvuk
 https://icecast-radioclassica.cdnvideo.ru/sberzvuk
 #EXTINF:-1,IMER - Opus 94.5 FM - XHIMER
@@ -212,9 +194,9 @@ http://s2.mexside.net:8016/stream/
 #EXTINF:-1,IMER – Opus 94.5 FM – XHIMER
 https://giosa.radioca.st/
 #EXTINF:-1,Italy Classical Radio
-http://philae.shoutca.st:8204/stream
-#EXTINF:-1,Italy Classical Radio
 http://philae.shoutca.st:8204/;
+#EXTINF:-1,Italy Classical Radio
+http://philae.shoutca.st:8204/stream
 #EXTINF:-1,ITU Radio Classical
 http://160.75.86.29:8088/stream/5/
 #EXTINF:-1,ITU Radio Classical
@@ -293,8 +275,6 @@ https://otticfm.stream.laut.fm/otticfm?t302=2023-04-25_20-06-48&uuid=57372204-4d
 https://www.radiojar.com/g/404/
 #EXTINF:-1,Q2 Music - WQXR-HD2
 https://q2stream.wqxr.org/q2-tunein.aac
-#EXTINF:-1,Q2 Music – WQXR-HD2
-http://q2stream.wqxr.org/q2-tunein.aac
 #EXTINF:-1,Radio Beethoven FM
 http://unlimited5-us.dps.live/beethovenfm/aac/icecast.audio
 #EXTINF:-1,Radio Caprice - Opera - 320 - The Russian Federation - classical - classical music - opera - radcap - radio caprice - radio caprice; radcap - traditional opera
@@ -304,9 +284,9 @@ https://live.radioclasic.com/listen/radio_clasic_opera/live.mp3
 #EXTINF:-1,Rádio Classic FM
 http://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3
 #EXTINF:-1,Radio Dimash pl
-http://18093.live.streamtheworld.com/SAM02AAC364_SC
-#EXTINF:-1,Radio Dimash pl
 http://14833.live.streamtheworld.com/SAM02AAC364_SC
+#EXTINF:-1,Radio Dimash pl
+http://18093.live.streamtheworld.com/SAM02AAC364_SC
 #EXTINF:-1,Radio Domeldo Live
 http://185.105.4.53:3000/;stream.mp3
 #EXTINF:-1,Radio Domeldo Live radio
@@ -345,8 +325,6 @@ https://c32.radioboss.fm:18317/stream
 https://klassikr.streamabc.net/klr-opera-mp3-128-2609490?sABC=6nqrss15%230%23qp3n14n89q9264oo4r2874sq2494688r%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792999189
 #EXTINF:-1,Rai Radio 8 Opera
 https://icestr-9511ff7r45b03c2.rai.it/11.mp3
-#EXTINF:-1,Rai Radio Classica
-https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S53422322/bTdUFhYMnnra/icecast
 #EXTINF:-1,Rai Radio Classica Filodiffusione
 http://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S53422322/bTdUFhYMnnra/icecast
 #EXTINF:-1,RauteMusik Klassik
@@ -367,10 +345,10 @@ https://redbeemedia.streamabc.net/redbm-musiq3-mp3-320-9308179?sABC=6nqrsr2p%230
 https://redbeemedia.streamabc.net/redbm-m3rom-mp3-192-5816543?sABC=6nqrsr36%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1792998966
 #EXTINF:-1,RTBF Musiq3
 https://redbeemedia.streamabc.net/redbm-musiq3-mp3-320-9308179?sABC=6nqrss08%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1792999176
-#EXTINF:-1,RTÉ Lyric FM
-https://www.rte.ie/radio/lyricfm/
 #EXTINF:-1,RTÉ Lyric fm
 https://25683.live.streamtheworld.com/RTE_LYRIC_FM.mp3?tdsdk=rte
+#EXTINF:-1,RTÉ Lyric FM
+https://www.rte.ie/radio/lyricfm/
 #EXTINF:-1,RTP - Antena2 Ópera
 http://streaming-live.rtp.pt/liveradio/antena2opera80a/playlist.m3u8
 #EXTINF:-1,SBTST
@@ -393,10 +371,6 @@ https://weta.streamguys1.com/wetavivalavoce-icy
 https://wfmt.streamguys1.com/main128.aac
 #EXTINF:-1,WNYC Operavore
 https://opera-stream.wqxr.org/operavore.aac
-#EXTINF:-1,WQXR - Operavore
-https://opera-stream.wqxr.org/operavore-web
-#EXTINF:-1,WQXR 105.9 FM
-https://stream.wqxr.org/wqxr.aac
 #EXTINF:-1,WQXR 105.9 FM
 https://stream.wqxr.org/wqxr-web?nyprBrowserId=32c67956bf1d5600
 #EXTINF:-1,WQXR New Sounds Radio

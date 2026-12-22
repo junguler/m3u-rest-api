@@ -218,9 +218,9 @@ http://server-11.stream-server.nl:8800/;
 #EXTINF:-1,Radio Kentro Kardias FM
 http://s6.onweb.gr:8036/;
 #EXTINF:-1,Radio KEXP-FM
-https://kexp-mp3-128.streamguys1.com/kexp128.mp3
-#EXTINF:-1,Radio KEXP-FM
 http://live-mp3-128.kexp.org/kexp128.mp3
+#EXTINF:-1,Radio KEXP-FM
+https://kexp-mp3-128.streamguys1.com/kexp128.mp3
 #EXTINF:-1,Radio Kiss 105.7
 https://player.listenlive.co/47291
 #EXTINF:-1,Radio KLW
@@ -322,9 +322,9 @@ http://thejazzofwiesbaden.stream.laut.fm/thejazzofwiesbaden?t302=2026-10-26_23-5
 #EXTINF:-1,Radio The Station
 http://icecast01.loudcaster.com:80/774.32.aac
 #EXTINF:-1,Radio TheLex
-http://icecast01.loudcaster.com:80/665.64.mp3
-#EXTINF:-1,Radio TheLex
 http://das-edge93-live365-dal05.cdnstream.com/a51813
+#EXTINF:-1,Radio TheLex
+http://icecast01.loudcaster.com:80/665.64.mp3
 #EXTINF:-1,Radio Totem Lozere
 http://aratotem.ice.infomaniak.ch/lozere.mp3
 #EXTINF:-1,Radio Tulu Radyo

@@ -99,12 +99,12 @@ https://radiopa.onlineradiohosting.com/8004/stream
 http://178.33.135.245:3520/stream
 #EXTINF:-1,Kiss
 http://72.29.87.97:8015/stream/1/
-#EXTINF:-1,Kiss 94.9 FM
-http://72.29.87.97:8015/stream/
 #EXTINF:-1,KISS 94.9 FM
 http://72.29.87.97:8015
 #EXTINF:-1,Kiss 94.9 FM
 http://72.29.87.97:8015/stream.mp3
+#EXTINF:-1,Kiss 94.9 FM
+http://72.29.87.97:8015/stream/
 #EXTINF:-1,Ks Radio RD
 http://51.89.173.53:8026/
 #EXTINF:-1,Ks Radio RD
@@ -194,9 +194,9 @@ https://sonicpanel.streaming10.net/8100/stream
 #EXTINF:-1,Radio Cristal 570 AM
 https://grupomedrano.stream-audio.com:8876/RadioCristal570
 #EXTINF:-1,Radio Educativa Dominicana
-https://sonicpanel.tmcreativos.com/8080/streamstream.nsvstream.nsv
-#EXTINF:-1,Radio Educativa Dominicana
 https://sonicpanel.tmcreativos.com/8080/stream;stream.nsv;stream.nsv
+#EXTINF:-1,Radio Educativa Dominicana
+https://sonicpanel.tmcreativos.com/8080/streamstream.nsvstream.nsv
 #EXTINF:-1,Radio eXtra86
 http://192.99.41.102:5036/stream/
 #EXTINF:-1,Radio eXtra86
@@ -220,9 +220,9 @@ https://player.srvsh.com.br/proxy/7118
 #EXTINF:-1,Radio La Makina
 http://163.172.198.16:8274/stream
 #EXTINF:-1,Radio La Senda 910 Am
-http://107.150.57.186:57832/;
-#EXTINF:-1,Radio La Senda 910 Am
 http://107.150.57.186:57832/
+#EXTINF:-1,Radio La Senda 910 Am
+http://107.150.57.186:57832/;
 #EXTINF:-1,Radio La Senda 910 AM - Dominican Republic - Bonao
 https://s8.myradiostream.com/:57832/listen.mp3?nocache=1735982974
 #EXTINF:-1,Radio Larena
@@ -230,9 +230,9 @@ https://stream5.305stream.com:6010/stream
 #EXTINF:-1,Radio Neyba
 https://radiordomi.com/8634/stream
 #EXTINF:-1,Radio Novel
-https://saudio.westus3.cloudapp.azure.com/novel/stream.mp3
-#EXTINF:-1,Radio Novel
 https://saudio.westus3.cloudapp.azure.com/novel/;stream.mp3;
+#EXTINF:-1,Radio Novel
+https://saudio.westus3.cloudapp.azure.com/novel/stream.mp3
 #EXTINF:-1,Radio Onice
 http://178.33.135.245:3526/stream/
 #EXTINF:-1,Radio Onice

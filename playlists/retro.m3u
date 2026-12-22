@@ -30,13 +30,13 @@ https://17573.live.streamtheworld.com/977_OLDIES_SC
 #EXTINF:-1,.977 70's Rock
 https://provisioning.streamtheworld.com/pls/977_CLASSROCK.pls?DIST=TuneIn&TGT=TuneIn&maxServers=2
 #EXTINF:-1,.977 80's Hits
-https://provisioning.streamtheworld.com/pls/977_80AAC.pls?DIST=TuneIn&TGT=TuneIn&maxServers=2
-#EXTINF:-1,.977 80's Hits
 https://17573.live.streamtheworld.com/977_80_SC
-#EXTINF:-1,.977 90's Hits
-https://provisioning.streamtheworld.com/pls/977_90MOB.pls?DIST=TuneIn&TGT=TuneIn&maxServers=2
+#EXTINF:-1,.977 80's Hits
+https://provisioning.streamtheworld.com/pls/977_80AAC.pls?DIST=TuneIn&TGT=TuneIn&maxServers=2
 #EXTINF:-1,.977 90's Hits
 https://17573.live.streamtheworld.com/977_90_SC
+#EXTINF:-1,.977 90's Hits
+https://provisioning.streamtheworld.com/pls/977_90MOB.pls?DIST=TuneIn&TGT=TuneIn&maxServers=2
 #EXTINF:-1,@twitradioo
 http://s2.netradiofm.com:6338/?n=da6702edfa1c490bf43d
 #EXTINF:-1,# 70s 80s 90s RdMix Network
@@ -241,10 +241,10 @@ https://stream04.pcradio.app/100_disco_80s-hi
 https://100radio-80.ice.infomaniak.ch/100radio-80-128.mp3
 #EXTINF:-1,100% Radio - 90s
 https://100radio-90.ice.infomaniak.ch/100radio-90-64.aac
-#EXTINF:-1,100% Retro
-https://server.musicstars.online/radio/8000/listen
 #EXTINF:-1,100% RETRO
 https://listen.adtonos.com/100-percent-retro
+#EXTINF:-1,100% Retro
+https://server.musicstars.online/radio/8000/listen
 #EXTINF:-1,100%music
 https://100-music.stream.laut.fm/100-music
 #EXTINF:-1,1000 70er - laut.fm
@@ -263,10 +263,10 @@ https://1000goldschlager.stream.laut.fm/1000goldschlager?t302=2026-10-27_21-05-1
 https://1000goldies.stream.laut.fm/1000goldies?uuid=d1a73f4e-0208-8c59-896d-06d3d963813e&n=ab2fa3b23583f1e6ea15&t302=2026-10-27_06-48-53
 #EXTINF:-1,1000 HITS 80s radio
 https://ais-sa9.cdnstream1.com/1898_128
-#EXTINF:-1,1000 Hits 90s
-https://c4.auracast.net:8050/?n=dee3737576a1c9e6c411
 #EXTINF:-1,1000 HITS 90s
 http://c4.auracast.net:8050/stream/stream/1
+#EXTINF:-1,1000 Hits 90s
+https://c4.auracast.net:8050/?n=dee3737576a1c9e6c411
 #EXTINF:-1,1000 HITS Love
 http://c2.auracast.net:8097/stream
 #EXTINF:-1,1000 HITS Love - Classic Hits from Spain
@@ -280,9 +280,9 @@ https://makri.cdnstream.com/1898_128
 #EXTINF:-1,1000 Oldies
 http://c3.auracast.net:8010/stream?n=d844acbca4a56e82ecc9
 #EXTINF:-1,1000 Oldies
-https://c3.auracast.net/radio/8010/?n=4a18be1216969edb1e04
-#EXTINF:-1,1000 Oldies
 https://ais-sa2.cdnstream1.com/2209_128.mp3
+#EXTINF:-1,1000 Oldies
+https://c3.auracast.net/radio/8010/?n=4a18be1216969edb1e04
 #EXTINF:-1,1000 Oldies - laut.fm
 https://1000oldies.stream.laut.fm/1000oldies?n=521290577cb7bd196a91
 #EXTINF:-1,1000 Oldies Radio
@@ -311,8 +311,6 @@ https://pureplay.cdnstream1.com/6056_64.aac/playlist.m3u8
 https://pureplay.cdnstream1.com/6038_64.aac/playlist.m3u8
 #EXTINF:-1,101 K-Hits
 https://public-icy.scorchy.net/101-khits
-#EXTINF:-1,101.1 More FM
-https://ais-sa1.streamon.fm/7133_48k.aac
 #EXTINF:-1,101.1 The River
 https://26273.live.streamtheworld.com/KRIVFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,101.1 The River Radio
@@ -355,10 +353,10 @@ https://yesfmzamboanga.radioca.st/
 https://streaming01.shockmedia.com.ar:10453/stream
 #EXTINF:-1,103.1 Mix
 https://18533.live.streamtheworld.com/XHXFAAC.aac
-#EXTINF:-1,103.1 THE WAVE
-https://stream.revma.ihrhls.com/zc8009
 #EXTINF:-1,103.1 The Wave
 https://ais-sa3.cdnstream1.com/2284_96.aac
+#EXTINF:-1,103.1 THE WAVE
+https://stream.revma.ihrhls.com/zc8009
 #EXTINF:-1,103.5 FM Cielo Radio
 https://s8.stweb.tv/cielo/live/playlist.m3u8
 #EXTINF:-1,103.5 Radio Variedades (Los Mochis) - 103.5 FM - XHPNK-FM - Cadena OIR - Los Mochis, Sinaloa
@@ -405,10 +403,10 @@ https://yesfmcdo.radioca.st/
 https://18063.live.streamtheworld.com/WKOSFMAAC.aac
 #EXTINF:-1,104.9 The Bizz
 https://prod-54-152-138-212.amperwave.net/radford-kxeafmmp3-ibc1?session-id=73ec67fac7d4a7f028d5e8aa7d685de8
-#EXTINF:-1,104.9 The Surf radio
-https://prod-3-95-213-196.amperwave.net/saga-wlhhfmaac-ibc2?session-id=f3972d3e49ba52d4ee6867832c95ee1b
 #EXTINF:-1,104.9 The Surf Radio
 https://prod-3-87-223-147.amperwave.net/saga-wlhhfmaac-ibc2?session-id=415a7454881aad0f76e08d315ba691aa
+#EXTINF:-1,104.9 The Surf radio
+https://prod-3-95-213-196.amperwave.net/saga-wlhhfmaac-ibc2?session-id=f3972d3e49ba52d4ee6867832c95ee1b
 #EXTINF:-1,105.3 The Buzz
 https://prod-184-72-70-13.amperwave.net/audacy-kfbzfmaac-hlsc.m3u8?
 #EXTINF:-1,105.3 WFIV Radio
@@ -807,8 +805,6 @@ https://80sexitos.stream.laut.fm/80sexitos?uuid=e3585ee2-05a7-5642-b0ed-9a41716b
 https://live-bauerdk.sharp-stream.com/DK_HQ_RP04.aac
 #EXTINF:-1,80's New Wave Radio
 http://puma.streemlion.com:2910/stream
-#EXTINF:-1,80's New Wave Radio
-https://puma.streemlion.com:2910/stream
 #EXTINF:-1,80's Radio 24/7
 https://radio.torchwoodhosting.com:8038/;
 #EXTINF:-1,80's Zone
@@ -828,9 +824,9 @@ https://80er-revival.stream.laut.fm/80er-revival
 #EXTINF:-1,80er Rock Radio BOB!
 https://regiocast.streamabc.net/regc-radiobob80srock2115424-mp3-128-1759354?sABC=6nr10n8n%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793133194
 #EXTINF:-1,80er-Revival
-https://80er-revival.stream.laut.fm/80er-revival?uuid=b7cdf48d-d60c-5085-1d31-272be786fd28&n=389095b461aae545851f&t302=2026-10-27_06-49-05
-#EXTINF:-1,80er-Revival
 https://80er-revival.stream.laut.fm/80er-revival?t302=2026-10-27_21-35-54&uuid=c1f7c217-8580-6702-1b51-59ee4bde0b81
+#EXTINF:-1,80er-Revival
+https://80er-revival.stream.laut.fm/80er-revival?uuid=b7cdf48d-d60c-5085-1d31-272be786fd28&n=389095b461aae545851f&t302=2026-10-27_06-49-05
 #EXTINF:-1,80er-Zone
 https://80er-zone.stream.laut.fm/80er-zone?t302=2026-10-27_21-36-18&uuid=b1862bfe-8038-6797-7d7a-12eab9d20c84
 #EXTINF:-1,80er90er MEGAMIX
@@ -841,8 +837,6 @@ https://s47.myradiostream.com:12906/listen.mp3
 https://stream.80sa.live/80s-alive.mp3
 #EXTINF:-1,80s Dance FM
 https://tower.hayva.ru/p5zxk-96
-#EXTINF:-1,80s Drive
-http://14833.live.streamtheworld.com/SAM03AAC226_SC
 #EXTINF:-1,80s Eagle Radio
 https://14833.live.streamtheworld.com/SAM03AAC226_SC
 #EXTINF:-1,80s Forever Radio
@@ -1171,8 +1165,6 @@ https://29308.live.streamtheworld.com/CJMKFM_SC
 https://vistaradio.streamb.live/SB00094
 #EXTINF:-1,98.1 Charlotte FM Radio
 https://ais-sa1.streamon.fm/7236_128k.aac/playlist.m3u8
-#EXTINF:-1,98.1 K BEAR
-http://desertmountainbroadcasting.streamguys1.com/KYYA
 #EXTINF:-1,98.1 K-Bear Radio
 https://desertmountainbroadcasting.streamguys1.com/KYYA
 #EXTINF:-1,98.1 The Lake Radio
@@ -1190,9 +1182,9 @@ https://prod-23-20-60-37.amperwave.net/northernstarbroadcasting-wupsfmaac-hlsc2.
 #EXTINF:-1,98.5 UPS radio
 https://prod-3-238-92-150.amperwave.net/northernstarbroadcasting-wupsfmaac-ibc2?
 #EXTINF:-1,98.5 WOMG
-https://26143.live.streamtheworld.com/WOMGFMAAC.aac?dist=onlineradiobox
-#EXTINF:-1,98.5 WOMG
 https://26143.live.streamtheworld.com/WOMGFMAAC.aac
+#EXTINF:-1,98.5 WOMG
+https://26143.live.streamtheworld.com/WOMGFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,98.5 WOMG Radio
 https://19263.live.streamtheworld.com/WOMGFMAAC.aac
 #EXTINF:-1,98.7 The Spot
@@ -1259,10 +1251,10 @@ https://29320.live.streamtheworld.com/REGIONAL_MEXICANA_570AMAAC.aac
 https://18493.live.streamtheworld.com/REGIONAL_MEXICANA_570AM.mp3?n=83a51305b421cd3e4020
 #EXTINF:-1,ABC Radio 101.7
 https://streaming.viphosting.cl/8098/stream
-#EXTINF:-1,Absolut 80ER
-https://edge59.live-sm.absolutradio.de/absolut-80ER/stream/mp3?n=8c5728a23c7ec1f03c94
 #EXTINF:-1,Absolut 80er
 https://edge11.live-sm.absolutradio.de/absolut-80er
+#EXTINF:-1,Absolut 80ER
+https://edge59.live-sm.absolutradio.de/absolut-80ER/stream/mp3?n=8c5728a23c7ec1f03c94
 #EXTINF:-1,Absolut Bella
 https://edge11.live-sm.absolutradio.de/absolut-bella
 #EXTINF:-1,Absolut Lovesongs
@@ -1293,8 +1285,6 @@ https://bigrradio.cdnstream1.com/5117_128
 https://bigrradio-edge1.cdnstream.com/5119_128?cb=219471.mp3
 #EXTINF:-1,AceRadio.Net - The Super 70s Channel
 http://bigrradio-edge1.cdnstream.com/5125_128?cb=223574.mp3
-#EXTINF:-1,AceRadio.Net - The Super 70s Channel
-https://bigrradio-edge1.cdnstream.com/5125_128?cb=223574.mp3
 #EXTINF:-1,Acetato Mix Radio
 https://server6.globalhostla.com:9490/stream
 #EXTINF:-1,AchjaRadio
@@ -1471,8 +1461,6 @@ http://cast.innviweb.com:9030/stream
 https://s30.radiolize.com/radio/8060/radio.mp3
 #EXTINF:-1,America’s Country
 https://ais-sa2.cdnstream1.com/1976_128.mp3
-#EXTINF:-1,America's Greatest 70s Hits
-http://hydra.cdnstream.com/1823_128
 #EXTINF:-1,America&#x27;s Greatest 70s Hits Radio
 https://hydra.cdnstream.com/1823_128
 #EXTINF:-1,America&#x27;s Greatest 80s Hits Radio
@@ -1714,13 +1702,13 @@ https://quincy.torontocast.com:2260/stream
 #EXTINF:-1,Arabella
 https://edge03.streams.arabella.at/arabella-wien
 #EXTINF:-1,Arabella 70er Radio
-https://edge97.streams.arabella.at/arabella-70er
-#EXTINF:-1,Arabella 70er Radio
 https://edge65.stream.radioarabella.de/radioarabella-70er
-#EXTINF:-1,Arabella 80er
-https://edge68.streams.arabella.at/arabella-80er
+#EXTINF:-1,Arabella 70er Radio
+https://edge97.streams.arabella.at/arabella-70er
 #EXTINF:-1,Arabella 80er
 https://edge24.stream.radioarabella.de/radioarabella-80er
+#EXTINF:-1,Arabella 80er
+https://edge68.streams.arabella.at/arabella-80er
 #EXTINF:-1,Arabella 90er
 https://edge08.stream.radioarabella.de/radioarabella-90er
 #EXTINF:-1,Arabella Bayern Radio
@@ -1771,10 +1759,10 @@ https://27613.live.streamtheworld.com/ASPEN.mp3?dist=stream
 https://26663.live.streamtheworld.com/ASPEN.mp3
 #EXTINF:-1,Aternativa FM Huasco
 https://radio.tvstream.cl/8056/stream
-#EXTINF:-1,Atitude Popular Radio
-https://s03.transmissaodigital.com:7550/
 #EXTINF:-1,Atitude Popular radio
 http://server.laradio.online:9215/
+#EXTINF:-1,Atitude Popular Radio
+https://s03.transmissaodigital.com:7550/
 #EXTINF:-1,ATL Radio X
 https://das-edge93-live365-dal05.cdnstream.com/a15683
 #EXTINF:-1,Atlantic
@@ -1843,10 +1831,10 @@ https://b4gg.stream.laut.fm/b4gg
 https://stream.rcs.revma.com/abxzruqqv6bwv
 #EXTINF:-1,Babnet Tunisia Radio
 https://radio.babnet.net/?type=https
-#EXTINF:-1,Back FM radio
-https://18533.live.streamtheworld.com/XHVMFM_SC?dist=onlineradiobox
 #EXTINF:-1,Back FM Radio
 https://18533.live.streamtheworld.com/XHVMFM_SC
+#EXTINF:-1,Back FM radio
+https://18533.live.streamtheworld.com/XHVMFM_SC?dist=onlineradiobox
 #EXTINF:-1,Back To 80s
 https://app.stargazer.fm/listen/80s/80s.mp3
 #EXTINF:-1,Back to the 90s
@@ -1903,8 +1891,6 @@ http://bigrradio-edge1.cdnstream.com/5131_128
 http://bigrradio.cdnstream1.com/5132_128
 #EXTINF:-1,Bates FM 80s Radio
 https://bigrradio.cdnstream1.com/5131_128
-#EXTINF:-1,Bates FM 90s Mix
-https://bigrradio.cdnstream1.com/5132_128
 #EXTINF:-1,Bates FM Hard Rock Radio
 https://bigrradio.cdnstream1.com/5135_128
 #EXTINF:-1,Bates FM Mixed Up Radio
@@ -1981,10 +1967,10 @@ https://beat-radio-norden1.stream.laut.fm/beat-radio-norden1?t302=2026-10-27_21-
 https://radio.stmsrv.com:8166/
 #EXTINF:-1,Beatles Radio
 http://www.beatlesradio.com:8000/
-#EXTINF:-1,BeatzFM Radio
-https://s1.ssl-stream.com/radio/8060/radio.mp3
 #EXTINF:-1,BeatzFM radio
 https://hsstreaming.com.ar:8010/radio.mp3
+#EXTINF:-1,BeatzFM Radio
+https://s1.ssl-stream.com/radio/8060/radio.mp3
 #EXTINF:-1,BeGoodRadio - 80s Jazz
 https://ors.cdnstream1.com/5210_128
 #EXTINF:-1,BeGoodRadio - 80s Lite
@@ -2132,9 +2118,9 @@ https://s7.myradiostream.com:16186/listen.mp3
 #EXTINF:-1,Big Hit 90s
 http://perseverance.shoutca.st:8216/?n=fe42051c1b80b67d4c02
 #EXTINF:-1,Big Hits Kool 105
-https://29318.live.streamtheworld.com/WKOLFMAAC.aac?dist=onlineradiobox
-#EXTINF:-1,Big Hits Kool 105
 https://26433.live.streamtheworld.com/WKOLFMAAC.aac
+#EXTINF:-1,Big Hits Kool 105
+https://29318.live.streamtheworld.com/WKOLFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Big Hitties Radio
 https://das-edge15-live365-dal02.cdnstream.com/a82250
 #EXTINF:-1,Big R Radio - 70s and 80s Pop Mix
@@ -2387,8 +2373,6 @@ https://rawlco.leanstream.co/CHUPFM
 https://stm1.xcast.com.br:10996/stream
 #EXTINF:-1,CADENA CRISTIANA DEL PERU
 https://maximacenterdata.com/8104/stream
-#EXTINF:-1,Cadena Máxima
-https://01.solumedia.com.ar:8374/;
 #EXTINF:-1,Cadena Máxima radio
 http://01.solumedia.com.ar:8374/
 #EXTINF:-1,Café Romántico
@@ -2702,13 +2686,13 @@ https://leopard.streemlion.com/accessdenied
 #EXTINF:-1,CLASSIC HITS RADIO
 http://classichitsradio.streamingmedia.it:8017/usa?n=ed0ec22890fb69ff468a
 #EXTINF:-1,Classic Hits Radio
-https://classichitsradio.streamingmedia.it/play
+https://26433.live.streamtheworld.com/KCLHFMAAC.aac
 #EXTINF:-1,Classic Hits Radio
 https://aud-stream-classichits.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
 #EXTINF:-1,Classic Hits Radio
 https://classic-hits-radio.stream.laut.fm/classic-hits-radio?t302=2026-10-27_21-21-20&uuid=8a6f4746-594d-3d27-cc62-3f8f333f69ed
 #EXTINF:-1,Classic Hits Radio
-https://26433.live.streamtheworld.com/KCLHFMAAC.aac
+https://classichitsradio.streamingmedia.it/play
 #EXTINF:-1,Classic Hits Radio (USA)
 https://classichitsradio.streamingmedia.it/usa
 #EXTINF:-1,CLASSIC HITS RADIO Italia
@@ -2761,8 +2745,6 @@ https://das-edge12-live365-dal02.cdnstream.com/a32056_2
 https://strw3.openstream.co/749?aw_0_1st.collectionid%3D3312%26stationId%3D3312%26publisherId%3D773%26k%3D1793132432
 #EXTINF:-1,Cleansing 2000's
 http://hemnos.cdnstream.com/1463_128
-#EXTINF:-1,Cleansing 50's
-http://hemnos.cdnstream.com/1464_128
 #EXTINF:-1,Cleansing 50&#x27;s Radio
 https://hemnos.cdnstream.com/1464_128
 #EXTINF:-1,Cleansing 60's
@@ -2779,8 +2761,6 @@ http://hemnos.cdnstream.com/1467_128
 https://sl-2396.cdnstream.com/1467_128
 #EXTINF:-1,Cleansing 90's
 http://hemnos.cdnstream.com/1468_128
-#EXTINF:-1,Cleansing 90's
-https://hemnos.cdnstream.com/1468_128
 #EXTINF:-1,CleansingMusic Radio
 https://sl-2396.cdnstream.com/1464_128
 #EXTINF:-1,CLG Radio
@@ -2846,11 +2826,11 @@ https://18303.live.streamtheworld.com/SAM07AAC163_SC
 #EXTINF:-1,Collector Radio
 https://ouifm6.ice.infomaniak.ch/collector-rnt.mp3
 #EXTINF:-1,Color Radio 102.5 - Powered by SuriLive.com
-https://surilive.com:8070/stream.nsv
-#EXTINF:-1,Color Radio 102.5 - Powered by SuriLive.com
 https://surilive.com:8070/;stream.nsv
 #EXTINF:-1,Color Radio 102.5 - Powered by SuriLive.com
 https://surilive.com:8070/stream
+#EXTINF:-1,Color Radio 102.5 - Powered by SuriLive.com
+https://surilive.com:8070/stream.nsv
 #EXTINF:-1,Colorbox 80
 https://colorbox80.stream.laut.fm/colorbox80
 #EXTINF:-1,Coma.fm
@@ -3056,11 +3036,11 @@ https://stream.nightride.fm/darksynth.mp3
 #EXTINF:-1,Das Live Radio 2
 https://dasliveradio2.stream.laut.fm/dasliveradio2
 #EXTINF:-1,Day Dee Eurodance
+https://daydeeeurodance.stream.laut.fm/daydeeeurodance
+#EXTINF:-1,Day Dee Eurodance
 https://daydeeeurodance.stream.laut.fm/daydeeeurodance?t302=2026-10-27_06-45-00&uuid=e59a6a11-540e-f1f1-f83d-b2d757aaf3b8
 #EXTINF:-1,Day Dee Eurodance
 https://daydeeeurodance.stream.laut.fm/daydeeeurodance?t302=2026-10-27_21-29-32&uuid=6b555d43-7205-6893-97ee-7c5e8d7b4f60
-#EXTINF:-1,Day Dee Eurodance
-https://daydeeeurodance.stream.laut.fm/daydeeeurodance
 #EXTINF:-1,De Jukebox Radio
 https://s35.myradiostream.com/:14472/listen.mp3
 #EXTINF:-1,Dear Radio Station
@@ -3082,9 +3062,9 @@ http://rnrw.stream48.radiohost.de/rnrw-deinoldieradio_mp3-192?addradio&sid=0185&
 #EXTINF:-1,Deja Vu Rádió radio
 https://carina.streamerr.co/stream/dejavuradio/dejavuradio
 #EXTINF:-1,Delmarva FM
-https://jenny.torontocast.com:2000/stream/Delmarva?n=ddf73daaa676099e0263
-#EXTINF:-1,Delmarva FM
 https://jenny.torontocast.com:2000/stream/Delmarva?_=331118
+#EXTINF:-1,Delmarva FM
+https://jenny.torontocast.com:2000/stream/Delmarva?n=ddf73daaa676099e0263
 #EXTINF:-1,Delta FM Rétro Radio
 https://deltafmretro.ice.infomaniak.ch/deltafmretro-128.aac
 #EXTINF:-1,Der Gute Laune Express Radio
@@ -3167,10 +3147,10 @@ https://radios.blumhost.es/8018/stream
 https://stream.dimensionesuonoroma.radio/audio/dsr.stream_aac64/playlist.m3u8
 #EXTINF:-1,Dinamo Online Radio
 https://sonic.portalfoxmix.cl/9900/stream
-#EXTINF:-1,Disco by Mix iHeart Radio - Online - ACIR Online / iHeart Radio - Ciudad de México
-https://19273.live.streamtheworld.com/ACIR14_S01AAC.aac?n=4ca5fcb2c4903a47479a
 #EXTINF:-1,Disco by MIX iHeart Radio - Online - ACIR Online / iHeart Radio - Ciudad de México
 https://18193.live.streamtheworld.com/ACIR14_S01AAC.aac?n=a1da7cafa1d9f079040d
+#EXTINF:-1,Disco by Mix iHeart Radio - Online - ACIR Online / iHeart Radio - Ciudad de México
+https://19273.live.streamtheworld.com/ACIR14_S01AAC.aac?n=4ca5fcb2c4903a47479a
 #EXTINF:-1,Disco Cafe
 https://azuracast.streams.ovh:8260/radio.mp3?n=f0a4472d421517f54294
 #EXTINF:-1,Disco Circus Musicus in Märschendorf (Lohne)
@@ -3240,9 +3220,9 @@ https://stream1.themediasite.co.uk:7003/stream
 #EXTINF:-1,DOO WOP FOREVER - CALM RADIO
 http://streams.calmradio.com:19028/stream?n=8403e59c2195b61576d2
 #EXTINF:-1,Doo Wop Radio
-http://66.59.109.208:8000/stream.mp3
-#EXTINF:-1,Doo Wop Radio
 http://66.59.109.208:8000/;stream.mp3
+#EXTINF:-1,Doo Wop Radio
+http://66.59.109.208:8000/stream.mp3
 #EXTINF:-1,Doo-Wop Radio
 http://www.doowopradio.com:8000/?n=86ae399c408aeac6155b
 #EXTINF:-1,DooWop Caf
@@ -3378,17 +3358,17 @@ https://sp1.zonacreativos.com/8258/stream
 #EXTINF:-1,El Escenario De Los Clásicos Radio
 https://streaming.radiosenlinea.com.ar/8774/stream
 #EXTINF:-1,El Fonógrafo
-https://29306.live.streamtheworld.com/XEJP_AM.mp3?dist=onlineradiobox
-#EXTINF:-1,El Fonógrafo
 https://14843.live.streamtheworld.com/XEN_AMAAC.aac
+#EXTINF:-1,El Fonógrafo
+https://29306.live.streamtheworld.com/XEJP_AM.mp3?dist=onlineradiobox
 #EXTINF:-1,El Fonógrafo - Classic Hits from Mexico
 https://26153.live.streamtheworld.com/XEN_AMAAC.aac?dist=stream
 #EXTINF:-1,EL FONÓGRAFO 690 (CDMX) - 690 AM - XEN-AM - Grupo Radio Centro - Ciudad de México
 https://18063.live.streamtheworld.com:443/XEN_AMAAC.aac
-#EXTINF:-1,El Fonógrafo radio
-https://29309.live.streamtheworld.com/XEN_AMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,El Fonógrafo Radio
 https://18063.live.streamtheworld.com/XEN_AMAAC.aac
+#EXTINF:-1,El Fonógrafo radio
+https://29309.live.streamtheworld.com/XEN_AMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,EL FONÓGRAFO: Música las 24 Horas
 https://26273.live.streamtheworld.com:443/XEJP_AMAAC.aac
 #EXTINF:-1,El Gauna FM
@@ -3438,9 +3418,9 @@ https://stm1.uniservstm.stream:7030/stream
 #EXTINF:-1,Empresarial Host
 https://radioenhd.com/8060/stream
 #EXTINF:-1,Energia Dance Radio
-https://s05.w3bserver.com:20025/.mp3
-#EXTINF:-1,Energia Dance Radio
 https://s05.w3bserver.com:20025/;.mp3
+#EXTINF:-1,Energia Dance Radio
+https://s05.w3bserver.com:20025/.mp3
 #EXTINF:-1,Energía Flamenca
 https://axarquia.emisiononline.es/radio/8020/radio.mp3
 #EXTINF:-1,Energía Vintage
@@ -3632,13 +3612,13 @@ https://fantasyradionew.radioca.st/
 #EXTINF:-1,Fără Cuvinte
 https://radio.gazduirejocuri.ro/8010/stream
 #EXTINF:-1,Fat One 102.7
-https://26423.live.streamtheworld.com/WFATFMAAC_SC?dist=onlineradiobox
-#EXTINF:-1,Fat One 102.7
 https://26223.live.streamtheworld.com/WFATFMAAC_SC
-#EXTINF:-1,Fat One 102.7 radio
-https://29312.live.streamtheworld.com/WFATFMAAC_SC?dist=onlineradiobox
+#EXTINF:-1,Fat One 102.7
+https://26423.live.streamtheworld.com/WFATFMAAC_SC?dist=onlineradiobox
 #EXTINF:-1,Fat One 102.7 Radio
 https://29312.live.streamtheworld.com/WFATFMAAC_SC
+#EXTINF:-1,Fat One 102.7 radio
+https://29312.live.streamtheworld.com/WFATFMAAC_SC?dist=onlineradiobox
 #EXTINF:-1,Feel Good Radio 107.6 FM
 http://live.feelgoodradio.eu:8344/stream?n=c35085dc8a1ddee6db54
 #EXTINF:-1,Feierfreund - 100% 80ER PARTYHITS
@@ -4026,9 +4006,9 @@ http://51.255.8.139:8064
 #EXTINF:-1,Gdynia Radio
 http://51.255.8.139:8064/stream
 #EXTINF:-1,Geice FM
-https://ec2.yesstreaming.net:3275/stream?n=355098a4fea79e260386
-#EXTINF:-1,Geice FM
 https://ec2.yesstreaming.net:3275/stream
+#EXTINF:-1,Geice FM
+https://ec2.yesstreaming.net:3275/stream?n=355098a4fea79e260386
 #EXTINF:-1,Gem 104 Radio
 https://geocom.leanstream.co/WGMFAM
 #EXTINF:-1,Gem 90s
@@ -4168,9 +4148,9 @@ https://de3.amfmph.com:2199/tunein/retrocebu-stream.pls
 #EXTINF:-1,GOLDIES by rautemusik (rm.fm)
 https://rautemusik.stream17.radiohost.de/goldies?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMDc5OTQ3JmQ9OTc0NDgyYmZhNTM3OTc0MjQwMzU
 #EXTINF:-1,Goldies Radio
-https://www.goldiesradio.be/live/playlist.pls?n=df1dfd5acf4b14c71048
-#EXTINF:-1,Goldies Radio
 http://eu1.reliastream.com:7064/stream
+#EXTINF:-1,Goldies Radio
+https://www.goldiesradio.be/live/playlist.pls?n=df1dfd5acf4b14c71048
 #EXTINF:-1,Gong 2000er Hits
 https://radio-gong.stream36.radiohost.de/radio-gong-channel12_mp3-192?ar-distributor=f0e3&upd-meta&upd-scheme=https&ref=f0e3&amsparams=f0e3&_art=dD0xNzkzMTMzMzU1JmQ9MmVjYWUwMmMzMmViOGJlNzUzZTY
 #EXTINF:-1,Gong 80er Hits
@@ -4209,20 +4189,16 @@ https://pureplay.cdnstream1.com/6032_128.mp3?n=4af5280c316c74f85e7b
 https://pureplay.cdnstream1.com/6013_64.aac
 #EXTINF:-1,GotRadio Rockin' 80's
 http://pureplay.cdnstream1.com/6008_64.aac
-#EXTINF:-1,GotRadio The 50's
-http://pureplay.cdnstream1.com/6005_64.aac
-#EXTINF:-1,GotRadio The 60’s
-https://pureplay.cdnstream1.com/6011_128.mp3
 #EXTINF:-1,GotRadio The 60's
 http://pureplay.cdnstream1.com/6011_64.aac
+#EXTINF:-1,GotRadio The 60’s
+https://pureplay.cdnstream1.com/6011_128.mp3
 #EXTINF:-1,GotRadio The 70's
 http://pureplay.cdnstream1.com/6013_128.mp3
-#EXTINF:-1,GotRadio The 80s
-http://pureplay.cdnstream1.com/6009_64.aac
-#EXTINF:-1,GPB Radio
-https://gpb.streamguys1.com/oom/gpb-radio-mp3-website?aw_0_req.gdpr=true&ampus_privacy=1YNN
 #EXTINF:-1,GPB Radio
 https://gpb.streamguys1.com/oom/gpb-macon-aac-website
+#EXTINF:-1,GPB Radio
+https://gpb.streamguys1.com/oom/gpb-radio-mp3-website?aw_0_req.gdpr=true&ampus_privacy=1YNN
 #EXTINF:-1,GPB Radio
 https://gpb.streamguys1.com/oom/gpb-radio-mp3-website?aw_0_req.gdpr=true&us_privacy=1YNN
 #EXTINF:-1,Gran Via Radio
@@ -4267,10 +4243,10 @@ https://drive.uber.radio/uber/boomerang1990s/icecast.audio
 https://drive.uber.radio/uber/boomerang2020s/icecast.audio?n=104ef1f55665067b2a16
 #EXTINF:-1,Greatest Hits 70s 80s &amp; 90s Radio
 https://drive.uber.radio/uber/ghr/icecast.audio
-#EXTINF:-1,Greatest Hits 98.1 radio
-https://18303.live.streamtheworld.com/WISMFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Greatest Hits 98.1 Radio
 https://18303.live.streamtheworld.com/WISMFMAAC.aac
+#EXTINF:-1,Greatest Hits 98.1 radio
+https://18303.live.streamtheworld.com/WISMFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Greatest Hits Non-Stop Radio
 https://s8.myradiostream.com:58238/listen.mp3?nocache=1793130872
 #EXTINF:-1,Greatest Hits Radio
@@ -4367,8 +4343,6 @@ https://happyradio.stream.laut.fm/happyradio
 https://listen-harboroughfm.sharp-stream.com/harboroughfm.mp3
 #EXTINF:-1,Hard Rock Heaven
 http://hydra.cdnstream.com/1521_128
-#EXTINF:-1,Hard Rock Heaven
-https://hydra.cdnstream.com/1521_128
 #EXTINF:-1,Hardcore Power Radio
 https://hardcorepower.beheerstream.nl/8012/stream
 #EXTINF:-1,Harmony +70er Radio
@@ -4500,9 +4474,9 @@ https://hitradio-hannover.stream.laut.fm/hitradio-hannover?t302=2026-10-27_21-42
 #EXTINF:-1,Hitradio Lübeck
 https://s35.derstream.net/radioluebeck-192.mp3
 #EXTINF:-1,Hitradio Mathildenhof
-https://hitradio-mathildenhof.stream.laut.fm/hitradio-mathildenhof?n=040b161c71d69472b40f
-#EXTINF:-1,Hitradio Mathildenhof
 https://hitradio-mathildenhof.stream.laut.fm/hitradio-mathildenhof
+#EXTINF:-1,Hitradio Mathildenhof
+https://hitradio-mathildenhof.stream.laut.fm/hitradio-mathildenhof?n=040b161c71d69472b40f
 #EXTINF:-1,Hitradio NRH
 https://hitradio-nrh.stream.laut.fm/hitradio-nrh
 #EXTINF:-1,Hitradio Ö3
@@ -4514,13 +4488,13 @@ https://hitradiooldies.stream.laut.fm/hitradiooldies?t302=2026-10-27_21-14-28&uu
 #EXTINF:-1,Hitradio Orlando
 https://webradioorlando.stream.laut.fm/webradioorlando?t302=2026-10-27_21-35-03&uuid=d2b696d0-e871-c18d-b62c-42c20b350917
 #EXTINF:-1,Hitradio RTL
-https://edge08.radio.hitradio-rtl.de/hrrtl-dresden
+https://edge01.radio.hitradio-rtl.de/hrrtl-chemnitz
 #EXTINF:-1,Hitradio RTL
-https://edge69.radio.hitradio-rtl.de/hrrtl-leipzig
+https://edge08.radio.hitradio-rtl.de/hrrtl-dresden
 #EXTINF:-1,Hitradio RTL
 https://edge09.radio.hitradio-rtl.de/hrrtl-lausitz
 #EXTINF:-1,Hitradio RTL
-https://edge01.radio.hitradio-rtl.de/hrrtl-chemnitz
+https://edge69.radio.hitradio-rtl.de/hrrtl-leipzig
 #EXTINF:-1,Hitradio RTL - 80er
 https://edge70.radio.hitradio-rtl.de/hrrtl-80er?aggregator=redirect
 #EXTINF:-1,Hitradio RTL - 90er
@@ -4614,9 +4588,9 @@ https://horizonretroparty.ice.infomaniak.ch/horizonretroparty-128.mp3
 #EXTINF:-1,Hospital Radio Colchester
 https://streaming.broadcastradio.com:10905/hrcolchester
 #EXTINF:-1,Hospital Radio Norwich
-https://hospita1.radioca.st/?n=35f21e8792670f3a4009
-#EXTINF:-1,Hospital Radio Norwich
 https://hospita1.radioca.st/
+#EXTINF:-1,Hospital Radio Norwich
+https://hospita1.radioca.st/?n=35f21e8792670f3a4009
 #EXTINF:-1,Hot 103.7 Radio
 https://prod-100-52-194-154.amperwave.net/audacy-khtpfmaac-imc?session-id=b0d4290c4fd7b106528eef1097792f36
 #EXTINF:-1,Hot FM Gold Spain Radio
@@ -4626,9 +4600,9 @@ https://stream1.hippynet.co.uk/stream/hotgold/dorset?n=6a4a1b4ebd0cee749650
 #EXTINF:-1,Hot Lips
 http://netradio.live24.gr/radiohotlips?n=1dc36abc0810ecdb2ad0
 #EXTINF:-1,Hot Radio
-https://stream1.hippynet.co.uk/stream/hotradio/dorset?n=191a1df9f2a85802741b
-#EXTINF:-1,Hot Radio
 https://sonic.streams.ovh/8012/stream
+#EXTINF:-1,Hot Radio
+https://stream1.hippynet.co.uk/stream/hotradio/dorset?n=191a1df9f2a85802741b
 #EXTINF:-1,Hot Tomato NZ
 https://23203.live.streamtheworld.com/GOL_HOTTOMATO.mp3
 #EXTINF:-1,Hot80s
@@ -4758,9 +4732,9 @@ https://serverssl.deradios.stream/8204/stream
 #EXTINF:-1,Infinity-Radio
 https://infinity-radio.stream.laut.fm/infinity-radio
 #EXTINF:-1,Info Ideas Radio
-https://infoideas-zikoxweb2.radioca.st/stream.mp3
-#EXTINF:-1,Info Ideas Radio
 https://infoideas-zikoxweb2.radioca.st/stream;.mp3
+#EXTINF:-1,Info Ideas Radio
+https://infoideas-zikoxweb2.radioca.st/stream.mp3
 #EXTINF:-1,Inner FM Radio
 https://23093.live.streamtheworld.com/3NRAAC.aac
 #EXTINF:-1,INOLBIDABLE STEREO
@@ -4930,9 +4904,9 @@ https://26153.live.streamtheworld.com/XEJP_FMAAC.aac
 #EXTINF:-1,JT Radio
 https://das-edge63-live365-dal03.cdnstream.com/a47781
 #EXTINF:-1,Jukebox - Nonstop Music Radio
-https://kreuzbergswiss.spcast.eu/stream?time=1793131104
-#EXTINF:-1,Jukebox - Nonstop Music Radio
 https://kreuzbergswiss.spcast.eu/stream
+#EXTINF:-1,Jukebox - Nonstop Music Radio
+https://kreuzbergswiss.spcast.eu/stream?time=1793131104
 #EXTINF:-1,Jukebox 92.7 WEPQ Internet Radio
 https://das-edge93-live365-dal05.cdnstream.com/a37933
 #EXTINF:-1,Jukebox 92.7 WEPQ-LP Internet Radio
@@ -5083,8 +5057,6 @@ http://178.32.4.127:9040/stream
 https://klassikr.streamabc.net/klassikr-klassikdrea-mp3-192-6870736?sABC=6nr10nsn%230%23n3589p6q0n5n362800o4r6s62q509rpq%23zlghare&aw_0_1st.playerid=mytuner&amsparams=playerid:mytuner;skey:1793133306
 #EXTINF:-1,KLOU 103.3 - STLs Best Variety of the 70s, 80s & 90s
 https://stream.revma.ihrhls.com/zc3463?n=4478fe6cf8f690c35255
-#EXTINF:-1,KMCM - Gold 97
-https://ais-sa1.streamon.fm/7200_48k.aac
 #EXTINF:-1,KMCP - McPherson, Kansas
 http://us7.maindigitalstream.com/2072/?pl=vlc&c=98.9%20KMCP?n=4b6fe9c929f2f059235a
 #EXTINF:-1,KMHL
@@ -5178,9 +5150,9 @@ https://s3.radio.co/s2008e0ad8/listen
 #EXTINF:-1,KSJD Dryland Community Radio
 https://war.streamguys1.com:8435/
 #EXTINF:-1,KSWV Radio Shockwave
-https://das-edge16-live365-dal02.cdnstream.com/a18161
-#EXTINF:-1,KSWV Radio Shockwave
 https://das-edge15-live365-dal02.cdnstream.com/a18161
+#EXTINF:-1,KSWV Radio Shockwave
+https://das-edge16-live365-dal02.cdnstream.com/a18161
 #EXTINF:-1,KTC Groovy Greetings Radio
 https://ktcgroovygreetings.stream.laut.fm/ktcgroovygreetings
 #EXTINF:-1,KTEQ
@@ -5202,9 +5174,9 @@ https://provisioning.streamtheworld.com/pls/KTUCAMAAC.pls?n=23e18736d625a35c4553
 #EXTINF:-1,kulthitRADIO in NRW
 https://edge71.streamonkey.net/koelschradio-live
 #EXTINF:-1,Kultradio24
-https://kultradio24.stream.laut.fm/kultradio24?t302=2026-09-16_05-19-56&uuid=ea9a3c99-05cb-c495-1be4-a446fb1a28f0
-#EXTINF:-1,Kultradio24
 https://kultradio24.stream.laut.fm/kultradio24
+#EXTINF:-1,Kultradio24
+https://kultradio24.stream.laut.fm/kultradio24?t302=2026-09-16_05-19-56&uuid=ea9a3c99-05cb-c495-1be4-a446fb1a28f0
 #EXTINF:-1,Kurzemes Radio
 http://31.170.16.6:8000/
 #EXTINF:-1,KUVR Radio
@@ -5218,9 +5190,9 @@ http://dc1.serverse.com:7294/stream
 #EXTINF:-1,KVMA Magic 102.9 Shreveport, LA
 https://provisioning.streamtheworld.com/pls/KVMAFMAAC.pls?n=5af33be6f54e1885c58f
 #EXTINF:-1,KX Classics
-https://mcp-1.streampanel.nl:8020/kxclassics_mp3?n=c842ba0a59d0d764198d
-#EXTINF:-1,KX Classics
 https://mcp-1.streampanel.nl:8020/kxclassics_mp3
+#EXTINF:-1,KX Classics
+https://mcp-1.streampanel.nl:8020/kxclassics_mp3?n=c842ba0a59d0d764198d
 #EXTINF:-1,KYBN Radio 98.10 FM
 https://radio.streemlion.com:2265/stream
 #EXTINF:-1,KYZ 96.6 Radio
@@ -5242,11 +5214,11 @@ https://s2.mexside.net/8024/stream
 #EXTINF:-1,La Bandida - Saucillo Radio
 http://janus.shoutca.st:9275/
 #EXTINF:-1,La Bestia Grupera Radio
-https://ss1.audiorama.com.mx:6664/stream
+https://ss1.audiorama.com.mx:6604/stream
 #EXTINF:-1,La Bestia Grupera Radio
 https://ss1.audiorama.com.mx:6624/stream
 #EXTINF:-1,La Bestia Grupera Radio
-https://ss1.audiorama.com.mx:6604/stream
+https://ss1.audiorama.com.mx:6664/stream
 #EXTINF:-1,La Bonita X101
 https://kathy.torontocast.com:4910/stream?n=693345da3609ab095a72
 #EXTINF:-1,La Bonita X101 Radio
@@ -5309,10 +5281,10 @@ https://s5.mexside.net:8018/stream
 https://tupanel.info:8018/stream
 #EXTINF:-1,La Ochentera 91.9 FM Radio
 https://tupanel.info/stream/emisora919fm
-#EXTINF:-1,LA OCTAVA (Ciudad de México) - 88.1 FM - XHRED-FM - Grupo Radio Centro - Ciudad de México
-https://27063.live.streamtheworld.com/XERED_AM_SC
 #EXTINF:-1,La Octava (Ciudad de México) - 88.1 FM - XHRED-FM - Grupo Radio Centro - Ciudad de México
 http://26283.live.streamtheworld.com/XERED_AMAAC.aac
+#EXTINF:-1,LA OCTAVA (Ciudad de México) - 88.1 FM - XHRED-FM - Grupo Radio Centro - Ciudad de México
+https://27063.live.streamtheworld.com/XERED_AM_SC
 #EXTINF:-1,LA OCTAVA (Guadalajara) - 700 AM - XEDKR-AM - Grupo Radio Centro - Guadalajara, JC
 https://27063.live.streamtheworld.com/XEDKR_AM_SC
 #EXTINF:-1,LA OCTAVA Ciudad de México - 88.1 FM - XHRED-FM - Grupo Radio Centro - Ciudad de México
@@ -5428,9 +5400,9 @@ https://lbizaman-lbnet2.radioca.st/stream
 #EXTINF:-1,LDC
 http://185.53.58.147:8000/aac1
 #EXTINF:-1,LDC Radio
-https://stream.ldcradio.co.uk/radio/8000/aac1
-#EXTINF:-1,LDC Radio
 https://securestreams6.autopo.st:2445/mp3
+#EXTINF:-1,LDC Radio
+https://stream.ldcradio.co.uk/radio/8000/aac1
 #EXTINF:-1,Le Meilleur de Nostalgie Radio
 https://stream.rcs.revma.com/r9gvhg43ehuvv
 #EXTINF:-1,Leeuwarderpiraten van toen Radio
@@ -5532,9 +5504,9 @@ http://love.stream.laut.fm/love
 #EXTINF:-1,LOVE 105 FM Radio
 https://26193.live.streamtheworld.com/WGVXFMAAC.aac
 #EXTINF:-1,Love 80's - DAB
-https://stream.rcs.revma.com/ryvqbe71z33vv
-#EXTINF:-1,Love 80's - DAB
 https://stream.rcs.revma.com/f498pgutna3vv
+#EXTINF:-1,Love 80's - DAB
+https://stream.rcs.revma.com/ryvqbe71z33vv
 #EXTINF:-1,LOVE 90s
 http://c6.auracast.net:8090/radio.mp3/stream/1
 #EXTINF:-1,Love 90s
@@ -5569,10 +5541,10 @@ https://us3new.listen2myradio.com:2199/listen.php?port=8325&amptype=s2&ampmount=
 https://lovetime.stream.laut.fm/lovetime
 #EXTINF:-1,LoveWord Radio Expansion RBSW 3
 https://loveworldradio-rbsw3.stream.laut.fm/loveworldradio-rbsw3?t302=2026-10-27_21-25-04&uuid=979c095f-a42a-fb48-c734-0fe784e07ddb
-#EXTINF:-1,LRadio
-https://stm21.voxhd.com.br:11828/stream
 #EXTINF:-1,Lradio
 https://listen.radioking.com/radio/267025/stream/312298
+#EXTINF:-1,LRadio
+https://stm21.voxhd.com.br:11828/stream
 #EXTINF:-1,LRT 80er
 https://liferadio-tirol.streamabc.net/43-80s-mp3-192-9909388?sABC=6nr10po6%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793133750
 #EXTINF:-1,LRT 90er
@@ -5778,9 +5750,9 @@ https://stream.votreradiosurlenet.eu/maxlaradio.mp3?n=77e626c2923d0a9a8f54
 #EXTINF:-1,MaXX Radio!
 https://my.radiolize.com/radio/8020/radio.mp3
 #EXTINF:-1,MBC Radio Maurice
-https://radio.mbconline.xyz/hls/radiomaurice.m3u8?n=36c53b5c4bbb42ee0dd8
-#EXTINF:-1,MBC Radio Maurice
 https://radio.mbconline.xyz/hls/radiomaurice.m3u8
+#EXTINF:-1,MBC Radio Maurice
+https://radio.mbconline.xyz/hls/radiomaurice.m3u8?n=36c53b5c4bbb42ee0dd8
 #EXTINF:-1,MBC Taal FM
 https://radio.mbconline.xyz/hls/tallfm.m3u8?n=f6764393858c62e7123b
 #EXTINF:-1,MBC Taal FM Radio
@@ -5814,9 +5786,9 @@ https://stream1.hippynet.co.uk:8009/stream
 #EXTINF:-1,Medina FM Nostalgie (128 kbps)
 https://medinanachat.ice.infomaniak.ch/medinanachat-128.mp3
 #EXTINF:-1,Mediterrani FM Barcelona
-https://listen1.myradio24.com/37511?n=d737ca6f8b7f97695db6
-#EXTINF:-1,Mediterrani FM Barcelona
 https://listen1.myradio24.com/37511
+#EXTINF:-1,Mediterrani FM Barcelona
+https://listen1.myradio24.com/37511?n=d737ca6f8b7f97695db6
 #EXTINF:-1,Mega 105.9
 https://streamdb4web.securenetsystems.net/v5/index.cfm?stationCallSign=MEGA105
 #EXTINF:-1,MEGA 80s
@@ -5930,9 +5902,9 @@ http://uk7.internet-radio.com:8040/stream
 #EXTINF:-1,Meridional Radio
 https://sonic.nnw.cl/8028/stream
 #EXTINF:-1,Merseyland Alternative Radio
-http://centova2.whsh4u.com:9209/stream?n=0b37c864a0d9dd6f9eea
-#EXTINF:-1,Merseyland Alternative Radio
 http://157.90.35.96:8006/stream
+#EXTINF:-1,Merseyland Alternative Radio
+http://centova2.whsh4u.com:9209/stream?n=0b37c864a0d9dd6f9eea
 #EXTINF:-1,Metal Radio BOB!
 https://regiocast.streamabc.net/regc-radiobobmetal3070164-aacplus-64-5587302?sABC=6nr10ns4%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793133300
 #EXTINF:-1,Metal Station
@@ -6004,9 +5976,9 @@ http://miniradio.stream.laut.fm/miniradio?uuid=f733f049-2975-a0d9-4f94-cc941f12c
 #EXTINF:-1,Minradio - HIT
 http://11429.cloudrad.io:9162/live
 #EXTINF:-1,Miradio Clasicos
-http://149.56.241.149:8078/;
-#EXTINF:-1,Miradio Clasicos
 http://149.56.241.149:8078/
+#EXTINF:-1,Miradio Clasicos
+http://149.56.241.149:8078/;
 #EXTINF:-1,Miradio Clasicos
 http://149.56.241.149:8078/stream
 #EXTINF:-1,Miradio Clasicos radio
@@ -6132,9 +6104,9 @@ https://visual.shoutca.st/stream/multimpactos/radio.mp3
 #EXTINF:-1,Museumsradio AM 1476
 https://museum.streamserver24.com:8080/stream/1/
 #EXTINF:-1,MUSI-Q Radio
-https://lk.castnow.ru:8100/mykomon-192.mp3
-#EXTINF:-1,MUSI-Q Radio
 https://lk.castnow.ru:8100//mykomon-320.mp3
+#EXTINF:-1,MUSI-Q Radio
+https://lk.castnow.ru:8100/mykomon-192.mp3
 #EXTINF:-1,Music 100.9 FM Radio
 https://ice04.fluidstream.net/music1009.mp3
 #EXTINF:-1,Music 4 U
@@ -6202,9 +6174,9 @@ http://i4.streams.ovh:8059/stream?n=cd2a6e636a275762352d
 #EXTINF:-1,Müzeyyen Radio
 https://moondigitaledge.radyotvonline.net/muzeyyen/playlist.m3u8
 #EXTINF:-1,Muzirama Radio
-https://centova4.transmissaodigital.com:20087/stream
-#EXTINF:-1,Muzirama Radio
 http://centova4.transmissaodigital.com:8317/stream
+#EXTINF:-1,Muzirama Radio
+https://centova4.transmissaodigital.com:20087/stream
 #EXTINF:-1,MVS 102.5 CDMX - 102.5 FM - XHMVS-FM - MVS Radio - Ciudad de México
 https://26233.live.streamtheworld.com/XHMVSFMAAC.aac?n=bd52b18245afdfbaf463
 #EXTINF:-1,MVS Noticias - 102.5 FM - XHMVS-FM - MVS Radio - Ciudad de México
@@ -6268,9 +6240,9 @@ http://www.ndr.de/resources/metadaten/audio/m3u/ndr1radiomv.m3u?n=65599010ab3867
 #EXTINF:-1,NDR 1 Welle Nord
 http://www.ndr.de/resources/metadaten/audio/m3u/ndr1wellenord_ki.m3u?n=750281753e49977dc0e3
 #EXTINF:-1,NDR 2
-https://f121.rndfnk.com/ard/ndr/ndr2/niedersachsen/mp3/128/stream.mp3?cid=01FBQ2CWDYWJHGF4QAJ0SVV730&sid=3LIE91SoD7wEVoxFIAmkye3upJk&token=1EDnvgJ_hWLMzng1xkiRJYSSv4J_lhcN8ByOeA3M1x0&tvf=YG8c4KGQ4hhmMTIxLnJuZGZuay5jb20
-#EXTINF:-1,NDR 2
 https://d141.rndfnk.com/ard/ndr/ndr2/niedersachsen/mp3/128/stream.mp3?aggregator=web&cid=01FBQ2CWDYWJHGF4QAJ0SVV730&sid=3LIEH8OUGu4mZulnvyMxNm8Paqn&token=r0h2PWdWMiMfQUhdtMWRjoH56d1NYl21zcdFkogKD0U&tvf=CzEZ3bCQ4hhkMTQxLnJuZGZuay5jb20
+#EXTINF:-1,NDR 2
+https://f121.rndfnk.com/ard/ndr/ndr2/niedersachsen/mp3/128/stream.mp3?cid=01FBQ2CWDYWJHGF4QAJ0SVV730&sid=3LIE91SoD7wEVoxFIAmkye3upJk&token=1EDnvgJ_hWLMzng1xkiRJYSSv4J_lhcN8ByOeA3M1x0&tvf=YG8c4KGQ4hhmMTIxLnJuZGZuay5jb20
 #EXTINF:-1,NDR 90.3 FM
 https://f131.rndfnk.com/ard/ndr/ndr903/hamburg/mp3/128/stream.mp3?aggregator=web&cid=01FBQ1SVN9REY132ZYYX7WCR69&sid=3LIE5dTT6a648S8Mr2OAi7iHsao&token=G09lfnHw7VOPLTAD1DqDi_AxfuLiIFLKLb_E6M3yfvY&tvf=C-H4rZuQ4hhmMTMxLnJuZGZuay5jb20
 #EXTINF:-1,NDR Schlager
@@ -6318,9 +6290,9 @@ https://sonic.portalfoxmix.cl/8090/stream
 #EXTINF:-1,Nitro Radio
 https://stm6.xcast.com.br:10420/stream
 #EXTINF:-1,Nitty-Gritty Music Radio
-https://cast1.torontocast.com:1490/stream?n=9d38c065a8bebf8931ab
-#EXTINF:-1,Nitty-Gritty Music Radio
 https://cast1.torontocast.com:1405/stream
+#EXTINF:-1,Nitty-Gritty Music Radio
+https://cast1.torontocast.com:1490/stream?n=9d38c065a8bebf8931ab
 #EXTINF:-1,NixxFM Radio
 https://mediacp.shoutcastradio.nl:8002/NixxFM
 #EXTINF:-1,NLRadio69-live
@@ -6438,9 +6410,9 @@ https://streaming.nrjaudio.fm/ouhmnyapu6pb
 #EXTINF:-1,Nostalgie Radio - Pop Rock 80s
 https://edge59.streamonkey.net/nostalgie-live?aggregator=nostalgieradiode
 #EXTINF:-1,Nostalgie Radio Germany
-https://edge68.streamonkey.net/nostalgie-live/stream/mp3?aggregator=nostalgieradiode
-#EXTINF:-1,Nostalgie Radio Germany
 https://edge63.streamonkey.net/nostalgie-live/stream/mp3?aggregator=nostalgieradiode
+#EXTINF:-1,Nostalgie Radio Germany
+https://edge68.streamonkey.net/nostalgie-live/stream/mp3?aggregator=nostalgieradiode
 #EXTINF:-1,Nostalgie Radio Show
 http://opportunity.shoutca.st:8175/stream
 #EXTINF:-1,Nostalgie Rock
@@ -6464,9 +6436,9 @@ https://streaming.nrjaudio.fm/oua8pgw2dqao?
 #EXTINF:-1,Nostalgie Vlaanderen
 https://25653.live.streamtheworld.com/NOSTALGIEWHATAFEELING_SC
 #EXTINF:-1,Nostalji Keyif Radyo
-https://yayin5.radyohizmeti.com:10795/stream.mp3
-#EXTINF:-1,Nostalji Keyif Radyo
 https://yayin5.radyohizmeti.com:10795/;stream.mp3
+#EXTINF:-1,Nostalji Keyif Radyo
+https://yayin5.radyohizmeti.com:10795/stream.mp3
 #EXTINF:-1,Nosztalgia Star
 http://65.108.98.93:8054/stream
 #EXTINF:-1,Noticias MVS Mexicali - 1120 AM - XEMX-AM - MVS Radio - Mexicali, Baja California
@@ -6498,9 +6470,9 @@ https://broadcast.airwaven.com/radio/8000/radio.mp3
 #EXTINF:-1,NPO Radio 2
 https://icecast.omroep.nl/radio2-bb-mp3
 #EXTINF:-1,NPO Radio 5
-https://icecast.omroep.nl/radio5-sb-mp3
-#EXTINF:-1,NPO Radio 5
 https://icecast.omroep.nl/radio5-bb-mp3
+#EXTINF:-1,NPO Radio 5
+https://icecast.omroep.nl/radio5-sb-mp3
 #EXTINF:-1,NRG Gold Radio
 https://live.nrgplay.com/stream/gold
 #EXTINF:-1,NRG.DJ radio
@@ -6596,9 +6568,9 @@ http://server-10.stream-server.nl:8140/?n=5be3c5472b338def55e9
 #EXTINF:-1,Old Radio
 https://sounder.ovh:8270/live.mp3
 #EXTINF:-1,Old Time Radio USA
-https://ais-sa3.cdnstream1.com/2607_128.mp3?n=4421dc6df0d28cb44977
-#EXTINF:-1,Old Time Radio USA
 https://ais-sa3.cdnstream1.com/2607_128.mp3
+#EXTINF:-1,Old Time Radio USA
+https://ais-sa3.cdnstream1.com/2607_128.mp3?n=4421dc6df0d28cb44977
 #EXTINF:-1,Old Time Tales Channel
 https://kea.cdnstream.com/1893_128
 #EXTINF:-1,OLDIE ANTENNE
@@ -6635,8 +6607,6 @@ http://rs4.stream24.net/oldie-welle.mp3?n=17b229fadd7bd10336d5
 https://oldie-street.stream.laut.fm/oldie-street
 #EXTINF:-1,oldie-welle-Ingolstadt
 https://funkhaus-ingolstadt.stream24.net/oldie-welle-ingolstadt.mp3?n=f1576be436cbee5830a1
-#EXTINF:-1,oldie24fm
-http://oldie24fm.stream.laut.fm/oldie24fm
 #EXTINF:-1,Oldiecharts Radio
 https://oldiecharts.stream.laut.fm/oldiecharts
 #EXTINF:-1,Oldiefans.ch
@@ -6688,9 +6658,9 @@ https://radio.streemlion.com:2570/stream
 #EXTINF:-1,Oldies Paradise.com Toronto, ON
 http://www.oldiesparadise.com:8000/stream.mp3?n=938724cd53529c5e7fa6
 #EXTINF:-1,Oldies Radio
-https://oldies.stream.laut.fm/oldies
-#EXTINF:-1,Oldies Radio
 http://janus.shoutca.st:8259/
+#EXTINF:-1,Oldies Radio
+https://oldies.stream.laut.fm/oldies
 #EXTINF:-1,Oldies Radio Grafenwöhr
 https://radio-grafenwoehr-oldies.stream.laut.fm/radio-grafenwoehr-oldies?t302=2026-10-27_21-43-44&uuid=e95389be-f627-ec30-3f28-f7ec55dfb316
 #EXTINF:-1,Oldies Radio Station UK
@@ -6774,27 +6744,27 @@ https://orf-live-ktn.mdn.ors.at/out/u/ktn/q4a/manifest.m3u8
 #EXTINF:-1,ORF Radio Kärnten
 https://orf-live.ors-shoutcast.at/ktn-q1a
 #EXTINF:-1,ORF Radio Niederoesterreich
-https://orf-live.ors-shoutcast.at/noe-q2a
-#EXTINF:-1,ORF Radio Niederoesterreich
 https://orf-live.ors-shoutcast.at/noe-q1a
+#EXTINF:-1,ORF Radio Niederoesterreich
+https://orf-live.ors-shoutcast.at/noe-q2a
 #EXTINF:-1,ORF Radio Oberoesterreich
 https://orf-live.ors-shoutcast.at/ooe-q1a
 #EXTINF:-1,ORF Radio Salzburg
-https://orf-live.ors-shoutcast.at/sbg-q2a
-#EXTINF:-1,ORF Radio Salzburg
 https://orf-live.ors-shoutcast.at:443/sbg-q1a
+#EXTINF:-1,ORF Radio Salzburg
+https://orf-live.ors-shoutcast.at/sbg-q2a
 #EXTINF:-1,ORF Radio Slovenci
 https://orf-live.ors-shoutcast.at/slo-q1a
 #EXTINF:-1,ORF Radio Steiermark
 https://orf-live.ors-shoutcast.at/stm-q1a
 #EXTINF:-1,ORF Radio Tirol
-https://orf-live.ors-shoutcast.at/tir-q1a
-#EXTINF:-1,ORF Radio Tirol
 https://orf-live.ors-shoutcast.at:443/tir-q2a
-#EXTINF:-1,ORF Radio Vorarlberg
-https://orf-live.ors-shoutcast.at/vbg-q2a
+#EXTINF:-1,ORF Radio Tirol
+https://orf-live.ors-shoutcast.at/tir-q1a
 #EXTINF:-1,ORF Radio Vorarlberg
 https://orf-live.ors-shoutcast.at/vbg-q1a
+#EXTINF:-1,ORF Radio Vorarlberg
+https://orf-live.ors-shoutcast.at/vbg-q2a
 #EXTINF:-1,ORF Radio Wien
 https://orf-live.ors-shoutcast.at/wie-q1a
 #EXTINF:-1,ORF Wien
@@ -6928,9 +6898,9 @@ https://s21.myradiostream.com:7316/listen.mp3?nocache=1793132761
 #EXTINF:-1,Phönix Power Radio
 https://stream.phoenix-power-radio.net:8002/listen.mp3
 #EXTINF:-1,Phuket Live Radio 89.5
-https://4118.radio4.thzhost.com/stream.mp3
-#EXTINF:-1,Phuket Live Radio 89.5
 https://4118.radio4.thzhost.com/;stream.mp3
+#EXTINF:-1,Phuket Live Radio 89.5
+https://4118.radio4.thzhost.com/stream.mp3
 #EXTINF:-1,Pi2 Radio
 https://pi2.stream.laut.fm/pi2?t302=2026-10-27_21-25-53&uuid=d45121a5-2ce6-7d5b-eaa1-bf8c344f8700
 #EXTINF:-1,Pineapple Juice Radio
@@ -7336,9 +7306,9 @@ http://c4.auracast.net:8050/stream?n=6f7aac55296197379c85
 #EXTINF:-1,Radio 1.FM Amsterdam Trance
 https://strmreg.1.fm/atr_mobile_mp3
 #EXTINF:-1,Radio 10
-https://25253.live.streamtheworld.com/RADIO10.mp3
-#EXTINF:-1,Radio 10
 https://22533.live.streamtheworld.com/RADIO10.mp3
+#EXTINF:-1,Radio 10
+https://25253.live.streamtheworld.com/RADIO10.mp3
 #EXTINF:-1,Radio 10 80’s Hits
 https://29003.live.streamtheworld.com/TLPSTR20.mp3
 #EXTINF:-1,Radio 10 90’s Hits
@@ -7366,9 +7336,9 @@ https://icy.unitedradio.it/105Dance90.mp3
 #EXTINF:-1,Radio 105 Nineties
 https://nineties-radio105network.radioca.st/
 #EXTINF:-1,Radio 105 Retro
-https://retro-radio105network.radioca.st/;
-#EXTINF:-1,Radio 105 Retro
 https://retro-radio105network.radioca.st/
+#EXTINF:-1,Radio 105 Retro
+https://retro-radio105network.radioca.st/;
 #EXTINF:-1,Radio 105 Sixties
 https://sixties-radio105network.radioca.st/
 #EXTINF:-1,Radio 1506
@@ -7386,59 +7356,59 @@ http://159.69.217.78:8000/
 #EXTINF:-1,Radio 21
 https://radio21.streamabc.net/radio21-aurich-mp3-192-3966860?sABC=6nr10208%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793131016
 #EXTINF:-1,Radio 21
-https://radio21.streamabc.net/radio21-hannover-mp3-192-3735655?sABC=6nr1022o%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793131051
-#EXTINF:-1,Radio 21
-https://radio21.streamabc.net/radio21-hamburg-mp3-192-8894776
-#EXTINF:-1,Radio 21
-https://radio21.streamabc.net/radio21-holzminden-mp3-192-7721041?sABC=6nr102qp%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793131228
-#EXTINF:-1,Radio 21
-https://radio21.streamabc.net/radio21-nordhorn-mp3-192-5702770
-#EXTINF:-1,Radio 21
-https://radio21.streamabc.net/radio21-heidekreis-mp3-192-5870836?sABC=6nr1044r%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793131598
-#EXTINF:-1,Radio 21
-https://radio21.streamabc.net/radio21-goettingen-mp3-192-6431680?sABC=6nr10450%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793131600
-#EXTINF:-1,Radio 21
-https://radio21.streamabc.net/radio21-lingen-mp3-192-2323908?sABC=6nr10455%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793131605
-#EXTINF:-1,Radio 21
-https://radio21.streamabc.net/radio21-hameln-mp3-192-8091263?sABC=6nr1045q%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793131613
-#EXTINF:-1,Radio 21
 https://radio21.streamabc.net/radio21-braunschweig-mp3-192-2827303?sABC=6nr10465%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793131621
-#EXTINF:-1,Radio 21
-https://radio21.streamabc.net/radio21-kiel-mp3-192-9260215
-#EXTINF:-1,Radio 21
-https://radio21.streamabc.net/radio21-celle-mp3-192-6305373?sABC=6nr1047q%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793131645
-#EXTINF:-1,Radio 21
-https://radio21.streamabc.net/radio21-oldenburg-mp3-192-2590365?sABC=6nr104qo%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793131739
-#EXTINF:-1,Radio 21
-https://radio21.streamabc.net/radio21-heide-mp3-192-1351273
-#EXTINF:-1,Radio 21
-https://radio21.streamabc.net/radio21-goslar-mp3-192-7394452?sABC=6nr10588%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793131912
-#EXTINF:-1,Radio 21
-https://radio21.streamabc.net/radio21-luebeck-mp3-192-6433866
-#EXTINF:-1,Radio 21
-https://radio21.streamabc.net/radio21-helmstedt-mp3-192-8898776?sABC=6nr10613%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793132051
-#EXTINF:-1,Radio 21
-https://radio21.streamabc.net/radio21-leer-mp3-192-7254806?sABC=6nr1064s%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793132111
-#EXTINF:-1,Radio 21
-https://radio21.streamabc.net/radio21-stade-mp3-192-9054039?sABC=6nr106q4%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793132244
-#EXTINF:-1,Radio 21
-https://radio21.streamabc.net/radio21-cuxhaven-mp3-192-3816022?sABC=6nr106q4%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793132244
-#EXTINF:-1,Radio 21
-https://radio21.streamabc.net/radio21-wilhelmshaven-mp3-192-4130986?sABC=6nr10729%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793132329
-#EXTINF:-1,Radio 21
-https://radio21.streamabc.net/radio21-lueneburg-mp3-192-6669269?sABC=6nr1073n%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793132346
 #EXTINF:-1,Radio 21
 https://radio21.streamabc.net/radio21-buxtehude-mp3-192-4403353?sABC=6nr10755%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793132373
 #EXTINF:-1,Radio 21
-https://radio21.streamabc.net/radio21-wolfsburg-mp3-192-6556813?sABC=6nr107q3%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793132499
+https://radio21.streamabc.net/radio21-celle-mp3-192-6305373?sABC=6nr1047q%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793131645
+#EXTINF:-1,Radio 21
+https://radio21.streamabc.net/radio21-cuxhaven-mp3-192-3816022?sABC=6nr106q4%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793132244
+#EXTINF:-1,Radio 21
+https://radio21.streamabc.net/radio21-goettingen-mp3-192-6431680?sABC=6nr10450%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793131600
+#EXTINF:-1,Radio 21
+https://radio21.streamabc.net/radio21-goslar-mp3-192-7394452?sABC=6nr10588%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793131912
+#EXTINF:-1,Radio 21
+https://radio21.streamabc.net/radio21-hamburg-mp3-192-8894776
+#EXTINF:-1,Radio 21
+https://radio21.streamabc.net/radio21-hameln-mp3-192-8091263?sABC=6nr1045q%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793131613
+#EXTINF:-1,Radio 21
+https://radio21.streamabc.net/radio21-hannover-mp3-192-3735655
+#EXTINF:-1,Radio 21
+https://radio21.streamabc.net/radio21-hannover-mp3-192-3735655?sABC=6nr1022o%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793131051
+#EXTINF:-1,Radio 21
+https://radio21.streamabc.net/radio21-heide-mp3-192-1351273
+#EXTINF:-1,Radio 21
+https://radio21.streamabc.net/radio21-heidekreis-mp3-192-5870836?sABC=6nr1044r%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793131598
+#EXTINF:-1,Radio 21
+https://radio21.streamabc.net/radio21-helmstedt-mp3-192-8898776?sABC=6nr10613%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793132051
 #EXTINF:-1,Radio 21
 https://radio21.streamabc.net/radio21-hildesheim-mp3-192-6174885?sABC=6nr107s0%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793132528
+#EXTINF:-1,Radio 21
+https://radio21.streamabc.net/radio21-holzminden-mp3-192-7721041?sABC=6nr102qp%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793131228
+#EXTINF:-1,Radio 21
+https://radio21.streamabc.net/radio21-kiel-mp3-192-9260215
+#EXTINF:-1,Radio 21
+https://radio21.streamabc.net/radio21-leer-mp3-192-7254806?sABC=6nr1064s%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793132111
+#EXTINF:-1,Radio 21
+https://radio21.streamabc.net/radio21-lingen-mp3-192-2323908?sABC=6nr10455%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793131605
+#EXTINF:-1,Radio 21
+https://radio21.streamabc.net/radio21-luebeck-mp3-192-6433866
+#EXTINF:-1,Radio 21
+https://radio21.streamabc.net/radio21-lueneburg-mp3-192-6669269?sABC=6nr1073n%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793132346
+#EXTINF:-1,Radio 21
+https://radio21.streamabc.net/radio21-nordhorn-mp3-192-5702770
+#EXTINF:-1,Radio 21
+https://radio21.streamabc.net/radio21-oldenburg-mp3-192-2590365?sABC=6nr104qo%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793131739
+#EXTINF:-1,Radio 21
+https://radio21.streamabc.net/radio21-stade-mp3-192-9054039?sABC=6nr106q4%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793132244
 #EXTINF:-1,Radio 21
 https://radio21.streamabc.net/radio21-uelzen-mp3-192-9452201?sABC=6nr1083n%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793132602
 #EXTINF:-1,Radio 21
 https://radio21.streamabc.net/radio21-walsrode-mp3-192-5697865?sABC=6nr108nr%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793132718
 #EXTINF:-1,Radio 21
-https://radio21.streamabc.net/radio21-hannover-mp3-192-3735655
+https://radio21.streamabc.net/radio21-wilhelmshaven-mp3-192-4130986?sABC=6nr10729%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793132329
+#EXTINF:-1,Radio 21
+https://radio21.streamabc.net/radio21-wolfsburg-mp3-192-6556813?sABC=6nr107q3%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793132499
 #EXTINF:-1,Radio 21 - landesweit DAB
 https://radio21.streamabc.net/radio21-dab-mp3-192-8783277?sABC=6nr103qr%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793131486
 #EXTINF:-1,Radio 21 - NRW
@@ -7468,9 +7438,9 @@ https://33smr2.stream.laut.fm/33smr2
 #EXTINF:-1,Radio 45
 https://streaming.943.se/radio45
 #EXTINF:-1,Radio 5
-https://streamer.out.gr:7002/?n=43b1da32a08b3c31bf2c
-#EXTINF:-1,Radio 5
 https://liveradio.co.il:8070/
+#EXTINF:-1,Radio 5
+https://streamer.out.gr:7002/?n=43b1da32a08b3c31bf2c
 #EXTINF:-1,Radio 504 HN
 https://sonicpanel.us/8054/stream
 #EXTINF:-1,Radio 51 melody
@@ -7482,9 +7452,9 @@ https://29043.live.streamtheworld.com/TLPSTR08.mp3
 #EXTINF:-1,Radio 538 Greatest Hits
 https://29093.live.streamtheworld.com/TLPSTR08.mp3
 #EXTINF:-1,Radio 567 - XRN Australia
-https://us01.xrn.com.au/listen/r567/R567Sd?n=7af8c867506a9930354d
-#EXTINF:-1,Radio 567 - XRN Australia
 https://us01.xrn.com.au/listen/r567/R567Sd
+#EXTINF:-1,Radio 567 - XRN Australia
+https://us01.xrn.com.au/listen/r567/R567Sd?n=7af8c867506a9930354d
 #EXTINF:-1,Radio 5MU
 https://18193.live.streamtheworld.com/MUR_5MU.mp3
 #EXTINF:-1,RADIO 620 - 620 AM - XENK-AM - Cadena RASA - Ciudad de México
@@ -7600,9 +7570,9 @@ https://unlimited4-us.dps.live/agricultura/gotardis/audio/now/livestream1.m3u8
 #EXTINF:-1,Radio Agustina
 https://sonic-us.arkeo.cl/8020/stream
 #EXTINF:-1,Radio Alam Seni FM
-http://s1.cmesolution.my:6178/stream.mp3
-#EXTINF:-1,Radio Alam Seni FM
 http://s1.cmesolution.my:6178/;stream.mp3
+#EXTINF:-1,Radio Alam Seni FM
+http://s1.cmesolution.my:6178/stream.mp3
 #EXTINF:-1,Radio Aléo
 https://manager8.streamradio.fr:2800/?type=http&nocache=1703080981
 #EXTINF:-1,RADIO ALEX FM 90'S
@@ -7704,9 +7674,9 @@ https://mpc1.mediacp.eu/stream/radioatlantis
 #EXTINF:-1,Radio ATTL
 https://radio-attl.stream.laut.fm/radio-attl
 #EXTINF:-1,Radio Augusta International
-https://ecmanager4.pro-fhi.net:2660/?type=http&ampnocache=1660069410
-#EXTINF:-1,Radio Augusta International
 https://ecmanager4.pro-fhi.net:2250/stream
+#EXTINF:-1,Radio Augusta International
+https://ecmanager4.pro-fhi.net:2660/?type=http&ampnocache=1660069410
 #EXTINF:-1,Radio Aurélius retrô
 http://server10.srvsh.com.br:6860/
 #EXTINF:-1,Radio Aviva
@@ -7844,9 +7814,9 @@ https://rnrw.stream48.radiohost.de/rnrw-deinoldieradio_mp3-192?ar-distributor=ff
 #EXTINF:-1,Radio Bochum - Oldies
 http://rnrw.stream16.radiohost.de/rnrw-deinoldieradio_mp3-192?addradio&sid=0140&upd-meta&upd-scheme=http&_art=dD0xNzkzMDgwNjU1JmQ9OTMxMTdjNDgwZDgwNDBhMGQyNmI
 #EXTINF:-1,Radio Bohemia
-https://audio.streaminghd.cl:2000/stream/bohemia-memoria-eterna/stream.mp3
-#EXTINF:-1,Radio Bohemia
 https://audio.streaminghd.cl:2000/stream/bohemia-memoria-eterna/;stream.mp3
+#EXTINF:-1,Radio Bohemia
+https://audio.streaminghd.cl:2000/stream/bohemia-memoria-eterna/stream.mp3
 #EXTINF:-1,Radio Bonn - 80er Radio
 https://rnrw.stream34.radiohost.de/rnrw-dein80er_mp3-192?ar-distributor=f0e3&sid=0143&kombi=RKK&upd-meta&upd-scheme=https&ref=f0e3&amsparams=f0e3&_art=dD0xNzkzMTM0MzcxJmQ9NjAzNTJhZjU0YjhhNWRjNTUzNmU
 #EXTINF:-1,Radio Bonn - 90er Radio
@@ -8035,8 +8005,6 @@ https://sonic1.transmissaodigital.com:7010/
 https://radio.radiocitydenhaag.nl:8117/stream
 #EXTINF:-1,Radio Clan
 https://radio-clan.stream.laut.fm/radio-clan?t302=2026-10-27_20-57-48&uuid=94337cbc-a3a0-479c-e703-57c81e0b0cef
-#EXTINF:-1,Radio Claridad 1080 AM
-https://01.solumedia.com.ar:7253/stream
 #EXTINF:-1,Radio Claridad 1080 AM radio
 http://01.solumedia.com.ar:7253/stream
 #EXTINF:-1,Radio Clarisima Chile
@@ -8122,9 +8090,9 @@ https://prod-54-196-95-124.amperwave.net/wvradio-wxdcfmaac-ibc1?
 #EXTINF:-1,Radio Cool FM
 https://coolfmabuja969-atunwadigital.streamguys1.com/coolfmabuja969
 #EXTINF:-1,Radio Cool FM
-https://coolfmkano969-atunwadigital.streamguys1.com/coolfmkano969
-#EXTINF:-1,Radio Cool FM
 https://coolfmharcourt959-atunwadigital.streamguys1.com/coolfmharcourt959
+#EXTINF:-1,Radio Cool FM
+https://coolfmkano969-atunwadigital.streamguys1.com/coolfmkano969
 #EXTINF:-1,Radio Core de Roma
 https://sr14.inmystream.it/stream/corederoma
 #EXTINF:-1,Radio Coresi 80
@@ -8272,9 +8240,9 @@ https://www.streamingrv.com:8000/stream
 #EXTINF:-1,Radio DKL
 https://stream.rcs.revma.com/a10a84kyt4zuv
 #EXTINF:-1,Radio DKL
-https://stream.rcs.revma.com/wcrk7f9fkzzuv
-#EXTINF:-1,Radio DKL
 https://stream.rcs.revma.com/aguwyw7fkzzuv
+#EXTINF:-1,Radio DKL
+https://stream.rcs.revma.com/wcrk7f9fkzzuv
 #EXTINF:-1,Radio DKL Années 60&#x27;
 https://stream.rcs.revma.com/g0bebf19dhuvv
 #EXTINF:-1,Radio DKL Années 70&#x27;
@@ -8411,8 +8379,6 @@ https://everest.servercast.com.br:1525/stream
 https://servidor31-3.brlogic.com:8092/live
 #EXTINF:-1,Rádio Eu Sou Goiás
 https://live9.livemus.com.br:27374/stream
-#EXTINF:-1,Radio Euforija
-http://ec6.yesstreaming.net:1280/stream
 #EXTINF:-1,Radio Euro
 https://radioeuro.stream.laut.fm/radioeuro
 #EXTINF:-1,Radio Eurodance Classic
@@ -8488,9 +8454,9 @@ https://srv.webradiomanager.fr:1525/stream
 #EXTINF:-1,Radio Feten World
 https://radiofeten-world.stream.laut.fm/radiofeten-world
 #EXTINF:-1,Radio FFN - 80er
-https://ffn.stream15.radiohost.de/ffn-80er_mp3-192?ref=radio-browser%3Fn%3Dbdb5253acdc372795be6&upd-meta&upd-scheme=https&_art=dD0xNzkzMDgwNjY0JmQ9MzAxOTgxZmJmNWFhZTgwNDg5MjU
-#EXTINF:-1,Radio FFN - 80er
 https://ffn.stream04.radiohost.de/ffn-80er_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzkzMTM0MjUwJmQ9YTcxZTAwNTAwMGNkZjZiY2RkYWQ
+#EXTINF:-1,Radio FFN - 80er
+https://ffn.stream15.radiohost.de/ffn-80er_mp3-192?ref=radio-browser%3Fn%3Dbdb5253acdc372795be6&upd-meta&upd-scheme=https&_art=dD0xNzkzMDgwNjY0JmQ9MzAxOTgxZmJmNWFhZTgwNDg5MjU
 #EXTINF:-1,Radio FFN - Das Gelbe vom Ei
 https://ffn.stream04.radiohost.de/ffn-das_gelbe_vom_ei_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzkzMTMxODg5JmQ9NmVlZGUzZTRhY2YwOWNiZjczMDA
 #EXTINF:-1,Radio FFN - Gold
@@ -8570,9 +8536,9 @@ https://stream20.usastreams.com/8032/stream
 #EXTINF:-1,Radio Free Phoenix
 http://69.162.73.34:8124/stream
 #EXTINF:-1,Radio Frejus
-http://195.201.31.54:8000/stream
-#EXTINF:-1,Radio Frejus
 http://195.201.31.54:8000/
+#EXTINF:-1,Radio Frejus
+http://195.201.31.54:8000/stream
 #EXTINF:-1,Radio Frejus
 https://stream.radiofrejus.it/stream
 #EXTINF:-1,RADIO fresh80s
@@ -8588,13 +8554,13 @@ http://usa14.fastcast4u.com:8334/stream
 #EXTINF:-1,Radio Futura Sorso
 https://marinadisorso.radioca.st/stream.mp3
 #EXTINF:-1,Radio Futuro
-https://24373.live.streamtheworld.com/FUTURO_SC?dist=onlineradiobox
+https://24373.live.streamtheworld.com/FUTURO_SC
 #EXTINF:-1,Radio Futuro
-https://24413.live.streamtheworld.com/FUTUROAAC_SC
+https://24373.live.streamtheworld.com/FUTURO_SC?dist=onlineradiobox
 #EXTINF:-1,Radio Futuro
 https://24403.live.streamtheworld.com/FUTURO_SC
 #EXTINF:-1,Radio Futuro
-https://24373.live.streamtheworld.com/FUTURO_SC
+https://24413.live.streamtheworld.com/FUTUROAAC_SC
 #EXTINF:-1,Radio Fx Net
 http://asculta.radiofxnet.ro:8000/stream
 #EXTINF:-1,Rádio G6 / Rock,  80s 90s.
@@ -8612,9 +8578,9 @@ https://stunnel1.cyber-streaming.com:9114/;stream
 #EXTINF:-1,Radio Gamma
 https://stream5.xdevel.com/audio0s975943-762/stream/icecast.audio
 #EXTINF:-1,Radio Gävle
-http://kepler.shoutca.st:8271/stream
-#EXTINF:-1,Radio Gävle
 http://kepler.shoutca.st:8271/;stream
+#EXTINF:-1,Radio Gävle
+http://kepler.shoutca.st:8271/stream
 #EXTINF:-1,Radio Gcom Streaming
 https://spanel.gcomstreaming.com/8002/
 #EXTINF:-1,Radio Gcom Streaming
@@ -8639,10 +8605,10 @@ http://radiogold.live24.gr/radiogold?n=f40925c3362053ea67e6
 http://radiogold.live24.gr/radiogoldies?n=234e83073682eaf4c19b
 #EXTINF:-1,Radio Gold 96,9 FM
 http://80.86.106.110:8002/;
-#EXTINF:-1,Radio Golden Flash
-https://strw3.openstream.co/302?aw_0_1st.collectionid%3D7219%26stationId%3D7219%26publisherId%3D122%26k%3D1793131892
 #EXTINF:-1,Rádio Golden Flash
 https://stm18.stmsrv.com:13062/stream
+#EXTINF:-1,Radio Golden Flash
+https://strw3.openstream.co/302?aw_0_1st.collectionid%3D7219%26stationId%3D7219%26publisherId%3D122%26k%3D1793131892
 #EXTINF:-1,Radio Goldies
 https://s10.streamingcloud.online/stream/13664
 #EXTINF:-1,Radio Gompel
@@ -8660,9 +8626,9 @@ https://stream.radio.co/s560edbdb7/listen
 #EXTINF:-1,Radio Guaira FM 103.5
 https://cdn.streaming.com.py:7090/stream
 #EXTINF:-1,Radio Guanacaste
-https://radio43-rowrigos.radioca.st/.mp3
-#EXTINF:-1,Radio Guanacaste
 https://radio43-rowrigos.radioca.st/;.mp3
+#EXTINF:-1,Radio Guanacaste
+https://radio43-rowrigos.radioca.st/.mp3
 #EXTINF:-1,Rádio Guri WEB
 http://stm2.voxhd.com.br:8144/
 #EXTINF:-1,Radio Gütersloh 80er
@@ -8734,11 +8700,11 @@ https://shit-is-merda.stream.laut.fm/shit-is-merda
 #EXTINF:-1,Rádio Ibituruna FM
 https://5a2b083e9f360.streamlock.net/ibiturunafm/ibiturunafm.stream/playlist.m3u8
 #EXTINF:-1,Radio Imagina
+https://23243.live.streamtheworld.com/IMAGINA_SC
+#EXTINF:-1,Radio Imagina
 https://24403.live.streamtheworld.com/IMAGINA_SC
 #EXTINF:-1,Radio Imagina
 https://24453.live.streamtheworld.com/IMAGINAAAC_SC?csegid=12000
-#EXTINF:-1,Radio Imagina
-https://23243.live.streamtheworld.com/IMAGINA_SC
 #EXTINF:-1,Radio Imagina - Classic Hits from Chile
 https://26583.live.streamtheworld.com/IMAGINA_SC
 #EXTINF:-1,Radio Imagine
@@ -8880,9 +8846,9 @@ https://ssl-1.radiohost.pl:9772/stream
 #EXTINF:-1,Radio Kunterbunt
 https://radio-kunterbunt.stream.laut.fm/radio-kunterbunt?t302=2026-10-27_21-25-58&uuid=6c32eb56-a686-c576-55b2-99bc54854630
 #EXTINF:-1,Radio La Bestia Grupera
-https://ss1.audiorama.com.mx:6624/;stream
-#EXTINF:-1,Radio La Bestia Grupera
 https://ss1.audiorama.com.mx:6604/;stream
+#EXTINF:-1,Radio La Bestia Grupera
+https://ss1.audiorama.com.mx:6624/;stream
 #EXTINF:-1,Radio La Bestia Grupera
 https://ss1.audiorama.com.mx:6664/;stream
 #EXTINF:-1,Radio La Buona Musica
@@ -9014,9 +8980,9 @@ https://radio-marzling-on-air.stream.laut.fm/radio-marzling-on-air?t302=2026-10-
 #EXTINF:-1,Radio Mass Ica
 https://sonic6.servidor.stream/8046/;
 #EXTINF:-1,Radio Master
-https://nr12.newradio.it:8702/stream
-#EXTINF:-1,Radio Master
 http://198.27.127.246:7394/stream
+#EXTINF:-1,Radio Master
+https://nr12.newradio.it:8702/stream
 #EXTINF:-1,Radio Master l&#x27;Italiana
 https://nrf1.newradio.it:10386/stream
 #EXTINF:-1,Rádio Master Vision Anos 90
@@ -9032,9 +8998,9 @@ https://prod-44-203-50-103.amperwave.net/telesouth-wymxfmaac-imc1?
 #EXTINF:-1,Radio Máxima Digital
 https://mjwsdmsa.radioca.st/stream
 #EXTINF:-1,Radio Maxima FM
-https://maxradio.azuracast.com.es:8020/BOL.mp3
-#EXTINF:-1,Radio Maxima FM
 https://maxradio.azuracast.com.es:8020/AQP.mp3
+#EXTINF:-1,Radio Maxima FM
+https://maxradio.azuracast.com.es:8020/BOL.mp3
 #EXTINF:-1,RADIO MAXIMA FM
 https://maxradio.azuracast.com.es:8020/HUARAZ.mp3
 #EXTINF:-1,Rádio Máxima Goiânia
@@ -9044,9 +9010,9 @@ https://stream.radiomaximum.ee/stream
 #EXTINF:-1,Radio Mbox - Gold Hits
 https://panel.radiombox.pl/radio/8040/GoldHits320kbps
 #EXTINF:-1,Radio Meano
-https://meteomeano.stream.laut.fm/meteomeano?.mp3?n=82f5c3cefcc1851da4c9
-#EXTINF:-1,Radio Meano
 https://meteomeano.stream.laut.fm/meteomeano
+#EXTINF:-1,Radio Meano
+https://meteomeano.stream.laut.fm/meteomeano?.mp3?n=82f5c3cefcc1851da4c9
 #EXTINF:-1,Radio Med Oslo
 http://108.59.11.81:10107/stream
 #EXTINF:-1,Radio Mega-SunShine
@@ -9060,11 +9026,11 @@ https://stm8.voxhd.com.br:10428/stream
 #EXTINF:-1,Radio Melodie for Music
 https://stream.tramp-cast.ch/8028/stream
 #EXTINF:-1,Radio Melody
-https://chmedia.streamabc.net/79-rm-mp3-192-7754268?sABC=6nr101nn%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793130922
-#EXTINF:-1,Radio Melody
 http://178.32.146.187:6126/
 #EXTINF:-1,Radio Melody
 http://178.32.146.187:6126/;
+#EXTINF:-1,Radio Melody
+https://chmedia.streamabc.net/79-rm-mp3-192-7754268?sABC=6nr101nn%230%23n3589p6q0n5n362800o4r6s62q509rpq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793130922
 #EXTINF:-1,Radio Memoria
 https://pragustream.live:8050/radio.mp3/
 #EXTINF:-1,Radio Memoria
@@ -9088,13 +9054,13 @@ https://centova.hostingtico.com:7004/
 #EXTINF:-1,Radio Metropoli 1020 AM radio
 https://centova.hostingtico.com:7004/stream
 #EXTINF:-1,Radio Metropolis
-https://ssl.radiosnethosting.com/index.php?port=9460/;stream.mp3
-#EXTINF:-1,Radio Metropolis
 http://s1.radiosnethosting.com:9460/;stream.nsvu0026type=mp3
 #EXTINF:-1,Radio Metropolis
 http://s1.radiosnethosting.com:9460/stream&amptype=mp3
 #EXTINF:-1,Radio Metropolis
 http://s1.radiosnethosting.com:9460/stream&type=mp3
+#EXTINF:-1,Radio Metropolis
+https://ssl.radiosnethosting.com/index.php?port=9460/;stream.mp3
 #EXTINF:-1,Radio Metrópolis (Puno - Perú)
 https://virtual5.emisorasvirtuales.com:8260/live
 #EXTINF:-1,Radio Metropolis 105.3 FM radio
@@ -9111,10 +9077,10 @@ https://procyon.shoutca.st:2199/tunein/rmai.pls?n=2835e8e631b616064e5b
 https://stan319stream3.radioca.st/AAC
 #EXTINF:-1,Radio Mi Piaci
 http://nr6.newradio.it:9182/
-#EXTINF:-1,Radio MidtSjaelland
-http://player.radiomidt.dk/broadwave.mp3
 #EXTINF:-1,Radio Midtsjælland
 http://player.radiomidt.dk/
+#EXTINF:-1,Radio MidtSjaelland
+http://player.radiomidt.dk/broadwave.mp3
 #EXTINF:-1,RADIO MILLENIUM LIVE
 https://listen.radioking.com/radio/7027/stream/16292
 #EXTINF:-1,Radio Mirage - ItaloDance Channel
@@ -9144,9 +9110,9 @@ https://radiomonique918.radioca.st/stream
 #EXTINF:-1,RADIO MONIQUE 918
 https://radiomonique918.radioca.st/stream?n=b3a81e361da19621d164
 #EXTINF:-1,Radio Monique 963 Gold
-https://www.radiomonique.nl/winamp_RM_192.pls?n=f5cec72b05a3d74ebe6e
-#EXTINF:-1,Radio Monique 963 Gold
 https://server-10.rcgoldserver.nl/listen/happy_oldies/radio320.mp3
+#EXTINF:-1,Radio Monique 963 Gold
+https://www.radiomonique.nl/winamp_RM_192.pls?n=f5cec72b05a3d74ebe6e
 #EXTINF:-1,Radio Monos con Navaja
 https://streaming.viphosting.cl/8190/stream
 #EXTINF:-1,Radio Monte Albino
@@ -9164,9 +9130,9 @@ https://s19.maxcast.com.br:8352/live
 #EXTINF:-1,Radio Moods
 https://moods.stream.laut.fm/moods
 #EXTINF:-1,Radio Moscatel 107.1 FM Axarquía - España
-https://axarquia.emisiononline.es/radio/8040/radio.mp3?n=a41159f413a5c4d2216c
-#EXTINF:-1,Radio Moscatel 107.1 FM Axarquía - España
 https://axarquia.emisiononline.es/radio/8040/radio.mp3
+#EXTINF:-1,Radio Moscatel 107.1 FM Axarquía - España
+https://axarquia.emisiononline.es/radio/8040/radio.mp3?n=a41159f413a5c4d2216c
 #EXTINF:-1,Rádio Motard FM
 https://sp0.redeaudio.com/8096/stream
 #EXTINF:-1,Radio MRG
@@ -9280,9 +9246,9 @@ https://rn1.fluidstream.eu/nostalgia_pv.aac?FLID=1&type=.aac
 #EXTINF:-1,Radio NOSTALGIE SIBERIA
 https://listen2.myradio24.com/1458
 #EXTINF:-1,Radio Nova
-https://nova.dzradio.nl/nova?n=371e032446f1e38dab05
-#EXTINF:-1,Radio Nova
 https://nova.dzradio.nl/nova
+#EXTINF:-1,Radio Nova
+https://nova.dzradio.nl/nova?n=371e032446f1e38dab05
 #EXTINF:-1,Radio Nova - Classics
 https://nova-vnt.ice.infomaniak.ch/nova-vnt-128
 #EXTINF:-1,Rádio Nova FT
@@ -9414,9 +9380,9 @@ https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/6598b728d982060896866b
 #EXTINF:-1,Radio Panorama Rio
 https://stm1.pluscast.com.br:7096/stream
 #EXTINF:-1,Rádio Paráda
-https://extra.mediacp.eu/stream/RadioParada%2Co.z.
-#EXTINF:-1,Rádio Paráda
 https://extra.mediacp.eu/stream/RadioParada,o.z.
+#EXTINF:-1,Rádio Paráda
+https://extra.mediacp.eu/stream/RadioParada%2Co.z.
 #EXTINF:-1,Radio Paradijs
 https://sonic.magicdragon.nl/8008/stream
 #EXTINF:-1,Radio Paralax
@@ -9576,9 +9542,9 @@ https://audiotainment-sw.streamabc.net/atsw-regenbogenflashback-mp3-128-9626976?
 #EXTINF:-1,Radio Regenbogen Nur die Musik
 https://audiotainment-sw.streamabc.net/atsw-musik-mp3-128-5798029?sABC=6nr10r05%230%23n3589p6q0n5n362800o4r6s62q509rpq%23enqvbfcvaare&aw_0_1st.playerid=radiospinner&amsparams=playerid:radiospinner;skey:1793134085
 #EXTINF:-1,Radio Regenbogen Oldies
-https://audiotainment-sw.streamabc.net/atsw-oldies-mp3-128-2804077?sABC=6nr1033o%230%23n3589p6q0n5n362800o4r6s62q509rpq%23enqvbfcvaare&aw_0_1st.playerid=radiospinner&amsparams=playerid:radiospinner;skey:1793131323
-#EXTINF:-1,Radio Regenbogen Oldies
 https://audiotainment-sw.streamabc.net/atsw-oldies-aac-128-9511176?sABC=6nr10n40%230%23n3589p6q0n5n362800o4r6s62q509rpq%23gjy&aw_0_1st.playerid=twl&amsparams=playerid:twl;skey:1793133120
+#EXTINF:-1,Radio Regenbogen Oldies
+https://audiotainment-sw.streamabc.net/atsw-oldies-mp3-128-2804077?sABC=6nr1033o%230%23n3589p6q0n5n362800o4r6s62q509rpq%23enqvbfcvaare&aw_0_1st.playerid=radiospinner&amsparams=playerid:radiospinner;skey:1793131323
 #EXTINF:-1,Radio Regenbogen Rhein-Neckar
 https://audiotainment-sw.streamabc.net/atsw-regenbogen1028-mp3-128-6256120?sABC=6nr10rpq%230%23n3589p6q0n5n362800o4r6s62q509rpq%23enqvbfcvaare&aw_0_1st.playerid=radiospinner&amsparams=playerid:radiospinner;skey:1793134285
 #EXTINF:-1,Radio Regenbogen Südbaden
@@ -9716,9 +9682,9 @@ https://listen.radioking.com/radio/426136/stream/479662
 #EXTINF:-1,Radio Saba Sound
 https://stream3.xdevel.com/audio0s975496-187/stream/icecast.audio
 #EXTINF:-1,Radio Sabbia
-http://sr2.inmystream.info:8104/stream2
-#EXTINF:-1,Radio Sabbia
 http://sr2.inmystream.info:8104/stream
+#EXTINF:-1,Radio Sabbia
+http://sr2.inmystream.info:8104/stream2
 #EXTINF:-1,Radio Sachsen Power
 https://azuracast.matze-hosting.de:8110/listen1
 #EXTINF:-1,Radio Sachsen-Anhalt vom MDR
@@ -9846,9 +9812,9 @@ http://onair7.xdevel.com:7046/1
 #EXTINF:-1,Radio Skipper
 http://s6.mediastreaming.it:7050/?n=92feea40654b1c75bad9
 #EXTINF:-1,Radio Sky FM
-http://89.43.138.116:8000/radiosky.mp3?n=f131fb6fb5ed8f00da8a
-#EXTINF:-1,Radio Sky FM
 http://89.43.138.116:8000/radiosky.mp3
+#EXTINF:-1,Radio Sky FM
+http://89.43.138.116:8000/radiosky.mp3?n=f131fb6fb5ed8f00da8a
 #EXTINF:-1,Radio Sky FM
 https://live.radiosky.ro/radiosky.mp3
 #EXTINF:-1,Radio SLR Holbæk
@@ -9864,9 +9830,9 @@ https://stream.probroadcast.dk/slagelsemp3
 #EXTINF:-1,Radio SLR Vordingborg
 https://stream.probroadcast.dk/vordingborgmp3
 #EXTINF:-1,Rádio Só 80 Web
-https://stm2.srvif.com:6704//stream
-#EXTINF:-1,Rádio Só 80 Web
 https://stm2.srvif.com:6704/;/stream
+#EXTINF:-1,Rádio Só 80 Web
+https://stm2.srvif.com:6704//stream
 #EXTINF:-1,Rádio Só Brega radio
 https://rbx2.hnux.com/http://149.202.22.75:8284/
 #EXTINF:-1,Rádio Só FlashBack
@@ -9906,9 +9872,9 @@ https://souvenir2.spcast.eu/stream?n=4ec242134629baf7755f&time=1793080544
 #EXTINF:-1,Radio Souvenir1
 https://souvenir.spcast.eu/stream
 #EXTINF:-1,Radio Soy
-https://streamsoymedios.com/8008/stream
-#EXTINF:-1,Radio Soy
 https://streamsoymedios.com:7003/stream?icy=http
+#EXTINF:-1,Radio Soy
+https://streamsoymedios.com/8008/stream
 #EXTINF:-1,Radio SR24
 https://ssl-1.radiohost.pl:13790/mp3
 #EXTINF:-1,Radio StandBy
@@ -10028,9 +9994,9 @@ http://stm1.voxhd.com.br:9094/
 #EXTINF:-1,Radio The Border
 https://ais-sa1.streamon.fm/7235_128k.aac
 #EXTINF:-1,Radio Tica
-https://radiotica-rowrigos.radioca.st/.mp3
-#EXTINF:-1,Radio Tica
 https://radiotica-rowrigos.radioca.st/;.mp3
+#EXTINF:-1,Radio Tica
+https://radiotica-rowrigos.radioca.st/.mp3
 #EXTINF:-1,Radio Tigullio
 https://radio-tigullio-web.stream.laut.fm/radio-tigullio-web
 #EXTINF:-1,Radio Time 90
@@ -10102,9 +10068,9 @@ https://player.xcast.com.br/proxy/8104
 #EXTINF:-1,Rádio Túnel do Tempo
 https://stm18.xcast.com.br:8104/stream
 #EXTINF:-1,Radio Turbo
-https://streamingecuador.com:9022/stream
-#EXTINF:-1,Radio Turbo
 https://streamingecuador.com:9020/stream
+#EXTINF:-1,Radio Turbo
+https://streamingecuador.com:9022/stream
 #EXTINF:-1,Radio Turbulences
 https://listen.radioking.com/radio/460457/stream/515678
 #EXTINF:-1,Radio Tv Ocean Indien
@@ -10140,9 +10106,9 @@ https://stm.srvgarcia.com.br/listen/up80/stream
 #EXTINF:-1,Radio Utopia 107.9 - Baal, Be
 http://panel.beheerstream.com:2199/tunein/radioutopia.pls?n=e78a15fcc12473cc81c8
 #EXTINF:-1,Radio Valbelluna
-https://sphera.fluidstream.eu/rvb.aac?FLID=8&ampaw_0_req.gdpr=true&amptype=.aac
-#EXTINF:-1,Radio Valbelluna
 https://msphera.fluidstream.eu/rvb.aac
+#EXTINF:-1,Radio Valbelluna
+https://sphera.fluidstream.eu/rvb.aac?FLID=8&ampaw_0_req.gdpr=true&amptype=.aac
 #EXTINF:-1,Radio ValCanale
 https://c02.lexycast.de:3700/stream
 #EXTINF:-1,Radio Vale FM 87
@@ -10192,9 +10158,9 @@ https://radio.pro-fhi.net:19361/stream
 #EXTINF:-1,Radio Vivellart
 https://radio10.pro-fhi.net:19157/
 #EXTINF:-1,Rádio Vlna
-https://stream.radiovlna.sk/vlna-hi.mp3?n=62a7d836d1a8effb5c70
-#EXTINF:-1,Rádio Vlna
 https://stream.radiovlna.sk/vlna-hi.mp3
+#EXTINF:-1,Rádio Vlna
+https://stream.radiovlna.sk/vlna-hi.mp3?n=62a7d836d1a8effb5c70
 #EXTINF:-1,Rádio Vlna 60s & 70s - Classic Hits from Slovakia
 https://stream.radiovlna.sk/gold-hi.mp3
 #EXTINF:-1,Rádio Vlna Golden
@@ -10202,9 +10168,9 @@ https://stream.radiovlna.sk:8000/gold-hi.mp3
 #EXTINF:-1,Rádio Vlna Golden hits
 https://stream.radiovlna.sk/gold-hi.mp3?n=072d1f100b5eaaa3506d
 #EXTINF:-1,Rádio Vlna Oldies Party
-https://stream.radiovlna.sk/party-hi.mp3?n=b917457c1b22f8f14f87
-#EXTINF:-1,Rádio Vlna Oldies Party
 https://stream.radiovlna.sk:8000/party-hi.mp3
+#EXTINF:-1,Rádio Vlna Oldies Party
+https://stream.radiovlna.sk/party-hi.mp3?n=b917457c1b22f8f14f87
 #EXTINF:-1,Rádio Vlna Oldies Party - Classic Hits from Slovakia
 https://stream.radiovlna.sk/party-hi.mp3
 #EXTINF:-1,Radio Vocativ
@@ -10216,9 +10182,9 @@ https://rnrw.stream34.radiohost.de/rnrw-dein80er_aac-64?sid=01be&kombi=owlplus&a
 #EXTINF:-1,Radio WAF - 90er
 https://rnrw.stream34.radiohost.de/rnrw-dein90er_mp3-192?sid=01be&kombi=owlplus&ar-distributor=f0b7&upd-meta&upd-scheme=https&ref=f0b7&amsparams=f0b7&_art=dD0xNzkzMTMzOTU2JmQ9NmIyZmFhZTEyYTRjOWU4NmRlODI
 #EXTINF:-1,Radio Wanderlust
-https://radyo.yayin.com.tr:5898/type=mp3
-#EXTINF:-1,Radio Wanderlust
 https://radyo.yayin.com.tr:5898/;type=mp3
+#EXTINF:-1,Radio Wanderlust
+https://radyo.yayin.com.tr:5898/type=mp3
 #EXTINF:-1,Radio Wasserfalle Iguazu
 https://streaming01.radiosenlinea.com.ar/8068/stream
 #EXTINF:-1,Radio Waterlu
@@ -10282,9 +10248,9 @@ https://n06-us.rcs.revma.com/uwey4ye0gfcwv?
 #EXTINF:-1,Radio Yanosik Road
 https://n09-us.rcs.revma.com/4r4nzs58rquvv?
 #EXTINF:-1,Radio Z
-https://azuracast.whitelable.nl/listen/varia/stream
-#EXTINF:-1,Radio Z
 https://azuracast.whitelable.nl:8010/stream
+#EXTINF:-1,Radio Z
+https://azuracast.whitelable.nl/listen/varia/stream
 #EXTINF:-1,Radio Zalau
 https://radiozero.ro/listen/muzica-de-la-zero/radio.mp3
 #EXTINF:-1,Radio Zeta
@@ -10298,9 +10264,9 @@ https://tupanel.info:9940/;
 #EXTINF:-1,Radio Zoom SV
 https://jm8n.net/8084/stream
 #EXTINF:-1,Radio Zuidrand
-https://shoutcast2.wirelessbelgie.be/zuidrand/audio.mp3
-#EXTINF:-1,Radio Zuidrand
 https://shoutcast2.wirelessbelgie.be/zuidrand/;audio.mp3
+#EXTINF:-1,Radio Zuidrand
+https://shoutcast2.wirelessbelgie.be/zuidrand/audio.mp3
 #EXTINF:-1,Radio Zwickau - 80er Kulthits
 https://edge82.radio.radiozwickau.de/radiozwickau-80er?aggregator=redirect
 #EXTINF:-1,Radio Zwickau - 90er XXL
@@ -10398,19 +10364,19 @@ https://i2.streams.ovh:7050/live
 #EXTINF:-1,radioclasicosymass
 https://sonic.portalfoxmix.club/8180/stream
 #EXTINF:-1,Radioconectividad
-https://radio13.servidorderadio.net:7041/stream.nsv
-#EXTINF:-1,Radioconectividad
 https://radio13.servidorderadio.net:7041/;stream.nsv
 #EXTINF:-1,Radioconectividad
 https://radio13.servidorderadio.net:7041/stream
+#EXTINF:-1,Radioconectividad
+https://radio13.servidorderadio.net:7041/stream.nsv
 #EXTINF:-1,RadioDGH Hospital Radio Eastbourne
 https://media.radiodgh.com:8443/stream
 #EXTINF:-1,RadioDowntown
 https://uksoutha.streaming.broadcast.radio:15380/radiodowntownca
 #EXTINF:-1,Radiofusion
-http://91.121.38.216:8034/stream.mp3
-#EXTINF:-1,Radiofusion
 http://91.121.38.216:8034/;stream.mp3
+#EXTINF:-1,Radiofusion
+http://91.121.38.216:8034/stream.mp3
 #EXTINF:-1,RADIOGAIA
 http://radiogaia.stream.laut.fm/radiogaia?uuid=451b683b-635f-09ab-0ec5-772f73b78b2e&n=c37d3381692675a9505f&t302=2026-10-27_06-53-18
 #EXTINF:-1,RadioGora - Oldies
@@ -10455,8 +10421,6 @@ https://mscp1.gazduireradio.ro:1360/stream
 https://radio.powerfm.lv:8075/stream
 #EXTINF:-1,Radioreise.FM
 https://radioreisefm.stream.laut.fm/radioreisefm?t302=2026-10-27_21-27-44&uuid=d0fa4e5d-8db8-9bf6-a3f0-81c20fb6ee4c
-#EXTINF:-1,RadioRetroFM Moldova
-https://europaplus.hostingradio.ru:8014/retro320.mp3
 #EXTINF:-1,Radios 100FM - 100% Oldies
 http://gb25.streamgates.net/radios-audio/100Oldies/icecast.audio?n=836021d38f0c6eb5ff68
 #EXTINF:-1,RadioSlot: Old School Slot
@@ -10518,9 +10482,9 @@ https://radyo1.radyo-dinle.tc:7002/
 #EXTINF:-1,Radyo Dejavu
 https://radyodejavu.80.yayin.com.tr//stream
 #EXTINF:-1,Radyo Gökçeada
-https://radyo.yayin.com.tr:6179/type=mp3
-#EXTINF:-1,Radyo Gökçeada
 https://radyo.yayin.com.tr:6179/;type=mp3
+#EXTINF:-1,Radyo Gökçeada
+https://radyo.yayin.com.tr:6179/type=mp3
 #EXTINF:-1,Radyo Hazar Elaziğ
 https://radyo.yayin.com.tr:8286/;
 #EXTINF:-1,Radyo Home - 90’lar
@@ -10528,9 +10492,9 @@ https://moondigitaledge.radyotvonline.net/90lar/playlist.m3u8
 #EXTINF:-1,Radyo Home - Altın Şarkılar
 https://moondigitaledge.radyotvonline.net/altinsarkilar/playlist.m3u8
 #EXTINF:-1,Radyo Home - Melankolik Home
-https://ssl4.radyotvonline.com/radyohome/melankolik.stream_aac/playlist.m3u8
-#EXTINF:-1,Radyo Home - Melankolik Home
 https://moondigitaledge.radyotvonline.net/melankolikhome/playlist.m3u8
+#EXTINF:-1,Radyo Home - Melankolik Home
+https://ssl4.radyotvonline.com/radyohome/melankolik.stream_aac/playlist.m3u8
 #EXTINF:-1,Radyo Mola
 http://yayin1.yayindakiler.com:2018/
 #EXTINF:-1,Radyo Natin - Pinamalayan
@@ -10580,13 +10544,13 @@ https://rbsw4-surpriseradio.stream.laut.fm/rbsw4-surpriseradio?t302=2026-10-27_2
 #EXTINF:-1,RBSW 5 Dein Sender Radio
 http://rbsw5-dein-sender.stream.laut.fm/rbsw5-dein-sender?t302=2026-10-27_21-04-48&uuid=53745a1b-cf64-00ee-bdfe-5fd4c47831b4
 #EXTINF:-1,RCA La Radio
-https://rcanantes.ice.infomaniak.ch/rcanantes-192.mp3
+https://rcabbretagne.ice.infomaniak.ch/rcabbretagne-192.mp3
 #EXTINF:-1,RCA La Radio
 https://rcalessablesdolonne.ice.infomaniak.ch/rcalessablesdolonne-192.mp3
 #EXTINF:-1,RCA La Radio
-https://rcasaint-nazaire.ice.infomaniak.ch/rcasaint-nazaire-192.mp3
+https://rcanantes.ice.infomaniak.ch/rcanantes-192.mp3
 #EXTINF:-1,RCA La Radio
-https://rcabbretagne.ice.infomaniak.ch/rcabbretagne-192.mp3
+https://rcasaint-nazaire.ice.infomaniak.ch/rcasaint-nazaire-192.mp3
 #EXTINF:-1,RCI Radio Chile
 https://audioenlinea.cl/8086/stream
 #EXTINF:-1,Rclasicos 96.9 FM
@@ -10646,9 +10610,9 @@ https://air.radiorecord.md/bighits.aacp
 #EXTINF:-1,Record Нулевых
 https://radiorecord.hostingradio.ru/200096.aacp
 #EXTINF:-1,Recuerdas Radio
-https://sonic.mediatelekom.net/9966/stream
-#EXTINF:-1,Recuerdas Radio
 https://malaka.radionline.com.es/radio/8010/radio.mp3
+#EXTINF:-1,Recuerdas Radio
+https://sonic.mediatelekom.net/9966/stream
 #EXTINF:-1,Recuerdos Retro Radio
 https://sonic.portalfoxmix.cl/8226/stream
 #EXTINF:-1,Red 80s
@@ -10783,14 +10747,14 @@ https://s85.radiolize.com/public/retroplum/playlist.m3u
 http://stream128.retro-radio.dk/retro
 #EXTINF:-1,retro radio
 https://icast.connectmedia.hu/5001/live.mp3?n=7c448e8086cd8c271a1b
-#EXTINF:-1,Retro radio
-https://radiostar.pro/stream/starlive.php
-#EXTINF:-1,Retro Radio
-https://streammp3.retro-radio.dk/retro-mp3
 #EXTINF:-1,Retro Radio
 https://puma.streemlion.com:5345/stream
 #EXTINF:-1,Retro Radio
 https://radiordomi.com:8686/stream
+#EXTINF:-1,Retro radio
+https://radiostar.pro/stream/starlive.php
+#EXTINF:-1,Retro Radio
+https://streammp3.retro-radio.dk/retro-mp3
 #EXTINF:-1,Retro Radio 107 FM
 http://patmos.cdnstream.com:9644/1?cb=159951.mp3
 #EXTINF:-1,Retro Radio 95z
@@ -10808,9 +10772,9 @@ https://icast.connectmedia.hu/5001/live.mp3
 #EXTINF:-1,Retro Radio Uk
 http://philae.shoutca.st:8216/http:/stream/1
 #EXTINF:-1,Retro Souvenirs Radio
-https://listen.radioking.com/radio/108/stream/890?n=393523159e2f34692761
-#EXTINF:-1,Retro Souvenirs Radio
 https://listen.radioking.com/radio/108/stream/890
+#EXTINF:-1,Retro Souvenirs Radio
+https://listen.radioking.com/radio/108/stream/890?n=393523159e2f34692761
 #EXTINF:-1,retro spirit
 http://retro-spirit.stream.laut.fm/retro-spirit
 #EXTINF:-1,Retro Spirit FM
@@ -10821,8 +10785,6 @@ https://azuracastpanel.radiosvirtuales.com/listen/retro_total/stream
 https://25443.live.streamtheworld.com/RETROTURK128AAC.aac
 #EXTINF:-1,Retro Wrangell Radio
 http://retrowrangellradio2.listen2myradio.com/
-#EXTINF:-1,Retro-Radio Millennium
-http://tx-2.retro-radio.dk/TX-2
 #EXTINF:-1,Retro80sRadio
 https://securestreams.reliastream.com:1079/
 #EXTINF:-1,retrobollywood - 0 - India -
@@ -10863,22 +10825,22 @@ https://prod-44-204-225-175.amperwave.net/saga-wwrefmaac-ibc2?session-id=f06cc35
 https://prod-100-53-57-172.amperwave.net/saga-wfizhd2aac-imc?
 #EXTINF:-1,Rewind 107.9 Radio
 https://dbc.streamguys1.com/wrwn-fm.aac
-#EXTINF:-1,Rewind 92.5 radio
-https://prod-98-91-254-92.amperwave.net/saga-wreefmaac-ibc1?session-id=c87dfff7ef8fe2e68fb6eb7ebcef59ff
 #EXTINF:-1,Rewind 92.5 Radio
 https://prod-100-58-154-199.amperwave.net/saga-wreefmaac-ibc1?session-id=ff702a17d475e5c6b26a1e938528f747
+#EXTINF:-1,Rewind 92.5 radio
+https://prod-98-91-254-92.amperwave.net/saga-wreefmaac-ibc1?session-id=c87dfff7ef8fe2e68fb6eb7ebcef59ff
 #EXTINF:-1,Rewind 92.7 & 102.3 radio
 https://prod-3-87-223-147.amperwave.net/saga-wkvtfmaac-ibc2?session-id=b35950bb861ed1e316a7d1582d7b636e
 #EXTINF:-1,Rewind 92.7 &amp; 102.3 Radio
 https://prod-44-204-225-175.amperwave.net/saga-wkvtfmaac-ibc2?session-id=7a17d651144fb588999e58444e395c0e
-#EXTINF:-1,Rewind 93.5 radio
-https://prod-44-195-61-138.amperwave.net/saga-wdbrhd4aac-hlsc1.m3u8/?
 #EXTINF:-1,Rewind 93.5 Radio
 https://prod-100-53-57-172.amperwave.net/saga-wdbrhd4aac-ibc1?
-#EXTINF:-1,Rewind 94.3 radio
-https://prod-3-84-157-159.amperwave.net/saga-wlzxhd2aac-ibc1?session-id=46f998b93df794b866e77781a314838b
+#EXTINF:-1,Rewind 93.5 radio
+https://prod-44-195-61-138.amperwave.net/saga-wdbrhd4aac-hlsc1.m3u8/?
 #EXTINF:-1,Rewind 94.3 Radio
 https://prod-100-53-57-172.amperwave.net/saga-wlzxhd2aac-ibc1?session-id=116e0f4a1b9df610fee1f36a76db8476
+#EXTINF:-1,Rewind 94.3 radio
+https://prod-3-84-157-159.amperwave.net/saga-wlzxhd2aac-ibc1?session-id=46f998b93df794b866e77781a314838b
 #EXTINF:-1,Rewind 94.3 Radio
 https://prod-44-204-225-175.amperwave.net/saga-wrndfmaac-ibc2?
 #EXTINF:-1,Rewind 95.9 Radio
@@ -11516,9 +11478,9 @@ https://a1.asurahosting.com:10000/radio.mp3
 #EXTINF:-1,Solid Gold Radio Ireland
 https://az11.yesstreaming.net:8020/radio.mp3
 #EXTINF:-1,Solid Gold Radio Ireland 2
-https://az10.yesstreaming.net:8160/radio.mp3
-#EXTINF:-1,Solid Gold Radio Ireland 2
 https://a4.asurahosting.com:6650/radio.mp3
+#EXTINF:-1,Solid Gold Radio Ireland 2
+https://az10.yesstreaming.net:8160/radio.mp3
 #EXTINF:-1,Solid Gold Radio Ireland 3
 https://a4.asurahosting.com:6660/radio.mp3
 #EXTINF:-1,Solo Hits
@@ -11566,11 +11528,11 @@ https://listen.soulradio.uk/uk
 #EXTINF:-1,SOUL RADIO Only Classic Soul
 https://listen.soulradio.uk/uk?n=a40482d387b6c2df5086
 #EXTINF:-1,Soul Radio Only Classic Soul
-https://soulradioclassics.stream.laut.fm/soulradioclassics?ref=web-appu0026start_time=1729634307125
-#EXTINF:-1,Soul Radio Only Classic Soul
 https://soulradioclassics.stream.laut.fm/soulradioclassics?ref=web-app&ampstart_time=1729634307125
 #EXTINF:-1,Soul Radio Only Classic Soul
 https://soulradioclassics.stream.laut.fm/soulradioclassics?ref=web-app&start_time=1729634307125
+#EXTINF:-1,Soul Radio Only Classic Soul
+https://soulradioclassics.stream.laut.fm/soulradioclassics?ref=web-appu0026start_time=1729634307125
 #EXTINF:-1,Soulbetty Radio
 https://soulbetty.stream.laut.fm/soulbetty
 #EXTINF:-1,Souldies Radio
@@ -11745,10 +11707,10 @@ https://a9.asurahosting.com/listen/stereo_beso/radio.mp3
 https://15313.live.streamtheworld.com/XHMMFMAAC.aac?n=ff13d335edda7afd1f1b
 #EXTINF:-1,Stereo Oldies Radio
 http://mediajukebox.dyndns.org:88/broadwave.mp3
-#EXTINF:-1,stereo uno
-https://audiostreaming.luz.network/stream/13/?n=60331b05b1cd9bd6ca9d
 #EXTINF:-1,Stereo Uno
 https://audiostreaming.luz.network/;?type=http&nocache=1318
+#EXTINF:-1,stereo uno
+https://audiostreaming.luz.network/stream/13/?n=60331b05b1cd9bd6ca9d
 #EXTINF:-1,Stereo Uno 100.3 FM Radio
 https://audiostreaming.luz.network/stream/13/
 #EXTINF:-1,Stereo uno 94.1 Culiacán
@@ -11841,8 +11803,6 @@ https://sungalaxy.stream.laut.fm/sungalaxy?t302=2026-10-27_21-24-48&uuid=a6bc7da
 https://radiola.me/listen/sun_mix_radio/radio.mp3
 #EXTINF:-1,sunbeatsradio
 http://sunbeatsradio.stream.laut.fm/sunbeatsradio
-#EXTINF:-1,SUNBEATSRADIO
-https://sunbeatsradio.stream.laut.fm/sunbeatsradio
 #EXTINF:-1,Sundown Webradio Live
 https://sundownwebradiolive.stream.laut.fm/sundown_webradio_live?t302=2026-10-27_21-27-42&uuid=74dd0c15-1d81-0a13-b187-2a3b109d19ff
 #EXTINF:-1,Sunny 101.5
@@ -11968,9 +11928,9 @@ https://synthpop.stream.laut.fm/synthpop
 #EXTINF:-1,SynthTronic Retro Radio
 https://cheetah.streemlion.com:2950/stream
 #EXTINF:-1,Synthwave City FM
-https://hubble.shoutca.st:2199/tunein/synthwave.pls?n=930eaa96b928fd6ba9d9
-#EXTINF:-1,Synthwave City FM
 http://188.40.97.185:8179/stream
+#EXTINF:-1,Synthwave City FM
+https://hubble.shoutca.st:2199/tunein/synthwave.pls?n=930eaa96b928fd6ba9d9
 #EXTINF:-1,Talca Fm Online Radio
 https://sonic.streamingchilenos.com:7047/stream
 #EXTINF:-1,Tamil Panpalai Africa Radio
@@ -12056,9 +12016,9 @@ https://nr12.newradio.it:8630/stream
 #EXTINF:-1,The Big 80s Radio
 https://c5.auracast.net/listen/big_80s_radio/radio.mp3
 #EXTINF:-1,The Big 80s Station
-http://s5.nexuscast.com:8065/
-#EXTINF:-1,The Big 80s Station
 http://158.69.114.190:8065/
+#EXTINF:-1,The Big 80s Station
+http://s5.nexuscast.com:8065/
 #EXTINF:-1,The Big Dawg
 https://prod-98-94-23-38.amperwave.net/wvradio-wiclfmaac-ibc2?
 #EXTINF:-1,The Big Nick! Radio
@@ -12108,27 +12068,27 @@ https://c38.radioboss.fm:8188/stream
 #EXTINF:-1,The Groove
 http://uk7.internet-radio.com:8352/?n=caccec2fb65df25f3265
 #EXTINF:-1,The Hits
-https://27273.live.streamtheworld.com/NZME_74AAC/HLS/playlist.m3u8
-#EXTINF:-1,The Hits
-https://23203.live.streamtheworld.com/NZME_78AAC/HLS/playlist.m3u8
-#EXTINF:-1,The Hits
-https://23163.live.streamtheworld.com/NZME_22AAC/HLS/playlist.m3u8
-#EXTINF:-1,The Hits
-https://23153.live.streamtheworld.com/NZME_75_SC
-#EXTINF:-1,The Hits
 https://14533.live.streamtheworld.com/NZME_73_SC
-#EXTINF:-1,The Hits
-https://27273.live.streamtheworld.com/NZME_02AAC/HLS/playlist.m3u8
-#EXTINF:-1,The Hits
-https://23203.live.streamtheworld.com/NZME_32AAC_SC
-#EXTINF:-1,The Hits
-https://27273.live.streamtheworld.com/NZME_42AAC/HLS/playlist.m3u8
-#EXTINF:-1,The Hits
-https://23193.live.streamtheworld.com/NZME_22_SC
 #EXTINF:-1,The Hits
 https://23093.live.streamtheworld.com/NZME_62AAC/HLS/playlist.m3u8
 #EXTINF:-1,The Hits
 https://23153.live.streamtheworld.com/NZME_12_SC
+#EXTINF:-1,The Hits
+https://23153.live.streamtheworld.com/NZME_75_SC
+#EXTINF:-1,The Hits
+https://23163.live.streamtheworld.com/NZME_22AAC/HLS/playlist.m3u8
+#EXTINF:-1,The Hits
+https://23193.live.streamtheworld.com/NZME_22_SC
+#EXTINF:-1,The Hits
+https://23203.live.streamtheworld.com/NZME_32AAC_SC
+#EXTINF:-1,The Hits
+https://23203.live.streamtheworld.com/NZME_78AAC/HLS/playlist.m3u8
+#EXTINF:-1,The Hits
+https://27273.live.streamtheworld.com/NZME_02AAC/HLS/playlist.m3u8
+#EXTINF:-1,The Hits
+https://27273.live.streamtheworld.com/NZME_42AAC/HLS/playlist.m3u8
+#EXTINF:-1,The Hits
+https://27273.live.streamtheworld.com/NZME_74AAC/HLS/playlist.m3u8
 #EXTINF:-1,The Independent FM
 https://listen.radioking.com/radio/293701/stream/340084
 #EXTINF:-1,The Lakes 99.5
@@ -12185,10 +12145,10 @@ https://securestreams.autopo.st:1197/stream/1/
 https://das-edge93-live365-dal05.cdnstream.com/a91300?n=dc6a603bf879499cf71b
 #EXTINF:-1,The River 95.7
 https://prod-98-83-113-191.amperwave.net/alphacorporate-klklfmaac-ibc4?session-id=926bf3aa6888e38e18903e31a0c7c040
-#EXTINF:-1,The River 95.7 radio
-https://prod-3-82-129-75.amperwave.net/alphacorporate-klklfmaac-ibc4?session-id=cf7669ec64ffaa3935cb3e47dfeaad9b&source=onlineradiobox
 #EXTINF:-1,The River 95.7 Radio
 https://prod-3-82-129-75.amperwave.net/alphacorporate-klklfmaac-ibc4?session-id=b78fcf845eb379db0480b49a17cc01eb&source=onlineradiobox
+#EXTINF:-1,The River 95.7 radio
+https://prod-3-82-129-75.amperwave.net/alphacorporate-klklfmaac-ibc4?session-id=cf7669ec64ffaa3935cb3e47dfeaad9b&source=onlineradiobox
 #EXTINF:-1,The Rock 90s
 https://16603.live.streamtheworld.com/ROCK_90S_S01.aac
 #EXTINF:-1,The Rock Altar
@@ -12208,9 +12168,9 @@ http://stream1.hofmradio.com:4610/listen.mp3
 #EXTINF:-1,The Wave
 https://ais-sa1.streamon.fm/7847_128k.aac?listenerId=06b9c971d5db53e9606cd0d2ad1870b5&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1759263465&aw_0_req.gdpr=true
 #EXTINF:-1,The Wave Radio
-https://mbsradio.leanstream.co/CHNSFM-MP3
-#EXTINF:-1,The Wave Radio
 https://ais-sa1.streamon.fm/7847_128k.aac?listenerId=06b9c971d5db53e9606cd0d2ad1870b5&ampaw_0_1st.playerid=esPlayer&ampaw_0_1st.skey=1759263465&ampaw_0_req.gdpr=true
+#EXTINF:-1,The Wave Radio
+https://mbsradio.leanstream.co/CHNSFM-MP3
 #EXTINF:-1,The Wave@92 FM Radio
 https://ais-sa1.streamon.fm/7002_48k.aac/playlist.m3u8
 #EXTINF:-1,The Wireless 90.4FM Radio
@@ -12443,8 +12403,6 @@ https://27063.live.streamtheworld.com/XERED_AMAAC.aac?n=642a7064fd0f270959aa
 https://26283.live.streamtheworld.com/XHFO_FMAAC.aac
 #EXTINF:-1,UNIVERSAL 88.1 CDMX - 88.1 FM - XHRED-FM - Grupo Radio Centro - Ciudad de México
 https://29306.live.streamtheworld.com/XHFO_FMAAC.aac?n=bf399b3dc2c57081657c
-#EXTINF:-1,UNIVERSAL Ciudad de México - 1110 AM - XERED-AM - Grupo Radio Centro - Ciudad de México
-https://26283.live.streamtheworld.com/XERED_AMAAC.aac
 #EXTINF:-1,UNIVERSAL Ciudad de México - 88.1 FM - XHRED-FM - Grupo Radio Centro - Ciudad de México
 https://29306.live.streamtheworld.com/XERED_AMAAC.aac?n=379b108719493ca4e079
 #EXTINF:-1,UNIVERSAL Guadalajara - 700 AM - XEDKR-AM - Grupo Radio Centro - Guadalajara, JC
@@ -12511,8 +12469,6 @@ https://sonic.nnw.cl/8118/stream
 https://centova.euroti.com.br:20354/stream
 #EXTINF:-1,Vale FM 87 radio
 http://centova.euroti.com.br:8354/
-#EXTINF:-1,Valley 98.9
-http://kea.cdnstream.com/1711_128
 #EXTINF:-1,Valley 98.9 Radio
 https://kea.cdnstream.com/1711_128
 #EXTINF:-1,Valley FM
@@ -13087,8 +13043,6 @@ http://zrockkkzr.com:9000/ZRock128k.mp3/
 http://hemnos.cdnstream.com/1428_64
 #EXTINF:-1,Z104 Radio
 https://29313.live.streamtheworld.com/WWIZFMAAC.aac
-#EXTINF:-1,Z104.5
-https://hemnos.cdnstream.com/1428_64
 #EXTINF:-1,Z106.3
 https://ais-sa1.streamon.fm/7769_96k.aac
 #EXTINF:-1,Z107 THE SHARK Radio
@@ -13260,9 +13214,9 @@ https://icecast-radiofortwo.cdnvideo.ru/radiofortwo
 #EXTINF:-1,Радио Елена
 https://listen7.myradio24.com/radioelena
 #EXTINF:-1,Радио Линия
-https://a9.radioheart.ru:9050/RH8642
-#EXTINF:-1,Радио Линия
 https://a9.radioheart.ru:8050/RH8642
+#EXTINF:-1,Радио Линия
+https://a9.radioheart.ru:9050/RH8642
 #EXTINF:-1,Радио Лихие Девяностые
 https://rr-90.hostingradio.ru/rr9096.aacp?n=7a227ddfb46d263b63a1
 #EXTINF:-1,Радио Май Первомайск
@@ -13329,18 +13283,12 @@ https://stream04.pcradio.app/i_love_90_pcradio-hi
 http://ugra.cdnradio.ru/radiougra
 #EXTINF:-1,Радио Юность - 192 - The Russian Federation - 70s - 80s - retro
 https://radio.kyivstar.ua/stream/retromusic/master.m3u8
-#EXTINF:-1,Радио Юность (ЮFM)
-https://icecast-vgtrk.cdnvideo.ru/unost_mp3_192kbps
-#EXTINF:-1,Радиотеатр
-https://retroclub.hostingradio.ru/retroclub128.aacp
 #EXTINF:-1,Радіо Українська Пісня
 https://listen2.myradio24.com/50904
 #EXTINF:-1,Ретро FM 70-е Radio
 https://retro70.hostingradio.ru:8025/retro70-128.mp3
 #EXTINF:-1,Ретро FM 80e - 128 - The Russian Federation - 1980's - pop - retro
 https://retro80.hostingradio.ru:8025/retro80-128.mp3
-#EXTINF:-1,Ретро FM 90-е Radio
-https://retro90.hostingradio.ru:8025/retro90-128.mp3
 #EXTINF:-1,Ретро FM 90e - 128 - The Russian Federation - 1990's - retro
 http://retro90.hostingradio.ru:8025/retro90-128.mp3
 #EXTINF:-1,Ретро FM Radio

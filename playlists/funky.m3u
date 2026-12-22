@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1,_ Funky Corner Radio
-https://ais-sa2.cdnstream1.com/2447_192.mp3
 #EXTINF:-1,#1 Splash Jazz
 http://ais-sa2.cdnstream1.com/2346_128.mp3
 #EXTINF:-1,011.FM - Jazz Collection
@@ -30,9 +28,9 @@ https://ec3.yesstreaming.net:3585/stream
 #EXTINF:-1,242 RADIO
 http://uk7.internet-radio.com:8168/
 #EXTINF:-1,4 The Music
-https://ec2.yesstreaming.net:1385/stream
-#EXTINF:-1,4 The Music
 http://ec2.yesstreaming.net:1380/stream
+#EXTINF:-1,4 The Music
+https://ec2.yesstreaming.net:1385/stream
 #EXTINF:-1,70s 80s Disco Funk ModernSoul Boogie
 https://discofunk.streamingmedia.it/usa
 #EXTINF:-1,96.9 The Oasis
@@ -244,9 +242,9 @@ http://radio.streemlion.com:1430/stream
 #EXTINF:-1,Thejazzofwiesbaden
 http://thejazzofwiesbaden.stream.laut.fm/thejazzofwiesbaden?t302=2026-10-26_07-53-49&uuid=5098e064-4cab-7382-b419-397e7da84e6d
 #EXTINF:-1,TL_funky_house
-https://0nlineradio.stream42.radiohost.de/technolovers-funky-house?upd-meta&upd-scheme=https&_art=dD0xNzkyOTExODU2JmQ9MWMyYTVjNDVkNTcxYzcxY2QzMjM
-#EXTINF:-1,TL_funky_house
 https://0nlineradio.stream42.radiohost.de/technolovers-funky-house?upd-meta&upd-scheme=https&_art=dD0xNzkyOTExODU0JmQ9YWIzZTMyYWI1ZGQ3MTg1MGZjMTc
+#EXTINF:-1,TL_funky_house
+https://0nlineradio.stream42.radiohost.de/technolovers-funky-house?upd-meta&upd-scheme=https&_art=dD0xNzkyOTExODU2JmQ9MWMyYTVjNDVkNTcxYzcxY2QzMjM
 #EXTINF:-1,Today Dance Radio
 http://protostar.shoutca.st:8390/;
 #EXTINF:-1,Trombone Jazz Radio

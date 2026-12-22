@@ -145,8 +145,6 @@ https://das-edge13-live365-dal02.cdnstream.com/a35192
 https://stream.revma.ihrhls.com/zc853/hls.m3u8
 #EXTINF:-1,93.9 The Duck - WDUC
 https://ice24.securenetsystems.net/WDUC
-#EXTINF:-1,93.9 The Duck – WDUC
-http://ice24.securenetsystems.net/WDUC
 #EXTINF:-1,94.3 RS2
 http://topradio.stream10.radiohost.de/rs2_mp3-128?agend=true&upd-meta&upd-scheme=http&ref=internetradio&amsparams=internetradio&_art=dD0xNzkzMDYwNjA4JmQ9NWIxNDk1MmM5ZTEyZjNlOWMzNmY
 #EXTINF:-1,94.5 Mix FM
@@ -207,8 +205,6 @@ https://edge71.live-sm.absolutradio.de/absolut-relax
 https://listen.radioking.com/radio/69079/stream/106852
 #EXTINF:-1,AceRadio - The Soft Hits Channel
 http://bigrradio.cdnstream1.com/5124_128
-#EXTINF:-1,AceRadio.Net - The 80s Soft Channel
-https://bigrradio.cdnstream1.com/5115_128
 #EXTINF:-1,Addict Rock My Choice My Music Www Addictradio Net
 http://stream8.addictradio.net:80/addictrock
 #EXTINF:-1,aengelnight fm
@@ -555,8 +551,6 @@ https://streaming.exclusive.radio/er/eagles/icecast.audio
 https://streaming.exclusive.radio/er/fleetwoodmac/icecast.audio
 #EXTINF:-1,Exclusively Foreigner
 https://streaming.exclusive.radio/er/foreigner/icecast.audio
-#EXTINF:-1,Exclusively Huey Lewis & The News
-http://streaming.exclusive.radio/er/hueylewis/icecast.audio
 #EXTINF:-1,Exclusively Huey Lewis &amp; The News
 https://streaming.exclusive.radio/er/hueylewis/icecast.audio
 #EXTINF:-1,Exclusively Jack Johnson
@@ -777,8 +771,6 @@ https://14223.live.streamtheworld.com/KCLYFM.mp3?dist=onlineradiobox
 https://14223.live.streamtheworld.com/KCLYFM.mp3
 #EXTINF:-1,KDX Rock Radio
 https://das-edge93-live365-dal05.cdnstream.com/a34813
-#EXTINF:-1,KECH-FM (Sun Valley)
-https://ice24.securenetsystems.net/KECH
 #EXTINF:-1,KEZZ- Soft Wave Radio
 https://das-edge13-live365-dal02.cdnstream.com/a96705
 #EXTINF:-1,KFlash Radio
@@ -801,8 +793,6 @@ http://rogers-hls.leanstream.co/rogers/tim993.stream/icy
 https://panelautodj.innovatestream.pe/8156/stream
 #EXTINF:-1,KISS FM - KISS West Coast
 https://kisswestcoast.ice.infomaniak.ch/kisswestcoast-128.mp3
-#EXTINF:-1,KISS FM – KISS West Coast
-http://kisswestcoast.ice.infomaniak.ch/kisswestcoast-128.mp3
 #EXTINF:-1,KISS FM Love Songs
 https://kissfm.ice.infomaniak.ch/kissfm-128.mp3
 #EXTINF:-1,Kiss FM Radio
@@ -813,8 +803,6 @@ https://das-edge12-live365-dal02.cdnstream.com/a75841
 http://17643.live.streamtheworld.com/KJOYFM_SC
 #EXTINF:-1,KLCE  Classy 97
 https://streamdb6web.securenetsystems.net/v5/index.cfm?stationCallSign=KLCE
-#EXTINF:-1,KLCE Classy 97
-https://ice10.securenetsystems.net/KLCE
 #EXTINF:-1,Kmi Rock
 http://station.voscast.com/4dd01e791c72a/
 #EXTINF:-1,KNCT FM
@@ -851,8 +839,6 @@ https://ice6.securenetsystems.net/WYLK
 https://ice6.securenetsystems.net/WYLK?playSessionID=708464FC-ED57-61F0-2B191D2B41EAE869
 #EXTINF:-1,Lakes 101.5 FM - WWLK-FM
 http://ice66.securenetsystems.net/WWLK
-#EXTINF:-1,LaRadioDeLosLentos.com
-http://01.solumedia.com.ar:7828/stream
 #EXTINF:-1,Laut.fm Best_of_80s
 http://bestof80s.stream.laut.fm/best_of_80s?t302=2022-08-26_05-17-36&ampuuid=65be85c1-efe7-45b0-8cba-61c9669789ad
 #EXTINF:-1,Laut.fm/radioparty
@@ -883,34 +869,26 @@ http://144.217.158.59:5120/stream
 https://ice24.securenetsystems.net/WREO
 #EXTINF:-1,Lite RADIO
 http://ais-sa2.cdnstream1.com/2382_128.mp3
-#EXTINF:-1,Lite RADIO
-https://ais-sa2.cdnstream1.com/2382_128.mp3
 #EXTINF:-1,Lite Rock 105 FM
 http://18863.live.streamtheworld.com/WWLIFM_SC
-#EXTINF:-1,LiteFavorites.com
-http://naxos.cdnstream.com/1255_128
 #EXTINF:-1,LiteFavorites.com Radio
 https://naxos.cdnstream.com/1255_128
 #EXTINF:-1,LITT Live - Yacht Rock Radio
 https://das-sa39.cdnstream1.com/5605_128
 #EXTINF:-1,Live From The Lounge Radio
 https://das-edge93-live365-dal05.cdnstream.com/a46518
-#EXTINF:-1,LolliRadio Soft
-https://stream.lolliradio.net/lolli_soft.mp3?FLID=D
 #EXTINF:-1,Lolliradio Soft
 http://stream.lolliradio.net/lolli_soft.mp3?FLID=9
 #EXTINF:-1,LolliRadio Soft
 https://stream.lolliradio.net:443/lolli_soft.aac
+#EXTINF:-1,LolliRadio Soft
+https://stream.lolliradio.net/lolli_soft.mp3?FLID=D
 #EXTINF:-1,love
 http://love.stream.laut.fm/love
-#EXTINF:-1,Love Online
-http://c12.radioboss.fm:8029/stream
 #EXTINF:-1,Love Online Radio
 https://c12.radioboss.fm:8029/stream
 #EXTINF:-1,Lovebeats laut.fm
 http://lovebeats.stream.laut.fm/lovebeats?ref=vtuner
-#EXTINF:-1,lovetime
-http://lovetime.stream.laut.fm/lovetime
 #EXTINF:-1,Lovetime Radio
 https://lovetime.stream.laut.fm/lovetime
 #EXTINF:-1,LRMA Rock Radio
@@ -929,8 +907,6 @@ https://live.magicfm.ro/magicfm.aacp
 http://ice41.securenetsystems.net/KQIDHD2
 #EXTINF:-1,Magic Mix 92.9 - K225CS
 http://ice42.securenetsystems.net:80/KQYX
-#EXTINF:-1,Magic Mix 92.9 - KQYX
-http://ice42.securenetsystems.net/KQYX
 #EXTINF:-1,Majic 100.3 - CJMJ-FM
 http://17553.live.streamtheworld.com/CJMJFM.mp3
 #EXTINF:-1,MALKI RETRO - Radio Pop, Rock &amp Latino
@@ -1021,8 +997,6 @@ https://energyzuerich.ice.infomaniak.ch/energyzuerich-high.mp3
 http://65.21.139.147:8930/stream
 #EXTINF:-1,Ocean 104.7 FM - WOCN-FM
 https://ice7.securenetsystems.net:80/WOCN
-#EXTINF:-1,Ocean 104.7 FM – WOCN-FM
-http://ice7.securenetsystems.net/WOCN
 #EXTINF:-1,Ocean 98.5 - CIOC-FM
 https://rogers-hls.leanstream.co/rogers/vic985.stream/48k/playlist.m3u8
 #EXTINF:-1,Ocean 98.5 – CIOC-FM
@@ -1051,16 +1025,12 @@ https://irmedia.streamabc.net/irm-oswchillout-mp3-128-6135624
 https://ouifmgirlsrock.ice.infomaniak.ch/ouifmgirlsrock.mp3
 #EXTINF:-1,Oyster Radio
 http://oysterradio.ice.infomaniak.ch/oysterradio-192-0-0.mp3
-#EXTINF:-1,Oyster Radio
-https://oysterradio.ice.infomaniak.ch/oysterradio-192-0-0.mp3
 #EXTINF:-1,Palm Tree Radio
 https://stream1.themediasite.co.uk/8100/stream
 #EXTINF:-1,Parry Sound Eastern Shores Radio
 https://radio.vousstream.com/8042/stream
 #EXTINF:-1,Patriot Radio
 http://das-edge13-live365-dal02.cdnstream.com/a74974
-#EXTINF:-1,Patriot Radio
-https://das-edge13-live365-dal02.cdnstream.com/a74974
 #EXTINF:-1,PC Music Radio
 https://das-edge63-live365-dal03.cdnstream.com/a90500
 #EXTINF:-1,Peek Radio
@@ -1507,8 +1477,6 @@ http://s4-webradio.antenne.de/rockantenne
 http://s7-webradio.antenne.de/deutschrock
 #EXTINF:-1,ROCK ANTENNE Soft Rock
 http://s8-webradio.rockantenne.de/soft-rock/stream/mp3?aw_0_1st.playerid=vTuner
-#EXTINF:-1,Rock Antenne Soft Rock
-https://s3-webradio.antenne.de/soft-rock
 #EXTINF:-1,Rock Antenne Soft Rock Radio
 https://s3-webradio.rockantenne.de/soft-rock
 #EXTINF:-1,ROCK ANTENNE Softrock (Germany)
@@ -1669,10 +1637,6 @@ http://radio.streemlion.com:2380/stream
 https://tower.hayva.ru/rn160-96
 #EXTINF:-1,Soft Rock 94.1
 http://26143.live.streamtheworld.com/WMEZFM_SC
-#EXTINF:-1,soft rock 97 7
-https://rawlco.leanstream.co/CHUPFM-MP3
-#EXTINF:-1,Soft Rock 97.7
-http://rawlco.leanstream.co/CHUPFM
 #EXTINF:-1,SOFT ROCK ONLINE RADIO | EASY RADIO LIGHTHOUSE FAMILY
 https://streaming.exclusive.radio/uber/easylighthouse/icecast.audio
 #EXTINF:-1,SOFT ROCK ONLINE RADIO | THE WAVE 92 FM
@@ -1719,8 +1683,6 @@ http://dattavolt.com:8194/stream
 https://a2.asurahosting.com:6920/radio.mp3
 #EXTINF:-1,Sunny 107 - KKRB
 https://ice10.securenetsystems.net/KKRB
-#EXTINF:-1,Sunny 107 FM
-http://ice10.securenetsystems.net/KKRB
 #EXTINF:-1,Sunny 99.7 FM
 https://prod-3-90-136-2.amperwave.net/alphamidwest-kxftfmaac-ibc2?session-id=4bf0e1d2db467e98c90b2efc08d42390&source=TuneIn&us_privacy=1YNY
 #EXTINF:-1,Sunny 99.7 Radio
@@ -1822,9 +1784,9 @@ https://stream.vagalume.fm/hls/1465325318422939937/aac.m3u8
 #EXTINF:-1,Vagalume.FM - Summer
 https://stream.vagalume.fm/hls/14649773061696635722/aac.m3u8
 #EXTINF:-1,Verten Radio
-https://vertenradio.com:8443/stream
-#EXTINF:-1,Verten Radio
 http://vertenradio.com:8000/stream
+#EXTINF:-1,Verten Radio
+https://vertenradio.com:8443/stream
 #EXTINF:-1,Vertizontal Radio
 https://das-edge15-live365-dal02.cdnstream.com/a34398
 #EXTINF:-1,Vibration 80's
@@ -1834,13 +1796,13 @@ https://vibrationlove.ice.infomaniak.ch/vibrationlove.mp3
 #EXTINF:-1,Vinylestimes
 https://listen.radioking.com/radio/7551/stream/385141
 #EXTINF:-1,Virage Radio
-https://virageradio.ice.infomaniak.ch/virageradio-high.aac
-#EXTINF:-1,Virage Radio
-https://virageradio.ice.infomaniak.ch/virageradio-villefranche.aac
-#EXTINF:-1,Virage Radio
 https://virageradio.ice.infomaniak.ch/virageradio-chambery.aac
 #EXTINF:-1,Virage Radio
 https://virageradio.ice.infomaniak.ch/virageradio-grenoble.aac
+#EXTINF:-1,Virage Radio
+https://virageradio.ice.infomaniak.ch/virageradio-high.aac
+#EXTINF:-1,Virage Radio
+https://virageradio.ice.infomaniak.ch/virageradio-villefranche.aac
 #EXTINF:-1,Virgin Radio Italy
 https://icy.unitedradio.it/Virgin.mp3
 #EXTINF:-1,Virgin Radio Rock Ballads
@@ -1855,8 +1817,6 @@ https://18243.live.streamtheworld.com/KDLDFMAAC.aac
 https://das-edge11-live365-dal03.cdnstream.com/a50513
 #EXTINF:-1,Waka Classic Rock Dance
 http://waka.listen2myradio.com/
-#EXTINF:-1,Warm 101.3
-https://ice23.securenetsystems.net/WRMM
 #EXTINF:-1,Warm 101.3
 https://ice23.securenetsystems.net/WRMM?playSessionID=1FE0778B-E742-E419-B067003C574D08A7
 #EXTINF:-1,Warm 101.3 – WRMM-FM
@@ -1891,8 +1851,6 @@ http://ice8.securenetsystems.net/WITZFM
 https://streamdb7web.securenetsystems.net/ce/WIVY
 #EXTINF:-1,WJJQ - WJJQ
 https://ice7.securenetsystems.net/WJJQ
-#EXTINF:-1,WJJQ – WJJQ
-http://ice7.securenetsystems.net:80/WJJQ
 #EXTINF:-1,WKool Radio
 https://das-edge11-live365-dal03.cdnstream.com/a77764
 #EXTINF:-1,WLHA

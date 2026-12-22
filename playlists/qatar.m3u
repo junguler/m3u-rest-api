@@ -11,10 +11,10 @@ https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
 https://l3.itworkscdn.net/alarabyradiolive/alarabyradio_audio/icecast.audio
 #EXTINF:-1,Al Jazeera - Arabic
 http://live-hls-audio-web-aja.getaj.net/VOICE-AJA/index.m3u8
+#EXTINF:-1,Al Jazeera Arabic (قناة الجزيرة)
+https://live-hls-web-aja.getaj.net/AJA/index.m3u8
 #EXTINF:-1,Al Jazeera Audio - English
 http://live-hls-audio-web-aje.getaj.net/VOICE-AJE/01.m3u8
-#EXTINF:-1,Al Jazeera English
-https://live-hls-audio-web-aje.getaj.net/VOICE-AJE/01.m3u8
 #EXTINF:-1,Al Jazeera English (Audio)
 https://live-hls-web-aja-gcp.thehlive.com/VOICE-AJA/index.m3u8
 #EXTINF:-1,Al Jazeera English (Live)
@@ -26,7 +26,7 @@ https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 #EXTINF:-1,Al Jazzera News Audio Hub Live English 20260312
 https://live-hls-web-aje-gcp.thehlive.com/VOICE-AJE/index.m3u8
 #EXTINF:-1,Aljazeera Arabic
-https://live-hls-web-aja.getaj.net/AJA/index.m3u8
+https://live-hls-web-aja.getaj.net/AJA/index.m3u8?n=3e9baa88d602b5b6da2e
 #EXTINF:-1,FAME FM
 http://s1.viastreaming.net:9175/
 #EXTINF:-1,Fame FM Qatar
@@ -35,8 +35,6 @@ http://18303.live.streamtheworld.com/SAM03AAC389.aac
 http://26313.live.streamtheworld.com/SAM03AAC389_SC
 #EXTINF:-1,Fame FM Qatar – Doha – QA-DA
 https://14223.live.streamtheworld.com/SAM03AAC389_SC
-#EXTINF:-1,Fame FM Qatar Radio
-http://14223.live.streamtheworld.com/SAM03AAC389_SC
 #EXTINF:-1,Free FM 80s
 https://freefm80.radioca.st/stream?sid=1
 #EXTINF:-1,Free FM Classics
@@ -51,20 +49,24 @@ https://rocafmadrid.radioca.st/stream
 http://22183.live.streamtheworld.com/QAT_HIN_GSTAAC_HI.aac
 #EXTINF:-1,MirchiONE - Qatar - Doha
 https://s5.radio.co/sc0e5eb33d/listen
+#EXTINF:-1,Monte Carlo Doualiya
+http://live02.mc-doualiya.com/mc-doualiya.mp3
 #EXTINF:-1,Monte Carlo Doualiya - MC Doualiya
 http://montecarlodoualiya128k.ice.infomaniak.ch/mc-doualiya.mp3
 #EXTINF:-1,Monte Carlo Doualiya – MC Doualiya
 http://22603.live.streamtheworld.com:80/OLIVE1063AAC_SC
-#EXTINF:-1,Qabayan Radio 94.3 FM
-http://c2.radioboss.fm:8478/live
 #EXTINF:-1,Qabayan Radio 94.3 FM (FLAC)
 https://c2.radioboss.fm:8478/live
 #EXTINF:-1,QF Radio 93.7
 https://www.qf.org.qa/
 #EXTINF:-1,Radio Olive
 http://25603.live.streamtheworld.com/OLIVE1063AAC.aac?tdtok=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6ImZTeXA4In0.eyJpc3MiOiJ0aXNydiIsInN1YiI6IjIxMDY0IiwiaWF0IjoxNTY5MDAxNDc2LCJ0ZC1yZWciOmZhbHNlfQ._OGh9HMhfNcmWGS3Z1z1U2NzC6RLnFP5L8zmRnJjGNo
+#EXTINF:-1,Radio Olive
+https://25693.live.streamtheworld.com/OLIVE1063_SC
 #EXTINF:-1,Radio Olive – Doha – QA-DA
 https://25503.live.streamtheworld.com/OLIVE1063_SC
+#EXTINF:-1,Radio Olive 106.3
+https://22673.live.streamtheworld.com/OLIVE1063AAC.aac?n=20ddef789a3efb050ebb
 #EXTINF:-1,Radio Olive 106.3
 https://27793.live.streamtheworld.com/OLIVE1063AAC.aac
 #EXTINF:-1,Radio Olive 106.3 - Jiyo Bindass
@@ -76,29 +78,37 @@ https://22193.live.streamtheworld.com/OLIVE1063.mp3?dist=onlineradiobox
 #EXTINF:-1,Radio Olive Kids
 https://17643.live.streamtheworld.com/RADIO_OLIVE_CLUB_S04AAC.aac
 #EXTINF:-1,Radio Olive Kids
+https://18533.live.streamtheworld.com/RADIO_OLIVE_CLUB_S04AAC_SC
+#EXTINF:-1,Radio Olive Kids
 https://18533.live.streamtheworld.com/RADIO_OLIVE_CLUB_S04AAC.aac?dist=onlineradiobox
 #EXTINF:-1,Radio Olive Kids – Doha – QA-DA
 https://17653.live.streamtheworld.com/RADIO_OLIVE_CLUB_S04AAC_SC
 #EXTINF:-1,Radio Olive Nepal
-https://18533.live.streamtheworld.com/RADIO_OLIVE_HITS_S02AAC.aac
-#EXTINF:-1,Radio Olive Nepal
 https://14613.live.streamtheworld.com/RADIO_OLIVE_HITS_S02AAC.aac?dist=onlineradiobox
+#EXTINF:-1,Radio Olive Nepal
+https://14623.live.streamtheworld.com/RADIO_OLIVE_HITS_S02AAC_SC
+#EXTINF:-1,Radio Olive Nepal
+https://18533.live.streamtheworld.com/RADIO_OLIVE_HITS_S02AAC.aac
 #EXTINF:-1,Radio Olive Nepal – Doha – QA-DA
 https://17653.live.streamtheworld.com/RADIO_OLIVE_HITS_S02AAC_SC
 #EXTINF:-1,Radio Olive Retro
 https://14613.live.streamtheworld.com/RADIO_OLIVE_RETRO_S03AAC.aac
+#EXTINF:-1,Radio Olive Retro
+https://16613.live.streamtheworld.com/RADIO_OLIVE_RETRO_S03AAC_SC
 #EXTINF:-1,Radio Olive Retro – Doha – QA-DA
 https://18533.live.streamtheworld.com/RADIO_OLIVE_RETRO_S03AAC_SC
 #EXTINF:-1,Radio rede brazil live Doha
 https://sonicpanel.oficialserver.com:7164/;
 #EXTINF:-1,Radio Suno
-http://22713.live.streamtheworld.com/SUNO917.mp3
-#EXTINF:-1,Radio Suno
 http://22183.live.streamtheworld.com/SUNO917.mp3?tdtok=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6ImZTeXA4In0.eyJpc3MiOiJ0aXNydiIsInN1YiI6IjIxMDY0IiwiaWF0IjoxNTY5MDAxNDc3LCJ0ZC1yZWciOmZhbHNlfQ.mcUDiwNSV1TuplfWJ2KBXFTTEqKd4nUxx6J4RcCHZd0
+#EXTINF:-1,Radio Suno
+http://22713.live.streamtheworld.com/SUNO917.mp3
 #EXTINF:-1,Radio Suno 91.7
 https://22533.live.streamtheworld.com:443/SUNO917.mp3
 #EXTINF:-1,Radio Suno 91.7 - Qatar - Doha
 https://27793.live.streamtheworld.com:443/SUNO917.mp3
+#EXTINF:-1,Radio Suno 91.7 FM
+https://22663.live.streamtheworld.com/SUNO917_SC
 #EXTINF:-1,Radio Suno 91.7 FM – 91.7 FM – Doha – QA-DA
 https://29340.live.streamtheworld.com/SUNO917_SC
 #EXTINF:-1,Radio Suno Kannada – Doha – QA-DA
@@ -110,9 +120,11 @@ https://14623.live.streamtheworld.com/RADIO_SUNO_HITS_S05AAC.aac?dist=onlineradi
 #EXTINF:-1,Radio Suno Lanka – Doha – QA-DA
 https://14613.live.streamtheworld.com/RADIO_SUNO_HITS_S05AAC_SC
 #EXTINF:-1,Radio Suno Melody
-https://27793.live.streamtheworld.com/SUNO917.mp3
-#EXTINF:-1,Radio Suno Melody
 https://14613.live.streamtheworld.com/RADIO_SUNO_MELODY_S06AAC.aac?dist=onlineradiobox
+#EXTINF:-1,Radio Suno Melody
+https://14623.live.streamtheworld.com/RADIO_SUNO_MELODY_S06_SC
+#EXTINF:-1,Radio Suno Melody
+https://27793.live.streamtheworld.com/SUNO917.mp3
 #EXTINF:-1,Radio Suno Tamil
 https://14623.live.streamtheworld.com/RADIO_SUNO_TAMIL_S01AAC.aac
 #EXTINF:-1,Radio Suno Tamil
@@ -121,8 +133,12 @@ https://17653.live.streamtheworld.com/RADIO_SUNO_TAMIL_S01AAC.aac?dist=onlinerad
 https://14623.live.streamtheworld.com/RADIO_SUNO_TAMIL_S01AAC_SC
 #EXTINF:-1,rede brazil live Doha
 https://sonicpanel.oficialserver.com/8322/stream
+#EXTINF:-1,RFI 1 Afrique 107.7 FM
+https://rfiafrique64k.ice.infomaniak.ch/rfiafrique-64.mp3
 #EXTINF:-1,RFI 1 Afrique 107.7 FM – 107.7 FM – Doha – QA-DA
 http://live02.rfi.fr/rfiafrique-64.mp3
+#EXTINF:-1,Suno Malayalam FM
+https://27913.live.streamtheworld.com/SUNO917.mp3?n=391c830f573d89a3c562
 #EXTINF:-1,Саба дулкыннары - 320 - The Russian Federation - folk - live - music - news - pop - talk - tatar
 http://109.239.133.141:8000/tatar-48.aac
 #EXTINF:-1,إذاعة الريان
@@ -131,5 +147,7 @@ http://svs.itworkscdn.net/alrayyanlive/alrayyan.smil/playlist.m3u8
 https://svs.itworkscdn.net/alrayyanradiolive/sawtrayyan/playlist.m3u8
 #EXTINF:-1,تفسير بن عثيمين رحمه الله
 https://qurango.net/radio/tafseer
+#EXTINF:-1,قناة الجزيرة
+https://live-hls-web-aja.getaj.net/AJA/06.m3u8?n=40be70fe8988b1da534f
 #EXTINF:-1,قناة اﻟﺠﺰﻳﺮﺓ اﻟﻌﺮﺑﻴﺔ
 http://live-hls-audio-web-aja.getaj.net/VOICE-AJA/01.m3u8

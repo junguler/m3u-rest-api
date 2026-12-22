@@ -41,10 +41,14 @@ https://inmotionradio.stream.laut.fm/inmotionradio?ref=radiode&uuid=9d32e7bc-d26
 http://159.65.32.199:8016/stream
 #EXTINF:-1,Krem Radio
 http://159.65.32.199:8016/
+#EXTINF:-1,Krem Radio
+http://159.65.32.199:8016/?n=4ec23caa34e5848cb3a1
 #EXTINF:-1,Maximum radio 104.1
 http://159.65.32.199:8026/stream
 #EXTINF:-1,MAXIMUM RADIO 104.1
 http://159.65.32.199:8026/stream?type=http&nocache=86
+#EXTINF:-1,mood fm
+https://usa7-vn.mixstream.net/:8016/listen.mp3
 #EXTINF:-1,Radio Belize City
 https://stream1.svrdedicado.org:7184/stream
 #EXTINF:-1,Radio Jazz Medley

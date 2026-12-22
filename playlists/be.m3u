@@ -33,8 +33,6 @@ https://anzoradio.stream.laut.fm/anzoradio
 http://arabelfm.ice.infomaniak.ch/arabelprodcastfm.mp3?n=80dae0639fa9ddbc4c58
 #EXTINF:-1,AraBel FM
 https://arabelfm.ice.infomaniak.ch/arabelprodcastfm.mp3?1707017559?n=157f6c890098e0cb8044
-#EXTINF:-1,BE ONE
-http://live.radiostudio.be/beone
 #EXTINF:-1,Be One - Xmas
 http://live.radiostudio.be/beonexmas?n=9e612bf15152cd44b546
 #EXTINF:-1,Beiaard Radio
@@ -75,8 +73,6 @@ http://198.100.145.187:18304/?n=cf7aa26e28919f120f7f
 http://198.100.145.187:18304/?nocache=1588264443%3F0.6237355598528578&type=http
 #EXTINF:-1,CFM - Le Centre FM
 https://lecentrefm.ice.infomaniak.ch/lecentrefm.mp3
-#EXTINF:-1,CFM Radio
-http://lecentrefm.ice.infomaniak.ch/lecentrefm.mp3
 #EXTINF:-1,Charleking
 http://charlekingradio.ice.infomaniak.ch/charlekingradio-64.aac
 #EXTINF:-1,Charleking Radio
@@ -99,10 +95,10 @@ http://redbeemedia.streamabc.net/redbm-c21metal-aac-128-5875886?sABC=6nqrsqo4%23
 https://redbeemedia.streamabc.net/redbm-classic21-mp3-160-3491794?sABC=6nqrsqo5%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&n=39aa141eb98a0440f20d&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1792998837
 #EXTINF:-1,Club FM
 http://www.clubfmserver.be:8000/radioclubfm.mp3
-#EXTINF:-1,CLUBFM
-https://www.clubfmserver.be/radioclubfm.mp3
 #EXTINF:-1,ClubFM
 http://www.clubfmserver.be:8000/clubfm.mp3?n=cbd12b0208caa42d5bf1
+#EXTINF:-1,CLUBFM
+https://www.clubfmserver.be/radioclubfm.mp3
 #EXTINF:-1,ClubFM Oost-Vlaanderen
 http://www.clubfmserver.be:8000/radioclubfm.mp3?n=45fc7145b2963329b8da
 #EXTINF:-1,Contact 80s
@@ -129,10 +125,10 @@ http://15113.live.streamtheworld.com/SAM03AAC337_SC
 https://easyradio.bg/m3u/easyradio.bg-flac.m3u?n=acca723cd775eb75620f
 #EXTINF:-1,EAZY FM
 http://live.radiostudio.be:8000/eazyfm
-#EXTINF:-1,ELISA FM
-http://stream.vbro.be:9200/elisafm.mp3
 #EXTINF:-1,Elisa FM
 http://stream.elisafm.be:9200/
+#EXTINF:-1,ELISA FM
+http://stream.vbro.be:9200/elisafm.mp3
 #EXTINF:-1,Elisa FM, Brugge, be
 http://stream.vbro.be:9200/ElisaFM?n=a2c41aff37700741d30f
 #EXTINF:-1,Emotion
@@ -169,8 +165,6 @@ http://stream.fr-eghezee.be:8054/FE?n=fdeca44f23927f7fda24
 http://stream.fr-eghezee.be:8054/FE
 #EXTINF:-1,Frequence Fun Station
 https://radio.pro-fhi.net:19024/stream
-#EXTINF:-1,Fréquence Plus
-https://frequenceplusandenne.ice.infomaniak.ch/frequenceplusandenne-192.mp3
 #EXTINF:-1,Fréquence Plus Andenne
 http://frequenceplusandenne.ice.infomaniak.ch/frequenceplusandenne-192.mp3
 #EXTINF:-1,Fun Radio
@@ -214,9 +208,9 @@ https://impactfm2.ice.infomaniak.ch/impactfmbe-64.aac
 #EXTINF:-1,Instrumental Radio, Be
 http://streams.shoutcastsolutions.com:8599/stream?n=bb7e8dd6a4b12f48f266
 #EXTINF:-1,Instrumentals Forever
-https://quincy.torontocast.com:1925/stream
-#EXTINF:-1,Instrumentals Forever
 https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQoRzWZsxtJRBUeX4Jp0V-EnA_RFapKonQHLg
+#EXTINF:-1,Instrumentals Forever
+https://quincy.torontocast.com:1925/stream
 #EXTINF:-1,Instrumentals forever 64kbp
 http://quincy.torontocast.com:1920/stream?n=c7cf300e9b9bd54e183d
 #EXTINF:-1,Islam en français
@@ -268,9 +262,9 @@ http://www.clubfmserver.be:8000/kustradio.mp3
 #EXTINF:-1,Kustradio FM - 107.6
 https://www.clubfmserver.be/kustradio.mp3
 #EXTINF:-1,La Classica
-https://stream.laclassica.be:18023/stream
-#EXTINF:-1,La Classica
 http://stream.laclassica.be:8023/stream
+#EXTINF:-1,La Classica
+https://stream.laclassica.be:18023/stream
 #EXTINF:-1,La Première - Bruxelles
 https://redbeemedia.streamabc.net/redbm-lapremiere-mp3-160-7134387?sABC=6nqrsqp1%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&n=ad9fc6744941026cdb77&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1792998849
 #EXTINF:-1,Lokale Radio MFY
@@ -306,9 +300,9 @@ http://vrt.streamabc.net/vrt-mnmhits-mp3-128-4437998?sABC=6nqs10oq%230%237s10809
 #EXTINF:-1,MNM Throwback
 https://radio.vrtcdn.be/radioplayer-vrt/mnm-throwback/live.m3u8?n=2e2e2380655a661dc9f7
 #EXTINF:-1,MooyZo
-https://play.mooyzo.be/mooyzo.mp3
-#EXTINF:-1,MooyZo
 http://play.mooyzo.be/mooyzo.mp3?n=e7f5aa070234144dab88
+#EXTINF:-1,MooyZo
+https://play.mooyzo.be/mooyzo.mp3
 #EXTINF:-1,Musiq3 Baroque
 https://redbeemedia.streamabc.net/redbm-m3bar-mp3-192-4655501?sABC=6nqrsqp4%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&n=403c9008f6e8be96f1d9&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1792998852
 #EXTINF:-1,Musiq3 Baroque (RTBF)
@@ -369,16 +363,14 @@ https://listen.openstream.co/3825/audio
 https://mars.streamerr.co/8040/stream
 #EXTINF:-1,One Station
 https://stream.onestation.net/onestation-128.mp3
-#EXTINF:-1,ONE WORLD RADIO
-https://29344.live.streamtheworld.com/OWR_INTERNATIONAL_ADP/HLS/playlist.m3u8
 #EXTINF:-1,One World Radio
 https://22733.live.streamtheworld.com/OWR_INTERNATIONAL_SC
+#EXTINF:-1,ONE WORLD RADIO
+https://29344.live.streamtheworld.com/OWR_INTERNATIONAL_ADP/HLS/playlist.m3u8
 #EXTINF:-1,Pacifique FM
 http://vt-net.org:8072/
 #EXTINF:-1,Paradise FM
 https://delivery-s3.adswizz.com/tunein_newEnco/ad_29404_ed11364f2a96c071a20de21b2faf364c_1494281268215235503039196.mp3
-#EXTINF:-1,Phare FM
-http://str0.creacast.com/pharefm_mons
 #EXTINF:-1,Phare FM Mons
 http://str0.creacast.com:80/pharefm_mons
 #EXTINF:-1,PINK
@@ -410,9 +402,9 @@ http://r-team.stream.laut.fm/r-team
 #EXTINF:-1,R.O.L. Jukebox Oldies Radio
 https://strw3.openstream.co/1454?aw_0_1st.collectionid%3D4628%26stationId%3D4628%26publisherId%3D1478%26k%3D1792998748
 #EXTINF:-1,Radio 1
-https://vrt.streamabc.net/vrt-radio1-mp3-128-9751183?sABC=656q6508%230%2346q9722rr9p1359q59pr242rn2rons31%23&aw_0_1st.playerid=&amsparams=playerid:skey:1701668104
-#EXTINF:-1,Radio 1
 http://vrt.streamabc.net/vrt-radio1-mp3-128-9751183?sABC=6nqrsqpn%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792998858
+#EXTINF:-1,Radio 1
+https://vrt.streamabc.net/vrt-radio1-mp3-128-9751183?sABC=656q6508%230%2346q9722rr9p1359q59pr242rn2rons31%23&aw_0_1st.playerid=&amsparams=playerid:skey:1701668104
 #EXTINF:-1,Radio 2 (West Vlaanderen)
 https://vrt.streamabc.net/vrt-radio2wvl-mp3-128-6272864?sABC=6nqs1157%230%23qp3n14n89q9264oo4r2874sq2494688r%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003863
 #EXTINF:-1,Radio 2 Antwerpen
@@ -454,9 +446,9 @@ https://mediacp.audiostreamen.nl/radiobingo
 #EXTINF:-1,Radio Bingo FM - 107.2
 http://audiostreamen.nl:8044/stream/1/
 #EXTINF:-1,Radio Bonheur
-http://srv2.streaming-ingenierie.fr:8172
-#EXTINF:-1,Radio Bonheur
 http://france1.coollabel-productions.com:8172/1
+#EXTINF:-1,Radio Bonheur
+http://srv2.streaming-ingenierie.fr:8172
 #EXTINF:-1,Radio BOO - 105.1 FM
 http://stream03.level27.be:80
 #EXTINF:-1,Radio Brugs Ommeland - 102.7
@@ -492,9 +484,9 @@ http://www.clubfmserver.be:8000/domino.mp3
 #EXTINF:-1,Radio Eagle
 http://antares.dribbcast.com:4438/xstream?type=http&nocache=874?n=b3dfb655f837af15de51
 #EXTINF:-1,Radio Emotion Belgique
-https://stream1.dgnet.be/index.html?sid=1
-#EXTINF:-1,Radio Emotion Belgique
 https://stream1.dgnet.be/1?n=f43ba9a55a9cfcf02bd8
+#EXTINF:-1,Radio Emotion Belgique
+https://stream1.dgnet.be/index.html?sid=1
 #EXTINF:-1,Radio Expres
 http://www.clubfmserver.be:8000/expres.mp3?hash=1573483024896.mp3
 #EXTINF:-1,Radio Expres Belgium
@@ -516,9 +508,9 @@ http://grk.stream01.level27.be/stream.mp3
 #EXTINF:-1,Radio Groot-Haaltert
 https://radio-groot-haaltert.stream.laut.fm/radio-groot-haaltert?t302=2026-10-26_09-38-29&uuid=25063fe5-f0e4-7e99-4820-e6737a4dcb61
 #EXTINF:-1,Radio Hoeselt
-https://caster04.streampakket.com:2199/tunein/bart12.pls
-#EXTINF:-1,Radio Hoeselt
 http://caster04.streampakket.com:8874/stream
+#EXTINF:-1,Radio Hoeselt
+https://caster04.streampakket.com:2199/tunein/bart12.pls
 #EXTINF:-1,Radio Horizon Belgique
 https://radiohorizon2.ice.infomaniak.ch/radiohorizon93fm128.mp3
 #EXTINF:-1,Radio Immo
@@ -532,11 +524,9 @@ http://www.stadsradio-iro.be:3001
 #EXTINF:-1,Radio Joyce
 https://caster05.streampakket.com/proxy/8992/streamaudio.mp3
 #EXTINF:-1,Radio Judaïca
-http://radiojudaica.ice.infomaniak.ch/radiojudaica-128.mp3
+http://radiojudaica.ice.infomaniak.ch/radiojudaica-128.mp3?_=1?n=56c22ef3a95f5c1b4233
 #EXTINF:-1,Radio Judaica
 https://judaica.ice.infomaniak.ch/judaica-high.mp3?listening-from-radio-garden=1667032620
-#EXTINF:-1,Radio Judaïca
-http://radiojudaica.ice.infomaniak.ch/radiojudaica-128.mp3?_=1?n=56c22ef3a95f5c1b4233
 #EXTINF:-1,Radio Judaïca 90.2 FM
 https://radiojudaica.ice.infomaniak.ch/radiojudaica-128.mp3
 #EXTINF:-1,Radio Katarina Golden Oldies Station
@@ -548,9 +538,9 @@ http://mediaserv33.live-streams.nl:8052/
 #EXTINF:-1,Radio Limbel
 https://radiolimbel.stream.laut.fm/radiolimbel?t302=2026-10-26_09-38-48&uuid=454df676-f389-1a29-afe6-91a37fd10f45
 #EXTINF:-1,Radio M FM
-http://149.202.22.75:8248/live
-#EXTINF:-1,Radio M FM
 http://149.202.22.75:8248/?n=23e2b36eeb952a67f96d
+#EXTINF:-1,Radio M FM
+http://149.202.22.75:8248/live
 #EXTINF:-1,Radio M fm Belgium
 https://cdn2.cloudrad.io/radiomfm/live/listen.pls
 #EXTINF:-1,Radio M fm Zottegem
@@ -571,8 +561,6 @@ http://live.radiomiraj.ro:9952
 http://shoutcast2.wirelessantwerpen.be:8412/radiomoetoen
 #EXTINF:-1,Radio Music Sambre
 http://radiomusicsambre.ice.infomaniak.ch/radiomusicsambre-128.mp3
-#EXTINF:-1,Radio Music Sambre
-https://radiomusicsambre.ice.infomaniak.ch/radiomusicsambre-128.mp3
 #EXTINF:-1,Radio Noordzee Info
 https://stream.noordzee105.be/info
 #EXTINF:-1,Radio Noordzee kerst
@@ -611,10 +599,10 @@ http://radiosalamandre.ice.infomaniak.ch/radiosalamandre.aac?n=482ba9d029e317ed6
 https://stream.radioscorpio.be/stream
 #EXTINF:-1,Radio Scorpio Ledegem
 http://caster05.streampakket.com:8928/stream
-#EXTINF:-1,Radio Stad
-https://shoutcast2.wirelessantwerpen.be/stad
 #EXTINF:-1,RADIO STAD
 https://radiostad.com/radioplayer/radio-stad/
+#EXTINF:-1,Radio Stad
+https://shoutcast2.wirelessantwerpen.be/stad
 #EXTINF:-1,Radio Sunshine 97,5 Ostbelgien
 http://streamlive.syndicationradio.fr:8158/stream?n=982d04d47d7254195329
 #EXTINF:-1,Radio Superstar
@@ -659,8 +647,6 @@ http://rcf.streamakaci.com/rcfbruxelles.mp3?n=b3513107fc8b2fdd3365
 http://rcf.streamakaci.com/rcfbruxelles.mp3
 #EXTINF:-1,RCF Sud Belgique
 http://rcf.streamakaci.com/rcfsudbe.mp3
-#EXTINF:-1,RCF Sud Belgique
-https://rcf.streamakaci.com/rcfsudbe.mp3
 #EXTINF:-1,RCM&#39;B
 https://listen.radioking.com/radio/187990/stream/230149
 #EXTINF:-1,RCMB
@@ -671,10 +657,10 @@ https://a1.cdn.jetstre.am/sz/VDO-X-404.mp3
 https://media1.hostin.cc/rgr-classic-hits.mp3
 #EXTINF:-1,RGR FM
 https://media1.hostin.cc/rgr2.mp3
-#EXTINF:-1,RLO Radio
-http://94.23.27.6:8286/stream
 #EXTINF:-1,RLO RADIO
 http://94.23.27.6:8286/
+#EXTINF:-1,RLO Radio
+http://94.23.27.6:8286/stream
 #EXTINF:-1,ROA
 https://radioourtheambleve.radioca.st/%20
 #EXTINF:-1,roxx
@@ -749,10 +735,10 @@ https://redbeemedia.streamabc.net/redbm-c21route66-mp3-128-5235162?sABC=6nqrsq4p
 https://redbeemedia.streamabc.net/redbm-c21soul-mp3-128-8685818?sABC=6nqs10sq%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1793003773
 #EXTINF:-1,RTBF Jam.
 https://redbeemedia.streamabc.net/redbm-jam-mp3-160-7165981?sABC=6nqrsqqq%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&n=7c81766a05b4179ab5fa&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1792998877
-#EXTINF:-1,RTBF La Premiere
-https://redbeemedia.streamabc.net/redbm-lapremiere-mp3-160-7134387?sABC=6nqs10or%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1793003710
 #EXTINF:-1,RTBF La Première
 https://redbeemedia.streamabc.net/redbm-lapremiere-mp3-160-7134387?sABC=6nqrsq1n%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1792998682
+#EXTINF:-1,RTBF La Premiere
+https://redbeemedia.streamabc.net/redbm-lapremiere-mp3-160-7134387?sABC=6nqs10or%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1793003710
 #EXTINF:-1,RTBF La Première Franco Sphere
 https://redbeemedia.streamabc.net/redbm-tipik-mp3-160-1909468?sABC=6nqs10ro%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1793003755
 #EXTINF:-1,RTBF Musiq 3
@@ -777,18 +763,18 @@ https://redbeemedia.streamabc.net/redbm-vivacharleroi-mp3-160-3466068?sABC=6nqrs
 https://redbeemedia.streamabc.net/redbm-vivacharleroi-mp3-160-3466068?sABC=6nqs10oq%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1793003709
 #EXTINF:-1,RTBF VivaCité Hainaut
 https://redbeemedia.streamabc.net/redbm-vivahainaut-mp3-160-7241229?sABC=6nqrsq2o%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1792998699
-#EXTINF:-1,RTBF VivaCite Liege
-https://redbeemedia.streamabc.net/redbm-vivaliege-mp3-160-7413146?sABC=6nqs10or%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1793003710
 #EXTINF:-1,RTBF VivaCité Liège
 https://redbeemedia.streamabc.net/redbm-vivaliege-mp3-160-7413146?sABC=6nqrsq29%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1792998697
+#EXTINF:-1,RTBF VivaCite Liege
+https://redbeemedia.streamabc.net/redbm-vivaliege-mp3-160-7413146?sABC=6nqs10or%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1793003710
 #EXTINF:-1,RTBF VivaCité Luxembourg
 https://redbeemedia.streamabc.net/redbm-vivalux-mp3-160-3065937?sABC=6nqrsqqr%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&n=7f2b9d5f2e7301d6d82d&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1792998878
 #EXTINF:-1,RTBF VivaCite Mons
 https://redbeemedia.streamabc.net/redbm-vivahainaut-mp3-160-7241229?sABC=6nqs10op%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1793003708
-#EXTINF:-1,RTBF VivaCite Namur
-https://redbeemedia.streamabc.net/redbm-vivanamur-mp3-160-3778035?sABC=6nqs10or%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1793003710
 #EXTINF:-1,RTBF VivaCité Namur
 https://redbeemedia.streamabc.net/redbm-vivanamur-mp3-160-3778035?sABC=6nqrsq4q%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1792998733
+#EXTINF:-1,RTBF VivaCite Namur
+https://redbeemedia.streamabc.net/redbm-vivanamur-mp3-160-3778035?sABC=6nqs10or%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1793003710
 #EXTINF:-1,RTBF VivaCité Namur & Brabant Wallon
 https://redbeemedia.streamabc.net/redbm-vivanamur-mp3-160-3778035?sABC=6nqrsqqs%230%23qp3n14n89q9264oo4r2874sq2494688r%23ei&n=83257cea0d6115a75728&aw_0_1st.playerid=rv&amsparams=playerid:rv;skey:1792998879
 #EXTINF:-1,RTBF-La Premiere - 92.5 FM
@@ -814,9 +800,9 @@ https://live.radiostudio.be/beone
 #EXTINF:-1,STAR FM Belgium
 http://mvserver.be:3191/
 #EXTINF:-1,Star Radio Gold
-https://cstmn.gr/radio/8050/stream.mp3?1552906745
-#EXTINF:-1,Star Radio Gold
 http://cstmn.gr:8050/mobile.mp3
+#EXTINF:-1,Star Radio Gold
+https://cstmn.gr/radio/8050/stream.mp3?1552906745
 #EXTINF:-1,StarRadio
 https://cstmn.gr/radio/8050/stream.mp3
 #EXTINF:-1,StuBru
@@ -872,11 +858,11 @@ https://top100germany.stream.laut.fm/top100germany
 #EXTINF:-1,Tophitradio
 https://tophitradio.stream.laut.fm/tophitradio?t302=2026-10-26_09-38-02&uuid=a5bae63e-6616-c641-578f-991dad8f8fad
 #EXTINF:-1,TOPradio
-https://29053.live.streamtheworld.com/TOP_RADIO.mp3
+https://27783.live.streamtheworld.com/TOP_RADIO.mp3
 #EXTINF:-1,TOPradio
 https://28513.live.streamtheworld.com/TOP_RADIO.mp3?dist=radioly
 #EXTINF:-1,TOPradio
-https://27783.live.streamtheworld.com/TOP_RADIO.mp3
+https://29053.live.streamtheworld.com/TOP_RADIO.mp3
 #EXTINF:-1,Topradio TopBam
 https://25553.live.streamtheworld.com/TOPBAM.mp3?n=38c497338b6a8121940b
 #EXTINF:-1,Topradio TopRetroArena
@@ -909,8 +895,6 @@ http://ec5.yesstreaming.net:3430/stream?n=10877d75703ea3192a94
 http://broadcast.infomaniak.ch/ultrason-high.mp3?n=ee2c9fe0464e4c9f0c54
 #EXTINF:-1,Ultrason FM
 http://ultrason.ice.infomaniak.ch/ultrason-high.mp3
-#EXTINF:-1,Ultrason FM
-https://ultrason.ice.infomaniak.ch/ultrason-high.mp3
 #EXTINF:-1,UNDR - 106.3 FM
 https://n09.rcs.revma.com/w33p2cfap98uv
 #EXTINF:-1,Up Extra
@@ -946,29 +930,29 @@ https://redbeemedia.streamabc.net/redbm-vivabw-mp3-160-1122562?sABC=6nqs1100%230
 #EXTINF:-1,Vlaamse Wonderjaren
 https://cast1.torontocast.com:3305/stream
 #EXTINF:-1,VRT Ketnet Hits
-http://vrt.streamabc.net/vrt-ketnethits-mp3-128-2953600?sABC=6nqs10r6%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003750
-#EXTINF:-1,VRT Ketnet Hits
 http://vrt.streamabc.net/vrt-ketnethits-mp3-128-2953600?sABC=6nqrsq2n%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792998698
-#EXTINF:-1,VRT Klara
-http://vrt.streamabc.net/vrt-klara-mp3-128-1558567?sABC=6nqs1143%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003843
+#EXTINF:-1,VRT Ketnet Hits
+http://vrt.streamabc.net/vrt-ketnethits-mp3-128-2953600?sABC=6nqs10r6%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003750
 #EXTINF:-1,VRT Klara
 http://vrt.streamabc.net/vrt-klara-mp3-128-1558567?sABC=6nqrsq1o%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792998683
-#EXTINF:-1,VRT Klara Continuo
-http://vrt.streamabc.net/vrt-klaracontinuo-mp3-128-6851541?sABC=6nqs119p%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003932
+#EXTINF:-1,VRT Klara
+http://vrt.streamabc.net/vrt-klara-mp3-128-1558567?sABC=6nqs1143%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003843
 #EXTINF:-1,VRT Klara Continuo
 http://vrt.streamabc.net/vrt-klaracontinuo-mp3-128-6851541?sABC=6nqrsq1p%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792998684
-#EXTINF:-1,VRT MNM
-http://vrt.streamabc.net/vrt-mnm-mp3-128-9205274?sABC=6nqs116s%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003887
+#EXTINF:-1,VRT Klara Continuo
+http://vrt.streamabc.net/vrt-klaracontinuo-mp3-128-6851541?sABC=6nqs119p%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003932
 #EXTINF:-1,VRT MNM
 http://vrt.streamabc.net/vrt-mnm-mp3-128-9205274?sABC=6nqrsq1n%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792998682
+#EXTINF:-1,VRT MNM
+http://vrt.streamabc.net/vrt-mnm-mp3-128-9205274?sABC=6nqs116s%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003887
 #EXTINF:-1,VRT MNM Back to the 90s and nillies
 http://d33qml6gfrrfpk.cloudfront.net/niet-gevonden-high.mp3
 #EXTINF:-1,VRT MNM Hits
 http://vrt.streamabc.net/vrt-mnmhits-mp3-128-4437998?sABC=6nqrsq1o%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792998683
 #EXTINF:-1,VRT Radio 1
-http://vrt.streamabc.net/vrt-radio1-mp3-128-9751183?sABC=6nqs1157%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003863
-#EXTINF:-1,VRT Radio 1
 http://vrt.streamabc.net/vrt-radio1-mp3-128-9751183?sABC=6nqrsq1n%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792998682
+#EXTINF:-1,VRT Radio 1
+http://vrt.streamabc.net/vrt-radio1-mp3-128-9751183?sABC=6nqs1157%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003863
 #EXTINF:-1,VRT Radio 1  - De LageLandenLijst
 http://vrt.streamabc.net/vrt-ketnethits-mp3-128-2953600?sABC=6nqrsqrq%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792998893
 #EXTINF:-1,VRT Radio 1 aac
@@ -980,41 +964,41 @@ http://vrt.streamabc.net/vrt-ketnethits-mp3-128-2953600?sABC=6nqs1140%230%237s10
 #EXTINF:-1,VRT Radio 1 low
 http://vrt.streamabc.net/vrt-radio1-mp3-128-9751183?sABC=6nqrsqrs%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792998895
 #EXTINF:-1,VRT Radio 2 Antwerpen
-http://vrt.streamabc.net/vrt-radio2antwerpen-mp3-128-8732799?sABC=6nqs1157%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003863
-#EXTINF:-1,VRT Radio 2 Antwerpen
 http://vrt.streamabc.net/vrt-radio2antwerpen-mp3-128-8732799?sABC=6nqrsq1o%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792998683
+#EXTINF:-1,VRT Radio 2 Antwerpen
+http://vrt.streamabc.net/vrt-radio2antwerpen-mp3-128-8732799?sABC=6nqs1157%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003863
 #EXTINF:-1,VRT Radio 2 Antwerpen - AAC
 http://vrt.streamabc.net/vrt-radio2antwerpen-aac-128-6199449?sABC=6nqrsqrs%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792998895
 #EXTINF:-1,VRT Radio 2 Bene Bene
-http://vrt.streamabc.net/vrt-radiobene-mp3-128-6932245?sABC=6nqs112o%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003819
-#EXTINF:-1,VRT Radio 2 Bene Bene
 http://vrt.streamabc.net/vrt-radiobene-mp3-128-6932245?sABC=6nqrsqrs%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792998895
+#EXTINF:-1,VRT Radio 2 Bene Bene
+http://vrt.streamabc.net/vrt-radiobene-mp3-128-6932245?sABC=6nqs112o%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003819
 #EXTINF:-1,VRT Radio 2 Limburg
 http://vrt.streamabc.net/vrt-radio2limburg-mp3-128-2845863?sABC=6nqrsq1q%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792998685
 #EXTINF:-1,VRT Radio 2 Oost-Vlaanderen
-https://vrt.streamabc.net/vrt-radio2ovl-mp3-128-6944396?sABC=6nqs1154%230%23qp3n14n89q9264oo4r2874sq2494688r%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003860
+http://vrt.streamabc.net/vrt-radio2ovl-mp3-128-6944396?sABC=6nqrsq1p%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792998684
 #EXTINF:-1,VRT Radio 2 Oost-Vlaanderen
 https://vrt.streamabc.net/vrt-radio2ovl-mp3-128-6944396?sABC=64o0r52q%230%23osop606p3848o1180oq9q4n63rr67116%23&aw_0_1st.playerid=&amsparams=playerid:skey:1689314605
 #EXTINF:-1,VRT Radio 2 Oost-Vlaanderen
-http://vrt.streamabc.net/vrt-radio2ovl-mp3-128-6944396?sABC=6nqrsq1p%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792998684
-#EXTINF:-1,VRT Radio 2 Unwind
-http://vrt.streamabc.net/vrt-radio2unwind-mp3-128-3789670?sABC=6nqs112p%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003820
+https://vrt.streamabc.net/vrt-radio2ovl-mp3-128-6944396?sABC=6nqs1154%230%23qp3n14n89q9264oo4r2874sq2494688r%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003860
 #EXTINF:-1,VRT Radio 2 Unwind
 http://vrt.streamabc.net/vrt-radio2unwind-mp3-128-3789670?sABC=6nqrsqrs%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792998895
-#EXTINF:-1,VRT Radio 2 Vlaams-Brabant
-https://vrt.streamabc.net/vrt-radio2vlb-mp3-128-9933062?sABC=6nqs1160%230%23qp3n14n89q9264oo4r2874sq2494688r%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003872
+#EXTINF:-1,VRT Radio 2 Unwind
+http://vrt.streamabc.net/vrt-radio2unwind-mp3-128-3789670?sABC=6nqs112p%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003820
 #EXTINF:-1,VRT Radio 2 Vlaams-Brabant
 http://vrt.streamabc.net/vrt-radio2vlb-mp3-128-9933062?sABC=6nqrsq1q%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792998685
+#EXTINF:-1,VRT Radio 2 Vlaams-Brabant
+https://vrt.streamabc.net/vrt-radio2vlb-mp3-128-9933062?sABC=6nqs1160%230%23qp3n14n89q9264oo4r2874sq2494688r%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003872
 #EXTINF:-1,VRT Radio 2 Vlaams-Brabant & Brussel
 http://vrt.streamabc.net/vrt-radio2vlb-mp3-128-9933062?sABC=6nqs1167%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003879
 #EXTINF:-1,VRT Radio 2 West-Vlaanderen
-http://vrt.streamabc.net/vrt-radio2wvl-mp3-128-6272864?sABC=6nqs1137%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003831
-#EXTINF:-1,VRT Radio 2 West-Vlaanderen
 http://vrt.streamabc.net/vrt-radio2wvl-mp3-128-6272864?sABC=6nqrsq1o%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792998683
-#EXTINF:-1,VRT Studio Brussel
-http://vrt.streamabc.net/vrt-studiobrussel-mp3-128-4409118?sABC=6nqs1160%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003872
+#EXTINF:-1,VRT Radio 2 West-Vlaanderen
+http://vrt.streamabc.net/vrt-radio2wvl-mp3-128-6272864?sABC=6nqs1137%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003831
 #EXTINF:-1,VRT Studio Brussel
 http://vrt.streamabc.net/vrt-studiobrussel-mp3-128-4409118?sABC=6nqrsq1n%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792998682
+#EXTINF:-1,VRT Studio Brussel
+http://vrt.streamabc.net/vrt-studiobrussel-mp3-128-4409118?sABC=6nqs1160%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003872
 #EXTINF:-1,VRT Studio Brussel - Bruut
 http://vrt.streamabc.net/vrt-zwaregitaren-mp3-128-2689110?sABC=6nqrsq2p%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792998700
 #EXTINF:-1,VRT Studio Brussel - De Tijdloze
@@ -1027,10 +1011,10 @@ http://vrt.streamabc.net/vrt-stubruvuurland-mp3-128-1929329?sABC=6nqs1113%230%23
 http://vrt.streamabc.net/vrt-zwaregitaren-mp3-128-2689110?sABC=6nqs1198%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003928
 #EXTINF:-1,VRT Studio Brussel De Tijdloze
 http://vrt.streamabc.net/vrt-stubrutijdloze-mp3-128-1875746?sABC=6nqs10r7%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003751
-#EXTINF:-1,VRT Studio Brussel UNTZ
-http://vrt.streamabc.net/vrt-stubruuntz-mp3-128-2299974?sABC=6nqs1120%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003808
 #EXTINF:-1,VRT Studio Brussel Untz
 http://vrt.streamabc.net/vrt-stubruuntz-mp3-128-2299974?sABC=6nqrsqrs%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792998895
+#EXTINF:-1,VRT Studio Brussel UNTZ
+http://vrt.streamabc.net/vrt-stubruuntz-mp3-128-2299974?sABC=6nqs1120%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793003808
 #EXTINF:-1,Vuurland Vrt
 http://vrt.streamabc.net/vrt-stubruvuurland-aac-128-1363797?sABC=6nqrsqrs%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792998895
 #EXTINF:-1,WebRadio-Waasland

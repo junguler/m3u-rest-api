@@ -19,6 +19,8 @@ http://cesartheclassic.stream.laut.fm/cesartheclassic?t302=2026-10-25_20-36-51&u
 http://radios.istbolivia.com:9976/?n=f0bc307ca37ca58de973
 #EXTINF:-1,Classics Radio 3
 http://whmsonic.playerfullhd.com/8206/stream
+#EXTINF:-1,CNR-11 藏语广播
+http://satellitepull.cnr.cn/live/wxzygb/playlist.m3u8
 #EXTINF:-1,Cristo Viene La Red
 https://stream20.usastreams.com:7000/stream
 #EXTINF:-1,Dosis Diaria Bolivia Online
@@ -106,9 +108,9 @@ http://149.56.175.167:5654/?n=83d5abc3a40e6bc620e2
 #EXTINF:-1,Radio Fides Tarija
 http://149.56.175.167:5008/
 #EXTINF:-1,Radio FmBolivia
-https://ssl.xcast.com.br:11300/stream.nsv
-#EXTINF:-1,Radio FmBolivia
 https://ssl.xcast.com.br:11300/index.html?sid=1
+#EXTINF:-1,Radio FmBolivia
+https://ssl.xcast.com.br:11300/stream.nsv
 #EXTINF:-1,Radio Fox Bolivia
 http://10.stmip.in:27304/
 #EXTINF:-1,Radio Gcom Streaming
@@ -169,5 +171,11 @@ https://stream.consultoradas.com/8104/stream
 http://radios.istbolivia.com:8018/
 #EXTINF:-1,WKM Radio
 http://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio/5c255b6a2856d158a734dba3/5df7cf305396b836ef541c12/icecast.audio?aid=5c255b6a2856d158a734dba3&pid=qJUH6ESjTIuzHQrCfiQ95gkVJtXuR5Yn&sid=BUdLEyh07VSO4Y1LGnVTdN2wtph1yf9P&uid=4q60AMRM5Q2mDcbnXbbyxDYxhJM39I
+#EXTINF:-1,四川民族广播
+http://satellitepull.cnr.cn/live/wxscmzgb/playlist.m3u8
 #EXTINF:-1,甘南藏语广播
 http://pili-live-hls.hfmt.net/gntv/gnzygb.m3u8?n=0369a35cd16fba5480fa
+#EXTINF:-1,西藏康巴话广播
+http://satellitepull.cnr.cn/live/wxxzzykbfy/playlist.m3u8
+#EXTINF:-1,西藏藏语广播
+http://satellitepull.cnr.cn/live/wxxzzygb/playlist.m3u8

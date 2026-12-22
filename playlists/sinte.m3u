@@ -189,8 +189,6 @@ https://radio.rodnuk.com/hls/radio_damblagii/Radio-Damblagii.m3u8
 http://live.radiodeep.ro:7500/;
 #EXTINF:-1,Rádió Dikh
 http://icast.connectmedia.hu/6121/live.mp3
-#EXTINF:-1,Rádió DIKH
-https://icast.connectmedia.hu/6121/live.mp3
 #EXTINF:-1,Radio DJ1
 http://142.132.213.6:8504/stream
 #EXTINF:-1,Radio Dobrogea
@@ -293,10 +291,10 @@ https://hitslive.radionoise.ro:9140/stream
 https://partylive.radionoise.ro:9160/
 #EXTINF:-1,Radio Oldies
 http://live.radiooldies.ro:9200/stream
-#EXTINF:-1,Radio Petrecaretzu
-http://live.radiopetrecaretzu.ro:8383/;audio.mp3
 #EXTINF:-1,Radio Petrecăretzu
 http://live.radiopetrecaretzu.ro:8383/;
+#EXTINF:-1,Radio Petrecaretzu
+http://live.radiopetrecaretzu.ro:8383/;audio.mp3
 #EXTINF:-1,Radio Petrecere
 http://petrecere.fmradiomanele.ro:8123/;stream.nsv
 #EXTINF:-1,Radio Popular

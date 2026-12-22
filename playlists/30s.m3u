@@ -5,8 +5,6 @@ https://listen.011fm.com/stream03
 https://19273.live.streamtheworld.com/KOFXFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,A.M. America&#x27;s OTR Comedy Channel Radio
 https://hemnos.cdnstream.com/1666_32?cb=948732.mp3
-#EXTINF:-1,A.M. America&amp#39s OTR Comedy Channel
-http://hemnos.cdnstream.com/1666_32?cb=948732.mp3
 #EXTINF:-1,Alpo Radio
 http://95.217.32.113:8001/stream
 #EXTINF:-1,AM America’s OTR Comedy Channel
@@ -34,9 +32,9 @@ https://hemnos.cdnstream.com/1665_32?cb=996561.mp3
 #EXTINF:-1,Deejay 30 Songs
 https://streamcdng11-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay30songs/radiodeejay30songs/master_ma.m3u8?n=6bf302ffaba2de9c71dc
 #EXTINF:-1,DGT Sender
-http://dgt-sender.stream.laut.fm/dgt-sender?t302=2023-04-25_19-39-35&uuid=9f40d1e1-a2fe-4c26-98ad-8cb14f0450b8
-#EXTINF:-1,DGT Sender
 http://dgt-sender.stream.laut.fm/dgt-sender?n=7c15f16badc82a9e1c2e&uuid=b4f1f792-d0a5-e01d-e0c7-4e3e29c122b5&t302=2026-10-25_10-31-08
+#EXTINF:-1,DGT Sender
+http://dgt-sender.stream.laut.fm/dgt-sender?t302=2023-04-25_19-39-35&uuid=9f40d1e1-a2fe-4c26-98ad-8cb14f0450b8
 #EXTINF:-1,Digitally Imported - Electro Swing
 https://www.di.fm/electroswing
 #EXTINF:-1,Exclusively Nat King Cole
@@ -46,15 +44,15 @@ https://drive.uber.radio/uber/boomerang1930s/icecast.audio?n=732a38d76bc9ee6421e
 #EXTINF:-1,Indiana Dunes Old Time Radio OTR
 https://das-edge14-live365-dal02.cdnstream.com/a78203
 #EXTINF:-1,J-Club Bandstand Radio
-https://cast1.torontocast.com:2060/;
-#EXTINF:-1,J-Club Bandstand Radio
 https://cast1.torontocast.com:2060/
+#EXTINF:-1,J-Club Bandstand Radio
+https://cast1.torontocast.com:2060/;
 #EXTINF:-1,J-Club Club Bandstand
 https://cast1.torontocast.com:2060/.mp3?n=416376ba346acae7c0ea
-#EXTINF:-1,Jukejoint
-https://jukejoint.stream.laut.fm/jukejoint?t302=2023-04-25_20-31-09&uuid=7b37c500-193b-40fa-8a07-5cd34bdf2d6d
 #EXTINF:-1,jukejoint
 http://jukejoint.stream.laut.fm/jukejoint
+#EXTINF:-1,Jukejoint
+https://jukejoint.stream.laut.fm/jukejoint?t302=2023-04-25_20-31-09&uuid=7b37c500-193b-40fa-8a07-5cd34bdf2d6d
 #EXTINF:-1,Jukejoint
 https://jukejoint.stream.laut.fm/jukejoint?t302=2026-10-25_07-13-52&uuid=fbd61ff3-9ba4-8583-0e98-6a9fef09c657
 #EXTINF:-1,jukejoint blues special
@@ -87,8 +85,6 @@ https://s8.yesstreaming.net:7122/stream
 https://streaming.positivity.radio/pr/1930/icecast.audio?n=deb4490a9ae4c865fd75
 #EXTINF:-1,Positively 30s
 https://streaming.positivity.radio/pr/1930/icecast.audio
-#EXTINF:-1,Radio Crime Fighter Detectives OTR Channel
-http://hemnos.cdnstream.com/1665_32?cb=996561.mp3
 #EXTINF:-1,Radio Dismuke
 http://stream1.radiodismuke.com:8078/;stream.mp3
 #EXTINF:-1,Radio KBRD 680 AM

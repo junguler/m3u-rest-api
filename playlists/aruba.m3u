@@ -11,12 +11,12 @@ https://s31.myradiostream.com:7384/listen.mp3?_=1?nocache=1792954456
 https://s31.myradiostream.com/:7384/listen.mp3?_=1
 #EXTINF:-1,Bo Guia FM
 http://coolaruba.com:8000/stream
-#EXTINF:-1,Canal 90
-http://www.coolaruba.com:8000/
 #EXTINF:-1,Comeback Radio
 http://sc1.sytes.net:9116/stream.mp3
 #EXTINF:-1,Cool FM
 https://live2.tensila.com/cool-v-1.arubara/hls/live/mystream.m3u8
+#EXTINF:-1,Cool FM 98.9
+http://www.coolaruba.com:8000/
 #EXTINF:-1,DWG Radio Arabic
 http://streamplus52.leonex.de:26012/
 #EXTINF:-1,DWG Radio Arabic
@@ -35,12 +35,18 @@ http://fresharuba.com:8006/streamstream/1
 http://www.coolaruba.com:8006/
 #EXTINF:-1,Fresh FM 104.3 Oranjestad
 http://www.fresharuba.com:8006/
+#EXTINF:-1,Fresh FM 104.3 Oranjestad
+http://www.fresharuba.com:8006/?n=76e83e619d3e3621d04a
 #EXTINF:-1,Fresh FM 1043
 http://www.coolaruba.com:8006/stream/
 #EXTINF:-1,Fresh FM 1043 - 128 - Aruba -
 http://www.coolaruba.com:8006/stream/;
+#EXTINF:-1,Fresh Fm Aruba
+http://fresharuba.com:8006/streamaudio.mp3?hash=1688155532122?n=6c501a8005ed9419cf9f
 #EXTINF:-1,freshFM Aruba
 http://fresharuba.com:8006/stream;audio.mp3
+#EXTINF:-1,freshFM Aruba
+http://fresharuba.com:8006/streamaudio.mp3?n=3995ff3929084cd18a84
 #EXTINF:-1,GFM Galactica 99.9 FM
 http://securestreams5.autopo.st:1922/
 #EXTINF:-1,Gozadera Stereo radio
@@ -77,6 +83,8 @@ https://listen.radioking.com/radio/723947/stream/789860
 http://158.69.114.190:8072/stream
 #EXTINF:-1,Magic 96.5 - Oranjestad
 http://158.69.114.190:8072/
+#EXTINF:-1,Magic 96.5 - Oranjestad
+http://158.69.114.190:8072/?n=5c0f8b7599b22f4d7e95
 #EXTINF:-1,Magic 96.5 FM
 http://158.69.114.190:8072/?1476089829845
 #EXTINF:-1,MasFM 105.1
@@ -87,8 +95,6 @@ https://surilive.com:8350/stream.nsv
 https://surilive.com:8350/
 #EXTINF:-1,Massive 103.5 FM Aruba
 https://surilive.com:8350/stream
-#EXTINF:-1,Massive Aruba
-http://surilive.com:8350/
 #EXTINF:-1,Massive Aruba - Aruba - San Nicolas
 https://surilive.com:8350/;
 #EXTINF:-1,Palm Beach

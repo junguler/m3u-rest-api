@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1,«Радио России»
+http://icecast.vgtrk.cdnvideo.ru/rrzonam_mp3_128kbps
 #EXTINF:-1,104.2 Star Radio Fm
 https://stream.hornhost.com/8020/stream
 #EXTINF:-1,201.9 Adzaa Online Radio FM
@@ -15,14 +17,20 @@ http://216.55.165.146:8000/PRNaudio.mp3?hash=1579164785294
 http://player.armradio.am/?pl=winamp\u0026c=%D4%B1%D5%BC%D5%A1%D5%BB%D5%AB%D5%B6%20%D5%AE%D6%80%D5%A1%D5%A3%D5%AB%D6%80
 #EXTINF:-1,Armenian Bible Study Radio
 http://192.99.83.153:8036/
-#EXTINF:-1,Armenian Christian Radio  Bashde Radio
+#EXTINF:-1,Armenian Bible Study Radio
+http://s2.nexuscast.com:8032/
+#EXTINF:-1,Armenian Bible Study Radio
+http://sc7.mystreamserver.com:8036/
+#EXTINF:-1,Armenian Christian Radio - Bashde Radio
 https://streams.radio.co/sa0bf8ec29/listen
 #EXTINF:-1,Armenian Christian Radio - Bashde Radio
 https://streams.radio.co/sa0bf8ec29/listen?sid=1
 #EXTINF:-1,Armenian Gospel Radio
-https://s8.myradiostream.com:15554/listen.mp3?nocache=1792961696
-#EXTINF:-1,Armenian Gospel Radio
 https://c7.radioboss.fm:8299/autodj
+#EXTINF:-1,Armenian Gospel Radio
+https://s8.myradiostream.com:15554/listen.mp3?nocache=1792911920
+#EXTINF:-1,Armenian Gospel Radio
+https://s8.myradiostream.com:15554/listen.mp3?nocache=1792961696
 #EXTINF:-1,Arta FM
 http://edge.mixlr.com/channel/qtgru
 #EXTINF:-1,AYP FM
@@ -50,25 +58,29 @@ https://s67.radiolize.com/radio/8130/radio.mp3
 #EXTINF:-1,La UFM Estereo
 http://c11.radioboss.fm:8054/stream
 #EXTINF:-1,La Voz del Cafe
-https://server2.ejeserver.com:8224/stream?1591859730546
-#EXTINF:-1,La Voz del Cafe
 https://server2.ejeserver.com:8224/stream
+#EXTINF:-1,La Voz del Cafe
+https://server2.ejeserver.com:8224/stream?1591859730546
+#EXTINF:-1,Lav Radio - Armenian Radio
+http://eu.stream4cast.com:8000/stream
+#EXTINF:-1,Lav Radio Mix - Armenian Radio
+http://eu.stream4cast.com:8006/stream
 #EXTINF:-1,Libano - Հայազգի Ձայն
 https://c7.radioboss.fm:18299/stream
 #EXTINF:-1,Lratvakan Radio 106.5 FM
 https://am.radioaurora.am/jz
+#EXTINF:-1,MFM Music Radio
+http://eu.stream4cast.com:8012/stream
 #EXTINF:-1,Nhers Online Radio
 https://stream.hornhost.com/8022/stream?
-#EXTINF:-1,Public Radio East
-https://26423.live.streamtheworld.com/WTEBFM.mp3?dist=onlineradiobox
 #EXTINF:-1,Public Radio East
 https://26223.live.streamtheworld.com/WTEBFM.mp3
 #EXTINF:-1,Public Radio East
 https://26223.live.streamtheworld.com/WZNBFM_SC
 #EXTINF:-1,Public Radio East
+https://26423.live.streamtheworld.com/WTEBFM.mp3?dist=onlineradiobox
+#EXTINF:-1,Public Radio East
 https://26423.live.streamtheworld.com/WZNBFM_SC?dist=onlineradiobox
-#EXTINF:-1,R Rossii
-http://icecast.vgtrk.cdnvideo.ru/rrzonam_mp3_128kbps
 #EXTINF:-1,Radio 101.5 Chill Fm
 https://stream.hornhost.com/8052/stream
 #EXTINF:-1,Radio 104.7 ofw heart fm
@@ -99,6 +111,8 @@ https://radio.hornhost.com/8106/stream
 http://eu.stream4cast.com:8036/stream/;
 #EXTINF:-1,Radio Fama Armenia
 http://eu.stream4cast.com:8036/stream/
+#EXTINF:-1,Radio Fama, Yerevan
+http://eu.stream4cast.com:8036/stream/?
 #EXTINF:-1,Radio FReSH FM
 https://s36.radiolize.com/radio/8170/radio.mp3
 #EXTINF:-1,Radio GV 99.1
@@ -113,6 +127,10 @@ https://stream.amfm.link:8010/kjm
 https://loveradiolucena.radioca.st/;
 #EXTINF:-1,Radio Mariam Armenia
 http://dreamsiteradiocp.com:8056/stream
+#EXTINF:-1,Radio Mariam Armenia (Radio Maria)
+http://dreamsiteradiocp.com:8056/
+#EXTINF:-1,Radio Marshall
+http://eu.stream4cast.com:8030/stream
 #EXTINF:-1,Radio Marshall
 http://eu.stream4cast.com:8030/stream.mp3
 #EXTINF:-1,Radio Mayak Armenia
@@ -123,6 +141,8 @@ https://usa2.server2028.com/listen/nhers_teleradyo_/radio.mp3
 https://icast.connectmedia.hu/5219/live.mp3
 #EXTINF:-1,Radio Reborn Kada 91.3 Fm
 https://usa2.server2028.com/listen/rebornkada_91.3_fm/radio.mp3
+#EXTINF:-1,Radio Rossii (Радио России)
+http://icecast.vgtrk.cdnvideo.ru/rrzonam_mp3_192kbps
 #EXTINF:-1,Radio Salam Watandar
 https://s10.myradiostream.com/:12238/;
 #EXTINF:-1,Radio Sanib Pwersa Station
@@ -133,8 +153,6 @@ https://edge.mixlr.com/channel/udecx
 http://eu.stream4cast.com:8050/stream
 #EXTINF:-1,radio-erevanskie-nochi
 http://radio.yerevannights.com:81/YerevanNights
-#EXTINF:-1,radio-fama
-http://eu.stream4cast.com:8036/stream/?
 #EXTINF:-1,WCNY Classic FM
 https://wcny-ice.streamguys1.com/classical-fm-hq
 #EXTINF:-1,WSKG
@@ -143,5 +161,5 @@ https://wskg.streamguys1.com/wskg
 https://icecast.worldweb.services/Web
 #EXTINF:-1,РАДИО &quot;Ереванские ночи&quot;
 http://icecast.yerevannights.com/YerevanNights
-#EXTINF:-1,Шансон
+#EXTINF:-1,Радио Шансон
 http://eu.stream4cast.com:8070/stream.mp3

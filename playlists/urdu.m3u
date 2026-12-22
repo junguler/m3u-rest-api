@@ -21,8 +21,12 @@ http://172.93.237.106:8000/
 https://whmsonic.radio.gov.pk:8026/relay?type=httpu0026nocache=9
 #EXTINF:-1,CKYE-FM 93.1 "Red FM" Vancouver, BC
 https://whmsonic.radio.gov.pk:8074/?type=http
+#EXTINF:-1,CKYE-FM 93.1 Red FM Vancouver, BC
+https://ice24.securenetsystems.net/CKYE?n=19558b2cd150a8ec06ef
 #EXTINF:-1,CKYR-FM 106.7 "Red FM" Calgary, AB
 https://whmsonic.radio.gov.pk:8088/stream?type=http&nocache=4
+#EXTINF:-1,CKYR-FM 106.7 Red FM Calgary, AB
+https://ice10.securenetsystems.net/CKYR?n=16f2a49ca7f93c396dd1
 #EXTINF:-1,CMS Radio
 https://c13.radioboss.fm:18190/stream
 #EXTINF:-1,CRI - FM98 Dosti Channel
@@ -43,20 +47,32 @@ http://radio.dostiplace.com:9222/
 https://streaming.radio.co/s10390b639/listen
 #EXTINF:-1,External Services
 https://whmsonic.radio.gov.pk:7006/stream
+#EXTINF:-1,FM 100 Islamabad
+http://162.244.80.118:4900/
 #EXTINF:-1,FM 100 Pakistan
 http://162.244.80.118:4900/stream.mp3
+#EXTINF:-1,FM 100 Pakistan
+http://162.244.80.118:4900/stream.mp3?n=584a5a477daa27561202
 #EXTINF:-1,Fm 100 Pakistan
 https://cast4.servcast.net/proxy/fm100islamabad/stream?ver=614923
 #EXTINF:-1,Fm 100 Pakistan - Lahore, Pakistan
 http://162.244.80.118:3024/
+#EXTINF:-1,FM 100 Pakistan Abbottabad
+http://162.244.80.118:4900/stream.mp3?n=7f2b4f9e1b6103398ca3
 #EXTINF:-1,FM 100 Pakistan Gujrat
 http://162.244.80.118:4900/stream.mp3?ver=682776
 #EXTINF:-1,FM 100 Pakistan Hyderabad
 http://162.244.80.118:3024/stream.mp3?ver=517748
+#EXTINF:-1,FM 100 Pakistan Hyderabad
+http://162.244.80.118:3024/stream.mp3?ver=517748?n=33d561ec4d6ce01a7a54
 #EXTINF:-1,FM 100 Pakistan Islamabad
 http://162.244.80.118:4900/stream.mp3?ver=604498
+#EXTINF:-1,FM 100 Pakistan Islamabad
+http://162.244.80.118:4900/stream.mp3?ver=604498?n=a4f5ef3b19af4169df9d
 #EXTINF:-1,FM 100 Pakistan Karachi
 http://162.244.80.118:3024/stream.mp3?ver=349829
+#EXTINF:-1,FM 100 Pakistan Karachi
+http://162.244.80.118:3024/stream.mp3?ver=349829?n=e4205f3ddd7ed391ad26
 #EXTINF:-1,FM 101
 https://whmsonic.radio.gov.pk:7008/stream
 #EXTINF:-1,FM 101 Lahore
@@ -81,16 +97,22 @@ https://radio.fun.cafe/radio/8800/radio.mp3?FunCafe
 https://radio.adeeltek.com/listen/hamara/radio.mp3
 #EXTINF:-1,Hamdosana radio
 https://stream3.themediasite.co.uk:8242
-#EXTINF:-1,Hand Of Jesus - URDU
-https://whmsonic.radio.gov.pk:7008/stream?type=http&nocache=12
 #EXTINF:-1,Hot FM 105
 http://172.93.237.106:8000/listen.mp3
+#EXTINF:-1,Hot FM 105
+http://172.93.237.106:8000/listen.mp3?n=988431693228349ec4c2
 #EXTINF:-1,Hot FM 105 - Hyderabad
 http://172.93.237.106:8030/
+#EXTINF:-1,HOT FM Karachi
+http://172.93.237.106:8000/?n=a662150de07feba1ab68
 #EXTINF:-1,HOT FM Karachi
 https://whmsonic.radio.gov.pk:8088/stream?type=http
 #EXTINF:-1,Hum FM 106
 https://server.mediacast4u.stream/8002/stream
+#EXTINF:-1,Hum FM 106.2
+https://server.mediacast4u.stream/8002/stream?n=de1984d6aae763c8bc23
+#EXTINF:-1,Inspire FM 105.1
+http://listen-inspirefm.sharp-stream.com/inspirefm.mp3
 #EXTINF:-1,Islamabad Station
 https://whmsonic.radio.gov.pk:7003/stream
 #EXTINF:-1,Jeevay Pakistan Quran Radio
@@ -101,12 +123,16 @@ http://eu2.fastcast4u.com:4196/stream
 http://canada1.reliastream.com:8191/stream
 #EXTINF:-1,Lyca Radio
 http://ads-direct.sharp-stream.com/1458.mp3
+#EXTINF:-1,Lyca Radio
+http://ads-direct.sharp-stream.com/1458.mp3?n=468d166ba293851aaa9d
 #EXTINF:-1,Marefa Radio
 http://philae.shoutca.st:8054/
 #EXTINF:-1,Media Waves Communications
 http://66.183.140.177:8000/
 #EXTINF:-1,MERA FM
 https://samaakhi107-itelservices.radioca.st/stream.mp3
+#EXTINF:-1,Mera FM 107.4
+https://samaakhi107-itelservices.radioca.st/stream?n=e0164544368bb1b9a5be
 #EXTINF:-1,MERA FM 107.4
 https://samaalhr107-itelservices.radioca.st/stream
 #EXTINF:-1,Mera FM 107.4 Lahore
@@ -117,6 +143,8 @@ http://138.201.52.248:8459/stream
 https://whmsonic.radio.gov.pk:7004/stream/;
 #EXTINF:-1,Paigham Radio
 https://shabir.radioca.st/
+#EXTINF:-1,Pakistan Broadcasting Corporation
+https://whmsonic.radio.gov.pk:7008/stream?type=http&nocache=12
 #EXTINF:-1,PBC FM 93 - 93.0 FM
 https://whmsonic.radio.gov.pk:7003/stream?type=http&nocache=12
 #EXTINF:-1,Potpourri Radio
@@ -173,16 +201,22 @@ https://whmsonic.radio.gov.pk:7004/stream
 http://178.33.135.244:2528/stream
 #EXTINF:-1,Radio One FM 91 Gwadar
 http://cc.vmakerhost.com:8147/stream
+#EXTINF:-1,Radio One FM 91 Gwadar
+http://cc.vmakerhost.com:8147/stream?n=6a3072ef7fc57874de1d
 #EXTINF:-1,Radio Oslo
 http://s5.radio.co/sc39e7af40/listen
 #EXTINF:-1,Radio Pak Filmi
+http://74.91.125.187:8214/stream/;
+#EXTINF:-1,Radio Pak Filmi
 https://s17.ssl-stream.com:2199/tunein/radiopak.pls
 #EXTINF:-1,Radio Pak Filmi
-http://74.91.125.187:8214/stream/;
+https://s17.ssl-stream.com:2199/tunein/radiopak.pls?n=8c6e591d447ddc09d327
 #EXTINF:-1,Radio Pakistan - 101 FM
 http://whmsonic.radio.gov.pk:8018/listen.pls?sid=1
 #EXTINF:-1,Radio Pakistan Karachi
 http://162.244.80.118:4900/listen.pls?sid=1
+#EXTINF:-1,Radio Pakistan Lahore News and Current Affair AM 1332 KHZ
+https://whmsonic.radio.gov.pk:7004/stream?type=http&nocache=12?n=9c908f01d37117293070
 #EXTINF:-1,Radio Pakistan Lahore News and Current Affair AM 1332 KHZ
 https://whmsonic.radio.gov.pk:7004/stream?type=httpu0026nocache=12
 #EXTINF:-1,Radio Pakistan Multan
@@ -209,6 +243,8 @@ https://samaaisb107-itelservices.radioca.st/stream
 https://streaming.radio.co/s58948a3f0/low
 #EXTINF:-1,Radio Saut Ul Quran
 https://whmsonic.radio.gov.pk:7002/stream?type=httpu0026nocache=12
+#EXTINF:-1,Radio Urdu Mehfil E Noor
+http://104.7.66.64:8092/
 #EXTINF:-1,Radio XL
 https://xlradio.co.uk:8000/&amp
 #EXTINF:-1,Radio1 FM 91
@@ -227,16 +263,24 @@ https://rthkradio3-live.akamaized.net/hls/live/2040079/radio3/master.m3u8
 https://samaapew107-itelservices.radioca.st/stream
 #EXTINF:-1,Samaa FM 107.4
 https://samaakhi107-itelservices.radioca.st/stream
+#EXTINF:-1,Samaa FM 107.4
+https://samaakhi107-itelservices.radioca.st/stream?n=d0d6c175aa73e0183854
 #EXTINF:-1,Sangeet Radio FM 95.1 AM 1460 Houston, TX, US
 https://ice8.securenetsystems.net/SGTRADIO
+#EXTINF:-1,Sangeet Radio FM 95.1 AM 1460 Houston, TX, US
+https://ice8.securenetsystems.net/SGTRADIO?n=51e2753762432ab5275b
 #EXTINF:-1,Saut Ul Quran
 https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12
 #EXTINF:-1,Shopen Anime Radio
 https://s97.radiolize.com:8040/radio.mp3
 #EXTINF:-1,SOUTUL QURAN PBC FM 93.4 ISLAMABAD
+https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12?n=d49868e51a88af22edee
+#EXTINF:-1,SOUTUL QURAN PBC FM 93.4 ISLAMABAD
 https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12
 #EXTINF:-1,Suno FM
 http://51.255.235.165:5476/
+#EXTINF:-1,Suno FM
+http://51.255.235.165:5476/?n=eda387ade82ed4739d2c
 #EXTINF:-1,Taiyabah Masjid
 https://taiyabahmbolton.radioca.st/stream
 #EXTINF:-1,The Voice of Ummah

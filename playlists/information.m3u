@@ -29,14 +29,12 @@ https://streaming.servicioswebmx.com/8300/stream
 https://radioweb.stream/ags.ags/xhac.aac/icecast.audio
 #EXTINF:-1,107.1 Frank FM - WRFK
 https://ice6.securenetsystems.net/WRFK
-#EXTINF:-1,107.1 Frank FM – WRFK
-http://ice6.securenetsystems.net/WRFK
-#EXTINF:-1,1110 Radio Red (CDMX) - 1110 AM - XERED-AM - Grupo Radio Centro - Ciudad de México
-https://29306.live.streamtheworld.com/XERED_AMAAC.aac
 #EXTINF:-1,1110 Radio Red (CDMX) - 1110 AM - XERED-AM - Grupo Radio Centro - Ciudad de México
 https://26283.live.streamtheworld.com/XERED_AMAAC.aac
 #EXTINF:-1,1110 Radio Red (CDMX) - 1110 AM - XERED-AM - Grupo Radio Centro - Ciudad de México
 https://27063.live.streamtheworld.com/XERED_AMAAC.aac
+#EXTINF:-1,1110 Radio Red (CDMX) - 1110 AM - XERED-AM - Grupo Radio Centro - Ciudad de México
+https://29306.live.streamtheworld.com/XERED_AMAAC.aac
 #EXTINF:-1,1400 KSIM – KSIM
 http://ice23.securenetsystems.net/KSIM
 #EXTINF:-1,1490 KORN – KORN
@@ -854,9 +852,9 @@ http://streaming3.locucionar.com:17584/stream/
 #EXTINF:-1,La Franja FM
 http://live.myradioserver.net:8054/stream/
 #EXTINF:-1,La Gran AW 101.3 FM Monterrey
-https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/67378ab60639b6fb47c91763?aid=579bd29dc99290cf08362c3b&pid=Cc3RH0lAHA66XRS8eA6YTdbGFm505QLh&sid=HLzGI93lihweqY69xPmEz0kdm6tAOz6O&uid=QcOuKODlZSJKVuIr1ReNncJ13ATJjMV9&es=us-b4-p-e-zs14-audio.cdn.mdstrm.com&ote=1793149713193&ot=tYucWBW4aCudRJYLe4DVmg&proto=https&pz=us&cP=128000&awCollectionId=579bd29dc99290cf08362c3b&aw_0_1st.playerId=multimedios-radio-app-web&liveId=67378ab60639b6fb47c91763&propertyName=multimedios-radio-app-web&listenerId=QcOuKODlZSJKVuIr1ReNncJ13ATJjMV9
-#EXTINF:-1,La Gran AW 101.3 FM Monterrey
 https://us-b4-p-e-ml19-audio.cdn.mdstrm.com/live-audio-aw/67378ab60639b6fb47c91763?aid=579bd29dc99290cf08362c3b&pid=5vquiFDC0EwpsqXNUtoBykkDsN60x5U7&sid=C8qqXdJSa9iVWsX7apdbDOUY5g8ApVHt&uid=B1UJ0SgkmSN09zylKjc0XYhN5WFtxe8p&es=us-b4-p-e-ml19-audio.cdn.mdstrm.com&ote=1792998757485&ot=YBn0OQL8hdHDkqjsZPth6w&proto=https&pz=us&cP=128000&awCollectionId=579bd29dc99290cf08362c3b&aw_0_1st.playerId=multimedios-radio-app-web&liveId=67378ab60639b6fb47c91763&propertyName=multimedios-radio-app-web&listenerId=B1UJ0SgkmSN09zylKjc0XYhN5WFtxe8p
+#EXTINF:-1,La Gran AW 101.3 FM Monterrey
+https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/67378ab60639b6fb47c91763?aid=579bd29dc99290cf08362c3b&pid=Cc3RH0lAHA66XRS8eA6YTdbGFm505QLh&sid=HLzGI93lihweqY69xPmEz0kdm6tAOz6O&uid=QcOuKODlZSJKVuIr1ReNncJ13ATJjMV9&es=us-b4-p-e-zs14-audio.cdn.mdstrm.com&ote=1793149713193&ot=tYucWBW4aCudRJYLe4DVmg&proto=https&pz=us&cP=128000&awCollectionId=579bd29dc99290cf08362c3b&aw_0_1st.playerId=multimedios-radio-app-web&liveId=67378ab60639b6fb47c91763&propertyName=multimedios-radio-app-web&listenerId=QcOuKODlZSJKVuIr1ReNncJ13ATJjMV9
 #EXTINF:-1,La Gran AW 1280 AM Monterrey
 https://us-b4-p-e-ml19-audio.cdn.mdstrm.com/live-audio-aw/672a54e1064f16625e497b86?aid=579bd29dc99290cf08362c3b&pid=1dRHSUFT1mQPIYcIVoChjv6c3dQ8LQJJ&sid=WwHLVIRjn1qTBRLE9U8G2zhRYDQmj0nb&uid=zXxZ7ppA9g1qV5CyeuvfmsFjdpBuaGSQ&es=us-b4-p-e-ml19-audio.cdn.mdstrm.com&ote=1793149649899&ot=bEntp8pcZZ_2z0ob-qFuwg&proto=https&pz=us&cP=128000&awCollectionId=579bd29dc99290cf08362c3b&aw_0_1st.playerId=multimedios-radio-app-web&liveId=672a54e1064f16625e497b86&propertyName=multimedios-radio-app-web&listenerId=zXxZ7ppA9g1qV5CyeuvfmsFjdpBuaGSQ
 #EXTINF:-1,La Gran AW 1280 AM Monterrey
@@ -940,15 +938,15 @@ https://streamingcwsradio30.com:7046/
 #EXTINF:-1,MFM Brabant
 https://ice.cr6.streamzilla.xlcdn.com:8001/sz=dtvmaasland=mfm1
 #EXTINF:-1,Milenio Noticias 1090 AM Monterrey
-https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/672a64d1334617594f464d9d?aid=579bd29dc99290cf08362c3b&pid=Q5LAbdlQVNDqrtLXy1WFHIzEtM8GTpLw&sid=89JmqMRmmeyIQfLZj2OW8ZsxMTNT5oqY&uid=9PFfPOsUad04VQThnXdMpPavDYY067LC&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1792998748612&ot=19P_q5JhcsH-HGsMYdhuOg&proto=https&pz=us&cP=128000&awCollectionId=579bd29dc99290cf08362c3b&aw_0_1st.playerId=multimedios-radio-app-web&liveId=672a64d1334617594f464d9d&propertyName=multimedios-radio-app-web&listenerId=9PFfPOsUad04VQThnXdMpPavDYY067LC
-#EXTINF:-1,Milenio Noticias 1090 AM Monterrey
 https://us-b4-p-e-ml19-audio.cdn.mdstrm.com/live-audio-aw/672a64d1334617594f464d9d?aid=579bd29dc99290cf08362c3b&pid=sbHxAwYWLRXLTzTMpfdRzuiSxxOHVC2j&sid=01dZNz3j1YcYkHRx3ZB9e2BTwUEFod6e&uid=D4OZq5KrMgkqtsng5BeKkWSXjNH0JOq0&es=us-b4-p-e-ml19-audio.cdn.mdstrm.com&ote=1793149665894&ot=hB54MvJYyM-AYHVTpne7Lg&proto=https&pz=us&cP=128000&awCollectionId=579bd29dc99290cf08362c3b&aw_0_1st.playerId=multimedios-radio-app-web&liveId=672a64d1334617594f464d9d&propertyName=multimedios-radio-app-web&listenerId=D4OZq5KrMgkqtsng5BeKkWSXjNH0JOq0
+#EXTINF:-1,Milenio Noticias 1090 AM Monterrey
+https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/672a64d1334617594f464d9d?aid=579bd29dc99290cf08362c3b&pid=Q5LAbdlQVNDqrtLXy1WFHIzEtM8GTpLw&sid=89JmqMRmmeyIQfLZj2OW8ZsxMTNT5oqY&uid=9PFfPOsUad04VQThnXdMpPavDYY067LC&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1792998748612&ot=19P_q5JhcsH-HGsMYdhuOg&proto=https&pz=us&cP=128000&awCollectionId=579bd29dc99290cf08362c3b&aw_0_1st.playerId=multimedios-radio-app-web&liveId=672a64d1334617594f464d9d&propertyName=multimedios-radio-app-web&listenerId=9PFfPOsUad04VQThnXdMpPavDYY067LC
 #EXTINF:-1,Milenio Noticias 1090 AM Monterrey
 https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/672a64d1334617594f464d9d?aid=579bd29dc99290cf08362c3b&pid=XtLP3jsY3hJvPa7X46DYEioaMbA1vXdp&sid=Fs65e7X9BaI1C5MjIf9ZICgUXaBZ2O6p&uid=yPc6sWld8QRXP0ssAsefdVtSEjqHYktd&es=us-b4-p-e-qg12-audio.cdn.mdstrm.com&ote=1792998755298&ot=ztMwjEcT8RcPlBAkaqa4CA&proto=https&pz=us&cP=128000&awCollectionId=579bd29dc99290cf08362c3b&aw_0_1st.playerId=multimedios-radio-app-web&liveId=672a64d1334617594f464d9d&propertyName=multimedios-radio-app-web&listenerId=yPc6sWld8QRXP0ssAsefdVtSEjqHYktd
 #EXTINF:-1,Milenio Radio 103.7 FM HD2 Monterrey
-https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/672a6584ae352d9e9725f5f6?aid=579bd29dc99290cf08362c3b&pid=7nGOEYe6zQeI7nrdaXYXirtwlWI1qI3W&sid=iqmNaReEK51Lr3WSuAN1xMihCpBnDxjw&uid=oF7mnFyvy2DxF6x4uvqRv0TiimXwF2QF&es=us-b4-p-e-jn18-audio.cdn.mdstrm.com&ote=1793149665928&ot=syX18TRuuQjb0xZHKMmuaw&proto=https&pz=us&cP=128000&awCollectionId=579bd29dc99290cf08362c3b&aw_0_1st.playerId=multimedios-radio-app-web&liveId=672a6584ae352d9e9725f5f6&propertyName=multimedios-radio-app-web&listenerId=oF7mnFyvy2DxF6x4uvqRv0TiimXwF2QF
-#EXTINF:-1,Milenio Radio 103.7 FM HD2 Monterrey
 https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/672a6584ae352d9e9725f5f6?aid=579bd29dc99290cf08362c3b&pid=iD668pLgxAycAWej94PHnvaGizMnW5Fc&sid=tIkAKtdyBmmzh0shG3xGWUQeeBDNBu5P&uid=OnWEeaZHfs9BMe7cyoFLWacViJyudpJJ&es=us-b4-p-e-cg11-audio.cdn.mdstrm.com&ote=1792998755439&ot=nAPT5506eUBPW1_7SKkxDw&proto=https&pz=us&cP=128000&awCollectionId=579bd29dc99290cf08362c3b&aw_0_1st.playerId=multimedios-radio-app-web&liveId=672a6584ae352d9e9725f5f6&propertyName=multimedios-radio-app-web&listenerId=OnWEeaZHfs9BMe7cyoFLWacViJyudpJJ
+#EXTINF:-1,Milenio Radio 103.7 FM HD2 Monterrey
+https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/672a6584ae352d9e9725f5f6?aid=579bd29dc99290cf08362c3b&pid=7nGOEYe6zQeI7nrdaXYXirtwlWI1qI3W&sid=iqmNaReEK51Lr3WSuAN1xMihCpBnDxjw&uid=oF7mnFyvy2DxF6x4uvqRv0TiimXwF2QF&es=us-b4-p-e-jn18-audio.cdn.mdstrm.com&ote=1793149665928&ot=syX18TRuuQjb0xZHKMmuaw&proto=https&pz=us&cP=128000&awCollectionId=579bd29dc99290cf08362c3b&aw_0_1st.playerId=multimedios-radio-app-web&liveId=672a6584ae352d9e9725f5f6&propertyName=multimedios-radio-app-web&listenerId=oF7mnFyvy2DxF6x4uvqRv0TiimXwF2QF
 #EXTINF:-1,MILENIO RADIO 1090 (MTY) - 1090 AM - XEAU-AM - Multimedios Radio - Monterrey, Nuevo León
 https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/672a64d1334617594f464d9d?aid=579bd29dc99290cf08362c3b&pid=Q46DWblNvcvTZPItoh7IkC4wGTGrKjxL&sid=KhHQMz3AXDYZyc3SuefQhGDHF5i5NDoE&uid=T4fUzWnkY1Xppn6Mp6NAFJOVSAZV2fQX&es=us-b4-p-e-jn18-audio.cdn.mdstrm.com&ote=1793011014044&ot=Q4_M75N3ixaXlh5FBMb3Zw&proto=https&pz=us&cP=128000&awCollectionId=579bd29dc99290cf08362c3b&aw_0_1st.playerId=multimedios-radio-app-web&liveId=672a64d1334617594f464d9d&propertyName=multimedios-radio-app-web&listenerId=T4fUzWnkY1Xppn6Mp6NAFJOVSAZV2fQX
 #EXTINF:-1,Mix 105.5 – WSEV-FM
@@ -1011,8 +1009,6 @@ http://ice7.securenetsystems.net/WRHI
 http://ice23.securenetsystems.net/WVOP
 #EXTINF:-1,News Talk Radio - KCRS
 https://ice5.securenetsystems.net/KCRSAM
-#EXTINF:-1,News Talk Radio – KCRS
-http://ice5.securenetsystems.net:80/KCRSAM
 #EXTINF:-1,News/Talk 1460 – WBRN
 http://ice64.securenetsystems.net/WBRN
 #EXTINF:-1,News/Talk 1480 – KYOS
@@ -1027,8 +1023,6 @@ http://forcht.streamguys1.com/whop-am
 https://ice24.securenetsystems.net/WRTA
 #EXTINF:-1,Newstalk 1240 – KODY
 http://ice9.securenetsystems.net:80/KODY
-#EXTINF:-1,NewsTalk 1240 – WRTA
-http://ice24.securenetsystems.net/WRTA
 #EXTINF:-1,NewsTalk 1290 KPAY – K263AD
 http://ice10.securenetsystems.net/KPAY1290
 #EXTINF:-1,NewsTalk 1620 – WTAW
@@ -1135,8 +1129,6 @@ http://stream.radio88.hu:8000/
 http://acacia.digipal.stream:8000/
 #EXTINF:-1,Radio Activa (Salina Cruz) - 89.1 FM - XHIKE-FM - Ike Siidi Viaa, A.C. - Salina Cruz, OA
 https://sp3.servidorrprivado.com/6617/;
-#EXTINF:-1,Radio Activa (Salina Cruz) - 89.1 FM - XHIKE-FM - Ike Siidi Viaa, AC - Salina Cruz, OA
-http://sp3.servidorrprivado.com/6617/;
 #EXTINF:-1,Radio Activa 97.9
 http://24283.live.streamtheworld.com/RADIO_ACTIVA.mp3
 #EXTINF:-1,Radio Activa Florida 101.1
@@ -1231,10 +1223,10 @@ http://radios-online.info:3290/
 http://wz3.dnip.com.br/rcafmhd/rcafmhd.stream/playlist.m3u8
 #EXTINF:-1,Radio Classique
 http://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3
-#EXTINF:-1,Rádio Clube
-http://stm1.voxplayer.com.br:7086/
 #EXTINF:-1,Radio Clube
 http://cast.youngtech.radio.br/radio/8370/radio
+#EXTINF:-1,Rádio Clube
+http://stm1.voxplayer.com.br:7086/
 #EXTINF:-1,Radio Colonia
 http://24493.live.streamtheworld.com/COLONIA.mp3
 #EXTINF:-1,Rádio Comunitária Itaquera
@@ -1290,21 +1282,21 @@ http://stm11.streaming.profesional.bo:11300/
 #EXTINF:-1,Rádio Folha 101.3
 http://s06.maxcast.com.br:8018/live
 #EXTINF:-1,Radio Fórmula (Campeche) - 97.3 FM - XHRAC-FM - NCS (Núcleo Comunicación del Sureste) - Campeche, Campeche
-https://sp2.servidorrprivado.com:10886/;
-#EXTINF:-1,Radio Fórmula (Campeche) - 97.3 FM - XHRAC-FM - NCS (Núcleo Comunicación del Sureste) - Campeche, Campeche
 https://sp2.servidorrprivado.com:10886/
+#EXTINF:-1,Radio Fórmula (Campeche) - 97.3 FM - XHRAC-FM - NCS (Núcleo Comunicación del Sureste) - Campeche, Campeche
+https://sp2.servidorrprivado.com:10886/;
 #EXTINF:-1,Radio Fórmula 103.3 (CDMX) - 103.3 FM - XERFR-FM - Grupo Fórmula - Ciudad de México
 https://us-b4-p-e-ml19-audio.cdn.mdstrm.com/live-audio-aw/6102ce7ef33d0b0830ec3adc/playlist.m3u8?aid=602140ecd1277a077ef81b34&pid=cIiQYSV7yCFWgWawGTFdAKEpuVihKeLo&sid=itdZ6FMv9DfW8yvykcWrJ7CBJSQUmMcM&uid=HRKOcobuxmQel8XJxDtpa11aSvmQD2GN&es=us-b4-p-e-ml19-audio.cdn.mdstrm.com&ote=1792998747717&ot=wKak_5nMv_hXL86DHsOFcA&proto=https&pz=us&cP=128000&awCollectionId=602140ecd1277a077ef81b34&aw_0_1st.playerId=website&liveId=6102ce7ef33d0b0830ec3adc&propertyName=website&listenerId=HRKOcobuxmQel8XJxDtpa11aSvmQD2GN
 #EXTINF:-1,Radio Fórmula 103.3 (CDMX) - 103.3 FM - XERFR-FM - Grupo Fórmula - Ciudad de México
-https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/6102ce7ef33d0b0830ec3adc/playlist.m3u8?aid=602140ecd1277a077ef81b34&pid=Hfu1EEORvfVRaUQoARMVdf16yZAhHe7m&sid=tDUo3htTOivqS07LGnvXSRziiCGpDtsc&uid=ddujhUR47OYhDur6rtxBYKm9cdtsP8lm&es=us-b4-p-e-zs14-audio.cdn.mdstrm.com&ote=1793149630678&ot=-pey0p_TzfhcPkRcVthcEQ&proto=https&pz=us&cP=128000&awCollectionId=602140ecd1277a077ef81b34&aw_0_1st.playerId=website&liveId=6102ce7ef33d0b0830ec3adc&propertyName=website&listenerId=ddujhUR47OYhDur6rtxBYKm9cdtsP8lm
-#EXTINF:-1,Radio Fórmula 103.3 (CDMX) - 103.3 FM - XERFR-FM - Grupo Fórmula - Ciudad de México
 https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/6102ce7ef33d0b0830ec3adc/playlist.m3u8?aid=602140ecd1277a077ef81b34&pid=UksX7ODNSGETe9USUuNdQF7qoSeIGtWQ&sid=JFQGQjkVRJe1guCNNCZRz4HjXmvNxbqw&uid=SPGnxWmrXWhXMQvm3WMwmUbWa6erQWRS&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1792998753932&ot=6AeJwrJvsKv_7jK5T8KziQ&proto=https&pz=us&cP=128000&awCollectionId=602140ecd1277a077ef81b34&aw_0_1st.playerId=website&liveId=6102ce7ef33d0b0830ec3adc&propertyName=website&listenerId=SPGnxWmrXWhXMQvm3WMwmUbWa6erQWRS
+#EXTINF:-1,Radio Fórmula 103.3 (CDMX) - 103.3 FM - XERFR-FM - Grupo Fórmula - Ciudad de México
+https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/6102ce7ef33d0b0830ec3adc/playlist.m3u8?aid=602140ecd1277a077ef81b34&pid=Hfu1EEORvfVRaUQoARMVdf16yZAhHe7m&sid=tDUo3htTOivqS07LGnvXSRziiCGpDtsc&uid=ddujhUR47OYhDur6rtxBYKm9cdtsP8lm&es=us-b4-p-e-zs14-audio.cdn.mdstrm.com&ote=1793149630678&ot=-pey0p_TzfhcPkRcVthcEQ&proto=https&pz=us&cP=128000&awCollectionId=602140ecd1277a077ef81b34&aw_0_1st.playerId=website&liveId=6102ce7ef33d0b0830ec3adc&propertyName=website&listenerId=ddujhUR47OYhDur6rtxBYKm9cdtsP8lm
 #EXTINF:-1,RADIO FÓRMULA 970 (CDMX) - 970 AM - XERFR-AM - Grupo Fórmula - Ciudad de México
-https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/61e1e0125e404b0836c1e402/playlist.m3u8?aid=602140ecd1277a077ef81b34&pid=cqhXsVajw6NU4YympBfwuca3xKoaTfBx&sid=wRoYybWk7moR3getMBHjAiPeUc7MHGBK&uid=qJ0dXrVnFQyHQ3NcC4wjee8Ouj534o63&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1792998748132&ot=T_0I4CSSRAYUsff0pAWq4Q&proto=https&pz=us&cP=128000&awCollectionId=602140ecd1277a077ef81b34&aw_0_1st.playerId=website&liveId=61e1e0125e404b0836c1e402&propertyName=website&listenerId=qJ0dXrVnFQyHQ3NcC4wjee8Ouj534o63
+https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/61e1e0125e404b0836c1e402/playlist.m3u8?aid=602140ecd1277a077ef81b34&pid=KD0Tupc7rEIfmUPTzxtdl9pSLXHaz25b&sid=y0Lrc3fYqL7wHDFVtgoQjDaDLW94eCfX&uid=CxQJjCslfcMkjpiclO9Yp3RHy6KIV0Pt&es=us-b4-p-e-cg11-audio.cdn.mdstrm.com&ote=1792998754836&ot=zpCqq-ddUDvOJvv5NBGJYg&proto=https&pz=us&cP=128000&awCollectionId=602140ecd1277a077ef81b34&aw_0_1st.playerId=website&liveId=61e1e0125e404b0836c1e402&propertyName=website&listenerId=CxQJjCslfcMkjpiclO9Yp3RHy6KIV0Pt
 #EXTINF:-1,RADIO FÓRMULA 970 (CDMX) - 970 AM - XERFR-AM - Grupo Fórmula - Ciudad de México
 https://us-b4-p-e-ml19-audio.cdn.mdstrm.com/live-audio-aw/61e1e0125e404b0836c1e402/playlist.m3u8?aid=602140ecd1277a077ef81b34&pid=Lm8QURzVlOi7CUgUp6nCrBYuqksExg6C&sid=cGUDGsoaXW0UmFpUo0AyTn2JeeSoen8E&uid=FdV7KGxp0BY2KJV0J3Hk1BCnI9Wi1mvD&es=us-b4-p-e-ml19-audio.cdn.mdstrm.com&ote=1793149655558&ot=BcJquu9_3D0X5aQnNdn8-w&proto=https&pz=us&cP=128000&awCollectionId=602140ecd1277a077ef81b34&aw_0_1st.playerId=website&liveId=61e1e0125e404b0836c1e402&propertyName=website&listenerId=FdV7KGxp0BY2KJV0J3Hk1BCnI9Wi1mvD
 #EXTINF:-1,RADIO FÓRMULA 970 (CDMX) - 970 AM - XERFR-AM - Grupo Fórmula - Ciudad de México
-https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/61e1e0125e404b0836c1e402/playlist.m3u8?aid=602140ecd1277a077ef81b34&pid=KD0Tupc7rEIfmUPTzxtdl9pSLXHaz25b&sid=y0Lrc3fYqL7wHDFVtgoQjDaDLW94eCfX&uid=CxQJjCslfcMkjpiclO9Yp3RHy6KIV0Pt&es=us-b4-p-e-cg11-audio.cdn.mdstrm.com&ote=1792998754836&ot=zpCqq-ddUDvOJvv5NBGJYg&proto=https&pz=us&cP=128000&awCollectionId=602140ecd1277a077ef81b34&aw_0_1st.playerId=website&liveId=61e1e0125e404b0836c1e402&propertyName=website&listenerId=CxQJjCslfcMkjpiclO9Yp3RHy6KIV0Pt
+https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/61e1e0125e404b0836c1e402/playlist.m3u8?aid=602140ecd1277a077ef81b34&pid=cqhXsVajw6NU4YympBfwuca3xKoaTfBx&sid=wRoYybWk7moR3getMBHjAiPeUc7MHGBK&uid=qJ0dXrVnFQyHQ3NcC4wjee8Ouj534o63&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1792998748132&ot=T_0I4CSSRAYUsff0pAWq4Q&proto=https&pz=us&cP=128000&awCollectionId=602140ecd1277a077ef81b34&aw_0_1st.playerId=website&liveId=61e1e0125e404b0836c1e402&propertyName=website&listenerId=qJ0dXrVnFQyHQ3NcC4wjee8Ouj534o63
 #EXTINF:-1,Radio France – France Culture
 https://stream.radiofrance.fr/franceculture/franceculture_lofi.m3u8?id=radiofrance
 #EXTINF:-1,Radio France Culture
@@ -1741,8 +1733,6 @@ http://ice23.securenetsystems.net/WAQE
 http://d141.rndfnk.com/ard/sr/sr1/mp3/64/ct/stream.mp3?aggregator=audiostreamio&cid=01FG95SZSPXYRXXGVTAD642YMB&sid=3LFu7ZV8T4FW8H46uJ51yalGu0C&token=o57puqjJVNwpLvAWYjz2qT96eNIEy4ig72fePMtWGHY&tvf=zq4z6AFQ4hhkMTQxLnJuZGZuay5jb20
 #EXTINF:-1,Stadio Radio
 http://51.254.76.66:8014/
-#EXTINF:-1,Star FM 89.7
-http://edge.iono.fm/xice/159_medium.aac
 #EXTINF:-1,Stereo 100
 http://sh1.radioonlinehd.com:8056/stream
 #EXTINF:-1,Sud Radio
@@ -1833,8 +1823,6 @@ http://ice7.securenetsystems.net/KCCR
 https://topcongofm2.ice.infomaniak.ch/topcongofm2-64.mp3
 #EXTINF:-1,Traffic Scotland Radio
 https://stream.trafficradioscotland.org.uk/Scotland.mp3
-#EXTINF:-1,Triple A FM - Wagga Wagga - 107.1 FM (HTTP) (MP3)
-http://stream.tripleafm.com.au//
 #EXTINF:-1,Triple A FM - Wagga Wagga - 107.1 FM (HTTPS) (MP3)
 https://stream.tripleafm.com.au//
 #EXTINF:-1,Triple A FM - Wagga Wagga - 107.1 FM (MP3)
@@ -1847,8 +1835,6 @@ http://ice8.securenetsystems.net/KDYN
 http://tsfdirecto.tsf.pt/tsfdirecto.mp3
 #EXTINF:-1,TSF Madeira 100.0
 http://centova.radio.com.pt:9470/stream
-#EXTINF:-1,TSF Radio Açores
-https://tsfdirecto.tsf.pt/tsfdirecto.mp3
 #EXTINF:-1,Tube City Online Radio - McKeesport
 https://tubecityonline.out.airtime.pro/tubecityonline_a
 #EXTINF:-1,TUCHTLÁN FM 93.9 (Tuxtla) - 93.9 FM - XHTGU-FM - Sistema Chiapaneco de Radio, Televisión y Cinematografía - Tuxtla Gutiérrez, Chiapas
@@ -1915,8 +1901,6 @@ http://ice6.securenetsystems.net:80/WPSN
 http://ais-sa1.streamon.fm/7207_24k.aac/playlist.m3u8
 #EXTINF:-1,WCRA - WCRA
 https://cromwell-ice.streamguys1.com:80/WCRAAM
-#EXTINF:-1,WCRA – WCRA
-http://cromwell-ice.streamguys1.com/WCRAAM
 #EXTINF:-1,WCRK FM 105.7 – WCRK
 http://ice41.securenetsystems.net/WCRK
 #EXTINF:-1,WCRS Radio – WCRS

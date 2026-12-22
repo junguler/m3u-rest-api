@@ -47,8 +47,6 @@ https://hr-gabon.ice.infomaniak.ch/hr-gabon-64.aac
 https://hr-tchad.ice.infomaniak.ch/hr-tchad-64.aac
 #EXTINF:-1,Hit Radio Togo
 https://hr-togo.ice.infomaniak.ch/hr-togo-64.aac
-#EXTINF:-1,HIT RADIO TOGO
-http://hr-togo.ice.infomaniak.ch/hr-togo-64.aac
 #EXTINF:-1,La Voix de la Bible Radio
 https://studio.webradio.solutions/8016/stream/
 #EXTINF:-1,Light Radio 93.9 FM - Togo - Lomé
@@ -62,9 +60,9 @@ https://srv1269271.hstgr.cloud/;?type=httpu0026nocache=16
 #EXTINF:-1,Radio Aluwasio – TG
 https://s47.radiolize.com:8050/radio.mp3
 #EXTINF:-1,Radio Gameli
-http://usa1.fastcast4u.com:3190/stream/
-#EXTINF:-1,Radio Gameli
 http://usa1.fastcast4u.com:3190/;stream/stream2
+#EXTINF:-1,Radio Gameli
+http://usa1.fastcast4u.com:3190/stream/
 #EXTINF:-1,Radio Gameli – Lomé – Maritime – TG
 http://192.99.8.192:3190/
 #EXTINF:-1,Radio Lomé – 99.5 FM – Lomé – Maritime – TG
@@ -77,8 +75,6 @@ http://dreamsiteradiocp2.com:8050/;
 http://dreamsiteradiocp.com:8050/stream
 #EXTINF:-1,Radio Merveille
 http://c3.radioboss.fm:18234/stream
-#EXTINF:-1,RADIO MERVEILLE
-https://c3.radioboss.fm:18234/stream
 #EXTINF:-1,Radio Merveille Togo
 http://c3.radioboss.fm:8234/stream
 #EXTINF:-1,Radio Miade

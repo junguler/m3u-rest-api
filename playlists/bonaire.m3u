@@ -9,6 +9,8 @@ http://162.244.80.21:6482/;stream.mp3
 http://162.244.80.21:6482/stream.mp3
 #EXTINF:-1,Bon FM 102.7  Riscado
 http://bonfm5.primcast.com:6482/
+#EXTINF:-1,Bon FM 102.7  Riscado
+http://bonfm5.primcast.com:6482/?n=e865ea218825396b751e
 #EXTINF:-1,Bon FM 102.7 Riscado
 http://bonfm5.primcast.com:6482/;
 #EXTINF:-1,Circuito Líder - Mérida 92.3 FM Listen live
@@ -46,9 +48,9 @@ http://megaspice.primcast.com:5216/;stream.mp3
 #EXTINF:-1,n2asoul Listen live
 https://n2asoul.stream.laut.fm/n2asoul?ref=radiode&uuid=46a86358-e72f-72b1-c734-e03eed605c2d&t302=2026-10-25_07-27-53
 #EXTINF:-1,Non Stop Hits Alex FM
-https://radioalexfm.stream.laut.fm/radioalexfm?ref=web-appu0026start_time=1709718045653
-#EXTINF:-1,Non Stop Hits Alex FM
 https://radioalexfm.stream.laut.fm/radioalexfm?ref=web-app&start_time=1709718045653
+#EXTINF:-1,Non Stop Hits Alex FM
+https://radioalexfm.stream.laut.fm/radioalexfm?ref=web-appu0026start_time=1709718045653
 #EXTINF:-1,Rádio Achei Santa Cruz Listen live
 https://s18.maxcast.com.br:8224/live
 #EXTINF:-1,Radio Alpha FM
@@ -57,6 +59,8 @@ https://kadushi.westream.cloud/listen/alfafm/xstream
 https://server10.emitironline.com:11057/
 #EXTINF:-1,Radio Transmundial Bonaire 800 Khz
 https://cdn.instream.audio/:9050/stream
+#EXTINF:-1,Radio Transmundial Bonaire 800 Khz
+https://cdn.instream.audio/:9050/stream?n=a31c5ca901235241c8b3
 #EXTINF:-1,radium Listen live
 https://radium.stream.laut.fm/radium
 #EXTINF:-1,Studio De Groene Knuppel

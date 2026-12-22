@@ -3,8 +3,6 @@
 http://radio.farah.fm:8000/
 #EXTINF:-1,Al-Asemeh Radio
 http://asima.out.airtime.pro:8000/asima_a
-#EXTINF:-1,Arta FM
-http://edge.mixlr.com/channel/qtgru
 #EXTINF:-1,Arta fm
 http://edge.mixlr.com/channel/qtgru?fbclid=IwAR1l9qMBusEENGOwhj4ltKLd
 #EXTINF:-1,ARTA FM – Amude – Al-Hasakah Governorate – SY
@@ -52,9 +50,9 @@ http://192.99.8.192:3054/stream.mp3/stream.mp3
 #EXTINF:-1,Radio Sada | Radio Echo
 http://192.99.8.192:3054/
 #EXTINF:-1,Radio Sham FM
-http://radioshamfm.grtvstream.com:8400/stream.nsv
-#EXTINF:-1,Radio Sham FM
 http://radioshamfm.grtvstream.com:8400/stream
+#EXTINF:-1,Radio Sham FM
+http://radioshamfm.grtvstream.com:8400/stream.nsv
 #EXTINF:-1,Sawt Al-Hayat
 https://sawtalhayat-rojavaradio.radioca.st/stream
 #EXTINF:-1,Voice of Grace - Syria - Damascus

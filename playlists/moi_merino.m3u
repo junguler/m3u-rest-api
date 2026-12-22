@@ -367,10 +367,10 @@ https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/673788019b826f0dc18427
 https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/67378091f22f160aaf4c34b1?aid=579bd29dc99290cf08362c3b&pid=D9adVZWV38d7Gl2TBEf5zt21we4sgsDY&sid=NMevK2XM4bRI3Udds2DRs7i1OyUm0TeS&uid=WzxvwRFPnihXQWt5dGcvRMJu8DWBAnar&es=us-b4-p-e-jn18-audio.cdn.mdstrm.com&ote=1793097554267&ot=TCH82y0RBl8HFKrV0aP9uA&proto=https&pz=us&cP=128000&awCollectionId=579bd29dc99290cf08362c3b&aw_0_1st.playerId=multimedios-radio-app-web&liveId=67378091f22f160aaf4c34b1&propertyName=multimedios-radio-app-web&listenerId=WzxvwRFPnihXQWt5dGcvRMJu8DWBAnar
 #EXTINF:-1,CON MADRE 92.1 (Ciudad Obregón) - 92.1 FM - XHOBS-FM - Radiorama Sonora - Ciudad Obregón, Sonora
 https://stream.freepi.io:8408/live
-#EXTINF:-1,CONEXIÓN 92.7 (Aguascalientes) - 92.7 FM - XHCPDI-FM - Radio y Televisión de Aguascalientes - Aguascalientes, Aguascalientes
-https://streamingcwsradio30.com:7008/stream
 #EXTINF:-1,Conexión 92.7 (Aguascalientes) - 92.7 FM - XHCPDI-FM - Radio y Televisión de Aguascalientes - Aguascalientes, Aguascalientes
 https://streamingcwsradio30.com:7008/;
+#EXTINF:-1,CONEXIÓN 92.7 (Aguascalientes) - 92.7 FM - XHCPDI-FM - Radio y Televisión de Aguascalientes - Aguascalientes, Aguascalientes
+https://streamingcwsradio30.com:7008/stream
 #EXTINF:-1,Convoy Network
 https://live.convoynetwork.com/stream
 #EXTINF:-1,CRISTO REY RADIO 1110 (Ciudad Juárez) - 1110 AM - XEWR-AM - MegaRadio - Ciudad Juárez, Chihuahua
@@ -877,10 +877,10 @@ https://ss1.audiorama.com.mx:6632/lovefm
 https://ss1.audiorama.com.mx:6684/stream
 #EXTINF:-1,Love FM (Tepic) - 96.1 FM - XHEOO-FM - Radiorama - Tepic, Nayarit
 https://streamingcwsradio30.com:7037/stream
-#EXTINF:-1,LOVE FM 103.7 (Veracruz) - 103.7 FM - XHCS-FM - Grupo RADIO SA - Veracruz, Veracruz
-https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/66a01759c5aa2b85d66b5933/playlist.m3u8?aid=6673187c6f5d5e97c952d9c6&pid=8VCLkTiZDxpkBJFZ02ABbTFEdOvp6zCo&sid=b3AIzowgibbi1ssPMl9l9tVmAlaUW042&uid=0O0MoNjA2ik2w6iV7Y7d8LG1B998f6EK&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1793097477870&ot=gzXghto_Zsy5-bLztwOuPg&proto=https&pz=us&cP=128000&awCollectionId=6673187c6f5d5e97c952d9c6&liveId=66a01759c5aa2b85d66b5933&listenerId=0O0MoNjA2ik2w6iV7Y7d8LG1B998f6EK
 #EXTINF:-1,Love FM 103.7 (Veracruz) - 103.7 FM - XHCS-FM - Grupo RADIO SA - Veracruz, Veracruz
 https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/66a01759c5aa2b85d66b5933/playlist.m3u8
+#EXTINF:-1,LOVE FM 103.7 (Veracruz) - 103.7 FM - XHCS-FM - Grupo RADIO SA - Veracruz, Veracruz
+https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/66a01759c5aa2b85d66b5933/playlist.m3u8?aid=6673187c6f5d5e97c952d9c6&pid=8VCLkTiZDxpkBJFZ02ABbTFEdOvp6zCo&sid=b3AIzowgibbi1ssPMl9l9tVmAlaUW042&uid=0O0MoNjA2ik2w6iV7Y7d8LG1B998f6EK&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1793097477870&ot=gzXghto_Zsy5-bLztwOuPg&proto=https&pz=us&cP=128000&awCollectionId=6673187c6f5d5e97c952d9c6&liveId=66a01759c5aa2b85d66b5933&listenerId=0O0MoNjA2ik2w6iV7Y7d8LG1B998f6EK
 #EXTINF:-1,LUCIÉRNAGAS 1350 (CDMX) - 1350 AM - XEQK-AM - IMER - Ciudad de México
 https://securestreams7.autopo.st/?uri=https://s2.mexside.net/8026/stream
 #EXTINF:-1,Lupe (Zacatecas) - 93.3 FM - XHEXZ-FM - Grupo Radiofónico ZER - Guadalupe, ZA
@@ -1183,8 +1183,6 @@ https://stream5.mexiserver.com:1124/
 http://us10a.serverse.com:8183/
 #EXTINF:-1,UNIVERSAL 88.1 (CDMX) - 88.1 FM - XHRED-FM - Grupo Radio Centro - Ciudad de México
 https://29306.live.streamtheworld.com/XHFO_FMAAC.aac
-#EXTINF:-1,UNIVERSAL Ciudad de México - 1110 AM - XERED-AM - Grupo Radio Centro - Ciudad de México
-https://26283.live.streamtheworld.com/XERED_AMAAC.aac
 #EXTINF:-1,Vibe 107.5 FM (Guadalajara) - 107.5 FM - XHVOZ-FM - Grupo Audiorama Comunicaciones - Guadalajara, Jalisco
 https://ss1.audiorama.com.mx:6574/vibefm
 #EXTINF:-1,Vibra FM (Culiacán) - 96.9 FM - XHVQ-FM - Grupo Vibra - Culiacán, Sinaloa

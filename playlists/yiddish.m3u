@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1,Chabad.org Jewish Music
 https://stream.radio.co/sdfd68a101/listen
+#EXTINF:-1,Chabad.org Jewish Music
+https://stream.radio.co/sdfd68a101/listen?n=bb97385b546c4f3090c3
 #EXTINF:-1,Free FM 80s
 https://freefm80.radioca.st/stream?sid=1
 #EXTINF:-1,Free FM Gaita Venezuela
@@ -11,5 +13,9 @@ https://rocafmadrid.radioca.st/stream
 https://live.kcm.fm/livemusic
 #EXTINF:-1,Radio Caprice - Jewish Music/Klezmer
 http://79.120.39.202:8002/klezmer
+#EXTINF:-1,Radio Caprice - Jewish Music/Klezmer
+http://79.120.39.202:8002/klezmer?n=eb5ca31aecd78d80f202
 #EXTINF:-1,Yiddish pour tous
 https://listen.radioking.com/radio/29503/stream/65482
+#EXTINF:-1,Yiddish pour tous
+https://listen.radioking.com/radio/29503/stream/65482?n=9349210e4cd5c540df7b

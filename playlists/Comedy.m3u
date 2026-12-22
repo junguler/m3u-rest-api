@@ -6,9 +6,9 @@ http://195.201.166.244:9146/stream
 #EXTINF:-1,..::SHEMROON COMEDY RADIO::.. | PERSIAN IRAN FARSI IRANIAN
 http://69.197.169.178:33640/
 #EXTINF:-1,.977 Comedy
-https://17573.live.streamtheworld.com/977_COMEDY_SC?dist=onlineradiobox
-#EXTINF:-1,.977 Comedy
 http://26433.live.streamtheworld.com/977_COMEDY_SC
+#EXTINF:-1,.977 Comedy
+https://17573.live.streamtheworld.com/977_COMEDY_SC?dist=onlineradiobox
 #EXTINF:-1,.977 Comedy Radio
 https://29318.live.streamtheworld.com/977_COMEDY_SC
 #EXTINF:-1,1.FM - Funky Express Radio
@@ -28,9 +28,9 @@ http://pub0101.101.ru:8000/stream/trust/mp3/128/20
 #EXTINF:-1,104 Christmas Hits
 http://hestia2.cdnstream.com/1077_64
 #EXTINF:-1,104.6 RTL Berlin Livestream
-https://rtlberlin.streamabc.net/rtlb-1046rtllive-mp3-128-3429579?sABC=6nr0o137%230%2345r793no1s023n8s4pp1110qp8275721%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793110327
-#EXTINF:-1,104.6 RTL Berlin Livestream
 https://rtlberlin.streamabc.net/rtlb-1046rtllive-mp3-128-3429579?sABC=639063r8%230%23r851619oq8n2n01n2617o1r20546502n%23&aw_0_1st.playerid=&amsparams=playerid:skey:1670407144
+#EXTINF:-1,104.6 RTL Berlin Livestream
+https://rtlberlin.streamabc.net/rtlb-1046rtllive-mp3-128-3429579?sABC=6nr0o137%230%2345r793no1s023n8s4pp1110qp8275721%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793110327
 #EXTINF:-1,104.6 RTL Berlin Livestream
 https://rtlberlin.streamabc.net/rtlb-1046rtllive-mp3-128-3429579?sABC=6nr0o9n9%230%2345r793no1s023n8s4pp1110qp8275721%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793112489
 #EXTINF:-1,104.6 RTL Berlin Livestream Radio
@@ -42,9 +42,9 @@ https://espnwesterncolorado.com/
 #EXTINF:-1,14.40 Radio Catorcentena
 https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&port=9090&type=ice&mount=1440radio
 #EXTINF:-1,181.FM - Christmas Fun
-http://www.181.fm/stream/pls/181-xfun.pls?n=958cb38c62dbad70570d
-#EXTINF:-1,181.FM - Christmas Fun
 http://listen.181fm.com/181-xfun_128k.mp3
+#EXTINF:-1,181.FM - Christmas Fun
+http://www.181.fm/stream/pls/181-xfun.pls?n=958cb38c62dbad70570d
 #EXTINF:-1,181.FM - Comedy Club
 http://listen.181fm.com/181-comedy_128k.mp3
 #EXTINF:-1,181.FM - Comedy Club - 128 - The United States Of America - comedy - talk - waynesboro
@@ -53,10 +53,6 @@ http://www.181.fm/stream/pls/181-comedy.pls
 http://relay4.181.fm:8102/
 #EXTINF:-1,181.FM – Comedy Club
 http://relay5.181.fm:8026/
-#EXTINF:-1,181.FM Christmas Fun
-https://listen.181fm.com/181-xfun_128k.mp3
-#EXTINF:-1,181.FM Comedy Club
-https://listen.181fm.com/181-comedy_128k.mp3
 #EXTINF:-1,1LIVE 102.4 FM
 https://f121.rndfnk.com/ard/wdr/1live/live/mp3/128/stream.mp3?cid=01FBRZTS1K1TCD4KA2YZ1ND8X3&sid=3LHU2uR9nKQiljCUq3QV6sfTKPo&token=cSEh2eoR-nqvRXcVO8ZRJcZzscTBMC882DYXNirisKI&tvf=edkuU_J74hhmMTIxLnJuZGZuay5jb20
 #EXTINF:-1,24/7 Jazz Radio
@@ -65,8 +61,6 @@ https://ec3.yesstreaming.net:3455/stream
 https://2bclub.stream.laut.fm/2bclub
 #EXTINF:-1,2live
 http://2live.stream.laut.fm/2live
-#EXTINF:-1,32 FM 94.9
-https://edge.mixlr.com/channel/zbfuy
 #EXTINF:-1,4400 Ironcity
 https://4400-ironcity.stream.laut.fm/4400-ironcity?t302=2023-04-25_20-18-14&uuid=9d49ed90-bc4d-4489-a9af-5d76d3c2835a
 #EXTINF:-1,45-RPM
@@ -135,8 +129,6 @@ https://9554.brasilstream.com.br/stream
 http://listen.181fm.com/181-xfun_64k.aac?noPreRoll=true
 #EXTINF:-1,A.M. America&#x27;s OTR Comedy Channel Radio
 https://hemnos.cdnstream.com/1666_32?cb=948732.mp3
-#EXTINF:-1,A.M. America&amp#39s OTR Comedy Channel
-http://hemnos.cdnstream.com/1666_32?cb=948732.mp3
 #EXTINF:-1,A+ Radio
 https://www.amasradio.com.ar:8443/stream
 #EXTINF:-1,AB Radio Humor
@@ -147,10 +139,10 @@ https://ice66.securenetsystems.net/ABUSIA
 http://46.20.4.2:9030/
 #EXTINF:-1,Abuzer FM
 http://live.radyotvonline.com:9030/;
-#EXTINF:-1,Abuzer FM radio
-http://live.radyotvonline.com:9030/stream.nsv
 #EXTINF:-1,Abuzer FM Radio
 http://live.radyotvonline.com:9030/stream
+#EXTINF:-1,Abuzer FM radio
+http://live.radyotvonline.com:9030/stream.nsv
 #EXTINF:-1,ACB Treasure Trove
 http://das-edge14-live365-dal02.cdnstream.com/a17972
 #EXTINF:-1,AccuRadio Comedy: 1990s & '00s Comedy
@@ -191,20 +183,12 @@ http://usa12.fastcast4u.com:5708/;
 http://allgaeu.stream09.radiohost.de/allgaeuhit_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkzMTExNzg4JmQ9MzUwZjRlNTc2ZTEzNTljMTIwZjA
 #EXTINF:-1,Alltime Oldies - Radio Theater Channel
 https://kea.cdnstream.com/1295_64
-#EXTINF:-1,Alltime Oldies - Radio Theater Channel
-http://kea.cdnstream.com/1295_64
-#EXTINF:-1,Allzic humour
-http://allzic25.ice.infomaniak.ch/allzic25.mp3
 #EXTINF:-1,Allzic Radio - Comédies Musicales
 http://allzic46.ice.infomaniak.ch/allzic46.aac
 #EXTINF:-1,Allzic Radio - Comptines
 http://allzic05.ice.infomaniak.ch/allzic05.mp3
-#EXTINF:-1,Allzic Radio Comédies Musicales
-https://allzic46.ice.infomaniak.ch/allzic46.aac
 #EXTINF:-1,Allzic Radio Comedies Musicales
 http://allzic42.ice.infomaniak.ch/allzic56.mp3
-#EXTINF:-1,Allzic Radio COMEDIES MUSICALES
-https://allzic42.ice.infomaniak.ch/allzic56.mp3
 #EXTINF:-1,Allzic Radio Deep Disco
 https://allzic31.ice.infomaniak.ch/allzic31.mp3
 #EXTINF:-1,Allzic Radio Funk
@@ -289,8 +273,6 @@ http://eu10.fastcast4u.com:8120/;
 https://eu10.fastcast4u.com:8120/stream?icy=http
 #EXTINF:-1,B4B Radio - Funk Fever
 https://eu10.fastcast4u.com:8120/;stream.nsv
-#EXTINF:-1,B4B Radio DISCO FUNK
-https://eu10.fastcast4u.com:8120/;
 #EXTINF:-1,Bakkenroll Radio
 https://ec1.yesstreaming.net:3615/stream?n=a883d768c544c99e6611
 #EXTINF:-1,Barangay LS
@@ -332,9 +314,9 @@ https://edge-audio-03-gos2.sharp-stream.com/ssvcbfbs12.aac?device=bfbs_canada
 #EXTINF:-1,BFM Radio
 https://audio.bfmtv.com/bfmradio_128.mp3
 #EXTINF:-1,Big Mouth Radio
-https://s3.fleetradionetwork.com:6034/?ver=841099
-#EXTINF:-1,Big Mouth Radio
 https://s3.fleetradionetwork.com:6034/;?ver=841099
+#EXTINF:-1,Big Mouth Radio
+https://s3.fleetradionetwork.com:6034/?ver=841099
 #EXTINF:-1,Big River Public Broadcasting
 https://kiyu.streamguys1.com/live
 #EXTINF:-1,Big X Sports Radio
@@ -407,8 +389,6 @@ http://www.ophanim.net:7010/stream/;
 https://stream.radio.co/s27f4016cd/listen
 #EXTINF:-1,Bubba One radio
 http://bar.streamguys1.com/BubbaOne.aac
-#EXTINF:-1,Bubba One Radio
-https://bar.streamguys1.com/BubbaOne.aac
 #EXTINF:-1,Buenisiima (Ciudad de México) - 1530 AM - XEUR-AM - Grupo Audiorama Comunicaciones - Ciudad de México
 http://s1.audiorama.mx:6678/live
 #EXTINF:-1,Buenísima
@@ -665,8 +645,6 @@ http://ildnb1.dnbradio.com:8000/dnbradio_main.mp3
 https://domicil.stream.laut.fm/domicil
 #EXTINF:-1,Dragon's Den Radio
 https://usa10.fastcast4u.com/dragons
-#EXTINF:-1,drb fm
-http://drb-fm.stream.laut.fm/drb-fm
 #EXTINF:-1,DRB FM Radio
 https://drb-fm.stream.laut.fm/drb-fm
 #EXTINF:-1,drb-fm
@@ -723,8 +701,6 @@ http://ssc.cnwks.ws:8365/;
 https://17653.live.streamtheworld.com/PIOLIN_SC
 #EXTINF:-1,El Vacilón 106.3 FM
 https://server6.globalhostla.com:9424/stream
-#EXTINF:-1,Elinikos 93.2
-http://orange.live24.gr/orange9320
 #EXTINF:-1,Ellinikos 93.2
 https://orange.live24.gr/orange9320
 #EXTINF:-1,Emisora Boyacá
@@ -783,8 +759,6 @@ http://fallennetworks.stream.laut.fm/fallennetworks
 https://live.radiostudio.be/enjoyfm
 #EXTINF:-1,Fan-radio BObiKO
 https://fanradio-bobiko.stream.laut.fm/fanradio-bobiko
-#EXTINF:-1,fanradio bobiko
-http://fanradio-bobiko.stream.laut.fm/fanradio-bobiko
 #EXTINF:-1,Fanradio Bobiko
 http://fanradio-bobiko.stream.laut.fm/fanradio-bobiko?t302=2026-10-27_15-14-39&uuid=0a180569-2be9-c7e2-0b83-44c8e5a9d9cc
 #EXTINF:-1,Fantastico Macondo FM
@@ -795,10 +769,10 @@ http://streams.radio.co/sde86bbbbf/listen
 https://mp3.ffh.de/radioffh/hqlivestream.aac
 #EXTINF:-1,FFH Leider Geil
 https://mp3.ffh.de/ffhchannels/hqvoting.aac
-#EXTINF:-1,ffn Comedy
-https://ffn.stream15.radiohost.de/ffn-comedy_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzkzMTExMjc2JmQ9M2JmMjk5Njg1ZjM4ZDBjYzIyYmU
 #EXTINF:-1,FFN Comedy
 https://ffn.stream04.radiohost.de/ffn-comedy_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzkzMTExMzk0JmQ9YmE2YTUyNjNhYzQ3MGE5YWYzZWY
+#EXTINF:-1,ffn Comedy
+https://ffn.stream15.radiohost.de/ffn-comedy_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzkzMTExMjc2JmQ9M2JmMjk5Njg1ZjM4ZDBjYzIyYmU
 #EXTINF:-1,FFN Comedy
 https://ffn.stream36.radiohost.de/ffn-comedy_mp3-192
 #EXTINF:-1,ffn Frühstyxradio
@@ -971,8 +945,6 @@ http://nebula.shoutca.st:8616/;stream.mp3
 http://mp3.ffh.de/ffhchannels/hqrock.mp3
 #EXTINF:-1,Hit That Line - ESPN Arkansas
 https://streamdb8web.securenetsystems.net/CirrusOmni/KAKSFM?CFID=2724385b-ba77-4804-9823-7e6a25d2090b&CFTOKEN=0
-#EXTINF:-1,hoerspiel
-http://hoerspiel.stream.laut.fm/hoerspiel
 #EXTINF:-1,Hoerspiel Projekt Radio
 https://hoerspiel.stream.laut.fm/hoerspiel
 #EXTINF:-1,Hola Estéreo
@@ -1044,9 +1016,9 @@ https://cast.zuperdns.net/8014/stream/;stream.mp3
 #EXTINF:-1,Inooro FM
 https://inoorofm-atunwadigital.streamguys1.com/inoorofm
 #EXTINF:-1,Insomnia Theater
-http://streams.audionoir.com:8000/insomnia?n=d75af18ba3f3a0f0f2f4
-#EXTINF:-1,Insomnia Theater
 http://streams.audionoir.com:8000/insomnia
+#EXTINF:-1,Insomnia Theater
+http://streams.audionoir.com:8000/insomnia?n=d75af18ba3f3a0f0f2f4
 #EXTINF:-1,Inspira 88.1 FM
 https://smioradio.com:1045/stream
 #EXTINF:-1,Intamixx 80s 90s Radio UK
@@ -1153,8 +1125,6 @@ https://kool.stream.laut.fm/kool
 https://das-edge11-live365-dal03.cdnstream.com/a18444
 #EXTINF:-1,KRFC 88.9
 https://ice24.securenetsystems.net/KRFCFM
-#EXTINF:-1,kritikulum
-http://kritikulum.stream.laut.fm/kritikulum
 #EXTINF:-1,Kritikulum Radio
 https://kritikulum.stream.laut.fm/kritikulum?t302=2026-10-27_15-48-29&uuid=8ce6de9d-26be-f965-0226-5aa858158fbc
 #EXTINF:-1,KRNU 2
@@ -1335,8 +1305,6 @@ https://server6.globalhostla.com:9086/stream
 https://mfmwr-014.ice.infomaniak.ch/mfmwr-014.aac
 #EXTINF:-1,M Radio – 100% Comédies Musicales
 http://mfmwr-014.ice.infomaniak.ch/mfmwr-014.mp3
-#EXTINF:-1,M Radio 100 Comedies Musicales
-https://mfmwr-014.ice.infomaniak.ch/mfmwr-014.mp3
 #EXTINF:-1,M40 Comedies Musicales Radio
 https://live.m40radio.fr/listen/m40-comedies-musicales/m40-comedies-musicales-128.mp3
 #EXTINF:-1,Mad Wasp Radio
@@ -1449,8 +1417,6 @@ https://ec4.yesstreaming.net/myHolidaysEtc1
 http://hemnos.cdnstream.com/1667_32?cb=950871.mp3
 #EXTINF:-1,N.A.R.
 https://na-radio.stream.laut.fm/na-radio?t302=2023-04-25_20-06-30&uuid=cf726289-4293-4762-96a9-b5b4d6a47f9d
-#EXTINF:-1,NA Radio
-http://naradio.ice.infomaniak.ch/naradio-192.mp3
 #EXTINF:-1,Nancy-Webradio
 https://nancy-webradio.ice.infomaniak.ch/nancy-webradio-32.aac
 #EXTINF:-1,NBS 89.4 FM
@@ -1519,8 +1485,6 @@ https://odessa.stream.laut.fm/odessa?t302=2023-04-25_20-06-44&uuid=8ad5aa16-19a5
 http://live.okplus.rs:8000/;stream.nsv
 #EXTINF:-1,Old Time Radio USA
 https://ais-sa3.cdnstream1.com/2607_128.mp3
-#EXTINF:-1,Old Time Radio USA
-http://ais-sa3.cdnstream1.com/2607_128.mp3
 #EXTINF:-1,Oldies Internet Radio
 https://panel.retrolandigital.com/listen/oldies_internet_radio/listen
 #EXTINF:-1,On And Off The Wall - Comedy Music - Parody Songs
@@ -1569,16 +1533,14 @@ https://ice66.securenetsystems.net/PFR
 https://server6.globalhostla.com:9270/stream
 #EXTINF:-1,panachee
 http://panachee.stream.laut.fm/panachee
-#EXTINF:-1,Panachee
-https://panachee.stream.laut.fm/panachee
 #EXTINF:-1,Panda FM
 http://65.21.202.84:8301/stream
 #EXTINF:-1,Panda FM - Online - El Panda Zambrano - Ciudad de México
 http://65.21.202.84:8301/
 #EXTINF:-1,Panda Show Radio
-http://65.21.202.84:8062/;
-#EXTINF:-1,Panda Show Radio
 http://65.21.202.84:8062/
+#EXTINF:-1,Panda Show Radio
+http://65.21.202.84:8062/;
 #EXTINF:-1,Panda Show Radio
 https://tunein.cdnstream1.com/3685_128.mp3?aw_0_1st.skey=1781901761&amp;aw_0_1st.abtest=&amp;aw_0_1st.stationId=s96692&amp;aw_0_1st.premium=false&amp;source=TuneIn&amp;aw_0_req.gdpr=true&amp;aw_0_1st.platform=tunein&amp;aw_0_1st.genre_id=g209&amp;aw_0_1st.class=talk&amp;aw_0_1st.ads_partner_alias=ce.Other&amp;aw_0_azn.planguage=en%2ces&amp;aw_0_1st.is_ondemand=false&amp;aw_0_1st.topicId=na&amp;aw_0_1st.programId=p438907&amp;aw_0_1st.affiliateIds=a38942%2ca40075%2ca39100&amp;aw_0_1st.bandId=16&amp;delivery=1
 #EXTINF:-1,Pantera Fm
@@ -1684,19 +1646,17 @@ https://22193.live.streamtheworld.com:443/RAC_1.mp3
 #EXTINF:-1,Radio 1040 AM Popayán
 https://streamming.dobitsoluciones.com:7036/live
 #EXTINF:-1,Radio 105 - Zoo Radio
-http://icy.unitedradio.it/105Zoo.mp3?n=87c5cf0268cb3bc220a4
-#EXTINF:-1,Radio 105 - Zoo Radio
 http://icy.unitedradio.it/105Zoo.mp3
-#EXTINF:-1,Radio 105 – Zoo Radio
-http://icy.unitedradio.it:80/105Zoo.mp3
+#EXTINF:-1,Radio 105 - Zoo Radio
+http://icy.unitedradio.it/105Zoo.mp3?n=87c5cf0268cb3bc220a4
 #EXTINF:-1,Radio 357
 https://n22a-eu.rcs.revma.com/ye5kghkgcm0uv?rj-ttl=5&rj-tok=AAABiLP5AwIA_FZmWF9HT7ro3g
 #EXTINF:-1,Radio 538 - 538 Zomer
 http://28973.live.streamtheworld.com/TLPSTR06.mp3
 #EXTINF:-1,Radio 538 Verrückte Stunden
-https://22673.live.streamtheworld.com/TLPSTR21AAC.aac?dist=onlineradiobox
-#EXTINF:-1,Radio 538 Verrückte Stunden
 https://22533.live.streamtheworld.com/TLPSTR21AAC.aac?dist=tunein
+#EXTINF:-1,Radio 538 Verrückte Stunden
+https://22673.live.streamtheworld.com/TLPSTR21AAC.aac?dist=onlineradiobox
 #EXTINF:-1,Radio 88
 http://stream.radio88.hu:8000/;
 #EXTINF:-1,Radio 91
@@ -1711,8 +1671,6 @@ https://cloudstream2030.conectarhosting.com/8254/stream
 https://streaming.chiloestreaming.com/8014/stream
 #EXTINF:-1,Radio Activa (Salina Cruz) - 89.1 FM - XHIKE-FM - Ike Siidi Viaa, A.C. - Salina Cruz, OA
 https://sp3.servidorrprivado.com/6617/;
-#EXTINF:-1,Radio Activa (Salina Cruz) - 89.1 FM - XHIKE-FM - Ike Siidi Viaa, AC - Salina Cruz, OA
-http://sp3.servidorrprivado.com/6617/;
 #EXTINF:-1,Radio All Stan and Dave
 http://stananddave32aac.wideradius.com/;
 #EXTINF:-1,Radio Amapola
@@ -2017,8 +1975,6 @@ https://s4.radio.co/sf3f766dec/listen
 http://176.9.113.180:8084/stream
 #EXTINF:-1,Radio Kriti
 https://6182bfa7cd933.streamlock.net:8843/Radiokriti/Radiokriti/playlist.m3u8
-#EXTINF:-1,radio l
-http://radio-l.stream.laut.fm/radio-l
 #EXTINF:-1,Radio La Voz
 https://serverssl.deradios.stream/8084/;
 #EXTINF:-1,Radio Lafquen
@@ -2091,8 +2047,6 @@ https://765211.live.tvstitch.com/stream.m3u8?&m=aHR0cHM6Ly9zdHJlYW12aWRlby5sdXhu
 http://comet.shoutca.st:8050/stream
 #EXTINF:-1,Radio NOVA Toronto
 http://streams.radio.co/s1ae1175cf/listen
-#EXTINF:-1,Radio Nova Toronto
-https://streams.radio.co/s1ae1175cf/listen
 #EXTINF:-1,Radio Nuestra
 http://audio.streaminghd.cl:9016/stream;
 #EXTINF:-1,Radio OETH
@@ -2135,10 +2089,10 @@ http://patmos.cdnstream.com:9625/stream/1/?esPlayer&cb=63211.mp3
 http://icecast01.loudcaster.com:80/103.64.aac
 #EXTINF:-1,Radio Primavera
 https://edge12.stream.primavera24.de/primavera24-radioprimavera
-#EXTINF:-1,RADIO PSR Sachsensongs
-https://streams.radiopsr.de/sachsensongs/mp3-192/streams.radiopsr.de/play.m3u?n=79403138d1f8d4b2f0bb
 #EXTINF:-1,Radio PSR Sachsensongs
 https://regiocast.streamabc.net/regc-psrsachsensongs9259034-mp3-192-5039974?sABC=6nr0o9q5%230%2345r793no1s023n8s4pp1110qp8275721%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793112533
+#EXTINF:-1,RADIO PSR Sachsensongs
+https://streams.radiopsr.de/sachsensongs/mp3-192/streams.radiopsr.de/play.m3u?n=79403138d1f8d4b2f0bb
 #EXTINF:-1,RADIO PSR Sinnlos-Telefon
 https://streams.radiopsr.de/sinnlostelefon/mp3-192/streams.radiopsr.de/play.m3u?n=833988ed825782f9c69e
 #EXTINF:-1,Radio Punto 7 Concepción
@@ -2311,12 +2265,10 @@ http://streamingcwsradio10.com:8644/;
 http://s1.onweb.gr:8400/;listen.pls
 #EXTINF:-1,Radiostorm - At Work 104
 http://ais-edge90-dal03.cdnstream.com/b30572_128mp3
-#EXTINF:-1,RadioStorm - Comedy
-http://ais-edge89-dal02.cdnstream.com/b42761_64mp3
-#EXTINF:-1,Radiostorm - Comedy 104
-https://radiostorm.com/stream/comedy-mp3.pls?n=4b6aea264518eb918cbd
 #EXTINF:-1,Radiostorm - Comedy 104
 https://ais-edge89-dal02.cdnstream.com/b42761_64mp3
+#EXTINF:-1,Radiostorm - Comedy 104
+https://radiostorm.com/stream/comedy-mp3.pls?n=4b6aea264518eb918cbd
 #EXTINF:-1,Radiostorm - Comedy 104 - 64 - The United States Of America - canada’s best comedy and talk - comedy - comedy scene - speech - spoken - spoken word - standup - talk & speech - vintage comedy
 https://radiostorm.com/stream/comedy-mp3.pls
 #EXTINF:-1,Radiostorm - Rock 104 - Classic Rock
@@ -2325,10 +2277,10 @@ http://ais-edge90-dal03.cdnstream.com/b47785_128mp3
 https://ais-edge90-dal03.cdnstream.com/b42761_64mp3
 #EXTINF:-1,Radiostorm.com: At Work
 https://ais-sa5.cdnstream1.com/b30572_128mp3
-#EXTINF:-1,Radiostorm.com: Comedy
-https://ais-sa5.cdnstream1.com/b42761_64mp3
 #EXTINF:-1,Radiostorm.com: COMEDY
 http://ais-edge90-dal03.cdnstream.com/b42761_64aac
+#EXTINF:-1,Radiostorm.com: Comedy
+https://ais-sa5.cdnstream1.com/b42761_64mp3
 #EXTINF:-1,Radyo City 107.6
 http://178.32.4.127:9998/;stream.mp3
 #EXTINF:-1,Radyo Hayat
@@ -2397,20 +2349,20 @@ https://streaming.nrjaudio.fm/oufdkbtx4thg?
 https://streaming.nrjaudio.fm/ou6p2fxp336f?
 #EXTINF:-1,Rire et Chansons
 https://streaming.nrjaudio.fm/ou8o8xgk7oiu?origine=fluxradios
-#EXTINF:-1,RIRE ET CHANSONS CANULARS
-https://streaming.nrjaudio.fm/ouwgjmsk6j4d?aw_0_1st.station=Rire-Chansons-CANULARS&origine=fmradiohub
-#EXTINF:-1,Rire et Chansons Canulars
-https://streaming.nrjaudio.fm/ouwgjmsk6j4d?aw_0_1st.station=Rire-Chansons-CANULARS&amp;origine=mytuner
 #EXTINF:-1,Rire et Chansons Canulars
 https://streaming.nrjaudio.fm/ouwgjmsk6j4d?aw_0_1st.station=Rire-Chansons-CANULARS
+#EXTINF:-1,Rire et Chansons Canulars
+https://streaming.nrjaudio.fm/ouwgjmsk6j4d?aw_0_1st.station=Rire-Chansons-CANULARS&amp;origine=mytuner
+#EXTINF:-1,RIRE ET CHANSONS CANULARS
+https://streaming.nrjaudio.fm/ouwgjmsk6j4d?aw_0_1st.station=Rire-Chansons-CANULARS&origine=fmradiohub
 #EXTINF:-1,RIRE ET CHANSONS DUOS
 https://streaming.nrjaudio.fm/ourf7gvukkaq?aw_0_1st.station=Rire-Chansons-DUOS&origine=radioly
 #EXTINF:-1,RIRE ET CHANSONS NOUVELLE GENERATION
 https://streaming.nrjaudio.fm/out2kr6ubafg?origine=radiogarden&aw_0_1st.station=Rire-Chansons-NOUVELLE-GENERATION
-#EXTINF:-1,RIRE ET CHANSONS SKETCHES
-https://streaming.nrjaudio.fm/ou8oqegk7oiu?origine=radio.net&aw_0_1st.station=Rire-Chansons-SKETCHES
 #EXTINF:-1,Rire et Chansons Sketches
 https://streaming.nrjaudio.fm/ou8oqegk7oiu?aw_0_1st.station=Rire-Chansons-SKETCHES&amp;origine=mytuner
+#EXTINF:-1,RIRE ET CHANSONS SKETCHES
+https://streaming.nrjaudio.fm/ou8oqegk7oiu?origine=radio.net&aw_0_1st.station=Rire-Chansons-SKETCHES
 #EXTINF:-1,RIRE ET CHANSONS STAND UP
 https://streaming.nrjaudio.fm/oua8brw2dqao?origine=ecouterradioenligne&aw_0_1st.station=Rire-Chansons-STAND-UP
 #EXTINF:-1,Ritmo FM
@@ -2561,8 +2513,6 @@ https://streamer.radio.co/s5cd7204e5/listen
 https://edge2.sr.se/p3-mp3-96
 #EXTINF:-1,St. Louis Public Radio
 https://kwmu1-ice.streamguys1.com/kwmu1?uuid=t6z0ikcdt
-#EXTINF:-1,Star 92.9 – WPLW
-http://das-edge93-live365-dal05.cdnstream.com/a16401
 #EXTINF:-1,Star 97.7 FM - WNSX
 https://ice7.securenetsystems.net/WNSX
 #EXTINF:-1,Star Radio
@@ -2733,8 +2683,6 @@ https://streaming.coollective.nl:8443/UbuntuFM
 http://icecast01.loudcaster.com:80/717.64.mp3
 #EXTINF:-1,Umati
 https://sonicpanel.streamsolutions.us/7228/;
-#EXTINF:-1,Urban funk
-http://urbanhitfunk.ice.infomaniak.ch/urbanhitfunk-128.mp3
 #EXTINF:-1,Urban Hit -  Funk
 https://urbanhitfunk.ice.infomaniak.ch/urbanhitfunk-128.mp3
 #EXTINF:-1,Urbemix Radio
@@ -2875,8 +2823,6 @@ https://streaming.wkar.msu.edu/wkar-am-mp3
 https://wkcr.streamguys1.com/live
 #EXTINF:-1,WLDS
 http://88.198.5.134:8027/;stream.mp3
-#EXTINF:-1,WLHA
-https://das-edge93-live365-dal05.cdnstream.com/a04907
 #EXTINF:-1,WLHA The Big 64
 http://das-edge93-live365-dal05.cdnstream.com/a04907
 #EXTINF:-1,WLRH
@@ -2959,8 +2905,6 @@ https://wzbt.streamguys1.com/live
 https://ice5.securenetsystems.net/WXHC
 #EXTINF:-1,XEU  (Veracruz) - 98.1 FM - XHU-FM - Grupo Pazos Radio - Veracruz, VE
 http://sgaudio.centrocibernetico.com/xeu
-#EXTINF:-1,XEU (Veracruz) - 98.1 FM - XHU-FM - Grupo Pazos Radio - Veracruz, VE
-https://sgaudio.centrocibernetico.com/xeu
 #EXTINF:-1,XEU 98.1 FM Veracruz
 https://sgaudio.centrocibernetico.com/xeu?aw_0_1st_interests=%5B%22Careers%22%2C%22Automotive%22%2C%22Gambling%2FCasino%22%2C%22Health%20%26%20Fitness%22%2C%22Hobbies%20%26%20Interests%22%2C%22Electric%20Vehicle%22%5D
 #EXTINF:-1,Xpression FM
@@ -2995,8 +2939,6 @@ https://ice31.securenetsystems.net/0079
 https://liveaudio.lamusica.com/MIA_WCMQ_icy
 #EXTINF:-1,ZIZ Radio
 https://media.slactech.com:8014/stream
-#EXTINF:-1,Zoo Radio
-https://icy.unitedradio.it/105Zoo.mp3
 #EXTINF:-1,Zulia Vallenata
 https://laradiossl.online:10347/;stream.nsv
 #EXTINF:-1,Δέλτα Αλεξανδρούπολη

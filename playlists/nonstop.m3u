@@ -12,9 +12,9 @@ https://13683.live.streamtheworld.com:443/SAM03AAC226_SC
 #EXTINF:-1,Antenne vorarlberg Non Stop
 https://edge08.radio.antennevorarlberg.at/av-nonstop
 #EXTINF:-1,Berliner Rundfunk - Non-Stop Musik
-https://topradio.stream31.radiohost.de/brf-pure_mp3-128?agend=true&upd-meta&upd-scheme=https&_art=dD0xNzkyOTE2MzA2JmQ9YTg3NGYxNGNmNGExNTNkMzFhYmQ
-#EXTINF:-1,Berliner Rundfunk - Non-Stop Musik
 https://topradio.stream31.radiohost.de/brf-pure_mp3-128?agend=true&upd-meta&upd-scheme=https&_art=dD0xNzc2NjM2MDQ1JmQ9ZjQyMjk4NTk2YTZiZTQzZDYxYTc
+#EXTINF:-1,Berliner Rundfunk - Non-Stop Musik
+https://topradio.stream31.radiohost.de/brf-pure_mp3-128?agend=true&upd-meta&upd-scheme=https&_art=dD0xNzkyOTE2MzA2JmQ9YTg3NGYxNGNmNGExNTNkMzFhYmQ
 #EXTINF:-1,bossfm
 http://bossfm.stream.laut.fm/bossfm
 #EXTINF:-1,bouncerfm
@@ -38,9 +38,9 @@ http://gotv-fm.stream.laut.fm/gotv-fm
 #EXTINF:-1,historycraft
 http://historycraft.stream.laut.fm/historycraft
 #EXTINF:-1,i love radio - party hard
-http://ilm.stream18.radiohost.de/ilm_ilovepartyhard_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkyOTE2MzA2JmQ9NjgzNzg3ZmMxZjIzOTJkNDRhMTY
-#EXTINF:-1,i love radio - party hard
 http://ilm.stream18.radiohost.de/ilm_ilovepartyhard_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzc2NjM2MDQ0JmQ9ZTRhZWEwMTRkY2RkZmNlNmRmN2M
+#EXTINF:-1,i love radio - party hard
+http://ilm.stream18.radiohost.de/ilm_ilovepartyhard_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkyOTE2MzA2JmQ9NjgzNzg3ZmMxZjIzOTJkNDRhMTY
 #EXTINF:-1,i love radio - party hard
 https://ilm.stream18.radiohost.de/ilm_ilovepartyhard_mp3-192?upd-meta
 #EXTINF:-1,ISEKOI Radio | Non-Stop Ambient
@@ -112,9 +112,9 @@ http://unitopia-liferpg.stream.laut.fm/unitopia-liferpg
 #EXTINF:-1,vaceradio
 http://vaceradio.stream.laut.fm/vaceradio
 #EXTINF:-1,Willy Class X
-https://audio-streaming.willy.radio/willy-class-x.mp3
-#EXTINF:-1,Willy Class X
 https://audio-streaming.willy.radio/willy-class-x.aac
+#EXTINF:-1,Willy Class X
+https://audio-streaming.willy.radio/willy-class-x.mp3
 #EXTINF:-1,Willy Class X
 https://icecast-qmusicbe-cdp.triple-it.nl/willy-class-x.mp3
 #EXTINF:-1,wunschradio

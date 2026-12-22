@@ -15,8 +15,6 @@ http://s22.myradiostream.com:9504/stream
 http://live-hls-audio-web-aja.getaj.net/VOICE-AJA/index.m3u8
 #EXTINF:-1,Ancient Faith Radio - English Talk
 https://ancientfaith.streamguys1.com/talk
-#EXTINF:-1,Antena 1
-http://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8
 #EXTINF:-1,Antena 1 (Portugal)
 https://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8
 #EXTINF:-1,antenne WIESBADEN
@@ -24,9 +22,9 @@ https://antennewiesbaden.stream16.radiohost.de/antennewiesbaden-live_mp3-192?ref
 #EXTINF:-1,BFBS Falklands
 https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs6.aac
 #EXTINF:-1,Bizim Radyo
-https://ip132.ozelip.com:7017/;
-#EXTINF:-1,Bizim Radyo
 https://ip132.ozelip.com:7017/
+#EXTINF:-1,Bizim Radyo
+https://ip132.ozelip.com:7017/;
 #EXTINF:-1,Catalunya Radio
 https://shoutcast.ccma.cat/ccma/catalunyaradioHD.mp3
 #EXTINF:-1,CBC Radio 1 Halifax
@@ -52,9 +50,9 @@ https://radio.lotustechnologieslk.net:2020/stream/hirufmgarden/stream/1/
 #EXTINF:-1,Hospital Radio Perth
 http://streaming.broadcastradio.com:9220/perth
 #EXTINF:-1,Imagen (Mexicali) - 105.5 FM - XHCMS-FM - Grupo Imagen - Mexicali, Baja California
-http://mexicali.radio.wnsol.com:8340/;
-#EXTINF:-1,Imagen (Mexicali) - 105.5 FM - XHCMS-FM - Grupo Imagen - Mexicali, Baja California
 http://mexicali.radio.wnsol.com:8340/
+#EXTINF:-1,Imagen (Mexicali) - 105.5 FM - XHCMS-FM - Grupo Imagen - Mexicali, Baja California
+http://mexicali.radio.wnsol.com:8340/;
 #EXTINF:-1,Imagen radio (Bajío) - 105.9 FM [San Miguel de Allende, Guanajuato]
 http://radio.alphamx.net:8130/;stream.mp3
 #EXTINF:-1,Imagen radio (Colima) - 89.3 FM [Colima, Colima]
@@ -70,9 +68,9 @@ https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/64a44d807cb6630627ab0c
 #EXTINF:-1,Infonor radio - online [Saltillo, Coahuila]
 https://infonor.out.airtime.pro/infonor_a
 #EXTINF:-1,Infowars
-http://streams.alexjones.media/stream/2/
-#EXTINF:-1,Infowars
 http://stream.alexjones.media/alexjonesshow-mp3
+#EXTINF:-1,Infowars
+http://streams.alexjones.media/stream/2/
 #EXTINF:-1,KBKY 94.1 FM Radio Alfa y Omega
 http://s6.myradiostream.com:6114/;
 #EXTINF:-1,Kiuu - 91.1 FM [Torreón, Coahuila]
@@ -152,9 +150,9 @@ https://stream11.mexiserver.com:9003/;#.mp3
 #EXTINF:-1,Radio Vida (Weslaco, TX; EUA)
 http://shout2.brnstream.com:8006/;
 #EXTINF:-1,Radiostorm - Comedy 104
-http://ais-edge90-dal03.cdnstream.com/b42761_64mp3
-#EXTINF:-1,Radiostorm - Comedy 104
 http://ais-edge89-dal02.cdnstream.com/b42761_64mp3
+#EXTINF:-1,Radiostorm - Comedy 104
+http://ais-edge90-dal03.cdnstream.com/b42761_64mp3
 #EXTINF:-1,Rai Radio 1 Sport
 http://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S74167340/mmNY37FME5Zl/icecast
 #EXTINF:-1,RDP Internacional (Portugal)

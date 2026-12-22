@@ -97,10 +97,6 @@ https://mars.streamerr.co/8416/stream
 http://live.jesuscomingfm.com:8424/
 #EXTINF:-1,Jon Radio
 http://radiostream.neotel.mk:8000/jonradio
-#EXTINF:-1,Klan Kosova FM
-http://s4.radio.co/sd1d1904dc/listen
-#EXTINF:-1,KLAN Kosova FM
-http://s4.radio.co:80/sd1d1904dc/listen
 #EXTINF:-1,Klan Radio
 https://klanradio.tvklan.al/live/klanmusicradio1/playlist.m3u8
 #EXTINF:-1,Latitude Tirana
@@ -121,14 +117,10 @@ http://live.lspublic.com:27022/stream.mp3
 https://streamer.radio.co/s986435880/listen
 #EXTINF:-1,NRG | ENERGY Radio
 http://radio-pendimi.com:8000/
-#EXTINF:-1,NRG | ENERGY Radio
-https://ice31.securenetsystems.net:80/AL09
 #EXTINF:-1,NRG Energy Radio
 https://ice31.securenetsystems.net/AL09?playSessionID=9EFB1C2B-08B8-5C58-9E8D4F0B6E09CC29
 #EXTINF:-1,NRG Energy Radio - 106.6 MHz FM, Tirana, Albania
 https://ice31.securenetsystems.net/AL09?playSessionID=C04B3F69-C80C-6F94-20642CB52C4AC5AA
-#EXTINF:-1,NRG Radio 106.6 FM
-http://ice31.securenetsystems.net:80/AL09
 #EXTINF:-1,Palma Lounge Bar
 https://stream.tunerplay.com/radio/8020/jazzradiospain.mp3
 #EXTINF:-1,Paper House - Pop Hits from Albania
@@ -220,11 +212,7 @@ http://uzivo.radiogora.org:8117/
 #EXTINF:-1,Radio Hasi Thate
 http://listen.lspublic.com:8000/
 #EXTINF:-1,Radio Hasi Thate
-https://listen.lspublic.com:8000/stream.mp3
-#EXTINF:-1,Radio Hasi Thate
 http://listen.lspublic.com:8000/;stream.mp3
-#EXTINF:-1,Radio Hasi Thate
-https://listen.lspublic.com:8000/;stream.mp3
 #EXTINF:-1,Radio Hasi Thate radio
 http://listen.lspublic.com:8000/stream.mp3
 #EXTINF:-1,Radio Hit Camiri
@@ -253,10 +241,10 @@ http://live.lspublic.com:27022/;stream.mp3
 http://82.114.72.2:8088/
 #EXTINF:-1,Radio Kosova 2
 http://82.114.72.2:8098/
-#EXTINF:-1,Radio Kosova e lirë
-https://radiokos.radioca.st/
 #EXTINF:-1,Radio Kosova E Lire
 http://quasar.shoutca.st:8018/
+#EXTINF:-1,Radio Kosova e lirë
+https://radiokos.radioca.st/
 #EXTINF:-1,Radio Kosova e Lirë 94.2 FM
 https://radiokos.radioca.st/;
 #EXTINF:-1,Radio LIRIA
@@ -271,8 +259,6 @@ https://s2.stationplaylist.com:9280/listen.aac?ver=387034
 https://s2.stationplaylist.com:9280/listen.aac
 #EXTINF:-1,Radio Logos 94.2 FM Pogradec, AL
 http://s2.stationplaylist.com:8240/
-#EXTINF:-1,Radio Logos Albania
-http://s2.stationplaylist.com:9280/listen.aac
 #EXTINF:-1,Radio Lushnja
 https://stream.radiolushnja.al/listen/radio_lushnja/radio.mp3
 #EXTINF:-1,Radio Lushnja 95.5 FM
@@ -292,13 +278,13 @@ http://dreamsiteradiocp.com:8110/stream.mp3
 #EXTINF:-1,Radio Maria Shqiptare - Programi për Amerikën
 http://dreamsiteradiocp2.com:8036/
 #EXTINF:-1,Radio Marimanga
-https://a9.asurahosting.com/listen/radio_marimanga/radio.mp3
-#EXTINF:-1,Radio Marimanga
 http://82.201.132.237:8000/;stream.mp3/;
-#EXTINF:-1,Radio Mergimi
-https://radiocast.ch/8006/
+#EXTINF:-1,Radio Marimanga
+https://a9.asurahosting.com/listen/radio_marimanga/radio.mp3
 #EXTINF:-1,Radio Mergimi
 https://radio.radiomergimi.com/8114/stream
+#EXTINF:-1,Radio Mergimi
+https://radiocast.ch/8006/
 #EXTINF:-1,Radio Mojahed - Albania - Tirana
 https://s2.radio.co/s830691c74/listen
 #EXTINF:-1,Radio Mreznica
@@ -306,13 +292,11 @@ https://stream3.dns69it.com/;*.mp3
 #EXTINF:-1,Radio Nacional 93.6 – 93.6 FM – Tirana – AL
 https://streaming.g-news.pl:8050/leliwa
 #EXTINF:-1,Radio Ngjallja
-http://84.20.84.114:1234/radiongjallja%20type=audio/mpeg%20codecs
-#EXTINF:-1,Radio Ngjallja
 http://84.20.84.114:1234/radiongjallja;%20type='audio/mpeg;%20codecs=
+#EXTINF:-1,Radio Ngjallja
+http://84.20.84.114:1234/radiongjallja%20type=audio/mpeg%20codecs
 #EXTINF:-1,Radio Ngjallja radio
 http://84.20.84.114:1234/radiongjallja%20type='audio/mpeg%20codecs=
-#EXTINF:-1,Radio NRG
-https://ice31.securenetsystems.net/AL09
 #EXTINF:-1,Radio NRG - Tirana 106.6 FM
 http://ice31.securenetsystems.net/AL09
 #EXTINF:-1,Radio Peja
@@ -340,13 +324,13 @@ https://stream.radiocast.cc/listen/radio_cerma/radio.mp3
 #EXTINF:-1,Radio RA
 http://cast.az-streamingserver.com:8521/stream
 #EXTINF:-1,Radio Rainca
-https://radiocast.ch/8000/
-#EXTINF:-1,Radio Rainca
-https://rainca.ejapak.com:9000/stream
-#EXTINF:-1,Radio Rainca
 https://radiocast.ch:8000/
 #EXTINF:-1,Radio Rainca
 https://radiocast.ch:8000/;
+#EXTINF:-1,Radio Rainca
+https://radiocast.ch/8000/
+#EXTINF:-1,Radio Rainca
+https://rainca.ejapak.com:9000/stream
 #EXTINF:-1,Radio Rainca - Folk Tunes from Albania
 https://radio.radiorainca.com/8000/
 #EXTINF:-1,Radio Saranda 96.1 FM
@@ -364,9 +348,9 @@ http://ca3.rcast.net:8024/;
 #EXTINF:-1,Radio Vala Rinore
 http://ca3.rcast.net:8024/stream.mp3
 #EXTINF:-1,Radio Viciana
-http://radioviciana.org:8030/stream
-#EXTINF:-1,Radio Viciana
 http://radioviciana.org:8000/;
+#EXTINF:-1,Radio Viciana
+http://radioviciana.org:8030/stream
 #EXTINF:-1,Radio Viciana Folk
 http://radioviciana.org:8020/stream
 #EXTINF:-1,Radio Viciana Folklor
@@ -382,9 +366,9 @@ http://radioviciana.org:8000/
 #EXTINF:-1,Radio Vicianum
 https://s3.free-shoutcast.com/stream/18218
 #EXTINF:-1,Radio Vizioni
-http://live.rcast.net:8864/stream.mp3
-#EXTINF:-1,Radio Vizioni
 http://live.rcast.net:8864/;stream.mp3
+#EXTINF:-1,Radio Vizioni
+http://live.rcast.net:8864/stream.mp3
 #EXTINF:-1,Radio WIBX 950 AM
 https://wibx950.com/listen-live/
 #EXTINF:-1,Radio Zemra
@@ -394,9 +378,9 @@ http://85.215.168.56:8000/zemra
 #EXTINF:-1,Radio Zëri radio
 https://mars.streamerr.co/8278/stream
 #EXTINF:-1,Radio-Alba.com
-http://streaming.jusahost.com:9222/;
-#EXTINF:-1,Radio-Alba.com
 http://streaming.jusahost.com:9222/
+#EXTINF:-1,Radio-Alba.com
+http://streaming.jusahost.com:9222/;
 #EXTINF:-1,Radio-Just-For-Fun Listen live
 https://radiojustforfun.stream.laut.fm/radiojustforfun
 #EXTINF:-1,RadioDeqani

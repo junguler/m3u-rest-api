@@ -15,14 +15,10 @@ https://server01.heplayer.com:7021/stream/
 https://bigrradio.cdnstream1.com/5232_128
 #EXTINF:-1,Bolero y Más Radio
 http://108.59.11.81:10027/
-#EXTINF:-1,burlesque
-http://burlesque.stream.laut.fm/burlesque
 #EXTINF:-1,Burlesque radio
 https://burlesque.stream.laut.fm/burlesque
 #EXTINF:-1,Cadena AM 1470 Radio
 https://sonicpanel.hostradios.com/8060/stream
-#EXTINF:-1,Cadena Máxima
-https://01.solumedia.com.ar:8374/;
 #EXTINF:-1,Cadena Máxima radio
 http://01.solumedia.com.ar:8374/
 #EXTINF:-1,Calm Radio - Bachata
@@ -35,8 +31,6 @@ http://streams.calmradio.com:5428/stream
 http://streams.calmradio.com:9728/stream
 #EXTINF:-1,Calm Radio - Tango
 http://streams.calmradio.com:9928/stream/
-#EXTINF:-1,Calm Radio Tango
-https://streams.calmradio.com:9928/stream
 #EXTINF:-1,Calm Radio Tango
 https://calmradio.com/channel-guide/world-music
 #EXTINF:-1,Caracol Radio Sevilla
@@ -58,9 +52,9 @@ http://server.laradio.online:8254/stream/
 #EXTINF:-1,Gdynia Radio
 http://51.255.8.139:8064/;
 #EXTINF:-1,Gdynia Radio
-http://51.255.8.139:8064/stream
-#EXTINF:-1,Gdynia Radio
 http://51.255.8.139:8064/;stream.nsv
+#EXTINF:-1,Gdynia Radio
+http://51.255.8.139:8064/stream
 #EXTINF:-1,GEANT RADIO
 https://servidor31.brlogic.com:7070/live
 #EXTINF:-1,Guajira Radio
@@ -74,13 +68,11 @@ https://media.radios.ar:9270/stream
 #EXTINF:-1,La 2x4 FM, 92.7 FM, Buenos Aires, Argentina - FM Tango
 https://media.radios.ar:9270/
 #EXTINF:-1,La Bocina Radio
-http://radio.solumedia.com.ar:7109/
-#EXTINF:-1,La Bocina Radio
 http://01.solumedia.com.ar:7109/stream
+#EXTINF:-1,La Bocina Radio
+http://radio.solumedia.com.ar:7109/
 #EXTINF:-1,La Mega
 http://01.solumedia.com.ar:8110/stream
-#EXTINF:-1,Latin Tango
-http://bigrradio.cdnstream1.com/5232_128
 #EXTINF:-1,LibelulaChile.com
 https://sonic01.zglobalhost.com:7010/
 #EXTINF:-1,longitude
@@ -149,8 +141,6 @@ https://streamingecuador.net:8132/radioviva
 http://streaming.localhost.net.ar:8020/
 #EXTINF:-1,Radiofusion 102.5 radio
 http://server.laradio.online:8304/live
-#EXTINF:-1,tango
-http://tango.stream.laut.fm/tango
 #EXTINF:-1,Tango Berlin - 128 - Germany - milonga - tango - traditional
 https://stream.laut.fm/tango.m3u
 #EXTINF:-1,Tango Copenhagen
@@ -159,8 +149,6 @@ http://tangocopenhagen.stream.laut.fm/tangocopenhagen?t302=2026-10-25_21-00-53&a
 https://tangocopenhagen.stream.laut.fm/tangocopenhagen?t302=2021-01-15_18-47-40&uuid=64db9a91-4a6e-4bc8-ba24-26a2fa7f24d0
 #EXTINF:-1,tango nuevo
 http://tango-nuevo.stream.laut.fm/tango-nuevo
-#EXTINF:-1,Tango nuevo
-https://tango-nuevo.stream.laut.fm/tango-nuevo
 #EXTINF:-1,Tango Nuevo
 https://tango-nuevo.stream.laut.fm/tango-nuevo?t302=2020-04-23_03-52-25&uuid=f116065e-883f-40e4-ad4f-ffea2123409c
 #EXTINF:-1,Tango Nuevo - 128 -  - tango - tango nuevo
@@ -173,22 +161,16 @@ http://nr1.newradio.it:9180/stream/
 https://tango.stream.laut.fm/tango
 #EXTINF:-1,Tango Radio Cafe
 https://streams.radio.co/s6b80bc417/listen
-#EXTINF:-1,Tango Radio CAFF
-http://streams.radio.co/s6b80bc417/listen
 #EXTINF:-1,Tango Vagabundo
 https://vagabundo.stream.laut.fm/vagabundo?t302=2026-10-25_21-02-25&uuid=35beb58f-bb5a-e4ed-5dd4-5b4f81e9b7a5
 #EXTINF:-1,tangocopenhagen
 http://tangocopenhagen.stream.laut.fm/tangocopenhagen
-#EXTINF:-1,tangoparabailar
-http://tangoparabailar.stream.laut.fm/tangoparabailar
 #EXTINF:-1,Tangoparabailar
 http://tangoparabailar.stream.laut.fm/tangoparabailar?t302=2026-10-25_21-00-42&uuid=fd55f0e1-82b6-ea62-5a5f-354ecdca5282
 #EXTINF:-1,Tanguera Radio
 http://cdn.instream.audio:9093/stream
 #EXTINF:-1,tanz radio
 http://tanz-radio.stream.laut.fm/tanz-radio
-#EXTINF:-1,Tanz-Radio
-https://tanz-radio.stream.laut.fm/tanz-radio
 #EXTINF:-1,tanzplatz
 http://tanzplatz.stream.laut.fm/tanzplatz
 #EXTINF:-1,Todo Argentino Radio

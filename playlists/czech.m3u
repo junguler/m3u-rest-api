@@ -11,8 +11,6 @@ https://evcast.mediacp.eu:1585/stream
 https://bass-base.stream.laut.fm/bass-base?t302=2023-04-25_20-31-52&uuid=a091da69-e984-40f9-9f73-6b14a30f5bc9
 #EXTINF:-1,bassbase. fm radio
 https://bass-base.stream.laut.fm/bass-base?t302=2026-10-26_19-58-28&uuid=96b03877-8474-f3cb-e75e-b2ecb45a4ac6
-#EXTINF:-1,Blanik CZ
-https://rozhlas.stream/jazz_mp3_256.mp3
 #EXTINF:-1,BLUES ONLINE RADIO | RADIO 1
 https://n25a-eu.rcs.revma.com/stk8hrvb938uv
 #EXTINF:-1,Bonton – Benešov – Central Bohemia – CZ
@@ -43,16 +41,22 @@ https://ceske-radio-pasov.stream.laut.fm/ceske-radio-pasov?t302=2023-04-25_20-24
 https://ceske-radio-pasov.stream.laut.fm/ceske-radio-pasov?t302=2026-10-26_19-58-28&uuid=d2c1f4f3-2834-6b72-7ac3-d6c64a2c70e9
 #EXTINF:-1,Český rozhlas Brno
 https://rozhlas.stream/brno.mp3
+#EXTINF:-1,Český rozhlas Brno
+https://rozhlas.stream/brno.mp3?n=bd7f2116a8598fd351aa
 #EXTINF:-1,Ceský rozhlas D-Dur
 http://rozhlas.stream/ddur_mp3_256.mp3
 #EXTINF:-1,Ceský rozhlas Dvojka
 http://rozhlas.stream/dvojka_mp3_128.mp3
+#EXTINF:-1,Ceský rozhlas Jazz
+http://rozhlas.stream/jazz_mp3_256.mp3
+#EXTINF:-1,Cesky Rozhlas Jazz
+https://rozhlas.stream/jazz_high.aac?n=270144554ab87559409a
 #EXTINF:-1,Cesky Rozhlas Jazz Lossless FLAC Stream
 https://27753.live.streamtheworld.com/BONTONAAC.aac?tdsdk=js-2.9
-#EXTINF:-1,Český rozhlas Plus
-https://rozhlas.stream/plus_aac_128.aac
 #EXTINF:-1,Ceský rozhlas Plus
 http://rozhlas.stream/plus_mp3_128.mp3
+#EXTINF:-1,Český rozhlas Plus
+https://rozhlas.stream/plus_aac_128.aac
 #EXTINF:-1,Ceský rozhlas Pohoda
 http://rozhlas.stream/pohoda_mp3_256.mp3
 #EXTINF:-1,Český rozhlas Pohoda Radio
@@ -61,16 +65,14 @@ https://rozhlas.stream/pohoda_aac_128.aac
 http://rozhlas.stream/juniormaxi_aac_64.aac
 #EXTINF:-1,Ceský rozhlas Rádio Junior
 http://rozhlas.stream/juniormaxi_mp3_128.mp3
-#EXTINF:-1,Český rozhlas Radio Wave
-https://rozhlas.stream/wave_aac_128.aac
 #EXTINF:-1,Ceský rozhlas Radio Wave
 http://rozhlas.stream/wave_mp3_256.mp3
-#EXTINF:-1,Cesky rozhlas Radiozurnal
-http://rozhlas.stream/radiozurnal_aac_128.aac
-#EXTINF:-1,Český rozhlas Radiožurnál
-https://27943.live.streamtheworld.com/HITRADIO_CITY_PRAHA_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYxMjYxNTgxMiwiaXNzIjoidGlzcnYifQ.wq5QPU410fLt05sWgnPLfIw5ilAxsxgskpE7JX3Rj74
+#EXTINF:-1,Český rozhlas Radio Wave
+https://rozhlas.stream/wave_aac_128.aac
 #EXTINF:-1,Ceský rozhlas Radiožurnál
 http://rozhlas.stream/radiozurnal_mp3_128.mp3
+#EXTINF:-1,Český rozhlas Radiožurnál
+https://27943.live.streamtheworld.com/HITRADIO_CITY_PRAHA_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYxMjYxNTgxMiwiaXNzIjoidGlzcnYifQ.wq5QPU410fLt05sWgnPLfIw5ilAxsxgskpE7JX3Rj74
 #EXTINF:-1,Ceský rozhlas Radiožurnál Sport
 http://rozhlas2.stream/sport_mp3_256.mp3
 #EXTINF:-1,Český rozhlas Střední Čechy
@@ -83,6 +85,8 @@ https://rozhlas.stream/vltava_mp3_128.mp3
 https://generationfm-underground.ice.infomaniak.ch/generationfm-underground-high.mp3
 #EXTINF:-1,Chat Rádio
 http://radio.chatujme.cz:8001/chatradio
+#EXTINF:-1,Chat Rádio
+http://radio.chatujme.cz:8001/chatradio?n=2e5fe294146083e76e07
 #EXTINF:-1,Chat R�dio
 https://radio.chatradio.cz/chatradio
 #EXTINF:-1,CKCK 94.5 JACK fm Listen live
@@ -99,16 +103,12 @@ https://westradio.cz/radio/8010/radio.mp3?1607941293
 http://westradio.cz/radio/8010/radio.mp3?1544999953
 #EXTINF:-1,Comedy Club R@dio DIANA
 https://westradio.cz/radio/8010/radio.mp3
-#EXTINF:-1,Comedy Club R@dio Diana
-http://westradio.cz/radio/8010/radio.mp3
+#EXTINF:-1,Comedy Club R@dio DIANA
+https://westradio.cz/radio/8010/radio.mp3?n=a95ad3c5bb268426f020
 #EXTINF:-1,Country
 https://23623.live.streamtheworld.com/RADIO_HUMOR_128.mp3
 #EXTINF:-1,Country Radio - Czechia - Prague
 https://stream.rcs.revma.com/h7rwanvb938uv
-#EXTINF:-1,CRo 4 Radio Wave
-http://rozhlas.stream/radio_wave_high.aac
-#EXTINF:-1,CRo 5 Hradec Kralove
-http://rozhlas.stream/hradec_kralove_high.aac
 #EXTINF:-1,ČRo Brno - Czechia - Brno
 https://rozhlas.stream/brno_high.aac
 #EXTINF:-1,CRo Brno ČRo Brno 106.5 FM, Brno,
@@ -123,6 +123,8 @@ https://rozhlas.stream/ddur_high.aac
 https://radio.cesnet.cz/cgi-bin/cro-d-dur-128-ogg.pls
 #EXTINF:-1,ČRo D-dur HD
 https://radio.cesnet.cz/cgi-bin/cro-d-dur-256-ogg.pls
+#EXTINF:-1,ČRo D-dur HD
+https://radio.cesnet.cz/cgi-bin/cro-d-dur-256-ogg.pls?n=7cfafdc0070b74dea042
 #EXTINF:-1,ČRo Dvojka - Czechia - Prague
 https://rozhlas.stream/dvojka_high.aac
 #EXTINF:-1,ČRo Hradec Králové - Czechia - Hradec Králové
@@ -131,6 +133,8 @@ https://rozhlas.stream/hradec_kralove_high.aac
 https://rozhlas.stream/jazz_high.aac
 #EXTINF:-1,ČRO Jazz 256
 https://api.play.cz/radio/crojazz256.mp3.m3u
+#EXTINF:-1,ČRO Jazz 256
+https://api.play.cz/radio/crojazz256.mp3.m3u?n=6bf62acca64a8455e592
 #EXTINF:-1,Čro Karlovy Vary - Czechia - Karlovy Vary
 https://rozhlas.stream/karlovy_vary_high.aac
 #EXTINF:-1,ČRo Liberec - Czechia - Liberec
@@ -143,8 +147,6 @@ https://rozhlas.stream/olomouc_high.aac
 https://rozhlas.stream/ostrava_high.aac
 #EXTINF:-1,ČRo Pardubice - Czechia - Pardubice
 https://rozhlas.stream/pardubice_high.aac
-#EXTINF:-1,ČRo Plus
-https://rozhlas.stream/plus_mp3_128.mp3
 #EXTINF:-1,CRo Plus
 http://rozhlas.stream:8000/plus_mp3_128.mp3
 #EXTINF:-1,Čro Plus - Czechia - Prague
@@ -157,24 +159,26 @@ https://rozhlas.stream/pohoda_high.aac
 https://rozhlas.stream/radio_junior_high.aac
 #EXTINF:-1,ČRo Radio Prague International - Czechia - Prague
 https://rozhlas.stream/radio_prague_int_high.aac
-#EXTINF:-1,ČRo Radio Wave
-https://rozhlas.stream/wave_mp3_128.mp3
 #EXTINF:-1,CRo Radio Wave
 http://rozhlas.stream:8000/wave_mp3_128.mp3
+#EXTINF:-1,ČRo Radio Wave
+https://rozhlas.stream/wave_mp3_128.mp3
 #EXTINF:-1,ČRo Radio Wave - Czechia - Prague
 https://rozhlas.stream/radio_wave_high.aac
 #EXTINF:-1,CRo Radiožurnál
 http://rozhlas.stream:8000/radiozurnal_mp3_128.mp3
+#EXTINF:-1,CRo Radiozurnal
+https://rozhlas.stream/radiozurnal_aac_128.aac?n=25e1d45a6165934e2515
 #EXTINF:-1,ČRo Radiožurnál - Czechia - Prague
 https://rozhlas.stream/radiozurnal_high.aac
+#EXTINF:-1,ČRO Radiožurnál Sport
+https://rozhlas.stream/radiozurnal_sport_high.aac?n=46d3091c78c448eaf0db
 #EXTINF:-1,ČRo Radiožurnál Sport - Czechia - Prague
 https://rozhlas.stream/radiozurnal_sport_high.aac
 #EXTINF:-1,čro Radiožurnál Sport AdHoc stream 1
 https://rozhlas.stream/radiozurnal_sport_adhoc_1_high.mp3
 #EXTINF:-1,ČRO Radiožurnál sport AdHoc stream 2
 https://rozhlas.stream/radiozurnal_sport_adhoc_2_high.mp3
-#EXTINF:-1,ČRO Radiožurnál sport Adhoc stream 2
-http://rozhlas.stream/radiozurnal_sport_adhoc_2_high.mp3
 #EXTINF:-1,ČRo Regina DAB Praha – Prague – CZ-PRG
 https://rozhlas.stream/radio_dab_praha_high.aac
 #EXTINF:-1,ČRo Region - Czechia - Prague
@@ -184,17 +188,19 @@ https://rozhlas.stream/sever_high.aac
 #EXTINF:-1,ČRo Vltava - Czechia - Prague
 https://rozhlas.stream/vltava_high.aac
 #EXTINF:-1,ČRo Wave
-https://rozhlas.stream/wave_mp3_256.mp3
+https://api.play.cz/radio/crowave-256.mp3.m3u?n=99651636dcbd8abd95f7
 #EXTINF:-1,ČRo Zlín - Czechia - Zlín
 https://rozhlas.stream/zlin_high.aac
 #EXTINF:-1,Czechoslovak Metal Channel
 http://fr.radio-streamhosting.com:8000/metalheartradioczsk128mp3
 #EXTINF:-1,Dance Radio
-https://29347.live.streamtheworld.com/DANCEAAC.aac?dist=onlineradioeu
-#EXTINF:-1,Dance radio
-https://28973.live.streamtheworld.com/DANCEAAC.aac
+http://22533.live.streamtheworld.com/DANCEAAC.aac
 #EXTINF:-1,Dance radio
 https://25553.live.streamtheworld.com/DANCEAAC.aac?dist=streamitter
+#EXTINF:-1,Dance radio
+https://28973.live.streamtheworld.com/DANCEAAC.aac
+#EXTINF:-1,Dance Radio
+https://29347.live.streamtheworld.com/DANCEAAC.aac?dist=onlineradioeu
 #EXTINF:-1,Dance Radio - 89.0-102.9 MHz FM, Prague, Czech Republic
 https://22713.live.streamtheworld.com/DANCEAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Dance Radio - Czechia - Prague
@@ -219,6 +225,8 @@ http://server25530.streamplus.de
 https://server25530.streamplus.de/;stream.mp3
 #EXTINF:-1,DWG Radio Český
 https://server25530.streamplus.de/stream.mp3
+#EXTINF:-1,DWG Radio Český
+https://server25530.streamplus.de/stream.mp3?n=2e3aa10c5677fbef1cb2
 #EXTINF:-1,E-RÁDIO JAZZINEC
 https://22343.live.streamtheworld.com/EVROPA2AAC.aac
 #EXTINF:-1,E2-Evropa 2
@@ -228,13 +236,19 @@ https://behzkltcdlorkpwycqds.supabase.co/functions/v1/stream-proxy?url=http%3A%2
 #EXTINF:-1,Eifellounge Listen live
 https://eifellounge.stream.laut.fm/eifellounge?t302=2026-10-26_19-56-48&uuid=466b5ae7-fe3f-8116-1098-82a53c03c5a3
 #EXTINF:-1,ELLIS
-http://ellis.stream.laut.fm/ellis?t302=2026-10-26_20-01-57&uuid=611d3260-84c7-d50e-65c7-200f8873f16a
+http://ellis.stream.laut.fm/ellis?n=446a114b53328a61b1bb&t302=2026-10-25_20-01-25&uuid=561427d9-f1d6-4acc-91f7-bbc3d76f47d7
 #EXTINF:-1,ELLIS
 http://ellis.stream.laut.fm/ellis?t302=2023-04-25_19-50-12&uuid=c5718d62-b326-476f-a3dc-fec861d3a7f4
+#EXTINF:-1,ELLIS
+http://ellis.stream.laut.fm/ellis?t302=2026-10-26_20-01-57&uuid=611d3260-84c7-d50e-65c7-200f8873f16a
 #EXTINF:-1,Energy 22 Listen live
 https://energy22.stream.laut.fm/energy22?t302=2026-10-26_19-56-47&uuid=5af0ab60-2dc4-57a2-36f9-da7c5f07b8cd
 #EXTINF:-1,Evropa 2
+https://22193.live.streamtheworld.com/EVROPA2AAC_SC?pname=TDSdk
+#EXTINF:-1,Evropa 2
 https://28973.live.streamtheworld.com/EVROPA2AAC.aac
+#EXTINF:-1,Evropa 2
+https://29003.live.streamtheworld.com/EVROPA2AAC_SC?pname=TDSdk
 #EXTINF:-1,Evropa 2 - aac
 https://22663.live.streamtheworld.com/EVROPA2AAC.aac
 #EXTINF:-1,Evropa 2 - Flashback
@@ -242,9 +256,9 @@ https://29093.live.streamtheworld.com/DANCEAAC.aac?dist=radioonlinelive
 #EXTINF:-1,Evropa 2 - Hot - Prague, Czech Republic
 https://27753.live.streamtheworld.com/EVROPA2AAC.aac?tdsdk=js-2.9&swm=false&lat=37.8&long=-97.8&pname=TDSdk&pversion=2.9&banners=none&gdpr=1&gdpr_consent=CQG8l0AQG8l0AAHABBENBQFgAAAAAEPgAAAAAAATUgQgAVAAuABwAEAAMgAaABEACYAFUALgAYgA_ACEgEQARIAjgBlgDNgHcAd4A_QCDgEWAJKAbQA6gCbQFSAKyAWoAtwBeYDJAGpgTUAA.YAAACHwAAAAA&burst-time=15&sbmid=c8bd3286-a24f-488b-81ba-80cd9bbdd72d
 #EXTINF:-1,Evropa 2 - mp3
-https://29347.live.streamtheworld.com/EVROPA2.mp3
-#EXTINF:-1,Evropa 2 - mp3
 https://22193.live.streamtheworld.com/EVROPA2.mp3
+#EXTINF:-1,Evropa 2 - mp3
+https://29347.live.streamtheworld.com/EVROPA2.mp3
 #EXTINF:-1,Evropa 2 – Olomouc – Olomoucký – CZ
 https://29023.live.streamtheworld.com/EVROPA2AAC_SC?pname=TDSdk
 #EXTINF:-1,Evropa 2 88.2 FM Praha
@@ -266,20 +280,18 @@ https://streaming.exclusive.radio/er/takethat/icecast.audio
 #EXTINF:-1,Fajn Party Radio
 https://23623.live.streamtheworld.com/FAJN_RADIO.aac
 #EXTINF:-1,Fajn Radio
-https://25693.live.streamtheworld.com/FAJN_RADIO_128.mp3?dist=onlineradiobox
-#EXTINF:-1,Fajn Radio
 https://25603.live.streamtheworld.com/FAJN_RADIO_128.mp3?dist=onlineradiobox
-#EXTINF:-1,Fajn radio Fresh
-https://rozhlas.stream/pohoda_mp3_256.mp3
-#EXTINF:-1,Fed's Trap Radio
-http://backend.fedstrapradio.com:8000/radio.mp3
+#EXTINF:-1,Fajn Radio
+https://25693.live.streamtheworld.com/FAJN_RADIO_128.mp3?dist=onlineradiobox
 #EXTINF:-1,Fed&#x27;s Trap Radio
 https://backend.fedstrapradio.com:8000/radio.mp3
+#EXTINF:-1,Feds Trap Radio
+https://backend.fedstrapradio.com:8000/radio.mp3?n=9289895cdb546e348d61
 #EXTINF:-1,Flash radio
 https://funkstar.radioca.st/stream
 #EXTINF:-1,FreakBestTeknoRadio
 http://51.255.127.128:8042/stream
-#EXTINF:-1,FRED FILM RADIO
+#EXTINF:-1,FRED FILM RADIO - Czech
 http://stream.fred.fm:8026/stream/
 #EXTINF:-1,Free FM 80s
 https://freefm80.radioca.st/stream?sid=1
@@ -296,15 +308,21 @@ https://stream.radiofreedom.cz/freedomradio
 #EXTINF:-1,Freedom Radio
 https://stream.radiofreedom.cz/airtime_128
 #EXTINF:-1,Frekvence 1
-https://25243.live.streamtheworld.com/FREKVENCE1AAC.aac
+https://22533.live.streamtheworld.com:443/FREKVENCE1AAC.aac
+#EXTINF:-1,Frekvence 1
+https://22533.live.streamtheworld.com/FREKVENCE1AAC_SC?pname=TDSdk
 #EXTINF:-1,Frekvence 1
 https://25223.live.streamtheworld.com/FREKVENCE1AAC.aac
-#EXTINF:-1,FREKVENCE 1
-https://29341.live.streamtheworld.com/FREKVENCE1.mp3
 #EXTINF:-1,Frekvence 1
-https://22533.live.streamtheworld.com:443/FREKVENCE1AAC.aac
+https://25243.live.streamtheworld.com/FREKVENCE1AAC.aac
+#EXTINF:-1,Frekvence 1
+https://25453.live.streamtheworld.com/FREKVENCE1AAC_SC?pname=TDSdk
 #EXTINF:-1,FREKVENCE 1
 https://27913.live.streamtheworld.com/FREKVENCE1.mp3
+#EXTINF:-1,FREKVENCE 1
+https://29334.live.streamtheworld.com/FREKVENCE1.mp3?n=17c879e6f652e291f63c
+#EXTINF:-1,FREKVENCE 1
+https://29341.live.streamtheworld.com/FREKVENCE1.mp3
 #EXTINF:-1,Frekvence 1 - 102.5 MHz FM, Prague, Czech Republic
 https://22333.live.streamtheworld.com/FREKVENCE1AAC.aac?dist=onlineradiobox
 #EXTINF:-1,Frekvence 1 – Jihlava – Vysočina – CZ
@@ -317,10 +335,14 @@ https://25583.live.streamtheworld.com/FREKVENCE1AAC.aac
 https://29347.live.streamtheworld.com/FREKVENCE1AAC.aac?dist=onlineradiobox
 #EXTINF:-1,FRESH radio – Ostrava – Moravskoslezský – CZ
 https://icecast.beatzone.cz/radio/8000/128.mp3?refresh=1672921790501
+#EXTINF:-1,Fresh radio 103.6
+https://icecast.beatzone.cz/radio/8000/128.mp3?n=f3287b20e5a4da9e4194
 #EXTINF:-1,Fresh Radio 103.6FM - Czechia - Ostrava
 https://icecast.beatzone.cz/radio/8000/128.mp3
 #EXTINF:-1,Funkstar Radio
 https://funkstar.radioca.st/stream?ver=153586
+#EXTINF:-1,FunRadio Live 256kbps
+https://stream.funradio.sk:8000/funpgm256.mp3?n=ef73229f2081688a3a7e
 #EXTINF:-1,GenWave Radio
 https://genwave-radio.com/listen/genwave/radio.mp3
 #EXTINF:-1,GermanyRock Listen live
@@ -347,6 +369,8 @@ https://rautemusik.stream43.radiohost.de/blackbeats_mp3-192?upd-meta&upd-scheme=
 https://quincy.torontocast.com:3025/stream
 #EXTINF:-1,Hitrádio Černá Hora
 https://22733.live.streamtheworld.com/HITRADIO_CERNAHORA.aac
+#EXTINF:-1,Hitrádio City (Praha)
+https://28563.live.streamtheworld.com/HITRADIO_CITY_PRAHA_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYxMjYxNTgxMiwiaXNzIjoidGlzcnYifQ.wq5QPU410fLt05sWgnPLfIw5ilAxsxgskpE7JX3Rj74
 #EXTINF:-1,Hitrádio City 93.7 FM
 http://25443.live.streamtheworld.com:3690/HITRADIO_CITY_PRAHA_SC
 #EXTINF:-1,Hitrádio City 93.7 FM radio
@@ -358,9 +382,9 @@ https://25533.live.streamtheworld.com/HITRADIO_OSMDESATKA.aac
 #EXTINF:-1,Hitrádio Faktor Eighties - Czechia - České Budějovice
 https://29103.live.streamtheworld.com:443/HITRADIO_OSMDESATKA_128.mp3
 #EXTINF:-1,Hitradio FM Plus
-https://25693.live.streamtheworld.com/HITRADIO_FMPLUS.aac?dist=onlineradiobox
-#EXTINF:-1,Hitradio FM Plus
 https://25533.live.streamtheworld.com/HITRADIO_FMPLUS.aac
+#EXTINF:-1,Hitradio FM Plus
+https://25693.live.streamtheworld.com/HITRADIO_FMPLUS.aac?dist=onlineradiobox
 #EXTINF:-1,Hitradio FM Plus
 https://29335.live.streamtheworld.com/HITRADIO_FMPLUS.aac?dist=onlineradiobox
 #EXTINF:-1,Hitradio Oldies
@@ -379,6 +403,12 @@ https://29344.live.streamtheworld.com/HITRADIO_VYSOCINA_128.mp3
 https://28503.live.streamtheworld.com:443/HITRADIO_VYSOCINA.aac
 #EXTINF:-1,Hitroe Radio
 https://stream.nehitroe.com:8443/stream
+#EXTINF:-1,Hitroe Radio / Хитрое Радио
+https://stream.nehitroe.com:8443/stream.m3u
+#EXTINF:-1,Hot Dance Radio
+https://29043.live.streamtheworld.com/HOTDANCERADIO.mp3
+#EXTINF:-1,Hot Dance Radio
+https://29093.live.streamtheworld.com/HOTDANCERADIO.mp3
 #EXTINF:-1,Hot Dance Radio – Prague – CZ-PRG
 https://22663.live.streamtheworld.com/HOTDANCERADIO.mp3
 #EXTINF:-1,House of Prog Radio
@@ -397,6 +427,8 @@ http://strm112.1.fm/ajazz_mobile_mp3
 https://rozhlas.stream/jazz_low.aac
 #EXTINF:-1,JČ1 - Televize jižní Čechy
 https://stream.jc1.cz/hls/jc1.m3u8
+#EXTINF:-1,JČ1 - Televize jižní Čechy
+https://stream.jc1.cz/hls/jc1.m3u8?n=26d379a5b1305af3571d
 #EXTINF:-1,Jukebox - Kreuzberg Swiss Listen live
 https://darkradio.spcast.eu/stream
 #EXTINF:-1,JuKej Rádio
@@ -407,8 +439,8 @@ https://listen.radioking.com/radio/685473/stream/750075
 http://mojstream.eu:8114/;stream.nsv
 #EXTINF:-1,LA RADIO PLUS ANNECY
 https://laradioplus.ice.infomaniak.ch/laradioplus-high.aac?i=96970
-#EXTINF:-1,LightRadio – Prague – CZ-PRG
-http://mpc1.mediacp.eu:8054/stream
+#EXTINF:-1,LA RADIO PLUS ANNECY
+https://laradioplus.ice.infomaniak.ch/laradioplus-high.aac?i=96970?n=dbb5e8de30e09f23a49f
 #EXTINF:-1,Logos FM 104.9 Listen live
 https://stream.playerlive.info:8016/logosfm.aac
 #EXTINF:-1,Luc Radio
@@ -417,20 +449,24 @@ https://cast1.torontocast.com:3620/stream
 https://cast1.torontocast.com:3800/stream
 #EXTINF:-1,Metal Heart
 http://fr.radio-streamhosting.com:8000/metalheartradio64aac
+#EXTINF:-1,Metal Heart
+http://fr.radio-streamhosting.com:8000/metalheartradio64aac?n=48c114e9dbac28abfa3b
+#EXTINF:-1,Metal Heart Radio
+http://fr.radio-streamhosting.com:8000/metalheartradio128mp3
+#EXTINF:-1,Metal Heart Radio
+https://cz.radio-streamhosting.com:8443/metalheartradio128mp3?n=6b562b9e794cb2fac082
 #EXTINF:-1,Metal Heart Radio
 https://fr.radio-streamhosting.com:8443/metalheartradio128mp3
-#EXTINF:-1,METAL HEART RADIO
-http://fr.radio-streamhosting.com:8000/metalheartradio128mp3
 #EXTINF:-1,Metal Heart Radio - Soft Channel
 https://cz.radio-streamhosting.com:8443/metalheartradio128mp3
 #EXTINF:-1,MIXED ONLINE RADIO | BUSRADIO
 https://mpc1.mediacp.eu/stream/busradio
 #EXTINF:-1,MIXED ONLINE RADIO | CESKE RADIO PASOV
 https://ceske-radio-pasov.stream.laut.fm/ceske-radio-pasov
-#EXTINF:-1,MIXED ONLINE RADIO | OK RADIO BEOGRAD
-https://live7.okradio.net/*.mp3
 #EXTINF:-1,Mňau TV
 https://5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8
+#EXTINF:-1,Mňau TV
+https://5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8?n=bd1423edc68d3061d6f6
 #EXTINF:-1,musikkultur Listen live
 https://musikkultur.stream.laut.fm/musikkultur?t302=2026-10-26_19-56-54&ref=radiode&uuid=9c18766f-9a04-bd97-ca6c-e0d86659b79c
 #EXTINF:-1,Nekonečný Šum - CZ Radio
@@ -447,10 +483,16 @@ https://evcast.mediacp.eu:1155/stream
 https://english.radio.cz/sites/default/files/audios/acd6c2c9f522a9c1fa0fb71c53f1ac12.mp3
 #EXTINF:-1,Óčko
 http://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist/cze/live_lq.m3u8
+#EXTINF:-1,Óčko
+http://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist/cze/live_lq.m3u8?n=ed21c274b7e3fde87703
 #EXTINF:-1,Óčko Expres
 http://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist/cze/live_lq.m3u8
+#EXTINF:-1,Óčko Expres
+http://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist/cze/live_lq.m3u8?n=08fd8911187ca858e95d
 #EXTINF:-1,Óčko Star
 https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko_gold.stream.1.smil/playlist.m3u8
+#EXTINF:-1,Óčko Star
+https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko_gold.stream.1.smil/playlist.m3u8?n=7d5354dcc68520e449c6
 #EXTINF:-1,OK Radio Beograd – Hradec Králové – Královéhradecký – CZ
 http://live7.okradio.net/*.mp3
 #EXTINF:-1,OLDIES ONLINE RADIO | HITRADIO OLDIES
@@ -461,8 +503,14 @@ https://22593.live.streamtheworld.com/RADIO_BLANIK_128.mp3
 https://ouifm.ice.infomaniak.ch/ouifm-high.mp3
 #EXTINF:-1,Phonk Nation Radio
 https://radio.mxnticek.eu/listen/phonk/128.mp3
+#EXTINF:-1,Phonk Nation Radio
+https://radio.plainrock127.xyz/phonk/stream?n=b140ba70bdbc9601ebc7
+#EXTINF:-1,Phonk Nation Radio
+https://radio.plainrock127.xyz/phonk/stream?n=fbed6e30d87638a1597b
 #EXTINF:-1,Plzeň TV
 https://vysilani.zaktv.cz/broadcast/hls/ptv/index.m3u8
+#EXTINF:-1,Plzeň TV
+https://vysilani.zaktv.cz/broadcast/hls/ptv/index.m3u8?n=409a6e3c4bd2a321bd1b
 #EXTINF:-1,POP ONLINE RADIO | EVROPA 2
 https://23543.live.streamtheworld.com:443/EVROPA2AAC.aac
 #EXTINF:-1,POP ONLINE RADIO | FAJN RADIO
@@ -479,8 +527,12 @@ https://streaming.brol.tech/rtfmlounge
 https://streaming.positivity.radio/pr/energy/icecast.audio
 #EXTINF:-1,PowerPonies Radio
 http://powerponies.cz:8000/;stream.mp3
+#EXTINF:-1,PowerPonies Radio
+http://radio.powerponies.cz:8000/listen.pls?n=efc606c46555c2f4db34
 #EXTINF:-1,R One
 http://www.radioo.cz/my?id=127
+#EXTINF:-1,Radio 1
+http://api.play.cz/radio/radio1-32.aac.m3u?n=170ca713d47ff264a7f8
 #EXTINF:-1,Radio 1 FM 91.9 - Czechia - Prague
 https://stream.rcs.revma.com/stk8hrvb938uv
 #EXTINF:-1,Radio 411 Listen live
@@ -489,22 +541,24 @@ https://411.stream.laut.fm/411?t302=2026-10-26_19-56-47&uuid=6aca7266-e0ef-635a-
 https://bass-base.stream.laut.fm/bass-base?t302=2026-10-26_10-36-38&uuid=c2e66638-d336-b418-aec6-3fbcafba3635
 #EXTINF:-1,Radio Bachata
 http://perseus.shoutca.st:8312/
-#EXTINF:-1,Rádio Beat
-https://stream.rcs.revma.com/3d47nqvb938uv
 #EXTINF:-1,Radio BEAT
 https://n05a-eu.rcs.revma.com/3d47nqvb938uv?rj-ttl=5&rj-tok=AAABiLPvjZUAzxRKWVAmHJ2Rvw
-#EXTINF:-1,Rádio BLANÍK
-https://27743.live.streamtheworld.com/RADIO_BLANIK.aac
+#EXTINF:-1,Rádio Beat
+https://stream.rcs.revma.com/3d47nqvb938uv
 #EXTINF:-1,Radio BLANÍK
 http://25553.live.streamtheworld.com/RADIO_BLANIK_128.mp3
 #EXTINF:-1,Rádio Blaník
-https://28933.live.streamtheworld.com/RADIO_BLANIK_128.mp3
+https://25493.live.streamtheworld.com/RADIO_BLANIK_128.mp3?n=e8c287d589fb5a60bbd7
 #EXTINF:-1,Rádio BLANÍK
 https://25643.live.streamtheworld.com/RADIO_BLANIK.aac?gdpr=0
 #EXTINF:-1,Rádio BLANÍK
+https://27743.live.streamtheworld.com/RADIO_BLANIK.aac
+#EXTINF:-1,Rádio BLANÍK
 https://27873.live.streamtheworld.com/RADIO_BLANIK.aac?gdpr=0
 #EXTINF:-1,Rádio Blaník
-https://25553.live.streamtheworld.com/RADIO_BLANIK_128.mp3
+https://28933.live.streamtheworld.com/RADIO_BLANIK_128.mp3
+#EXTINF:-1,Rádio Blaník
+https://28933.live.streamtheworld.com/RADIO_BLANIK_128.mp3?n=e8c287d589fb5a60bbd7
 #EXTINF:-1,Radio Blanik - Czechia - Petrov
 https://25533.live.streamtheworld.com:443/RADIO_BLANIK_128.mp3
 #EXTINF:-1,Radio Blanik radio
@@ -519,12 +573,14 @@ https://27753.live.streamtheworld.com/BONTONAAC.aac?tdsdk=js-2.9&swm=false&pname
 https://27753.live.streamtheworld.com/BONTONAAC.aac?tdsdk=js-2.9u0026swm=falseu0026pname=TDSdku0026pversion=2.9u0026banners=noneu0026burst-time=15u0026sbmid=4ef04b1d-096f-4273-f8be-4c056d2bd182
 #EXTINF:-1,Radio Buddha Bar Сhill
 https://tower.hayva.ru/mk6qt-96
-#EXTINF:-1,Radio Černá Hora
-https://25683.live.streamtheworld.com/HITRADIO_CERNAHORA.aac?dist=onlineradiobox
+#EXTINF:-1,Radio Budweis
+https://rozhlas.stream/ceske_budejovice_high.aac?n=6fec648c29011ae0cf5c
 #EXTINF:-1,Radio Cerna Hora
 http://25503.live.streamtheworld.com/HITRADIO_CERNAHORA_128.mp3
 #EXTINF:-1,Radio Černá Hora
 https://23613.live.streamtheworld.com/HITRADIO_CERNAHORA.aac?dist=onlineradiobox
+#EXTINF:-1,Radio Černá Hora
+https://25683.live.streamtheworld.com/HITRADIO_CERNAHORA.aac?dist=onlineradiobox
 #EXTINF:-1,Radio Černá Hora - 87.6-105.3 MHz FM, Hradec Králové, Czech Republic
 https://27863.live.streamtheworld.com/HITRADIO_CERNAHORA
 #EXTINF:-1,Radio České rádio pasov
@@ -553,6 +609,8 @@ https://mcp1.mydataknox.com:8020/live.mp3
 http://westradio.cz/radio/8000/radio.mp3?1544998631
 #EXTINF:-1,Rádio Diana – Retro Club
 https://westradio.cz/radio/8000/radio.mp3
+#EXTINF:-1,Rádio Diana – Retro Club
+https://westradio.cz/radio/8000/radio.mp3?n=3868fbe877e05133ce24
 #EXTINF:-1,Radio DWG
 http://server25530.streamplus.de/;
 #EXTINF:-1,Radio Ethno
@@ -576,9 +634,9 @@ https://listen.radioking.com/radio/389995/stream/441559
 #EXTINF:-1,Radio Gipsy Rádio
 https://mpc1.mediacp.eu/stream/gipsyradio
 #EXTINF:-1,Rádio Golf
-https://29335.live.streamtheworld.com/FAJN_RADIO_128.mp3
-#EXTINF:-1,Rádio Golf
 http://82.99.175.140/radiozurnal_sport_low.aac
+#EXTINF:-1,Rádio Golf
+https://29335.live.streamtheworld.com/FAJN_RADIO_128.mp3
 #EXTINF:-1,Radio HEY radio
 https://22333.live.streamtheworld.com/BONTONAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Radio Hitrádio Orion
@@ -592,21 +650,25 @@ https://27913.live.streamtheworld.com/HITRADIO_VYSOCINA_128.mp3?dist=onlineradio
 #EXTINF:-1,Radio Humor
 https://29335.live.streamtheworld.com/RADIO_HUMOR_128.mp3?dist=onlineradiobox
 #EXTINF:-1,Rádio humor 2
+https://23543.live.streamtheworld.com/RADIO_HUMOR.aac
+#EXTINF:-1,Rádio humor 2
+https://25693.live.streamtheworld.com/RADIO_HUMOR.aac?n=e08e54aa6b50bb7ec092
+#EXTINF:-1,Rádio humor 2
 https://27873.live.streamtheworld.com/RADIO_HUMOR.aac
 #EXTINF:-1,Rádio humor 2
-https://23543.live.streamtheworld.com/RADIO_HUMOR.aac
+https://29333.live.streamtheworld.com/RADIO_HUMOR.aac?n=e08e54aa6b50bb7ec092
 #EXTINF:-1,Rádio humor 2
 https://29334.live.streamtheworld.com/RADIO_HUMOR.aac
 #EXTINF:-1,Radio iFolklor.cz
 https://radio.ifolklor.cz/listen/ifolklor_radio/radio.mp3
-#EXTINF:-1,Rádio Junior Písničky
-https://rozhlas.stream/juniormaxi_mp3_128.mp3
 #EXTINF:-1,Radio Kiss – Děčín – Ústecký – CZ
 https://stream.rcs.revma.com/asn0cmvb938uv
 #EXTINF:-1,Radio Kiss 98FM
 https://n09.rcs.revma.com/asn0cmvb938uv
 #EXTINF:-1,Radio Kiss Kiss +1
 https://kisskiss.fluidstream.eu/KissKiss.aac
+#EXTINF:-1,Rádio Krajan
+http://usa19.fastcast4u.com:6820/
 #EXTINF:-1,Rádio Krokodýl FM
 https://25703.live.streamtheworld.com/HITRADIO_CITY_PRAHA_128_SC
 #EXTINF:-1,Radio Kromeriz
@@ -624,6 +686,8 @@ https://ocko.tv/
 #EXTINF:-1,Radio Patriot
 http://s28.myradiostream.com:17086/;
 #EXTINF:-1,Radio Patriot
+http://s28.myradiostream.com:17086/listen.mp3?nocache=1792949219
+#EXTINF:-1,Radio Patriot
 https://s28.myradiostream.com:17086/listen.mp3?nocache=1793040765
 #EXTINF:-1,Radio Patriot radio
 http://s28.myradiostream.com:17086/
@@ -633,10 +697,14 @@ https://quincy.torontocast.com:1715/stream
 http://falcon.shoutca.st:8100/radioplay
 #EXTINF:-1,Radio Prague International
 https://rozhlas.stream/cro7_mp3_128.mp3
+#EXTINF:-1,Radio Prague International
+https://rozhlas.stream/cro7_mp3_128.mp3?n=990681a3a584f086286e
 #EXTINF:-1,Radio Prague International – Prague – CZ-PRG
 https://english.radio.cz/sites/default/files/audios/acd6c2c9f522a9c1fa0fb71c53f1ac12.mp3?timestamp=1639868701&uuid=61c06d03967c5
 #EXTINF:-1,Radio Prague Spanish – Prague – CZ-PRG
 https://espanol.radio.cz/sites/default/files/audios/f36e1629aad1b6072243c2815fe70599.mp3?timestamp=1639868701&uuid=61c06ca687d7d
+#EXTINF:-1,Radio R
+https://radior.ice.infomaniak.ch/radior-128.mp3
 #EXTINF:-1,Radio Rádio Nova Voz
 http://sl.dnip.com.br:16920/;
 #EXTINF:-1,Radio Rádio O 106
@@ -655,26 +723,38 @@ https://sohcan.out.airtime.pro/sohcan_a
 https://stream.rcs.revma.com/xcvkqtvb938uv
 #EXTINF:-1,Rádio Trojka
 http://12901.cloudrad.io:9306/live
+#EXTINF:-1,Rádio Trojka
+http://12901.cloudrad.io:9306/live?n=5fa6a8fbf7c7389597ed
 #EXTINF:-1,Radio Valassko
 http://www.radiovalassko.cz/radiovalassko_online/playlist.asx
 #EXTINF:-1,Radio Vysočina - Czechia - Prague
 https://25443.live.streamtheworld.com:443/HITRADIO_VYSOCINA_128.mp3
+#EXTINF:-1,Radio Wave
+http://rozhlas.stream/wave_mp3_256.mp3?n=fe0c1a6d5f05f16ae23a
 #EXTINF:-1,Radio-Citybeat Listen live
 https://antenne-wetterau.stream.laut.fm/antenne-wetterau?t302=2026-10-26_19-56-34&uuid=39baf53d-3f00-d1ed-4a3b-0e2840f0f615
 #EXTINF:-1,RADIO.IPIP.CZ: Cherry80
 https://icecast.beatzone.cz/radio/8630/cherry.mp3
 #EXTINF:-1,RADIO1
 http://api.play.cz/radio/radio1-192.mp3.m3u
+#EXTINF:-1,RADIO1
+http://api.play.cz/radio/radio1-192.mp3.m3u?n=661b88d8a84af415fd07
 #EXTINF:-1,RadioParty.pl
 https://s2.radioparty.pl:8015/stream
+#EXTINF:-1,RadioParty.pl
+https://s2.radioparty.pl:8015/stream?n=406d405d174f997b997a
 #EXTINF:-1,Radiozurnal - Cesky rozhlas (CRo)
 https://rozhlas.stream/radiozurnal_aac_128.aac
 #EXTINF:-1,RauteMusik - Salsa Listen live
 https://rautemusik.stream25.radiohost.de/salsa?ref=rm5beta&upd-meta&upd-scheme=https&_art=dD0xNzkzMDQxMzA3JmQ9YTQwZjhjZDA1YTFmODZlYzFlMTY
 #EXTINF:-1,Retro Music Television
 http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
+#EXTINF:-1,Retro Music Television
+http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8?n=799c8f5e55a038996171
 #EXTINF:-1,Retro Music TV
 http://stream.mediawork.cz/retrotv/retrotvHQ1/chunklist_w627639048.m3u8
+#EXTINF:-1,Retro Music TV
+http://stream.mediawork.cz/retrotv/retrotvHQ1/chunklist_w627639048.m3u8?n=932a86504a928f3fe292
 #EXTINF:-1,ROCK MAX
 https://29341.live.streamtheworld.com/ROCK_RADIO_128.mp3
 #EXTINF:-1,ROCK ONLINE RADIO | RADIO BEAT
@@ -697,6 +777,8 @@ https://rthkradiocnrhk-live.akamaized.net/hls/live/2046111/radiocnrhk/master.m3u
 http://s32.myradiostream.com:10486/
 #EXTINF:-1,RTV - Radio Novi Sad 3
 http://212.200.230.50:1935/rns3/treciprogram/livestream/stream.m3u8
+#EXTINF:-1,RTV - Radio Novi Sad 3
+http://212.200.230.50:1935/rns3/treciprogram/livestream/stream.m3u8?n=5c1094a8c92bb7237504
 #EXTINF:-1,Signál Rádio – 98.1 FM – Brno – South Moravian – CZ
 https://stream.rcs.revma.com/9sw1nuvb938uv
 #EXTINF:-1,Sound Bricks Radio - Czechia - Prague
@@ -708,29 +790,29 @@ https://fire.doscast.com/hvezda/stream
 #EXTINF:-1,str8radio
 http://titan.shoutca.st:8176/;stream.nsv
 #EXTINF:-1,Sunrise Radio (Czechia)
+https://radio-dance-eu.stream.laut.fm/radio-dance-eu?t302=2026-10-25_21-41-27&uuid=de79053c-10c7-fec8-1009-29e61903e7de
+#EXTINF:-1,Sunrise Radio (Czechia)
 https://radio-dance-eu.stream.laut.fm/radio-dance-eu?t302=2026-10-26_10-36-33&uuid=900a81ae-e437-a39d-2388-72ca0773b8f8
 #EXTINF:-1,Sunrise Radio (Czechia)
 https://radio-dance-eu.stream.laut.fm/radio-dance-eu?t302=2026-10-26_20-02-04&uuid=4fb5d343-9c8c-e668-95cb-9f70581bdc16
-#EXTINF:-1,Sunrise Radio (Czechia)
-https://radio-dance-eu.stream.laut.fm/radio-dance-eu?t302=2026-10-25_21-41-27&uuid=de79053c-10c7-fec8-1009-29e61903e7de
-#EXTINF:-1,svobodne-radio
+#EXTINF:-1,Svobodne Radio
 http://svobodneradio.radioca.st:8859/stream
+#EXTINF:-1,svobodne-radio
+http://svobodneradio.radioca.st:8859/stream?n=285d2d08c4dbd01ee98c
 #EXTINF:-1,technoszene Listen live
 https://technoszene.stream.laut.fm/technoszene
+#EXTINF:-1,Tropic Vibes Radio
+http://tropicvibesradio.stream.laut.fm/tropicvibesradio?t302=2026-10-26_20-01-33&uuid=4d478748-b41e-8c2a-5ce0-b6df6db073e7
 #EXTINF:-1,Tropic Vibes Radio
 https://tropicvibesradio.stream.laut.fm/tropicvibesradio?t302=2023-04-25_20-32-02&uuid=cc4bb466-0194-4157-a4ba-4213e8580ce4
 #EXTINF:-1,Tropic Vibes Radio
 https://tropicvibesradio.stream.laut.fm/tropicvibesradio?t302=2026-10-26_10-36-07&uuid=d2a001c1-ac78-e5da-c337-65d63fd023a9
 #EXTINF:-1,Tropic Vibes Radio
 https://tropicvibesradio.stream.laut.fm/tropicvibesradio?t302=2026-10-26_19-58-26&uuid=233b5a81-3e2f-2c19-f529-5312f0978309
-#EXTINF:-1,Tropic Vibes Radio
-http://tropicvibesradio.stream.laut.fm/tropicvibesradio?t302=2026-10-26_20-01-33&uuid=4d478748-b41e-8c2a-5ce0-b6df6db073e7
 #EXTINF:-1,True Life in God Radio Czech
 https://stream.tligradio.org/listen/czech/radio.mp3
 #EXTINF:-1,World Rádio
 https://worldradio100.radioca.st/stream
-#EXTINF:-1,World Radio
-http://worldradio100.radioca.st/high
 #EXTINF:-1,World Radio EU
 https://worldradio100.radioca.st/high
 #EXTINF:-1,ΡΙΚ Classic

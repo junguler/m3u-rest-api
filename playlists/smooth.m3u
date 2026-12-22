@@ -43,8 +43,6 @@ https://1-4-1.stream.laut.fm/1-4-1?t302=2026-10-27_00-05-09&uuid=2dc4a34c-9c4f-b
 https://strm112.1.fm/ajazz_mobile_mp3
 #EXTINF:-1,1.FM - Bay Smooth Jazz
 http://server.webnetradio.net:5350/stream
-#EXTINF:-1,1.FM - Bay Smooth Jazz
-https://strm112.1.fm/smoothjazz_mobile_mp3
 #EXTINF:-1,1.FM - Bay Smooth Jazz Radio
 http://strm112.1.fm/smoothjazz_mobile_mp3
 #EXTINF:-1,1.FM - Sax4ever
@@ -60,47 +58,41 @@ https://mpc1.mediacp.eu:8356/stream
 #EXTINF:-1,1000 Jazz Hits
 https://1000jazzhits.stream.laut.fm/1000jazzhits?t302=2026-10-27_00-00-48&uuid=b8ba0698-11de-7c3e-93be-a9567eb3e6f7
 #EXTINF:-1,1000 Smooth Hits
-https://1000smoothhits.stream.laut.fm/1000smoothhits?t302=2026-10-26_23-59-40&uuid=91717af7-9ed8-d609-78ee-938ddc493fbf
-#EXTINF:-1,1000 Smooth Hits
 https://1000smoothhits.stream.laut.fm/1000smoothhits
+#EXTINF:-1,1000 Smooth Hits
+https://1000smoothhits.stream.laut.fm/1000smoothhits?t302=2026-10-26_23-59-40&uuid=91717af7-9ed8-d609-78ee-938ddc493fbf
 #EXTINF:-1,1000 Smooth Hits laut.fm
 http://1000smoothhits.stream.laut.fm/1000smoothhits?ref=vtuner
 #EXTINF:-1,1000 Webradios - Euro Smooth Jazz
 http://eurosmoothjazz.stream.laut.fm/eurosmoothjazz?t302=2026-10-26_23-52-36&uuid=c85d1c3d-c3cf-2786-e063-e474f1f1772f
-#EXTINF:-1,1000smoothhits
-http://1000smoothhits.stream.laut.fm/1000smoothhits
 #EXTINF:-1,1001 trumpet song
 http://1001-trumpet-song.stream.laut.fm/1001-trumpet-song
 #EXTINF:-1,1001 TRUMPET SONG
 https://1001-trumpet-song.stream.laut.fm/1001-trumpet-song?t302=2026-10-26_23-59-05&uuid=8cc5882c-10ae-5888-f812-8755ff5e9969
 #EXTINF:-1,100fm - 100% Cafe
 http://gb25.streamgates.net/radios-audio/100Cafe/icecast.audio
-#EXTINF:-1,101 SMOOTH JAZZ
-https://jking.cdnstream1.com/b22139_128mp3
 #EXTINF:-1,101 Smooth Jazz
 http://ais-edge90-dal03.cdnstream.com/b22139_128mp3
+#EXTINF:-1,101 SMOOTH JAZZ
+https://ais-sa2.cdnstream1.com/b22139_128mp3?listenerId=esAdblock0974289&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1618303764
 #EXTINF:-1,101 Smooth Jazz
 https://edge2.peta.live365.net/b22139_128mp3
 #EXTINF:-1,101 SMOOTH JAZZ
-https://ais-sa2.cdnstream1.com/b22139_128mp3?listenerId=esAdblock0974289&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1618303764
-#EXTINF:-1,101 SMOOTH JAZZ MELLOW MIX
-https://ais-edge89-dal02.cdnstream.com/b48071_128mp3
+https://jking.cdnstream1.com/b22139_128mp3
 #EXTINF:-1,101 Smooth Jazz Mellow Mix
 http://ais-edge90-dal03.cdnstream.com/b48071_128mp3
+#EXTINF:-1,101 SMOOTH JAZZ MELLOW MIX
+https://ais-edge89-dal02.cdnstream.com/b48071_128mp3
 #EXTINF:-1,101 SMOOTH JAZZ MELLOW MIX - 128 - The United States Of America - easy listening - mellow - smooth jazz
 http://www.101smoothjazz.com/101-mellowmix.m3u
 #EXTINF:-1,101 Smooth Jazz Radio - Mellow Mix
 http://edge1.peta.live365.net/b48071_128mp3
 #EXTINF:-1,101 Smooth Jazz Radio - Smooth Jazz
 https://101smoothjazz.cdnstream1.com/b22139_128mp3
-#EXTINF:-1,101 Smooth Jazz Radio – Smooth Jazz
-http://101smoothjazz.cdnstream1.com/b22139_128mp3
 #EXTINF:-1,101.1 Smooth FM - 128 - Macao - jazz - smooth jazz
 https://stream-icy.bauermedia.pt/smooth.aac
 #EXTINF:-1,103.7 The Oasis
 http://rtlberlin.streamabc.net/rtlb-rtlbtn9ofjxpzt8lfi-mp3-192-6465928?sABC=6nqsq9q0%230%233rp43s75p1s490q958qn160sqrrr8p73%23ighare&aw_0_1st.playerid=vtuner&amsparams=playerid:vtuner;skey:1793055184
-#EXTINF:-1,103.7 The Oasis - KOAZ
-http://ice42.securenetsystems.net/KOAZAM
 #EXTINF:-1,104.6 RTL Smooth
 https://rtlberlin.streamabc.net/rtlb-rtlbtn9ofjxpzt8lfi-mp3-192-6465928?sABC=6nqsq96o%230%2395q64q64o5955spp88231s902311qo31%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793055083
 #EXTINF:-1,106.3 The Lounge
@@ -109,14 +101,10 @@ http://stream-02-eu.relaxingjazz.com/stream/1/
 https://login.webinternetradio.com/thewaveradio1073
 #EXTINF:-1,113.FM The Wave
 https://113fm-atunwadigital.streamguys1.com/1066
-#EXTINF:-1,113.fm The Wave
-https://113fm.cdnstream1.com/1725_128
 #EXTINF:-1,113FM Radio – The Wave
 http://113fm.cdnstream1.com/1725_128
 #EXTINF:-1,126 The Genesis
 https://s5.radio.co/s1089dc418/listen
-#EXTINF:-1,181.fm - Breeze
-https://listen.181fm.com/181-breeze_128k.mp3
 #EXTINF:-1,181.fm - Christmas Smooth Jazz
 http://listen.181fm.com/181-xsmooth_128k.mp3
 #EXTINF:-1,181.FM - Christmas Smooth Jazz - 128 - The United States Of America - christmas music - smooth jazz - waynesboro
@@ -167,8 +155,6 @@ https://radio.streemlion.com:1150/stream
 https://str4uice.streamakaci.com/4usmoothjazz.mp3
 #EXTINF:-1,6 Foot 3 Radio
 http://s2.radio.co/se7e9b026b/listen
-#EXTINF:-1,90.3 WBRH - WBRH
-https://wbrh.streamguys1.com/wbrh-aac
 #EXTINF:-1,90.9 Jazzy
 https://radio.musorok.org:8000/jazzy.mp3
 #EXTINF:-1,91.5 Jazz and More
@@ -186,9 +172,9 @@ https://login.webinternetradio.com/955smoothjazzradio
 #EXTINF:-1,95.9 The Oasis
 http://192.211.51.158:5014/
 #EXTINF:-1,96.9 The Oasis
-https://ais-sa2.cdnstream1.com/2246_192.mp3
-#EXTINF:-1,96.9 The Oasis
 http://janus.cdnstream.com:5014/stream?type=http&nocache=198391
+#EXTINF:-1,96.9 The Oasis
+https://ais-sa2.cdnstream1.com/2246_192.mp3
 #EXTINF:-1,96.9 The Oasis - The World's Smooth Jazz Place
 http://192.211.51.158:5014/stream
 #EXTINF:-1,977 Jazz Music
@@ -231,8 +217,6 @@ http://bigrradio.cdnstream1.com/5123_128
 http://bigrradio.cdnstream1.com/5123_48
 #EXTINF:-1,AceRadio-The Vocal Jazz Channel
 http://bigrradio.cdnstream1.com/5127_48
-#EXTINF:-1,AceRadio.Net - Smooth Jazz Channel
-https://bigrradio.cdnstream1.com/5123_128
 #EXTINF:-1,Acid Jazz
 https://acidjazz.stream.laut.fm/acidjazz?t302=2026-10-26_23-54-33&uuid=5b3f918f-d6fe-e812-3706-98ed1131bd41
 #EXTINF:-1,Acid Jazz Radio
@@ -241,8 +225,6 @@ https://acidjazz.stream.laut.fm/acidjazz
 http://adwm.stream.laut.fm/adwm
 #EXTINF:-1,AFROMAN RADIO
 https://listen.radioking.com/radio/51436/stream/88420
-#EXTINF:-1,Afroman Radio
-http://listen.radioking.com/radio/51436/stream/88420
 #EXTINF:-1,AGRICULTURE ONLINE RADIO | ERIC JONES
 https://radio-lakeside.stream.laut.fm/radio-lakeside
 #EXTINF:-1,AIRPORT LOUNGE RADIO
@@ -319,8 +301,6 @@ http://bisquit.stream.laut.fm/bisquit
 http://24293.live.streamtheworld.com/SAM08AAC039_SC
 #EXTINF:-1,blackplanetradio
 http://blackplanetradio.stream.laut.fm/blackplanetradio
-#EXTINF:-1,Blackplanetradio
-https://blackplanetradio.stream.laut.fm/blackplanetradio
 #EXTINF:-1,Blu Lite Smooth Jazz Radio
 https://radio.getknownradio.com:30020/stream.mp3
 #EXTINF:-1,Blue in Green Radio
@@ -346,11 +326,9 @@ https://stream.rcs.revma.com/bn68enmp81uvv.xspf
 #EXTINF:-1,Calm Radio - Smooth Jazz
 http://streams.calmradio.com:7928/stream
 #EXTINF:-1,Calm Radio Jazz Guitar Light
-https://streams.calmradio.com:28812/stream
-#EXTINF:-1,Calm Radio Jazz Guitar Light
 https://calmradio.com/
-#EXTINF:-1,Calm Radio Smooth Jazz
-https://streams.calmradio.com:7928/stream
+#EXTINF:-1,Calm Radio Jazz Guitar Light
+https://streams.calmradio.com:28812/stream
 #EXTINF:-1,Calm Radio Smooth Jazz
 https://calmradio.com/channel-guide/jazz-music
 #EXTINF:-1,Calm Smooth - 0 - The United Arab Emirates - chill - smooth
@@ -443,8 +421,6 @@ https://croonerradio_zen.ice.infomaniak.ch/croonerradio-zen-midfi.mp3
 http://listen.radioking.com/radio/212125/stream/255202
 #EXTINF:-1,CROOZE.fm - The Original radio
 https://ssl.nexuscast.com:8033/stream
-#EXTINF:-1,Cruz Inc Radio 102.8
-https://listen.radioking.com/radio/212125/stream/255202
 #EXTINF:-1,CT Jamz
 https://das-edge14-live365-dal02.cdnstream.com/a15934
 #EXTINF:-1,D Code 96.2
@@ -465,8 +441,6 @@ https://das-edge93-live365-dal05.cdnstream.com/a17629
 https://nl4.mystreaming.net/uber/easykennyg/icecast.audio
 #EXTINF:-1,Easy Lounge Radio
 https://easylounge.stream.laut.fm/easylounge
-#EXTINF:-1,easylounge
-http://easylounge.stream.laut.fm/easylounge
 #EXTINF:-1,Easylounge
 https://livestream.stream.laut.fm/livestream?t302=2026-10-27_00-07-01&uuid=b97c8849-6244-6000-b1e5-e11f9e4e5ec8
 #EXTINF:-1,Easylounge laut.fm
@@ -519,8 +493,6 @@ http://ca5.rcast.net:8072/stream.mp3
 https://eurosmoothjazz.stream.laut.fm/eurosmoothjazz
 #EXTINF:-1,Euro Smooth Jazz - 128 - Germany - ambient - lounge - smooth jazz
 http://eurosmoothjazz.stream.laut.fm/eurosmoothjazz?t302=2026-10-25_19-50-32&uuid=0002bb1e-1f4d-2bb1-58f4-5abee4c31809
-#EXTINF:-1,eurosmoothjazz
-http://eurosmoothjazz.stream.laut.fm/eurosmoothjazz
 #EXTINF:-1,Eurosmoothjazz
 http://eurosmoothjazz.stream.laut.fm/eurosmoothjazz?t302=2026-10-27_00-00-07&uuid=c26d0bb7-d861-04f5-e1c6-d8b7a6dfac41
 #EXTINF:-1,eurosmoothjazz laut.fm
@@ -607,8 +579,6 @@ https://kathy.torontocast.com:3375/stream
 https://das-edge12-live365-dal02.cdnstream.com/a43522
 #EXTINF:-1,gotha lounge
 http://gotha-lounge.stream.laut.fm/gotha-lounge
-#EXTINF:-1,Gotha Lounge
-https://gotha-lounge.stream.laut.fm/gotha-lounge
 #EXTINF:-1,Gotha Lounge Live
 https://gotha-lounge.stream.laut.fm/gotha-lounge?t302=2026-10-27_00-04-15&uuid=2872e13b-b2ef-6795-4c47-23d3994f2ee5
 #EXTINF:-1,GotRadio - Jazz So Smooth
@@ -643,12 +613,12 @@ https://streaming.hotmixradio.com/hotmix-jazz-en-mp3?provider=radiobrowser
 https://streaming.hotmixradio.com/hotmix-cocktail-groove-en-mp3?
 #EXTINF:-1,Hotmixradio Dinner Groove
 https://streaming.hotmixradio.com/hotmix-dinner-groove-en-mp3?
-#EXTINF:-1,I LOVE SMOOTH JAZZ
-https://streamingv2.shoutcast.com/i-love-smooth-jazz
-#EXTINF:-1,I Love Smooth Jazz
-https://das-edge14-live365-dal02.cdnstream.com/a61661
 #EXTINF:-1,I Love Smooth Jazz
 http://144.217.158.59:5358/
+#EXTINF:-1,I Love Smooth Jazz
+https://das-edge14-live365-dal02.cdnstream.com/a61661
+#EXTINF:-1,I LOVE SMOOTH JAZZ
+https://streamingv2.shoutcast.com/i-love-smooth-jazz
 #EXTINF:-1,IBIZA CHILLOUT LOUNGE - Ambient, Deep House, Balearic, Smooth Jazz, Acoustic, Chill House, Lo-Fi, Chillwave, Dream Pop, Electro, Tropical House, Sunset Chill, Café del Mar, Soft Electronica, Slow House, Ambient, Relax, Easy Listening, Beach Vibes, Summer
 https://0nlineradio.stream39.radiohost.de/lounge-ibiza-chillout-lounge?ref=rb26&upd-meta&upd-scheme=https&_art=dD0xNzkzMDU2Mjg1JmQ9NWUyOTczZjg2MTNjOGMzM2YyMGE
 #EXTINF:-1,Icon Radio
@@ -681,10 +651,10 @@ http://96.31.83.86:8003
 http://96.31.83.86:8003/stream
 #EXTINF:-1,Jazz Bay Radio
 http://icecast01.loudcaster.com:80/803.32.aac
-#EXTINF:-1,Jazz Cafe
-https://radio.wanderingsheep.net:8000/jazzcafe
 #EXTINF:-1,JAZZ CAFE
 https://cast1.torontocast.com:4490/;?type=http&nocache=1745925758
+#EXTINF:-1,Jazz Cafe
+https://radio.wanderingsheep.net:8000/jazzcafe
 #EXTINF:-1,Jazz Cafe FM
 http://radio.netyco.com:8056/stream/
 #EXTINF:-1,Jazz Café FM-Radio Argentina de Jazz (Online)
@@ -757,8 +727,6 @@ https://zen-attitude.ice.infomaniak.ch/zen-attitude.mp3
 https://pub0102.101.ru:8443/stream/trust/mp3/128/267
 #EXTINF:-1,Jazz Sakura - asia DREAM radio
 http://kathy.torontocast.com:3330/
-#EXTINF:-1,Jazz So Smooth - GotRadio
-https://pureplay.cdnstream1.com/6049_64.aac
 #EXTINF:-1,JAZZ SWEET JAZZ  WJSJ
 http://eu8.fastcast4u.com:5068/
 #EXTINF:-1,Jazz Tune Radio
@@ -774,15 +742,15 @@ https://jazzfm91.streamb.live/SB00009?args=tunein_01
 #EXTINF:-1,Jazz4Ever
 http://mars.streamerr.co:8064/stream
 #EXTINF:-1,JazzBeatsRadio
-https://streamdb4web.securenetsystems.net/v5/JAZZBEAT
-#EXTINF:-1,JazzBeatsRadio
 https://ice3.securenetsystems.net/JAZZBEAT?playSessionID=41D11697-155D-C0F3-03C912E53EEF041F
+#EXTINF:-1,JazzBeatsRadio
+https://streamdb4web.securenetsystems.net/v5/JAZZBEAT
 #EXTINF:-1,JazzBites Radio
 https://26343.live.streamtheworld.com/SAM02AAC18.mp3
-#EXTINF:-1,JAZZCRUSADER
-https://jazzcrusader.stream.laut.fm/jazzcrusader
 #EXTINF:-1,jazzcrusader
 http://jazzcrusader.stream.laut.fm/jazzcrusader?t302=2026-10-26_23-59-04&uuid=9dfc6575-befe-23d9-8751-5996a42407bf
+#EXTINF:-1,JAZZCRUSADER
+https://jazzcrusader.stream.laut.fm/jazzcrusader
 #EXTINF:-1,JAZZCRUSADER radio
 https://s20.reliastream.com:8040/stream
 #EXTINF:-1,JAZZDINGS
@@ -856,17 +824,15 @@ https://das-edge62-live365-dal03.cdnstream.com/a45189/playlist.m3u8
 #EXTINF:-1,KJMS 109.7 FM
 https://samcloud.spacial.com/api/listen?br=64000%2Cany&f=aac%2Cany&m=m3u&rid=185161&sid=106881
 #EXTINF:-1,KJZY 99.1 FM
-https://ice3.securenetsystems.net/WNOZ
-#EXTINF:-1,KJZY 99.1 FM
 https://ice9.securenetsystems.net/KJZYHD2?playSessionID=1F9E85CC-9124-E3EF-D87A1EA3C30C61D7
 #EXTINF:-1,KJZY Smooth 99.1 FM
 https://ice9.securenetsystems.net/KJZYHD2
 #EXTINF:-1,KJZZ HD2 Jazz PHX
 http://stream.kjzz.org/kjzzhd2_mp3_128.m3u
 #EXTINF:-1,Klassik Radio - Smooth
-https://klassikr.streamabc.net/klr-smooth-mp3-128-7968529?sABC=69687n98%230%23r30o443r1929r059s085628511796n57%23enqvbfher
-#EXTINF:-1,Klassik Radio - Smooth
 http://klassikr.streamabc.net/klassikr-smooth-mp3-192-9472186?sABC=6nqsq9op%230%233rp43s75p1s490q958qn160sqrrr8p73%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793055164
+#EXTINF:-1,Klassik Radio - Smooth
+https://klassikr.streamabc.net/klr-smooth-mp3-128-7968529?sABC=69687n98%230%23r30o443r1929r059s085628511796n57%23enqvbfher
 #EXTINF:-1,Klassik Radio - Smooth - 0 - Germany - smooth
 http://stream.klassikradio.de/smooth/mp3-128/radiosure/play.m3u
 #EXTINF:-1,Klassik Radio - Till Brönner
@@ -875,14 +841,10 @@ http://klassikr.streamabc.net/klassikr-tbroenner-mp3-192-4787877?sABC=6nqsq9n7%2
 https://klassikr.streamabc.net/klr-smooth-mp3-192-1096057
 #EXTINF:-1,Klassik Radio Smooth Jazz
 http://klassikr.streamabc.net/klassikr-smooth-mp3-192-9472186?sABC=6nqsq9qr%230%233rp43s75p1s490q958qn160sqrrr8p73%23ighare&aw_0_1st.playerid=vtuner&amsparams=playerid:vtuner;skey:1793055198
-#EXTINF:-1,KLCBS radio
-https://streaming.klcbsofficial.com/listen/klcbs/klcbs
 #EXTINF:-1,KNC  Radio
 https://s4.radio.co/s5c3f76f25/listen
 #EXTINF:-1,KOAZ The Oasis 103.7 FM
 https://ice42.securenetsystems.net/KOAZAM
-#EXTINF:-1,koolfm96
-http://koolfm96.stream.laut.fm/koolfm96
 #EXTINF:-1,Kosmos Jazz GR
 https://radiostreaming.ert.gr/ert-webjazz
 #EXTINF:-1,KOSW-LP
@@ -903,8 +865,6 @@ http://stream2.cprnetwork.org:8000/cpr1_aac
 https://streaming.enacast.com/laveu128.mp3
 #EXTINF:-1,Landau HD Stereo
 http://s2.radio.co/s7d4d00d9c/listen
-#EXTINF:-1,Landau HD Stereo
-https://s2.radio.co:80/s7d4d00d9c/listen
 #EXTINF:-1,Latin Pop
 http://emisoras.colombiacrossover.com:8084/stream
 #EXTINF:-1,Laut.fm - Easylounge
@@ -927,8 +887,6 @@ https://23543.live.streamtheworld.com/LIGHTFM_SC
 http://64.95.243.43:8020/stream.ogg
 #EXTINF:-1,London Soul Radio
 https://londonsoulradio.out.airtime.pro/londonsoulradio_b
-#EXTINF:-1,lounge
-http://lounge.stream.laut.fm/lounge
 #EXTINF:-1,Lounge 96 Radio
 https://edge1.radyotvonline.net/shoutcast/play/loungefm
 #EXTINF:-1,Lounge FM
@@ -947,8 +905,6 @@ https://s35.derstream.net/100austria.mp3
 https://s35.derstream.net/ukwwien.mp3
 #EXTINF:-1,LoungeRadio (MRG.fm)
 http://listen.mrg.fm:8060/stream
-#EXTINF:-1,Love 94
-https://das-edge93-live365-dal05.cdnstream.com/a48104
 #EXTINF:-1,Love 94 Smooth Jazz
 http://das-edge93-live365-dal05.cdnstream.com/a48104
 #EXTINF:-1,Love Jazz Florida
@@ -977,12 +933,10 @@ http://magicblue.stream.laut.fm/magicblue?ref=vtuner
 https://dc.digi.live.kissfm.ro/magic-jazz
 #EXTINF:-1,Magic Radio FM
 http://cloudstream2030.conectarhosting.com:8324/stream/
-#EXTINF:-1,magicblue
-http://magicblue.stream.laut.fm/magicblue
-#EXTINF:-1,magicblue radio
-https://magicblue.stream.laut.fm/magicblue?
 #EXTINF:-1,magicblue radio
 https://magicblue.stream.laut.fm/magicblue
+#EXTINF:-1,magicblue radio
+https://magicblue.stream.laut.fm/magicblue?
 #EXTINF:-1,MAGICBLUE Radio 1
 http://magicblue.stream.laut.fm/magicblue?t302=2026-10-27_00-06-50&uuid=1857fe1a-78ec-5060-6024-f20a2206acb5
 #EXTINF:-1,MAGICBLUE Radio 2
@@ -1033,8 +987,6 @@ https://das-edge16-live365-dal02.cdnstream.com/a52904
 https://mc-chilllonge.hostingradio.ru/chilllonge96.aacp
 #EXTINF:-1,Morena FM 98
 http://192.99.14.210:8008/stream/stream/1
-#EXTINF:-1,MotionFM - Smooth MotionFM
-http://vm.motionfm.com/motiontwo_free
 #EXTINF:-1,Mousiko Kanali 105.1
 https://metromedia.live24.gr/metropolis955thess
 #EXTINF:-1,MRG.fm - Jazz Radio
@@ -1053,16 +1005,12 @@ https://listen.radioking.com/radio/595921/stream/656902
 http://www.musicplaces.com/playlist.php?id=70&ampshow=1&amptemplate=podcast_player.tpl&ampskin=ProJam_Light
 #EXTINF:-1,Music Radio
 https://radio.musicradio.ai/listen/musicradio.ai/radio.mp3
-#EXTINF:-1,Music Radio Now! Smooth Jazz
-https://smoothjazz.cdnstream1.com/2586_128.mp3
 #EXTINF:-1,Musicalia Shopradio / Jazz Lounge
 http://85.195.88.149:10010/
-#EXTINF:-1,MustBe5 Radio
-https://stream.radio.co/sf2ed5928f/listen
 #EXTINF:-1,Mustbe5 Radio
 http://hyades.shoutca.st:8551/
-#EXTINF:-1,mustbe5 Radio
-http://stream.radio.co:80/sf2ed5928f/listen
+#EXTINF:-1,MustBe5 Radio
+https://stream.radio.co/sf2ed5928f/listen
 #EXTINF:-1,My Jazzy Blue
 http://s6.total-streaming.com:9888/
 #EXTINF:-1,my70sRadio.com
@@ -1106,9 +1054,9 @@ https://n22a-eu.rcs.revma.com/gmv3ewak4tuvv?rj-tok=AAABlrnuU6wAeOlWBBjEgvvKvg&rj
 #EXTINF:-1,Panacea Soul Radio
 https://stream.rcs.revma.com/gmv3ewak4tuvv
 #EXTINF:-1,PC Music Radio
-https://das-edge63-live365-dal03.cdnstream.com/a90500
-#EXTINF:-1,PC Music Radio
 https://das-edge13-live365-dal02.cdnstream.com/a90500
+#EXTINF:-1,PC Music Radio
+https://das-edge63-live365-dal03.cdnstream.com/a90500
 #EXTINF:-1,PCS Jazz Radio
 http://65.21.202.84:8969/stream
 #EXTINF:-1,Peaceful Christmas from Family Life
@@ -1145,8 +1093,6 @@ https://s30.myradiostream.com/:31608/
 https://wloqradio.iheart.com/
 #EXTINF:-1,Radio 17bis
 https://listen.radioking.com/radio/444/stream/1754
-#EXTINF:-1,Radio 17bis
-http://listen.radioking.com/radio/444/stream/1754
 #EXTINF:-1,Radio 24-7 Smooth Jazz
 https://jking.cdnstream1.com/b22139_128mp3?listenerId=esTrackblock0467295u0026aw_0_1st.playerid=esPlayeru0026aw_0_1st.skey=1694990486
 #EXTINF:-1,radio AGORA 105 I 5
@@ -1242,11 +1188,11 @@ http://stream.radioparadise.com/mellow-320
 #EXTINF:-1,Radio Qfm 94.3
 http://51.255.235.165:5092/;
 #EXTINF:-1,Radio Radio Network
-http://stream.radioradio.es:8000/stream
-#EXTINF:-1,Radio Radio Network
 http://94.23.85.189:8000/
 #EXTINF:-1,Radio Radio Network
 http://94.23.85.189:8000/;
+#EXTINF:-1,Radio Radio Network
+http://stream.radioradio.es:8000/stream
 #EXTINF:-1,Radio Radio Network - Marbella v2
 http://94.23.85.189:8000/stream
 #EXTINF:-1,Radio Radio Network 98.8 FM
@@ -1377,10 +1323,6 @@ https://das-edge11-live365-dal03.cdnstream.com/a47379_2
 http://198.7.62.157:10040
 #EXTINF:-1,SANZLive Radio
 https://s3.radio.co/s47a56becc/listen
-#EXTINF:-1,Sax4Love
-https://strm112.1.fm/sax4ever_mobile_mp3
-#EXTINF:-1,Saxonburg Radio
-https://das-edge12-live365-dal02.cdnstream.com/a89224
 #EXTINF:-1,Saxonburgradio.com
 http://das-edge12-live365-dal02.cdnstream.com/a89224
 #EXTINF:-1,SchaefRadio.com
@@ -1389,10 +1331,10 @@ https://das-edge93-live365-dal05.cdnstream.com/a22077
 http://mirror.secondradio.de:7070/test?aggregator=FreieRadiosSachsen
 #EXTINF:-1,SENSUAL LOUNGE
 https://kathy.torontocast.com:3590/?type=http&nocache=1738867140
-#EXTINF:-1,Sensual Lounge Radio
-https://kathy.torontocast.com:3590/stream
 #EXTINF:-1,SENSUAL LOUNGE RADIO
 https://kathy.torontocast.com:3590/;?type=http&nocache=1739707069
+#EXTINF:-1,Sensual Lounge Radio
+https://kathy.torontocast.com:3590/stream
 #EXTINF:-1,SGR SMOOTH GROOVING - UK
 http://64.95.243.43:8020/stream
 #EXTINF:-1,Shonan Beach FM 78.9
@@ -1430,25 +1372,25 @@ https://fastcast4u.com/player/smoothgr/?pl=wmp&c=Smooth%20Groove%20Radio%20The%2
 #EXTINF:-1,Smooth Groove Radio The Vibe
 https://stream.radio.co/sd6a0b7013/listen
 #EXTINF:-1,Smooth Grooving FM
-https://sgr.lucasmultimedia.com/stream.ogg
-#EXTINF:-1,Smooth Grooving FM
 http://64.95.243.43:8020/
+#EXTINF:-1,Smooth Grooving FM
+https://sgr.lucasmultimedia.com/stream.ogg
 #EXTINF:-1,Smooth Grooving FM radio
 http://107.152.41.4:8000/radio.mp3
-#EXTINF:-1,smooth jazz
-http://smooth-jazz.stream.laut.fm/smooth-jazz
 #EXTINF:-1,Smooth Jazz
 http://jfm1.hostingradio.ru:14536/sjstream.mp3
+#EXTINF:-1,smooth jazz
+http://smooth-jazz.stream.laut.fm/smooth-jazz
 #EXTINF:-1,Smooth Jazz
 https://tower.hayva.ru/gbh6i-96
 #EXTINF:-1,Smooth Jazz - Relax FM Radio
 https://pub0101.101.ru/stream/trust/mp3/128/31
 #EXTINF:-1,Smooth Jazz - Tampa Bay
-http://server.webnetradio.net:5250/stream
+http://144.217.158.59:5290/
 #EXTINF:-1,Smooth Jazz - Tampa Bay
 http://144.217.158.59:5294/
 #EXTINF:-1,Smooth Jazz - Tampa Bay
-http://144.217.158.59:5290/
+http://server.webnetradio.net:5250/stream
 #EXTINF:-1,Smooth Jazz - Tampa Bay (64K)
 http://server.webnetradio.net:5262/stream
 #EXTINF:-1,Smooth Jazz & More WJTI Milwaukee 102.5
@@ -1462,21 +1404,17 @@ http://ais-edge89-dal02.cdnstream.com/b75154_128mp3
 #EXTINF:-1,SMOOTH JAZZ 24/7 - 128 - The United States Of America - easy listening - jazz - smooth jazz
 http://www.smoothjazz247.com/smoothjazz24-7.m3u
 #EXTINF:-1,Smooth Jazz 247
-https://jking.cdnstream1.com/b75154_128mp3
+https://ais-sa2.cdnstream1.com/b75154_128mp3
 #EXTINF:-1,Smooth Jazz 247
 https://edge2.peta.live365.net/b75154_128mp3
 #EXTINF:-1,Smooth Jazz 247
-https://ais-sa2.cdnstream1.com/b75154_128mp3
+https://jking.cdnstream1.com/b75154_128mp3
 #EXTINF:-1,Smooth Jazz 247 (new)
 https://ais-edge90-dal03.cdnstream.com/b75154_128mp3
 #EXTINF:-1,Smooth Jazz 88.9 - KJLU
 https://ice8.securenetsystems.net/KJLU
-#EXTINF:-1,Smooth Jazz 88.9 – KJLU
-http://ice8.securenetsystems.net:80/KJLU
 #EXTINF:-1,Smooth Jazz 95.3 - WNOZ-LP
 http://ice3.securenetsystems.net/WNOZ
-#EXTINF:-1,Smooth Jazz 99.1
-http://ice9.securenetsystems.net/KJZYHD2
 #EXTINF:-1,Smooth Jazz and More radio
 https://cast1.torontocast.com:1485/stream
 #EXTINF:-1,Smooth Jazz Arizona HD radio
@@ -1496,13 +1434,13 @@ http://144.217.158.59:5334/stream
 #EXTINF:-1,Smooth Jazz CD 101.9 Christmas
 https://das-edge12-live365-dal02.cdnstream.com/a36687
 #EXTINF:-1,Smooth Jazz CD 101.9 New York
-https://das-edge62-live365-dal03.cdnstream.com/a43749
-#EXTINF:-1,Smooth Jazz CD 101.9 New York
-https://das-edge12-live365-dal02.cdnstream.com/a43749
+http://144.217.158.59:5274/
 #EXTINF:-1,Smooth Jazz CD 101.9 New York
 http://144.217.158.59:5334/
 #EXTINF:-1,Smooth Jazz CD 101.9 New York
-http://144.217.158.59:5274/
+https://das-edge12-live365-dal02.cdnstream.com/a43749
+#EXTINF:-1,Smooth Jazz CD 101.9 New York
+https://das-edge62-live365-dal03.cdnstream.com/a43749
 #EXTINF:-1,Smooth Jazz CD 101.9 New York Mobile App Str
 http://server.webnetradio.net:5438/stream
 #EXTINF:-1,Smooth Jazz CD101.9 New York 64K
@@ -1512,11 +1450,11 @@ https://das-edge62-live365-dal03.cdnstream.com/a06842
 #EXTINF:-1,Smooth Jazz Club Mix
 https://sonic01.instainternet.com/8316/stream
 #EXTINF:-1,SMOOTH JAZZ DELUXE
-https://mpc1.mediacp.eu/stream/smoothjazzdeluxe
+https://cast1.torontocast.com:4490/;?type=http&nocache=1745926743
 #EXTINF:-1,SMOOTH JAZZ DELUXE
 https://cast1.torontocast.com:4490/?type=http&nocache=1745926743
 #EXTINF:-1,SMOOTH JAZZ DELUXE
-https://cast1.torontocast.com:4490/;?type=http&nocache=1745926743
+https://mpc1.mediacp.eu/stream/smoothjazzdeluxe
 #EXTINF:-1,SMOOTH JAZZ DELUXE Radio
 https://cast1.torontocast.com:4490/?type=http&ampnocache=1745926743
 #EXTINF:-1,Smooth Jazz Florida
@@ -1627,8 +1565,6 @@ https://streamingv2.shoutcast.com/smooth-jazz-worldwide-radio
 https://16643.live.streamtheworld.com/ACIR22_S01AAC.aac
 #EXTINF:-1,Smooth Magic 107.1 - KMGK
 https://ice23.securenetsystems.net/KMGK
-#EXTINF:-1,Smooth Magic 107.1 – KMGK
-http://ice23.securenetsystems.net/KMGK
 #EXTINF:-1,Smooth Motion
 http://motionfm.com/live/motiontwo_free.pls
 #EXTINF:-1,Smooth Motion FM
@@ -1665,10 +1601,6 @@ https://stream-icy.bauermedia.pt/smoothsoul.aac
 https://sc4s.cdn.upx.com:8176/stream
 #EXTINF:-1,SmoothJazz Miami Florida
 http://airspectrum.cdnstream1.com:8054/1611_192
-#EXTINF:-1,Smoothjazz.Com
-http://smoothjazz.cdnstream1.com/2585_320.mp3
-#EXTINF:-1,SmoothJazz.com
-https://smoothjazz.cdnstream1.com/2585_128.mp3
 #EXTINF:-1,SmoothJazz.com (32k MP3)
 https://smoothjazz.cdnstream1.com/2585_32.mp3
 #EXTINF:-1,SmoothJazz.com 256k mp3
@@ -1697,8 +1629,6 @@ http://stream.revma.ihrhls.com/zc4242
 https://das-edge12-live365-dal02.cdnstream.com/a69598
 #EXTINF:-1,smoothjazzgold
 http://smoothjazzgold.stream.laut.fm/smoothjazzgold
-#EXTINF:-1,SmoothJazzRadio-SPAIN
-http://stream.tunerplay.com:8020/jazzradiospain.mp3
 #EXTINF:-1,soft lounge cinema
 http://soft-lounge-cinema.stream.laut.fm/soft-lounge-cinema
 #EXTINF:-1,Soma FM Secret Agent
@@ -1733,8 +1663,6 @@ https://streamingv2.shoutcast.com/SouthFloridaSmoothJazz
 https://special-radio.stream.laut.fm/special-radio?t302=2026-09-11_13-55-08&uuid=2b7ad1f3-0508-4c64-95fb-b62f079f8ce3
 #EXTINF:-1,spielbuehne
 http://spielbuehne.stream.laut.fm/spielbuehne
-#EXTINF:-1,Splash Jazz
-https://ais-sa2.cdnstream1.com/2346_128.mp3
 #EXTINF:-1,Springfield Community Broadcasters / QNA
 https://das-edge62-live365-dal03.cdnstream.com/a38152
 #EXTINF:-1,Star America Radio
@@ -1789,8 +1717,6 @@ https://listen.radioking.com/radio/36338/stream/72635
 http://kea.cdnstream.com/1837_128
 #EXTINF:-1,The Alway&amp#39s Smooth And Jazz Channel
 https://ais-sa2.cdnstream1.com/2459_128.mp3
-#EXTINF:-1,The Always Smooth and Jazz Channel
-http://ais-sa2.cdnstream1.com/2459_128.mp3
 #EXTINF:-1,The Breeze Radio Station
 http://stream.radio.co/sfa8057238/listen
 #EXTINF:-1,THE COAST FM
@@ -1844,11 +1770,11 @@ https://londonsoulradio.out.airtime.pro/londonsoulradio_a
 #EXTINF:-1,The Source Smooth Jazz Radio - KJAC.DB
 http://149.56.183.178:8020/stream
 #EXTINF:-1,The Source: Smooth Jazz Radio
-http://s4.nexuscast.com:8020/stream
-#EXTINF:-1,The Source: Smooth Jazz Radio
 http://s4.nexuscast.com:8020/
 #EXTINF:-1,The Source: Smooth Jazz Radio
 http://s4.nexuscast.com:8020/;
+#EXTINF:-1,The Source: Smooth Jazz Radio
+http://s4.nexuscast.com:8020/stream
 #EXTINF:-1,The Source:Smooth Jazz Radio - KJAC.DB
 https://das-edge11-live365-dal03.cdnstream.com/a53019
 #EXTINF:-1,The STREAM Smooth Jazz
@@ -1857,8 +1783,6 @@ https://das-edge11-live365-dal03.cdnstream.com/a29192
 https://radio.streemlion.com:2615/stream
 #EXTINF:-1,The Vibe Smooth Groove Radio
 http://usa17.fastcast4u.com:5224/stream
-#EXTINF:-1,The WAV
-https://das-edge13-live365-dal02.cdnstream.com/a57686
 #EXTINF:-1,The Wave - Daytona Beach's Smooth Jazz Classics
 https://das-edge11-live365-dal03.cdnstream.com/a22202
 #EXTINF:-1,the wave - relaxing radio
@@ -1937,8 +1861,6 @@ https://18533.live.streamtheworld.com/CIWVFM_SC?dist=onlineradiobox
 https://provisioning.streamtheworld.com/pls/CIWVFM.pls
 #EXTINF:-1,Wavefm
 https://14623.live.streamtheworld.com/CIWVFM_SC
-#EXTINF:-1,WBRH
-http://s47.myradiostream.com:14694/listen.mp3
 #EXTINF:-1,WBRH 90.3 FM Smooth Jazz
 http://wbrh.streamguys1.com/wbrh-aac
 #EXTINF:-1,WDAN 99 SMOOTH FM
@@ -1967,8 +1889,6 @@ http://backbonenetworks.streamguys.com/fiskradio.mp3
 https://streamdb4web.securenetsystems.net/cirrusencore/WINRB
 #EXTINF:-1,wironair
 http://wironair.stream.laut.fm/wironair
-#EXTINF:-1,WJAB
-https://stream.revma.ihrhls.com/zc4242
 #EXTINF:-1,WJAB 90.9
 http://wjab.streamguys.net:80/
 #EXTINF:-1,WJAB 90.9 FM
@@ -1994,9 +1914,9 @@ http://94.130.162.80:8020/;
 #EXTINF:-1,WNJRadio.Com - NYC
 https://das-edge93-live365-dal05.cdnstream.com/a02420
 #EXTINF:-1,WNOZ 95.3
-https://streamdb7web.securenetsystems.net/v5/WNOZ
-#EXTINF:-1,WNOZ 95.3
 https://ice3.securenetsystems.net/WNOZ?playSessionID=74A123B7-B7A5-1638-7BDCD4A2275FA559
+#EXTINF:-1,WNOZ 95.3
+https://streamdb7web.securenetsystems.net/v5/WNOZ
 #EXTINF:-1,WPTP
 https://das-edge93-live365-dal05.cdnstream.com/a53790
 #EXTINF:-1,WQJZ Quiet Jazz
@@ -2015,8 +1935,6 @@ https://listen.radioking.com/radio/13565/stream/25907
 http://195.150.20.8/SJAZZ
 #EXTINF:-1,WSCR Soul City Radio
 https://www.streamvortex.com:8444/s/10690/
-#EXTINF:-1,WSGM 107.5
-http://broadcast.digistream.info/wsgm1075
 #EXTINF:-1,WSGM 107.5 The Secret Garden Of Music
 https://broadcast.digistream.info/wsgm1075
 #EXTINF:-1,WSJF Smooth Jazz Florida
@@ -2043,8 +1961,6 @@ https://jlespera.radioca.st
 http://cast5.servcast.net:9186/stream
 #EXTINF:-1,WVSU FM 91.1
 https://radio.securenetsystems.net/cwa/index.cfm
-#EXTINF:-1,WVSU-FM 91.1
-https://ice7.securenetsystems.net/WVSU
 #EXTINF:-1,WVSU-FM 91.1 – WVSU-FM
 http://streamer.radio.co/sd0e08970f/listen
 #EXTINF:-1,WWVL 93.1 Smooth Jazz

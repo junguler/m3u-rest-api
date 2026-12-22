@@ -138,9 +138,9 @@ https://mr-stream.connectmedia.hu/4761/dwr.mp3
 #EXTINF:-1,DunkleWelle
 https://dunklewelle.stream.laut.fm/dunklewelle
 #EXTINF:-1,EBC Radio
-https://radio.securenetsystems.net/v5/index.cfm?stationCallSign=WWTR
-#EXTINF:-1,EBC Radio
 https://ice7.securenetsystems.net/WWTR?
+#EXTINF:-1,EBC Radio
+https://radio.securenetsystems.net/v5/index.cfm?stationCallSign=WWTR
 #EXTINF:-1,Electronic Music Club
 https://emc.stream.laut.fm/emc
 #EXTINF:-1,Enigmatic Station 1
@@ -151,8 +151,6 @@ https://listen2.myradio24.com/8226
 https://radio.esoterica.fm.br:8002/stream
 #EXTINF:-1,Ethnic music Radio
 https://stream03.pcradio.app/Etno-med
-#EXTINF:-1,Ethno IMusic AM
-https://s7.alhastream.com/radio/8090/radio
 #EXTINF:-1,Ethno Music Internet radio
 https://stream.drugradio.ru:8010/stream128
 #EXTINF:-1,FG. AFRO HOUSE
@@ -185,8 +183,6 @@ http://s33.radiolize.com:8110/radio.mp3
 http://onair.goldfm.be:1061/stream
 #EXTINF:-1,GotRadio - Native American
 http://gr02.cdnstream.com:8030/
-#EXTINF:-1,Gukena FM
-https://gukenafm-atunwadigital.streamguys1.com/gukenafm
 #EXTINF:-1,Gukena FM Kenya
 http://gukenafm-atunwadigital.streamguys1.com/gukenafm
 #EXTINF:-1,Gukena FM radio
@@ -200,9 +196,9 @@ http://c5.hostingcentar.com:9543/
 #EXTINF:-1,Happy FM DAB+ Radio
 http://c5.hostingcentar.com:8446/
 #EXTINF:-1,Hatay Radyo Melodi
-https://radyomelodi.80.yayin.com.tr/stream.nsv
-#EXTINF:-1,Hatay Radyo Melodi
 https://radyomelodi.80.yayin.com.tr/stream
+#EXTINF:-1,Hatay Radyo Melodi
+https://radyomelodi.80.yayin.com.tr/stream.nsv
 #EXTINF:-1,Helmstedt-Radio
 https://helmstedt-radio.stream.laut.fm/helmstedt-radio?t302=2023-04-25_20-25-10&uuid=3386a0c7-4645-4266-b4ce-8232e95a18c1
 #EXTINF:-1,Ho’olohe Hou Radio
@@ -330,9 +326,9 @@ http://live.okplus.rs:8050/
 #EXTINF:-1,Ok Radio Prelo
 http://live.okplus.rs:8050/;
 #EXTINF:-1,Oli 96.8 FM
-https://28453.live.streamtheworld.com/OLI968FMAAC.aac?dist=streema
-#EXTINF:-1,Oli 96.8 FM
 https://22903.live.streamtheworld.com/OLI968FMAAC.aac?dist=streema
+#EXTINF:-1,Oli 96.8 FM
+https://28453.live.streamtheworld.com/OLI968FMAAC.aac?dist=streema
 #EXTINF:-1,OPENMINDRADIO.COM
 https://das-edge12-live365-dal02.cdnstream.com/a47179
 #EXTINF:-1,ORF Slovenski spored
@@ -480,9 +476,9 @@ http://radiooberland.stream47.radiohost.de/radiooberland-live_mp3-192?addradio&u
 #EXTINF:-1,Radio Online Parana
 http://stm19.xcast.com.br:10466/
 #EXTINF:-1,Radio Orion
-http://ca6.rcast.net:4012/stream
-#EXTINF:-1,Radio Orion
 http://ca6.rcast.net:4012/
+#EXTINF:-1,Radio Orion
+http://ca6.rcast.net:4012/stream
 #EXTINF:-1,Radio Paradise World/Etc Mix 64k AAC+
 https://stream.radioparadise.com/world-etc-64
 #EXTINF:-1,Radio Projekti 21
@@ -510,8 +506,6 @@ http://stream1.srvnetplus.com:8004/stream
 #EXTINF:-1,Radio Saranda 96.1 FM
 https://s64.radiolize.com/radio/8050/radio.mp3
 #EXTINF:-1,Radio Shadi
-http://ice9.securenetsystems.net/SHADI
-#EXTINF:-1,Radio Shadi
 https://streamdb6web.securenetsystems.net/v5/index.cfm?stationCallSign=SHADI
 #EXTINF:-1,Radio Sol
 https://streaming.teklabs.org:8000/radio.mp3
@@ -520,15 +514,13 @@ http://www.solactualidad.com:8000/
 #EXTINF:-1,Radio Soleil 35
 http://hosting.studioradiomedia.fr:2600/stream
 #EXTINF:-1,Radio Tequila Petrecere (București)
-https://ssl.omegahost.ro/7000/stream
-#EXTINF:-1,Radio Tequila Petrecere (București)
 https://petrecere.radiotequila.ro/7000/stream
+#EXTINF:-1,Radio Tequila Petrecere (București)
+https://ssl.omegahost.ro/7000/stream
 #EXTINF:-1,Radio Thor Italia
 https://www.radiothoritalia.it/radiothor.m3u
 #EXTINF:-1,Radio Total FM
 https://radiototal.radioca.st/stream/
-#EXTINF:-1,Radio Total FM
-http://radiototal.radioca.st/stream
 #EXTINF:-1,Radio Vibe Mundial
 https://servidor13.brlogic.com:7262/live
 #EXTINF:-1,Radio Vibe Mundial radio
@@ -537,8 +529,6 @@ http://sriwijaya.onlivestreaming.net:9430/stream
 https://srv.mediastriming.com/8018/stream
 #EXTINF:-1,Radio Vostok
 http://radiovostok.ice.infomaniak.ch:80/radiovostok.aac
-#EXTINF:-1,Radio Vostok
-https://radiovostok.ice.infomaniak.ch/radiovostok.aac
 #EXTINF:-1,Radio Z1 radio
 https://ecuamedios.net/8024/stream
 #EXTINF:-1,Radio Zeta 98.3
@@ -558,9 +548,9 @@ http://air.radiolla.com:80/mantra.32k.mp3
 #EXTINF:-1,Radyo Arabesk
 https://yayin.radyomadyo.com:8000/stream
 #EXTINF:-1,Radyo Home - Ege Havaları
-https://ssl4.radyotvonline.com/radyohome/egehavalari.stream_aac/playlist.m3u8
-#EXTINF:-1,Radyo Home - Ege Havaları
 https://moondigitaledge.radyotvonline.net/egehavalari/playlist.m3u8
+#EXTINF:-1,Radyo Home - Ege Havaları
+https://ssl4.radyotvonline.com/radyohome/egehavalari.stream_aac/playlist.m3u8
 #EXTINF:-1,Radyo Home - Ege Havaları radio
 https://moondigitaledge.radyotvonline.net/egehavalari/playlist.m3u8?
 #EXTINF:-1,Radyo Home - Türkülerle Türkiye
@@ -655,16 +645,14 @@ https://stream.vaanamfm.com/listen/vaanam_fm/radio.mp3
 https://stream3.vestaradio.com/VILLAGESFM
 #EXTINF:-1,Viva! Radio - WRYM
 https://ice66.securenetsystems.net/WRYM
-#EXTINF:-1,Viva! Radio – WRYM
-http://ice66.securenetsystems.net/WRYM
 #EXTINF:-1,Volksmusikwelle
 http://volksmusikwelle.stream.laut.fm/volksmusikwelle
 #EXTINF:-1,Watan Turkmenistan
 https://radio.telecom.tm/listen/watan/radio.mp3
 #EXTINF:-1,WDR FE R Colonia
-https://f131.rndfnk.com/ard/wdr/cosmo/live/mp3/128/stream.mp3?cid=01FC1T8CET1M6TA2P4PQ2YA5NC&sid=3LCDzNp0kEQdWvOsWq52JW7PCQP&token=0a-BkWb-pwsxnw9aRvX5qKMGxJ6XM54oznq60-JhO1I&tvf=AQWJHKTp4RhmMTMxLnJuZGZuay5jb20
-#EXTINF:-1,WDR FE R Colonia
 http://d121.rndfnk.com/ard/wdr/cosmo/live/mp3/128/stream.mp3?cid=01FC1T8CET1M6TA2P4PQ2YA5NC&sid=3LEKaaTfnoN2ZLUFotzDNWnxrlO&token=Ko1F0Awf2_KUdp288d0C9vJp9or4dJv9a_MmU-P7omI&tvf=Cus7Pj4k4hhkMTIxLnJuZGZuay5jb20
+#EXTINF:-1,WDR FE R Colonia
+https://f131.rndfnk.com/ard/wdr/cosmo/live/mp3/128/stream.mp3?cid=01FC1T8CET1M6TA2P4PQ2YA5NC&sid=3LCDzNp0kEQdWvOsWq52JW7PCQP&token=0a-BkWb-pwsxnw9aRvX5qKMGxJ6XM54oznq60-JhO1I&tvf=AQWJHKTp4RhmMTMxLnJuZGZuay5jb20
 #EXTINF:-1,Wild 101.1 - KWYD
 https://ice9.securenetsystems.net/KWYD
 #EXTINF:-1,WINT Integrity Radio 1330 AM
@@ -699,8 +687,6 @@ https://c38.radioboss.fm:8172/stream
 http://149.13.0.80/city64
 #EXTINF:-1,Радио Веселина 99.1 FM
 https://bss1.neterra.tv/veselina/veselina.m3u8
-#EXTINF:-1,Радио МЕФФ
-http://s32.myradiostream.com:16040/
 #EXTINF:-1,Радио Роса
 http://s3.free-shoutcast.com:18032/
 #EXTINF:-1,Радио Сиртаки

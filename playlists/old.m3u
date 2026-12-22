@@ -113,8 +113,6 @@ https://das-edge16-live365-dal02.cdnstream.com/a46348
 https://das-edge93-live365-dal05.cdnstream.com/a29044
 #EXTINF:-1,America's OTR - Old Time Crime
 https://das-edge93-live365-dal05.cdnstream.com/a19446
-#EXTINF:-1,America's OTR - Old Time Crime
-http://das-edge93-live365-dal05.cdnstream.com/a19446
 #EXTINF:-1,America's OTR - Old Time Radio Variety
 https://das-edge93-live365-dal05.cdnstream.com/a81991
 #EXTINF:-1,America's OTR - Old Time Sci-Fi
@@ -141,12 +139,10 @@ https://static.arabella.at/streamadressen/arabella-gold.m3u
 https://static.arabella.at/streamadressen/arabella-goldenoldies.m3u
 #EXTINF:-1,Arif Channel
 https://ig.idstreamer.com/listen/arif_channel/stream
-#EXTINF:-1,astounded
-http://astounded.stream.laut.fm/astounded
-#EXTINF:-1,Astounded Old School Radio
-https://astounded.stream.laut.fm/astounded
 #EXTINF:-1,ASTOUNDED Old School Radio
 http://astounded.stream.laut.fm/astounded?uuid=e40e9b62-c92b-2ef1-e058-da959b9525ee&autoplay=1&t302=2026-10-26_10-04-09
+#EXTINF:-1,Astounded Old School Radio
+https://astounded.stream.laut.fm/astounded
 #EXTINF:-1,Audio Book Radio
 http://audiobookradio.out.airtime.pro:8000/audiobookradio_a
 #EXTINF:-1,Audio Noir
@@ -177,16 +173,14 @@ https://topradio.stream10.radiohost.de/brf-oldies_mp3-128?agend=true&upd-meta&up
 https://bigrradio.cdnstream1.com/5176_128
 #EXTINF:-1,Big R Radio - Golden Oldies - 128 - The United States Of America - classic hits - oldies
 https://audiotainment-sw.streamabc.net/atsw-deutschrap-aac-128-9557159?sABC=6nqs3564%230%23qp3n14n89q9264oo4r2874sq2494688r%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793013092
-#EXTINF:-1,Big R Radio – 101.1 The Beat
-http://bigrradio.cdnstream1.com/5176_128
 #EXTINF:-1,BIG SKI RADIO
 https://das-edge12-live365-dal02.cdnstream.com/a89930
 #EXTINF:-1,BigBruceRadio.com
 https://das-edge93-live365-dal05.cdnstream.com/a10886
 #EXTINF:-1,bigFM Oldschool Deutschrap
-https://audiotainment-sw.streamabc.net/atsw-deutschrap-aacplus-64-2694511?sABC=6nqs348r%230%23qp3n14n89q9264oo4r2874sq2494688r%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793012878
-#EXTINF:-1,bigFM Oldschool Deutschrap
 https://audiotainment-sw.streamabc.net/atsw-deutschrap-aacplus-64-2694511?sABC=6nqs186o%230%23qp3n14n89q9264oo4r2874sq2494688r%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793005675
+#EXTINF:-1,bigFM Oldschool Deutschrap
+https://audiotainment-sw.streamabc.net/atsw-deutschrap-aacplus-64-2694511?sABC=6nqs348r%230%23qp3n14n89q9264oo4r2874sq2494688r%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793012878
 #EXTINF:-1,Bigtunesradio - Bass
 https://bigtunesradio.com:8003/bass.mp3
 #EXTINF:-1,Bigtunesradio - Oldschool
@@ -435,8 +429,6 @@ http://generation-rohff.ice.infomaniak.ch/generation-rohff.mp3
 http://gene-wr07.ice.infomaniak.ch/gene-wr07.mp3
 #EXTINF:-1,Generations R&B Gold - 128 - France -
 http://generations-rnb-gold.ice.infomaniak.ch/generations-rnb-gold.mp3
-#EXTINF:-1,Generations R&B Gold - 64 - France -
-http://generations-rnb-gold.ice.infomaniak.ch/generations-rnb-gold.aac
 #EXTINF:-1,germansider
 http://germansider.stream.laut.fm/germansider
 #EXTINF:-1,Glam Radio
@@ -491,16 +483,14 @@ http://69.162.73.34:8084/stream
 https://das-edge12-live365-dal02.cdnstream.com/a30089
 #EXTINF:-1,Hank's Gumshoe Old Time Radio
 https://1670am.net:8040/radio.mp3
-#EXTINF:-1,Hank's Old Time Radio
-https://s1.myradiostream.com/:4962/listen.mp3/
 #EXTINF:-1,Hank’s Old Time Radio
 http://176.31.98.109:4962/
+#EXTINF:-1,Hank's Old Time Radio
+https://s1.myradiostream.com:4962/;stream/1
 #EXTINF:-1,Hank’s Old Time Radio
 https://s1.myradiostream.com:4962/listen.mp3?nocache=1792948324
 #EXTINF:-1,Hank's Old Time Radio
-https://s1.myradiostream.com:4962/;stream/1
-#EXTINF:-1,Hank's Westerns Old Time Radio
-http://usa10.fastcast4u.com:3390/
+https://s1.myradiostream.com/:4962/listen.mp3/
 #EXTINF:-1,Hank’s Westerns Old Time Radio
 https://usa10.fastcast4u.com/davidhenry/
 #EXTINF:-1,Hank's Westerns Old Time RadioC
@@ -535,8 +525,6 @@ http://ice64.securenetsystems.net/WGHRFM
 http://hollyfm.stream.laut.fm/hollyfm
 #EXTINF:-1,Horror Radio 24/7/365
 http://eu1.fastcast4u.com:2260/stream
-#EXTINF:-1,Hot 97.5 - WTSL
-http://ice24.securenetsystems.net/WTSV
 #EXTINF:-1,Hot 97.5 – W248DA
 https://ice24.securenetsystems.net/WTSV
 #EXTINF:-1,Hot Gold
@@ -579,8 +567,6 @@ https://classicalking.streamguys1.com/christmas-aac-128k
 http://hemnos.cdnstream.com/1674_128?cb=498610.mp3
 #EXTINF:-1,KMOJ 89.9 Radio - KMOJ
 https://kmojfm.streamguys1.com:80/live-mp3
-#EXTINF:-1,KMOJ 89.9 Radio – KMOJ
-http://kmojfm.streamguys1.com:80/live-mp3
 #EXTINF:-1,KRJS-DB 102.1 The R
 https://das-edge12-live365-dal02.cdnstream.com/a77813
 #EXTINF:-1,KRUV Radio Sun
@@ -685,8 +671,6 @@ https://usa10.fastcast4u.com:1400/
 http://og90s.stream.laut.fm/og90s
 #EXTINF:-1,oi radio
 http://oi-radio.stream.laut.fm/oi-radio
-#EXTINF:-1,Old School 104.7 - KOCP
-http://ice9.securenetsystems.net:80/KQIE
 #EXTINF:-1,Old School 93.5 FM – KQAV
 http://51.68.155.17:8106/stream
 #EXTINF:-1,Old School 94.1 & 1490 AM - KOSJ
@@ -791,8 +775,6 @@ https://streaming.positivity.radio/pr/posigold/icecast.audio
 http://14543.live.streamtheworld.com/WCKXFM.mp3
 #EXTINF:-1,Power 97' D
 https://das-edge93-live365-dal05.cdnstream.com/a66257
-#EXTINF:-1,Power 97′ D
-http://das-edge93-live365-dal05.cdnstream.com/a66257
 #EXTINF:-1,Power Gold TR - 278 - Türkiye -
 https://live.powerapp.com.tr/powergold/abr/playlist.m3u8
 #EXTINF:-1,Powerhitz.com – BacKBounce
@@ -803,8 +785,6 @@ http://streamer.radio.co/scfb5749d1/listen
 https://a8.radioheart.io:9023/RH78131
 #EXTINF:-1,Pulse 104.3 and 580 AM - WELO
 https://ice42.securenetsystems.net/WELO
-#EXTINF:-1,Pulse 104.3 and 580 AM – WELO
-http://ice42.securenetsystems.net/WELO
 #EXTINF:-1,Pumbkin FM - BritCom Three
 http://cast2.asurahosting.com:8200/stream
 #EXTINF:-1,Pumpkin FM - American Gold
@@ -829,8 +809,6 @@ https://rsa.streamabc.net/regc-rsasachsen60erold5866133-mp3-192-1592541?sABC=6nq
 http://rsa.streamabc.net/regc-rsasachsenoldies7771147-mp3-192-7903832?sABC=6nqs3593%230%237s10809q5sn54n90118no049r2q0ss7q%23zrqvncynlreefn&aw_0_1st.playerid=mediaplayerrsa&amsparams=playerid:mediaplayerrsa;skey:1793013139
 #EXTINF:-1,R.SA Oldieclub - 0 - Germany - alice cooper - beatles - chuck berry - classic rock - goldies - oldies - pop - r.sa - rock - rolling stones
 http://streams.rsa-sachsen.de/rsa-oldies/mp3-192/streams.rsa-sachsen.de/play.m3u
-#EXTINF:-1,Radio 105 - Coldplay - 128 - Italy -
-http://icy.unitedradio.it/ColdPlay.mp3
 #EXTINF:-1,radio 15
 http://radio-15.stream.laut.fm/radio-15
 #EXTINF:-1,Radio 2000 - 128 - Italy - oldies - schlager
@@ -865,10 +843,10 @@ https://ffn.stream20.radiohost.de/ffn-gold_mp3-192?ref=radio-browser&upd-meta&up
 http://fmgold.mvserver.be:3181/;
 #EXTINF:-1,Radio Freccia - 192 - Italy - classic rock - oldies - rock
 https://spb3.radio-holding.ru/rfm
-#EXTINF:-1,radio GOLD
-https://b2.stream05.radiohost.de/b2-radiogold_mp3-192?addradio&upd-meta&upd-scheme=https&_art=dD0xNzkzMDEzMTkzJmQ9YmVhOTMyNjBiNWM4N2Y5Mjc5ZTc
 #EXTINF:-1,Radio Gold
 http://ice09.fluidstream.net/fluid0901.mp3?FLID=6
+#EXTINF:-1,radio GOLD
+https://b2.stream05.radiohost.de/b2-radiogold_mp3-192?addradio&upd-meta&upd-scheme=https&_art=dD0xNzkzMDEzMTkzJmQ9YmVhOTMyNjBiNWM4N2Y5Mjc5ZTc
 #EXTINF:-1,Radio Gold @net - 192 - Greece - oldies - rock
 http://radiogold.live24.gr/radiogold
 #EXTINF:-1,Radio Gold 2 - 128 - Greece - oldies - rock
@@ -989,8 +967,6 @@ https://29053.live.streamtheworld.com/RTE_GOLDAACLC/HLS/playlist.m3u8?tdsdk=rte
 https://sc.rtl.lu/rtlgold
 #EXTINF:-1,Russian Gold - 0 - The Russian Federation -
 http://radiorecord.hostingradio.ru/russiangold96.aacp
-#EXTINF:-1,russiangold
-https://radiorecord.hostingradio.ru/russiangold96.aacp
 #EXTINF:-1,SANZLive Radio
 http://s3.radio.co/s47a56becc/listen
 #EXTINF:-1,SCHLAGER - 128 - Germany - 70er - kult - oldies - schlager
@@ -1065,8 +1041,6 @@ https://psrlive1.listenon.in/90?station=tamil90shitradio
 https://tamilpanpalai.radioca.st/ind#
 #EXTINF:-1,THAI RADIO
 https://listen.thai-radio.net/trhq
-#EXTINF:-1,THE BEAT
-https://das-edge93-live365-dal05.cdnstream.com/a30553
 #EXTINF:-1,The Classic Pop Songbook
 https://das-edge12-live365-dal02.cdnstream.com/a51720
 #EXTINF:-1,The Sound
@@ -1185,12 +1159,8 @@ http://s2.radio.co/sf23b02e8a/listen
 https://das-edge12-live365-dal02.cdnstream.com/a67881
 #EXTINF:-1,WRCW Crime Story
 http://das-edge93-live365-dal05.cdnstream.com/a60381
-#EXTINF:-1,WRCW Crime Story
-https://das-edge93-live365-dal05.cdnstream.com/a60381
 #EXTINF:-1,WRCW Crime Story – Dragnet
 http://das-edge93-live365-dal05.cdnstream.com/a48993
-#EXTINF:-1,WRCW Presents - DRAGNET
-https://das-edge93-live365-dal05.cdnstream.com/a48993
 #EXTINF:-1,WRCW Radio - Home Of Gunsmoke
 https://das-edge93-live365-dal05.cdnstream.com/a64449
 #EXTINF:-1,WRCW RADIO 2 - Home Of The Old Time Westerns

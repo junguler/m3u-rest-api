@@ -8,11 +8,11 @@ https://listen.011fm.com/stream16
 #EXTINF:-1,0nlineradio GRAN PRIX
 https://0nlineradio.stream13.radiohost.de/0r-grandprix?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTQ4NjY3JmQ9OTdhNTQxNGE4ZTg2OGQ3MWY4Yzg
 #EXTINF:-1,0nlineradio GRAN PRIX
-https://0nlineradio.stream42.radiohost.de/0r-grandprix?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTIyNjcyJmQ9ZTM5YjRkNmM2YmM2MDIxM2RlOWE
-#EXTINF:-1,0nlineradio GRAN PRIX
 https://0nlineradio.stream13.radiohost.de/0r-grandprix?ref=radiofm&upd-meta&upd-scheme=https&_art=dD0xNzkzMDEyMjgxJmQ9YjVlYjU5MjZhYzIyYjhlM2I2NmY
 #EXTINF:-1,0nlineradio GRAN PRIX
 https://0nlineradio.stream42.radiohost.de/0r-grandprix?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTExNDczJmQ9NjIzMTk1YjRjN2VlOGM0YWVkMDM
+#EXTINF:-1,0nlineradio GRAN PRIX
+https://0nlineradio.stream42.radiohost.de/0r-grandprix?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTIyNjcyJmQ9ZTM5YjRkNmM2YmM2MDIxM2RlOWE
 #EXTINF:-1,1.FM - All Euro 80&#039;s Radio
 https://strmreg.1.fm/80s_90s_mobile_mp3
 #EXTINF:-1,1.FM - All Euro 80s
@@ -31,8 +31,6 @@ http://icy.unitedradio.it/105Hits.mp3
 http://relay.181.fm:8044/
 #EXTINF:-1,1LIVE - Das junge Radio des WDR.
 https://wdrhf.akamaized.net/hls/live/2027955/1live/master.m3u8
-#EXTINF:-1,1LIVE Plan B
-http://wdrhf.akamaized.net/hls/live/2027955/1live/master.m3u8
 #EXTINF:-1,4 The Music
 http://ec2.yesstreaming.net:1380/stream
 #EXTINF:-1,404 Deep Radio
@@ -71,8 +69,6 @@ http://www.clubfmserver.be:8000/aktief.mp3
 https://ec2s.crolive.com.hr:2520/api/links/?t=web&l=radioalfa&c=1
 #EXTINF:-1,América Dance 90&#039;s
 https://player.srvstm.com/proxy/8212/1
-#EXTINF:-1,ANR
-http://stream.anr.dk:80/anr
 #EXTINF:-1,ANR Hit FM
 http://stream.anr.dk/anr
 #EXTINF:-1,ANT BAY - Antenne Bayern 101.5 FM
@@ -201,12 +197,10 @@ https://broadcast.dancefmlive.com/radio/8010/radio.mp3
 https://dancezone.stream.laut.fm/dancezone?pl=pls&t302=2023-05-09_22-00-11&uuid=65621da7-39fe-4232-9765-11a259dc217f
 #EXTINF:-1,DasDing
 https://f131.rndfnk.com/ard/swr/dasding/live/mp3/128/stream.mp3?aggregator=web&cid=01FBVQWZT2B1KGPFJ7TDHQ1Y2B&sid=3LEGaaZXyXDGY9XdOuFdHvIfOPb&token=mb6eoAXLD6lpat13EkRqyXRmJk6FkW992EtJ4cRDIz4&tvf=jNT_sHIi4hhmMTMxLnJuZGZuay5jb20
-#EXTINF:-1,Day Dee Eurodance
-https://daydeeeurodance.stream.laut.fm/daydeeeurodance
-#EXTINF:-1,Day Dee Eurodance Radio
-https://daydeeeurodance.stream.laut.fm/daydeeeurodance?t302=2026-10-25_10-59-35&uuid=61edfd4a-c5d1-d30f-fbe9-0659d8ba138c
 #EXTINF:-1,Day Dee Eurodance Radio
 http://daydeeeurodance.stream.laut.fm/daydeeeurodance?t302=2026-10-26_08-16-57&uuid=9428f200-e334-4ece-545c-cc55e5f8ce32
+#EXTINF:-1,Day Dee Eurodance Radio
+https://daydeeeurodance.stream.laut.fm/daydeeeurodance?t302=2026-10-25_10-59-35&uuid=61edfd4a-c5d1-d30f-fbe9-0659d8ba138c
 #EXTINF:-1,Day Dee Eurodance Radio - 128 - Bosnia And Herzegovina - dance - dj remix - eurodance
 http://daydeeeurodance.stream.laut.fm/daydeeeurodance
 #EXTINF:-1,Deep Dance Radio
@@ -278,9 +272,9 @@ https://energyzuerich.mp3.energy.ch/energyzuerich-high.mp3?ua=energy+website+des
 #EXTINF:-1,Euro Radio
 https://euroradio.stream.laut.fm/euroradio?t302=2026-10-26_11-51-15&uuid=76c8a995-87b7-2162-81ee-a8cc75114f6e
 #EXTINF:-1,Euro Smooth Jazz
-https://eurosmoothjazz.stream.laut.fm/eurosmoothjazz?t302=2026-10-26_08-17-39&uuid=cbe54ca9-ffec-d625-7999-b8af563dc528
-#EXTINF:-1,Euro Smooth Jazz
 https://eurosmoothjazz.stream.laut.fm/eurosmoothjazz?t302=2026-10-25_20-02-41&uuid=2b1b179a-4307-c23e-24cb-78c04e99bfc1
+#EXTINF:-1,Euro Smooth Jazz
+https://eurosmoothjazz.stream.laut.fm/eurosmoothjazz?t302=2026-10-26_08-17-39&uuid=cbe54ca9-ffec-d625-7999-b8af563dc528
 #EXTINF:-1,eurodance - 128 - Germany - dance & electronicdiscoeurodanceitalo-discopoptran
 http://eurodance.stream.laut.fm/eurodance?t302=2026-10-25_18-13-00&uuid=1f9f916f-94ab-0c12-af90-55d5b8dd7ecb
 #EXTINF:-1,EuroDance 90 radio - 128 - France - dancefloor - electronic dance music - eurodance - pop dance - pop music
@@ -305,8 +299,6 @@ http://italo.live-streams.nl/
 http://fantasypromsradio.listen2myradio.com
 #EXTINF:-1,Fenomen Pop
 https://live.radyofenomen.com/fenomenpop/abr/playlist.m3u8
-#EXTINF:-1,FFH - Eurodance
-https://mp3.ffh.de/ffhchannels/hqeurodance.mp3
 #EXTINF:-1,FFH Digital - Top 40 - HQ
 http://mp3.ffh.de/ffhchannels/hqtop40.mp3
 #EXTINF:-1,Flash FM
@@ -435,8 +427,6 @@ https://listen.radioking.com/radio/513154/stream/571069
 http://stream.jammfmradio.com:8075/
 #EXTINF:-1,jenny fm
 http://stream1.jenny.fm:9000/relay/stream/1
-#EXTINF:-1,Joe
-https://audio-streaming.qmusic.nl/
 #EXTINF:-1,Katolickie Radio Ciechanow
 http://s1.slotex.pl:7762/
 #EXTINF:-1,Katolickie Radio Ciechanow
@@ -555,10 +545,10 @@ https://p4.p4groupaudio.com/P04_MH
 http://radiomonaco.ice.infomaniak.ch/radiomonaco-128
 #EXTINF:-1,PIRAT.FM
 https://c22.radioboss.fm:8416/piratfm
-#EXTINF:-1,Planet Radio
-https://mp3.planetradio.de/planetradio/hqlivestream.aac
 #EXTINF:-1,planet radio
 http://mp3.planetradio.de/planetradio/hqlivestream.mp3
+#EXTINF:-1,Planet Radio
+https://mp3.planetradio.de/planetradio/hqlivestream.aac
 #EXTINF:-1,Platinum Radio London
 http://s4.radio.co/sb82ac17db/listen
 #EXTINF:-1,Play 90's
@@ -607,10 +597,10 @@ http://europaplus.hostingradio.ru:8014/radiosept320.mp3
 https://listen7.myradio24.com/2455
 #EXTINF:-1,Radio 50F
 https://listen4.myradio24.com/paradise
-#EXTINF:-1,Radio 538
-https://27783.live.streamtheworld.com/RADIO538_SC?dist=mytuner
 #EXTINF:-1,RADIO 538
 https://21633.live.streamtheworld.com/RADIO538.mp3?dist=radioly
+#EXTINF:-1,Radio 538
+https://27783.live.streamtheworld.com/RADIO538_SC?dist=mytuner
 #EXTINF:-1,Radio 88.6
 https://edge85.streamonkey.net/radio886-onair/stream/mp3
 #EXTINF:-1,Rádio Alto Minho
@@ -757,8 +747,6 @@ http://live.radiomiraj.ro:9952/
 http://stream.mister-deejay.com:9004/mrdj
 #EXTINF:-1,Radio Mix Focsani
 https://xat.com/RADIOMIXFOCSANI
-#EXTINF:-1,Radio Monaco
-https://radiomonaco.ice.infomaniak.ch/radiomonaco-128
 #EXTINF:-1,Radio Monaco 98.2
 https://radiomonaco.ice.infomaniak.ch/radiomonaco-128.mp3
 #EXTINF:-1,Radio Mondo Ballo
@@ -766,9 +754,9 @@ http://ice12.fluidstream.net/fluid1203.mp3
 #EXTINF:-1,Radio Monte Carlo Hits
 https://icy.unitedradio.it/rmcweb001
 #EXTINF:-1,Radio Motoforpeace
-https://motoforpeaceradio.stream.laut.fm/motoforpeaceradio?t302=2026-10-26_11-49-59&uuid=e21d36b6-1ab3-9800-444a-4334a67ce0ee
-#EXTINF:-1,Radio Motoforpeace
 https://motoforpeaceradio.stream.laut.fm/motoforpeaceradio?t302=2023-02-01_11-17-20&uuid=0e9b29cd-7f9f-4768-a910-8ea10d7012a0
+#EXTINF:-1,Radio Motoforpeace
+https://motoforpeaceradio.stream.laut.fm/motoforpeaceradio?t302=2026-10-26_11-49-59&uuid=e21d36b6-1ab3-9800-444a-4334a67ce0ee
 #EXTINF:-1,Radio MUZO.FM
 https://stream.rcs.revma.com/1nnezw8qz7zuv
 #EXTINF:-1,Radio MUZO.FM- 102.0 FM
@@ -920,13 +908,13 @@ https://edge18.streamonkey.net/rt1-ch17/stream/mp3?aggregator=sonstige&aw_0_1st.
 #EXTINF:-1,RTS Couleur 3
 http://livestreaming-node-2.srg-ssr.ch/srgssr/couleur3/mp3/128
 #EXTINF:-1,SBS Radio 4
-https://sbs-ice.streamguys1.com/sbs4-sbs-web
-#EXTINF:-1,SBS Radio 4
 http://sbs-ice.streamguys1.com/sbs4
-#EXTINF:-1,Scanner FM
-http://s1.onweb.gr:8074/stream.mp3
+#EXTINF:-1,SBS Radio 4
+https://sbs-ice.streamguys1.com/sbs4-sbs-web
 #EXTINF:-1,Scanner FM
 http://s1.onweb.gr:8074/
+#EXTINF:-1,Scanner FM
+http://s1.onweb.gr:8074/stream.mp3
 #EXTINF:-1,Sea FM Radio
 https://s3.myradiostream.com:4976/listen.mp3?nocache=1793011861
 #EXTINF:-1,See The Sea FM
@@ -991,8 +979,6 @@ https://stream.rcs.revma.com/n36gsdqy4rhvv
 http://centova.radio.com.pt:8545/
 #EXTINF:-1,Tonic Radio - 98.4 FM
 https://tonicradiohd.ice.infomaniak.ch/tonicradiohd-128.mp3
-#EXTINF:-1,Tonic Radio Lyon
-http://hit-sport.ice.infomaniak.ch/hit-sport-high.mp3
 #EXTINF:-1,Tonic Radio Lyon 98.4 FM
 https://hit-sport.ice.infomaniak.ch/hit-sport-high.mp3
 #EXTINF:-1,Top Music Radio 503
@@ -1029,8 +1015,6 @@ https://live.upbeat.pw
 http://nebula.shoutca.st:8295/streamlivestream.mp3
 #EXTINF:-1,Usa Dance Mix
 http://das-edge93-live365-dal05.cdnstream.com/a70692
-#EXTINF:-1,USA Dance Mix
-https://das-edge93-live365-dal05.cdnstream.com/a70692
 #EXTINF:-1,Veedels Radio
 https://veedelsradio.stream.laut.fm/veedelsradio?t302=2026-10-26_11-52-35&uuid=ea8f4a29-e09d-bed6-459a-6a95e0c396c8
 #EXTINF:-1,VELUWE CENTRAAL
@@ -1103,8 +1087,6 @@ http://icecast.newradio.cdnvideo.ru/newradio3
 https://listen1.myradio24.com/5967
 #EXTINF:-1,Радио Пассаж | Radio Passazh
 http://listen.radiopassazh.ru/mp3-128
-#EXTINF:-1,Радио Рекорд Neurofunk - 0 - The Russian Federation -
-http://radiorecord.hostingradio.ru/neurofunk96.aacp
 #EXTINF:-1,Радио Шоколад (Chocolate)
 http://choco.hostingradio.ru:10010/fm
 #EXTINF:-1,Такси ФМ (Taxi FM) 96.4

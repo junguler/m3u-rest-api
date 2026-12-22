@@ -5,12 +5,20 @@ https://streaming.brol.tech/rtfmlounge
 http://listen.openstream.co/3126/audio
 #EXTINF:-1,ANT1 Radio
 http://r1.cloudskep.com/radio2/ant1fm/icecast.audio
+#EXTINF:-1,artFM Radio
+https://cast.artfmradio.com/radio/8000/radio.mp3?1579455658
 #EXTINF:-1,Bayrak FM
 http://sc.brtk.net:8000/
+#EXTINF:-1,Bayrak Radyosu
+http://sc.brtk.net:8002/*.mp3
 #EXTINF:-1,BFBS Cyprus
 https://edge-audio-05-gos2.sharp-stream.com/ssvcbfbs8.aac
+#EXTINF:-1,BFBS Cyprus
+https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs8.aac
 #EXTINF:-1,BigRigFm
 https://radio.bigrig.fm/
+#EXTINF:-1,Capital Radio, Nicosia, Lefkosia (Λευκωσία)
+https://radyo1.radyo-dinle.tc/8256/stream
 #EXTINF:-1,CyBC Radio 1
 http://r1.cloudskep.com/cybcr/cybc1/playlist.m3u8
 #EXTINF:-1,CyBC Radio 2
@@ -21,28 +29,34 @@ http://r1.cloudskep.com/cybcr/cybc3/playlist.m3u8
 http://r1.cloudskep.com/cybcr/cybc4/iplaylist.m3u8
 #EXTINF:-1,DeeJay Cyprus
 http://eradio.networksolutions.com.cy:1935/DeeJay/DeeJay.stream/playlist.m3u8
-#EXTINF:-1,Diesi 101,1 FM
-http://r1.cloudskep.com/radio/diesi/icecast.audio
+#EXTINF:-1,Extacy Radio Κύπρου
+https://i8.streams.ovh:18079/stream
 #EXTINF:-1,Kanali 7
 http://live.kanali7.com:4012/stream.mp3
 #EXTINF:-1,Kanali6 (106.00 | 98.6 | 107.00 | 106.9) Lemesos Cyprus
 http://31.193.142.7:8012/listen.pls?sid=1
 #EXTINF:-1,Kanali7 98.4 FM
 http://live.kanali7.com:4010/
-#EXTINF:-1,Kbrs Sim Radyo
-http://88.255.211.12:8000/stream.mp3
 #EXTINF:-1,Kıbrıs Sim Radyo
 http://88.255.211.12:8000/;stream.mp3
+#EXTINF:-1,Kıbrıs Sim Radyo
+http://88.255.211.12:8000/stream.mp3
 #EXTINF:-1,Klik FM
 http://eco.onestreaming.com:8310/
 #EXTINF:-1,Love FM Cyprus
 http://eradio.networksolutions.com.cy:1935/LoveRadio/_definst_/Loveradio.stream/playlist.m3u8
 #EXTINF:-1,Lugaradio
-http://91.200.41.23:8000/192.mp3
-#EXTINF:-1,Lugaradio
 http://142.132.213.6:8497/stream
+#EXTINF:-1,Lugaradio
+http://91.200.41.23:8000/192.mp3
+#EXTINF:-1,Melody Radio, Lemesós
+https://melodyradio1031.com/?page_id=382
 #EXTINF:-1,Mix FM Cyprus
 http://eco.onestreaming.com:8127/
+#EXTINF:-1,NRG Türkçe Rap
+https://live.nrgplay.com/stream/turkcerap
+#EXTINF:-1,OnAfro
+https://servidor29.brlogic.com:7058/live
 #EXTINF:-1,PIK Sat TV
 http://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
 #EXTINF:-1,Play FM Cyprus
@@ -57,6 +71,14 @@ http://93.109.209.123:9080/stream.mp3
 https://radio-navagio.com/stream
 #EXTINF:-1,Radio Proto
 http://eco.onestreaming.com:8191/
+#EXTINF:-1,Radio Sfera
+https://netradio.live24.gr/sfera4132
+#EXTINF:-1,Radio Δίεση 101.1 FM
+https://r1.cloudskep.com/radio/diesi/icecast.audio
+#EXTINF:-1,RadioSama
+https://radio.radiosama.org/sama_64
+#EXTINF:-1,Radyo Juke
+http://yayin.netradyom.com:9990/
 #EXTINF:-1,Rock FM Cyprus
 http://live3.istoikona.net:8278/
 #EXTINF:-1,Rock FM Paphos
@@ -79,7 +101,15 @@ https://r1.cloudskep.com/radio3/supersportfm/icecast.audio
 http://r1.cloudskep.com/cybcr/cybc4/icecast.audio
 #EXTINF:-1,Trito Live
 http://r1.cloudskep.com/cybcr/cybc3/icecast.audio
+#EXTINF:-1,Work From Home radio
+http://cristim84.radi0.im:8000/
+#EXTINF:-1,Ydü FM
+https://live.enerjiplay.com/stream/campusydu
+#EXTINF:-1,Zenith Fm Nicosia
+https://live3.istoikona.net:9836/stream
 #EXTINF:-1,Zucca Radio
 http://95.217.120.122/
+#EXTINF:-1,Ράδιο Ναυάγιο
+https://cast.loiz.org/radio/8000/stream.mp3
 #EXTINF:-1,Σπορ FM 95.0
 http://95.217.120.122/;

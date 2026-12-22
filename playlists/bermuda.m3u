@@ -7,8 +7,6 @@ https://streaming.radio.co/sbba10f75f/listen
 https://or.mysonicserver.com/8042/stream
 #EXTINF:-1,Dr Dick’s Dub Shack
 https://streamer.radio.co/s0635c8b0d/listen
-#EXTINF:-1,Dr Dick's Dub Shack
-http://streamer.radio.co/s0635c8b0d/listen
 #EXTINF:-1,Dr. Dick’s Dub Shack
 http://streamer.radio.co/s0635c8b0d/listen?fbclid=IwAR16t5mC5UFT9Fp8pbWe0dvYn9VEI3FYJTogE5AJtUF3G1dJi38lwLgD9as
 #EXTINF:-1,Free FM 80s
@@ -32,9 +30,9 @@ https://iic.streamguys1.com/HOTT?starttime=1594550138
 #EXTINF:-1,Irie
 http://142.132.250.174:7131/mp3
 #EXTINF:-1,Irie 98 FM
-https://usa19.fastcast4u.com:7430/?type=http&nocache=1711133099
-#EXTINF:-1,Irie 98 FM
 https://usa19.fastcast4u.com:7430/;?type=httpu0026nocache=1711133099
+#EXTINF:-1,Irie 98 FM
+https://usa19.fastcast4u.com:7430/?type=http&nocache=1711133099
 #EXTINF:-1,Irie 98.3
 https://iic.streamguys1.com/HOTT?starttime=1612776390
 #EXTINF:-1,Irie FM 98.3 - Bermuda - Hamilton

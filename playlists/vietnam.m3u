@@ -1,12 +1,18 @@
 #EXTM3U
 #EXTINF:-1,Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
+#EXTINF:-1,BRN Radio - Arabic Channel
+http://192.241.185.108:8094/stream?n=7706925462ad342465fd
+#EXTINF:-1,CALI Saigon Radio 106.3 FM
+http://ice5.securenetsystems.net/KALI
+#EXTINF:-1,CHKG-FM 96.1 Fairchild Radio Vancouver, BC
+https://5b2959fe11444.streamlock.net/radio/fm961.stream/playlist.m3u8?n=49eac55a379b67590e5a
 #EXTINF:-1,CMS Radio
 https://c13.radioboss.fm:18190/stream
+#EXTINF:-1,Đài phát thanh Cà Mau
+http://tv.ctvcamau.vn/live/tv/tv.m3u8
 #EXTINF:-1,Dai Phat Thanh Viet Nam
 https://c13.radioboss.fm:18127/stream
-#EXTINF:-1,Đài PTTH Bình Phước
-http://c13.radioboss.fm:8127/stream
 #EXTINF:-1,Đài PTTH Cà Mau – Cà Mau – Vietnam
 http://tv.ctvcamau.vn/live/radio/radio.m3u8
 #EXTINF:-1,Đài PTTH Cao Bằng – Thành Phố Cao Bằng – Cao Bằng – Vietnam
@@ -15,6 +21,8 @@ http://118.107.85.4:1935/live/smil:CRTV.smil/playlist.m3u8
 https://ll4mfr7mnaliv.vcdn.cloud/laichau/radio/playlist.m3u8
 #EXTINF:-1,Dasliveradio2 Listen live
 https://dasliveradio2.stream.laut.fm/dasliveradio2?ref=radiode&uuid=b39cfe71-9685-d321-2fcb-2f40fc864df8&t302=2026-10-25_20-41-11
+#EXTINF:-1,Dieu AM Radio
+https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,Free FM Gaita Venezuela
 https://gaita.radioca.st/stream
 #EXTINF:-1,Free FM Rock
@@ -41,6 +49,8 @@ https://www.qurantranslations.net/sound/English/AbdulBaset_AbdulSamad/002.mp3?ty
 https://www.qurantranslations.net/sound/English/AbdulBaset_AbdulSamad/002.mp3?type=.mp3%2F%3Bstream.mp3
 #EXTINF:-1,Radio Saigon Houston KREH 900 AM
 http://centova87.instainternet.com:8070/stream
+#EXTINF:-1,RADIO VNCR 106.3 FM
+https://vncr.mixlr.com/
 #EXTINF:-1,Radio VSAM1040
 https://tulix.com/iframe/playout2multi11/radio.php
 #EXTINF:-1,RFI Tiếng Việt - 64 - Vietnam - news
@@ -51,8 +61,12 @@ https://rfivietnamien96k.ice.infomaniak.ch/rfivietnamien-96k.mp3
 http://142.4.215.82:8070/stream?type=http&nocache=151
 #EXTINF:-1,Saigon Houston AM900
 http://142.4.215.82:8070/stream?type=httpu0026nocache=151
+#EXTINF:-1,Saigon Radio
+https://radio.securenetsystems.net/v5/index.cfm?CFID=4ebb19af-e934-417d-8404-8cda7589378d&CFTOKEN=0&stationCallSign=KALI
 #EXTINF:-1,Saigon Radio Hai Ngoai 106.3
 http://ice3.securenetsystems.net/KALIM?playSessionID=B2EF8726-042D-601D-0DB377897A7EDF85
+#EXTINF:-1,Saigon Radio Houston 900 AM
+http://ice5.securenetsystems.net/KREH
 #EXTINF:-1,Saigon Radio San Jose 1430AM
 http://ice5.securenetsystems.net/KVVN?playSessionID=B2E069BC-019E-D87D-979D1FD9DD0EB2E2
 #EXTINF:-1,Saigon Television
@@ -63,14 +77,20 @@ http://carol.epichosts.co.uk:8270/live.mp3
 https://carol.epichosts.co.uk:8272/live.mp3/;
 #EXTINF:-1,TNT Atlanta Radio
 https://cast4.servcast.net/proxy/longpham2/stream
+#EXTINF:-1,Truyền hình Tiền Giang
+https://thdt.vn/
 #EXTINF:-1,VIET RADIO 1560
 http://71.4.56.20/3rdout/radio.hou.std2/icecast.audio
 #EXTINF:-1,Viet Washington DC Radio
 http://varadio.serverroom.net:7968/
+#EXTINF:-1,Vietnam ANTV
+http://antvlive.ab5c6921.cdnviet.com/antv/playlist.m3u8?n=48b081ca7b6b316885b6
 #EXTINF:-1,Vietnamese National People
 https://c13.radioboss.fm:8127/stream
 #EXTINF:-1,VNFM
 http://streaming.abc-cdn.net.au/audio/ice/newsradio.pls
+#EXTINF:-1,VOA - VOA 10 giờ khuya
+https://www.voatiengviet.com/podcast/?count=1&zoneId=1957
 #EXTINF:-1,VOV 1
 https://str.vov.gov.vn/vovlive/vov1vov5Vietnamese.sdp_aac/playlist.m3u8
 #EXTINF:-1,VOV 3

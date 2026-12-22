@@ -93,8 +93,6 @@ https://wr.lmn.fm/e1-wr5.aac
 http://www.fsnradionews.com/FSNNews/FSNWorldNews.mp3
 #EXTINF:-1,France Info - 105.5
 https://icecast.radiofrance.fr/franceinfo-midfi.mp3?ID=76zqey582k
-#EXTINF:-1,franceinfo
-http://icecast.radiofrance.fr/franceinfo-midfi.mp3?ID=76zqey582k
 #EXTINF:-1,Gold
 https://media-ssl.musicradio.com/GoldMP3
 #EXTINF:-1,Gold - 128 - The United Kingdom Of Great Britain And Northern Ireland - classic hits - national - oldies - public radio - variety
@@ -345,10 +343,10 @@ https://halo.streamerr.co/radio/8030/radio.mp3
 https://ice08.fluidstream.net/fluid813.mp3
 #EXTINF:-1,Radio Japan 1
 http://jenny.torontocast.com:8056/stream.nsv
-#EXTINF:-1,Radio Jesus Internacional
-https://free.rcast.net/247281
 #EXTINF:-1,RADIO JESUS INTERNACIONAL
 https://free.rcast.net/14227
+#EXTINF:-1,Radio Jesus Internacional
+https://free.rcast.net/247281
 #EXTINF:-1,Radio La Voz Internacional 106.9 fm
 https://free.rcast.net/212958
 #EXTINF:-1,Radio Lider Internacional 101.5 FM
@@ -446,9 +444,9 @@ http://klassikr.streamabc.net/klr-krdnational-aacplus-64-8291420
 #EXTINF:-1,Troy Public Radio
 http://live.str3am.com:2380/troy1
 #EXTINF:-1,UbuntuFM Radio International - 128 - South Africa -
-https://prod-34-234-211-183.amperwave.net/townsquare-nationalucraac-ibc3?
-#EXTINF:-1,UbuntuFM Radio International - 128 - South Africa -
 https://prod-3-86-231-102.amperwave.net/townsquare-nationalucraac-ibc3?
+#EXTINF:-1,UbuntuFM Radio International - 128 - South Africa -
+https://prod-34-234-211-183.amperwave.net/townsquare-nationalucraac-ibc3?
 #EXTINF:-1,UK National Radio
 https://das-edge14-live365-dal02.cdnstream.com/a80402
 #EXTINF:-1,Vesti FM - 97.6 FM

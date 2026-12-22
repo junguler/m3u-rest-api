@@ -28,9 +28,9 @@ http://110.175.9.78:8001/8001
 #EXTINF:-1,2NVR
 http://s14.myradiostream.com:19092/;
 #EXTINF:-1,2oceansFM
-https://23203.live.streamtheworld.com/6AUG.mp3
-#EXTINF:-1,2oceansFM
 http://s2.stationplaylist.com:7032/listen.aac
+#EXTINF:-1,2oceansFM
+https://23203.live.streamtheworld.com/6AUG.mp3
 #EXTINF:-1,2WEB Outback
 http://s1.viastreaming.net:7230/
 #EXTINF:-1,2WEB Outback Radio
@@ -275,10 +275,10 @@ http://s19.myradiostream.com:4918/;
 https://stream.radio.co/s82f023bab/listen
 #EXTINF:-1,Joy FM
 https://ice5.securenetsystems.net/JOYFM
-#EXTINF:-1,Just FM
-http://stream.justfm.co.nz:88/broadwave.mp3?src=1&rate=1&ref=
 #EXTINF:-1,Just Fm
 http://stream.justfm.co.nz:88/broadwave.mp3
+#EXTINF:-1,Just FM
+http://stream.justfm.co.nz:88/broadwave.mp3?src=1&rate=1&ref=
 #EXTINF:-1,Kaos FM NZ
 http://74.91.125.187:8068/stream
 #EXTINF:-1,KIIS 101.1

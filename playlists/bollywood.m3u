@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1,1 FM Bombay Beats India Radio
 https://strmreg.1.fm/bombaybeats_mobile_mp3
-#EXTINF:-1,1.FM - Bombay Beats India
-https://strm112.1.fm/bombaybeats_mobile_mp3
 #EXTINF:-1,1.FM - Bombay Beats India Radio
 http://strm112.1.fm/bombaybeats_mobile_mp3
 #EXTINF:-1,1.FM Bombay Beats
@@ -13,8 +11,6 @@ https://radio.cmr24.fm/CMR/Desi_Music/icecast.audio
 http://indianlink1.radioca.st:8299/stream
 #EXTINF:-1,2B! Radio Sangam Devi Maa
 http://ibadat.out.airtime.pro:8000/ibadat_a
-#EXTINF:-1,4 lobos bollywood radio
-https://puma.streemlion.com:4130/stream
 #EXTINF:-1,4Lobos - Bollywood Radio
 http://puma.streemlion.com:4130/stream
 #EXTINF:-1,4Lobos Bollywood Radio
@@ -25,8 +21,6 @@ https://19273.live.streamtheworld.com/KOFXFMAAC.aac?dist=onlineradiobox
 https://audio-edge-fvq45.ams.d.radiomast.io/3ccc1156-fcf8-4ba7-9a0c-28e3a465e1ae
 #EXTINF:-1,AaRiChats Radio
 http://abee.radioca.st/stream
-#EXTINF:-1,Abee Radio
-https://abee.radioca.st/stream
 #EXTINF:-1,ABINAYAM FM
 http://192.99.170.8:5756/
 #EXTINF:-1,Acr - Asian Community Radio
@@ -42,9 +36,9 @@ https://air.pc.cdn.bitgravity.com/air/live/pbaudio031/playlist.m3u8
 #EXTINF:-1,Air FM Rainbow Kannada Kaamaanbilu
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio027/hlspbaudio02764kbps.m3u8
 #EXTINF:-1,Air FM Rainbow Kolkata
-https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio058/hlspbaudio05864kbps.m3u8
-#EXTINF:-1,Air FM Rainbow Kolkata
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio058/hlspbaudio05832kbps.m3u8
+#EXTINF:-1,Air FM Rainbow Kolkata
+https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio058/hlspbaudio05864kbps.m3u8
 #EXTINF:-1,All India Radio - AIR Marathi
 http://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio010/hlspbaudio01032kbps.m3u8
 #EXTINF:-1,All India Radio - Chennai FM Rainbow 101.4
@@ -66,13 +60,13 @@ https://nl4.mystreaming.net/uber/bollywoodaruitsingh/icecast.audio
 #EXTINF:-1,Asian Star Radio
 https://radio.canstream.co.uk:9067/live.mp3
 #EXTINF:-1,Australian Indian Radio
+http://14833.live.streamtheworld.com/SP_R4846493_SC
+#EXTINF:-1,Australian Indian Radio
 https://14833.live.streamtheworld.com/SP_R4846493_SC?dist=onlineradiobox
 #EXTINF:-1,Australian Indian Radio
 https://18093.live.streamtheworld.com/SP_R4846493_SC
 #EXTINF:-1,Australian Indian Radio
 https://29327.live.streamtheworld.com/SP_R4846493_SC?dist=onlineradiobox
-#EXTINF:-1,Australian Indian Radio
-http://14833.live.streamtheworld.com/SP_R4846493_SC
 #EXTINF:-1,Awaaz FM
 https://uk1.listen2myradio.com:2199/listen.php?port=8022&type=s1&mount=/stream" type="audio/aac" />
 #EXTINF:-1,Awaz-e-Haq World Radio
@@ -87,8 +81,6 @@ https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/s
 http://167.114.131.90:5750/stream
 #EXTINF:-1,Bhaktiworld Media Devi Maa
 http://ibadat.out.airtime.pro:8000/ibadat_a?_ga=2.112683904.548091236.15820292%2013-1175002648.1580299245
-#EXTINF:-1,Bharat FM
-http://s2.radio.co/s44bb88930/listen
 #EXTINF:-1,BHARAT FM 94.9 HD3
 https://s2.radio.co/s44bb88930/listen
 #EXTINF:-1,BIG FM 92.7
@@ -159,8 +151,6 @@ https://nl4.mystreaming.net/uber/bollywoodlove/icecast.audio
 https://drive.uber.radio/uber/bollywoodmix/icecast.audio
 #EXTINF:-1,Bollywood Neha Kakkar
 https://drive.uber.radio/uber/bollywoodneharkakkar/icecast.audio
-#EXTINF:-1,Bollywood Now
-https://drive.uber.radio/uber/bollywoodnow/icecast.audio
 #EXTINF:-1,BOLLYWOOD ONLINE RADIO | MADHUR AWAZ
 https://stream.madhurawaz.com/
 #EXTINF:-1,BOLLYWOOD ONLINE RADIO | TAJ 923 FM
@@ -176,9 +166,9 @@ https://stream06.pcradio.app/Bollywood-hi
 #EXTINF:-1,Bollywood Radio & Beyond
 https://ice8.securenetsystems.net/EASY96
 #EXTINF:-1,Bollywood Shah Rukh Khan
-https://drive.uber.radio/uber/bollywoodshahrukhkhan/icecast.audio
-#EXTINF:-1,Bollywood Shah Rukh Khan
 https://drive.uber.radio/uber/	bollywoodshahrukhkhan/icecast.audio
+#EXTINF:-1,Bollywood Shah Rukh Khan
+https://drive.uber.radio/uber/bollywoodshahrukhkhan/icecast.audio
 #EXTINF:-1,Bollywood Shahrukh khan
 https://nl4.mystreaming.net/uber/bollywoodshahrukhkhan/icecast.audio
 #EXTINF:-1,Bollywood Shreya ghosal
@@ -207,14 +197,8 @@ https://calmradio.com/channel-guide/world-music
 http://streaming.softnep.net:8037/
 #EXTINF:-1,CHAH &quot;My Radio 580&quot; Edmonton, AB
 https://ais-sa1.streamon.fm/7681_64k.mp3
-#EXTINF:-1,Chennai FM Rainbow 101.4 FM
-https://air.pc.cdn.bitgravity.com/air/live/pbaudio022/playlist.m3u8
-#EXTINF:-1,CINA 1650 AM - CINA
-http://ice8.securenetsystems.net:80/CINA
 #EXTINF:-1,CINA 1650 AM Mississauga, ON
 http://ice8.securenetsystems.net/CINA
-#EXTINF:-1,CINA Radio
-https://ice8.securenetsystems.net/CINA
 #EXTINF:-1,CJCN Connect FM
 https://stream.rcs.revma.com/ygxn9vgennruv?DIST=TuneIn&amp;TGT=TuneIn&amp;maxServers=2&amp;gdpr=1&amp;partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc4MTkwNDI4MywiaXNzIjoidGlzcnYifQ.qaPdMqupG-yaNLVjAjisOo3KiR9Qac6yHEMLBNujDXE
 #EXTINF:-1,Club Asia Radio
@@ -226,9 +210,9 @@ http://equinox.shoutca.st:8056/stream
 #EXTINF:-1,Connect FM 101.7 Radio
 https://stream.rcs.revma.com/f6tn0q3t2f8uv
 #EXTINF:-1,Connect FM 91.5
-https://stream.rcs.revma.com/ygxn9vgennruv
-#EXTINF:-1,Connect FM 91.5
 https://n11.rcs.revma.com/ygxn9vgennruv?rj-ttl=5&rj-tok=AAABepqyhAoAYiNOhInEGbR6Vw
+#EXTINF:-1,Connect FM 91.5
+https://stream.rcs.revma.com/ygxn9vgennruv
 #EXTINF:-1,CVFM Radio
 http://lyra.shoutca.st:8564/stream
 #EXTINF:-1,DESI 980 AM
@@ -244,9 +228,9 @@ http://www.desizone.nl:8000/
 #EXTINF:-1,DesiZone Radio - Request your songs @ www.des
 http://desizoneradio.com:8000/relay1
 #EXTINF:-1,DhantalRadio
-http://www.dhantalradio.ca:8000
-#EXTINF:-1,DhantalRadio
 http://dhantalradio.ca:8000/
+#EXTINF:-1,DhantalRadio
+http://www.dhantalradio.ca:8000
 #EXTINF:-1,Dil Fm Uk
 https://my4.radiolize.com/radio/8110/radio.mp3
 #EXTINF:-1,DILFM UK
@@ -278,8 +262,6 @@ https://ice7.securenetsystems.net/WWTR?playSessionID=7C2B32B2-CE6E-D1A5-5FE3375F
 #EXTINF:-1,Essetif
 http://mazari.listen2myradio.com
 #EXTINF:-1,Exclusively Bollywood
-http://streaming.exclusive.radio/er/bollywood/icecast.audio
-#EXTINF:-1,Exclusively Bollywood
 https://streaming.exclusive.radio/er/bollywood/icecast.audio?token=fb8165f1ab80182c151d74a67f493983%2Fc25e38c6
 #EXTINF:-1,exclusively bollywood  - 0 - The United States Of America - music
 https://nl4.mystreaming.net/er/bollywood/icecast.audio
@@ -309,8 +291,6 @@ http://192.99.8.192:5032/;stream
 https://becekwin.uk.com/mobile/arcade/jili
 #EXTINF:-1,Fusion Life Radio
 https://c28.radioboss.fm:18046/stream
-#EXTINF:-1,Goldy Bhal radio
-http://s6.citrus3.com:8396/stream
 #EXTINF:-1,Green FM
 https://sonic.onlineaudience.co.uk/8160/stream
 #EXTINF:-1,hasyakattaofficial
@@ -352,11 +332,11 @@ https://indianlink1.radioca.st/;
 #EXTINF:-1,Indifun
 http://indifun.net:7000/stream.nsv
 #EXTINF:-1,Indifun Radio
-https://indifun.net/stream
-#EXTINF:-1,Indifun Radio
 http://indifun.net:7000/
 #EXTINF:-1,Indifun Radio
 http://indifun.net:7000/stream
+#EXTINF:-1,Indifun Radio
+https://indifun.net/stream
 #EXTINF:-1,Intamixx Desi Radio UK
 https://intamixx.no-ip.com:8002/stream/1/
 #EXTINF:-1,Intamixx Desi Radio UK
@@ -397,8 +377,6 @@ https://edge-ads-03-gos2.sharp-stream.com/1035.mp3
 https://listen-lycaradio.sharp-stream.com/1035.mp3
 #EXTINF:-1,Lyca Gold 2
 https://listen-lycaradio.sharp-stream.com/lyca_gold_2.mp3
-#EXTINF:-1,Lyca Radio
-http://ads-direct.sharp-stream.com/1458.mp3
 #EXTINF:-1,Lyca Radio - Greater Manchester
 https://listen-lycaradio.sharp-stream.com/802_asian_sound_radio_192_mp3
 #EXTINF:-1,Lyca Radio - Midlands
@@ -409,8 +387,6 @@ https://ads-direct.sharp-stream.com/1458.mp3
 http://janus.shoutca.st:9117/
 #EXTINF:-1,Manuel Canganjo
 https://mytuner-radio.com/radio/country/angola-stations
-#EXTINF:-1,masalabeats
-http://usa10.fastcast4u.com:7070/
 #EXTINF:-1,masalabeats radio
 https://usa10.fastcast4u.com:7070/
 #EXTINF:-1,MBC - Best FM
@@ -447,8 +423,6 @@ https://vm65162.streamerr.co/listen/mirchi/radio.mp3
 https://nl4.mystreaming.net/uber/bollywoodnow/icecast.audio
 #EXTINF:-1,Mirchi Top 20
 https://sonic.onlineaudience.co.uk/8114/stream?listening-from-radio-garden=1657427657
-#EXTINF:-1,MixiFy
-https://server.mixify.in:8000/radio.mp3
 #EXTINF:-1,MixiFy - 24/7 Non-Stop Bollywood Music - Tune in to Listen - mixify.in
 https://free.rcast.net/246501
 #EXTINF:-1,MixiFy - Hindi Internet Radio Station - Tune In to - www.mixify.in
@@ -463,8 +437,6 @@ https://server.mixify.in:8020/radio.mp3
 https://server.mixify.in/listen/new_hits/radio.mp3
 #EXTINF:-1,Mohammed Rafi Radio
 https://mp3-128.jango.com/music/04/81/26/0481260134.mp3
-#EXTINF:-1,MyRadio 580am
-http://ais-sa1.streamon.fm/7681_64k.mp3
 #EXTINF:-1,nahimanas hexenkessel
 http://nahimanas-hexenkessel.stream.laut.fm/nahimanas-hexenkessel
 #EXTINF:-1,Navtarang Radio
@@ -477,8 +449,6 @@ https://stream.revma.ihrhls.com/zc8772/hls.m3u8
 https://www.desizoneradio.com/relay3
 #EXTINF:-1,Nostalgic Bollywood 90s by DesiZone Radio
 http://desizoneradio.com:8000/relay3
-#EXTINF:-1,NTN Radio
-https://auds1.intacs.com/ntnradio
 #EXTINF:-1,NTN Radio 89.1 Georgetown
 http://auds1.intacs.com/ntnradio
 #EXTINF:-1,Nusound
@@ -488,9 +458,9 @@ http://us9.streamingpulse.com:7058/stream
 #EXTINF:-1,Nusound Radio
 https://radio.canstream.co.uk:8158/live.mp3
 #EXTINF:-1,OYE INDIA
-https://hbhamra4.radioca.st/
-#EXTINF:-1,OYE INDIA
 http://142.4.216.144:8060/stream
+#EXTINF:-1,OYE INDIA
+https://hbhamra4.radioca.st/
 #EXTINF:-1,Oye India Radio
 http://janus.shoutca.st:8060/stream
 #EXTINF:-1,Oye India Radio
@@ -515,14 +485,12 @@ https://c2.radioboss.fm/stream/1056
 https://radio.securenetsystems.net/v5/index.cfm?
 #EXTINF:-1,Radio 90.5 FM
 http://ice42.securenetsystems.net/CR90
-#EXTINF:-1,Radio 905 FM
-https://ice42.securenetsystems.net/CR90
 #EXTINF:-1,Radio Aashiqanaa
 https://sonic.onlineaudience.co.uk/8114/stream
 #EXTINF:-1,Radio Afsana
-http://us9.streamingpulse.com:7058/stream/1/
-#EXTINF:-1,Radio Afsana
 http://us9.streamingpulse.com:7058/;stream.nsv
+#EXTINF:-1,Radio Afsana
+http://us9.streamingpulse.com:7058/stream/1/
 #EXTINF:-1,Radio Afsana radio
 http://us9.streamingpulse.com:7058/stream.nsv
 #EXTINF:-1,Radio Apna 990 AM
@@ -538,13 +506,13 @@ http://stream.radiobollyfm.in:8201/hd?t=1526570335
 #EXTINF:-1,Radio Caravan 104.1 FM
 https://stream.voxx.pro/radio/8260/radio.mp3
 #EXTINF:-1,Radio Central 24
-https://casper.radioca.st/stream?1670257388383
-#EXTINF:-1,Radio Central 24
 https://casper.radioca.st/
+#EXTINF:-1,Radio Central 24
+https://casper.radioca.st/;
 #EXTINF:-1,Radio Central 24
 https://casper.radioca.st/stream
 #EXTINF:-1,Radio Central 24
-https://casper.radioca.st/;
+https://casper.radioca.st/stream?1670257388383
 #EXTINF:-1,Radio Central 24 (RC24)
 http://casper.radioca.st:8459/stream
 #EXTINF:-1,Radio Central 24 radio
@@ -603,8 +571,6 @@ http://162.244.80.118:9460/stream.mp3
 http://streams.radio.co/s8d06d0298/listen
 #EXTINF:-1,Radio Naya Andaz
 https://radionayaandaz.out.airtime.pro/radionayaandaz_a
-#EXTINF:-1,Radio Nyra
-https://streams.radio.co/s8d06d0298/listen
 #EXTINF:-1,Radio Olive 106.3
 https://27863.live.streamtheworld.com/OLIVE1063AAC.aac
 #EXTINF:-1,Radio Olive 106.3 - Jiyo Bindass
@@ -656,9 +622,9 @@ http://main.smanelcast.com:8030/radio.mp3
 #EXTINF:-1,radioazad
 https://edge.mixlr.com/channel/uaphi
 #EXTINF:-1,radioBollyFM
-http://stream.radiobollyfm.in:8201/hd
-#EXTINF:-1,radioBollyFM
 http://stream.radiobollyfm.in:8201/;
+#EXTINF:-1,radioBollyFM
+http://stream.radiobollyfm.in:8201/hd
 #EXTINF:-1,radioBollyFM radio
 http://stream.radiobollyfm.in:8201/
 #EXTINF:-1,radiomirchibengaluru
@@ -677,16 +643,14 @@ https://ice24.securenetsystems.net/CKYE
 https://ice10.securenetsystems.net/CKYR
 #EXTINF:-1,RED FM 88.9 - CIRV-FM
 https://ice9.securenetsystems.net/CIRVFM
-#EXTINF:-1,Roq Raw Radio
-https://mystation.micast.media/radio/8090/radio.mp3
 #EXTINF:-1,ROQ Raw Radio
 http://mystation.micast.media:8090/radio.mp3
+#EXTINF:-1,Roq Raw Radio
+https://mystation.micast.media/radio/8090/radio.mp3
 #EXTINF:-1,ROQ RAW RADIO
 https://mystation.micast.media/radio/8090/radio.mp3?1612287573
 #EXTINF:-1,Sabras Radio
 http://radio.canstream.co.uk:8025/live.mp3
-#EXTINF:-1,Sabras Radio
-https://radio.canstream.co.uk:8025/live.mp3
 #EXTINF:-1,Sangeet 106.1 FM
 https://audio-edge-vqwx4.yyz.g.radiomast.io/22e2c991-fc0c-4242-8cba-0a64d0aea809
 #EXTINF:-1,Sangeet 106fm
@@ -697,12 +661,8 @@ https://audio-edge-qse4n.yyz.g.radiomast.io/22e2c991-fc0c-4242-8cba-0a64d0aea809
 https://streamdb5web.securenetsystems.net/cirrusencore/index.cfm?stationCallSign=SGTRADIO
 #EXTINF:-1,Sangeetmala
 https://rs.suricloud.com/radio/8030/radio.mp3?_=1
-#EXTINF:-1,Sangeetmala Radio
-http://rs.suricloud.com/radio/8030/radio.mp3
 #EXTINF:-1,SBS PopDesi
 https://sbs-ice.streamguys1.com/sbs-popdesi
-#EXTINF:-1,SBS PopDesi
-http://sbs-ice.streamguys1.com/sbs-popdesi
 #EXTINF:-1,Shuddh Desi Radio
 https://streamer.radio.co/se30891e37/listen
 #EXTINF:-1,Shuddh Desi Radio
@@ -757,12 +717,6 @@ https://transcend.at.ua/index/asculta_transcend_radio/0-14
 https://rs.suricloud.com/radio/8050/radio.mp3
 #EXTINF:-1,Tune India Radio
 https://s2.radio.co/se5e166e2f/listen
-#EXTINF:-1,Tune India Radio
-https://s2.radio.co/se5e166e2f/listen#.mp3
-#EXTINF:-1,Udit Narayan radio
-https://drive.uber.radio/uber/bollywooduditnarayan/icecast.audio
-#EXTINF:-1,Ujala Radio
-http://stream2.ujala.nl/stream/2/listen.mp3
 #EXTINF:-1,Ujala Radio
 https://stream.ujala.nl/ujala
 #EXTINF:-1,Ullasam FM
@@ -772,15 +726,15 @@ https://17563.live.streamtheworld.com/UNANIMO_NETWORK_SC
 #EXTINF:-1,US Tamil FM
 https://streaming.radio.co/s0cfc93915/listen
 #EXTINF:-1,V V Radio
-http://music2.vvradio.co.in:2802/stream2
-#EXTINF:-1,V V Radio
 http://music1.vvradio.co.in:2802/stream
+#EXTINF:-1,V V Radio
+http://music2.vvradio.co.in:2802/stream2
 #EXTINF:-1,Vahon Hindustani
 https://onlineradio.websoftitnepal.com/8030/stream
 #EXTINF:-1,VDesi Radio
-https://streamdb6web.securenetsystems.net/v5/index.cfm?stationCallSign=WVDESI
-#EXTINF:-1,VDesi Radio
 https://ice66.securenetsystems.net/media/WVDESI/preroll/B991C8A5-241B-45CD-956D1FD4299AD299-PRA.m4a
+#EXTINF:-1,VDesi Radio
+https://streamdb6web.securenetsystems.net/v5/index.cfm?stationCallSign=WVDESI
 #EXTINF:-1,Virage Radio Musique de pub
 http://vir-wr02.ice.infomaniak.ch/vir-wr02.mp3
 #EXTINF:-1,Vividh Bharati 102.8 FM in Hyderabad
@@ -793,13 +747,9 @@ http://weaverradio.listen2myradio.com
 http://myradiostream.com/radiodhoom
 #EXTINF:-1,West Indian Vibes Radio
 https://s6.citrus3.com:8396/stream
-#EXTINF:-1,Win Radio
-http://stream.radio.co/s9f46a9bb1/listen
 #EXTINF:-1,Win Radio 101
 https://stream.radio.co/s9f46a9bb1/listen
 #EXTINF:-1,Win Radio 101.1 FM
 https://stream.radio.co/s9f46a9bb1/listen?ver=319331
 #EXTINF:-1,Wreckin Da Game Radio
 https://s8.citrus3.com:8440/stream
-#EXTINF:-1,WreckinDaGameRadio
-http://s8.citrus3.com:8440/stream

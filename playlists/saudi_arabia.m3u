@@ -22,9 +22,9 @@ https://live.kwikmotion.com/sbrksasaudiaradiolive/ksasaudiaradio/chunks.m3u8
 #EXTINF:-1,Exclusively Shania Twain Listen live
 https://streaming.exclusive.radio/er/shaniatwain/icecast.audio
 #EXTINF:-1,Favradio
-https://stream.hornhost.com:8109/stream.mp3
-#EXTINF:-1,Favradio
 http://stream.hornhost.com:8109/;stream.mp3
+#EXTINF:-1,Favradio
+https://stream.hornhost.com:8109/stream.mp3
 #EXTINF:-1,Favradio FM 101.5
 http://stream.hornhost.com:8109/
 #EXTINF:-1,Free FM 80s
@@ -358,9 +358,9 @@ http://philae.shoutca.st:8250/stream
 #EXTINF:-1,Rotana FM – KSA
 http://curiosity.shoutca.st:6035/stream/
 #EXTINF:-1,Salah Boukhater
-http://live.mp3quran.net:9878/stream.mp3
-#EXTINF:-1,Salah Boukhater
 http://live.mp3quran.net:9878/;stream.mp3
+#EXTINF:-1,Salah Boukhater
+http://live.mp3quran.net:9878/stream.mp3
 #EXTINF:-1,Saudi Aramco Studio 2 FM 101.4 Dharan
 http://curiosity.shoutca.st:6035/;
 #EXTINF:-1,Saudi Aramco Studio X 80s and 90s
@@ -370,13 +370,13 @@ https://live.kwikmotion.com/sbrksajeddahradiolive/ksajeddahradio/chunks.m3u8
 #EXTINF:-1,SBA Jeddah Radio 98.0 FM
 https://live.kwikmotion.com/sbrksariyadhradiolive/ksariyadhradio/chunks.m3u8
 #EXTINF:-1,SBA Radio Call Of Islam 107.5 FM
-http://104.7.66.64:8010/?icy=http
-#EXTINF:-1,SBA Radio Call Of Islam 107.5 FM
 http://104.7.66.64:8010/;?icy=http
-#EXTINF:-1,SBA Saudia Radio 103.6 FM
-https://eu10.fastcast4u.com:6300/?type=http&fbclid=IwY2xjawFqDntleHRuA2FlbQIxMQABHTTxwatDLaI3zkRXdSFYydXbOIRIvpABKZ_UJtqR3_vuCOvdsqzoeP80-Q_aem_slP_LtUYWwu6xNl3wmsesA
+#EXTINF:-1,SBA Radio Call Of Islam 107.5 FM
+http://104.7.66.64:8010/?icy=http
 #EXTINF:-1,SBA Saudia Radio 103.6 FM
 https://eu10.fastcast4u.com:6300/;?type=http
+#EXTINF:-1,SBA Saudia Radio 103.6 FM
+https://eu10.fastcast4u.com:6300/?type=http&fbclid=IwY2xjawFqDntleHRuA2FlbQIxMQABHTTxwatDLaI3zkRXdSFYydXbOIRIvpABKZ_UJtqR3_vuCOvdsqzoeP80-Q_aem_slP_LtUYWwu6xNl3wmsesA
 #EXTINF:-1,SBA Saudia Radio 87.7 FM
 https://assets.wireless.radio/audio/georestriction-barkers/onic.mp3
 #EXTINF:-1,SBA Saudia Radio 97.0 FM

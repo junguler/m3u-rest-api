@@ -12,9 +12,9 @@ http://scifi.stream.laut.fm/scifi?t302=2023-04-25_19-28-32&uuid=1f4aa583-7e8f-4e
 #EXTINF:-1,Periszkóp Rádió
 http://sztrim.periszkopradio.hu:8088/
 #EXTINF:-1,Radio 4 Brainport
-http://server-67.stream-server.nl:8852/stream/
-#EXTINF:-1,Radio 4 Brainport
 http://server-66.stream-server.nl:8852/;
+#EXTINF:-1,Radio 4 Brainport
+http://server-67.stream-server.nl:8852/stream/
 #EXTINF:-1,Radio CCTV-10
 https://tv.cctv.com/live/cctv10/
 #EXTINF:-1,Radio La Vida - Voces de Italia

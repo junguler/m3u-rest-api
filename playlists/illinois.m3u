@@ -1,8 +1,8 @@
 #EXTM3U
 #EXTINF:-1,@BigBoxRadio | The BOX (WBBR-DB)
-https://das-edge13-live365-dal02.cdnstream.com/a91412
-#EXTINF:-1,@BigBoxRadio | The BOX (WBBR-DB)
 http://das-edge63-live365-dal03.cdnstream.com/a91412
+#EXTINF:-1,@BigBoxRadio | The BOX (WBBR-DB)
+https://das-edge13-live365-dal02.cdnstream.com/a91412
 #EXTINF:-1,100 FM Rockford's Greatest Hits
 http://29319.live.streamtheworld.com/WXRXHD2AAC_SC
 #EXTINF:-1,100.9 FM Rocks
@@ -31,8 +31,6 @@ http://s18.myradiostream.com:8742/
 https://prod-52-90-12-93.amperwave.net/audacy-wbmxfmaac-imc?session-id=a7cb91d562ac49c1847305b46af451a9
 #EXTINF:-1,104.3 THE PARTY
 http://cromwell-ice.streamguys1.com/WCBHFM
-#EXTINF:-1,104.3 The Party
-https://cromwell-ice.streamguys1.com/WCBHFM
 #EXTINF:-1,104.9 WPXN
 https://ice64.securenetsystems.net/WPXN
 #EXTINF:-1,105.1 Jack FM
@@ -51,8 +49,6 @@ http://cromwell-ice.streamguys1.com/WZNXFM
 https://cromwell-ice.streamguys1.com/WKRVFM
 #EXTINF:-1,107.5 WGCI
 https://stream.revma.ihrhls.com/zc841
-#EXTINF:-1,107.7 The Bull
-https://ice23.securenetsystems.net/WIBL
 #EXTINF:-1,126 The Genesis
 https://s5.radio.co/s1089dc418/listen
 #EXTINF:-1,126the Genesis Radio
@@ -85,8 +81,6 @@ https://wdcb-ice.streamguys1.com/wdcb128
 https://stream.wbez.org/wbez64-web.aac
 #EXTINF:-1,92.7 WMAY
 https://26413.live.streamtheworld.com/WMAYFMAAC/HLS/playlist.m3u8
-#EXTINF:-1,93.1 The Party
-https://cromwell-ice.streamguys1.com/WYDSFM
 #EXTINF:-1,93.3 The Drive
 http://14123.live.streamtheworld.com/WPBGFM_SC
 #EXTINF:-1,93.3 WHJG FM
@@ -95,8 +89,6 @@ http://ais-sa1.streamon.fm/7112_24k.aac
 https://stream.revma.ihrhls.com/zc853
 #EXTINF:-1,93XRT
 https://prod-34-201-210-99.amperwave.net/audacy-wxrtfmaac-imc?session-id=4c3c92765ce5a0d2a181fbb424e2a6a1
-#EXTINF:-1,94.1 WGFA
-http://ice64.securenetsystems.net/WGFA
 #EXTINF:-1,94.7 WLS
 https://29313.live.streamtheworld.com/WLSFMAAC.aac
 #EXTINF:-1,94.9 WDKB
@@ -105,8 +97,6 @@ http://17553.live.streamtheworld.com/WDKBFM_SC
 http://29319.live.streamtheworld.com/WRTBFM_SC
 #EXTINF:-1,95.5 Smooth Jazz
 https://login.webinternetradio.com/955smoothjazzradio
-#EXTINF:-1,95.7 WCRC
-http://cromwell-ice.streamguys1.com/WCRCFM
 #EXTINF:-1,95Q
 http://29320.live.streamtheworld.com/WDZQFM_SC
 #EXTINF:-1,96.5 The Wolf
@@ -123,8 +113,6 @@ https://97x.com/listen-live/
 https://ice24.securenetsystems.net/WPIA
 #EXTINF:-1,98.7 WFMT
 https://wfmt.streamguys1.com/main-mp3
-#EXTINF:-1,98.9 The Game
-http://cromwell-ice.streamguys1.com/WHQQFM
 #EXTINF:-1,99.3 WAJK
 https://ice5.securenetsystems.net/WAJK
 #EXTINF:-1,A.M. America OTR Comedy Channel
@@ -158,9 +146,9 @@ http://mediaserver3.afa.net:8000/talk.mp3
 #EXTINF:-1,Ancient Faith Radio - Talk
 http://ancientfaith.streamguys1.com/talk
 #EXTINF:-1,Antioch OTR
-https://s6.yesstreaming.net:18000/listen
-#EXTINF:-1,Antioch OTR
 http://s6.yesstreaming.net:8000/listen
+#EXTINF:-1,Antioch OTR
+https://s6.yesstreaming.net:18000/listen
 #EXTINF:-1,AW Decatur
 https://mars.streamerr.co/8066/stream
 #EXTINF:-1,B 104
@@ -257,8 +245,6 @@ http://ca9.rcast.net:8014/;stream
 https://ice23.securenetsystems.net/WXLT
 #EXTINF:-1,Free Country Chicago
 https://prod-44-203-14-63.amperwave.net/alphacorporate-wccqfmaac-ibc2?session-id=ab357bde84b4844c4863c400141683d5
-#EXTINF:-1,Freedom 92.9
-https://forcht.streamguys1.com/wsei-fm
 #EXTINF:-1,Galesburg Radio 14 WGIL
 https://das-edge11-live365-dal03.cdnstream.com/a07052
 #EXTINF:-1,GMAP Broadcast Network
@@ -275,8 +261,6 @@ https://cromwell-ice.streamguys1.com/WYDSH3
 https://s5.radio.co/sa2b73c02b/listen
 #EXTINF:-1,Grumpy Dingo Radio
 http://ice24.securenetsystems.net/GDR
-#EXTINF:-1,Harper Radio 88.3 FM
-https://ice3.securenetsystems.net/WHCM
 #EXTINF:-1,Home Improvement USA
 http://158.69.227.214:8076/;
 #EXTINF:-1,Huntley Community Radio 101.5 FM
@@ -369,8 +353,6 @@ http://usa19.fastcast4u.com:2240/
 https://das-edge93-live365-dal05.cdnstream.com/a98235
 #EXTINF:-1,Polskie Radio
 https://secure1.reliastream.com/polskieradio/;;
-#EXTINF:-1,Public Radio WDCB 90.9 FM
-http://wdcb-ice.streamguys.org:80/wdcb128
 #EXTINF:-1,Pulse 96.1
 https://stream.radio.co/sef9ea0211/listen
 #EXTINF:-1,Pure Oldies 107.5
@@ -431,10 +413,6 @@ http://26733.live.streamtheworld.com/WFMBAM_SC
 https://streams.radio.co/s714338b63/listen
 #EXTINF:-1,Sunny 97.7 - WMOI
 https://ice8.securenetsystems.net/WMOI
-#EXTINF:-1,Superhits 93.5
-https://ice8.securenetsystems.net/WRHLAM
-#EXTINF:-1,Talk 101 FM
-https://cromwell-ice.streamguys1.com/WZUSFM
 #EXTINF:-1,TALK WKAN 1320 AM
 http://ice23.securenetsystems.net/WKAN
 #EXTINF:-1,The Alway's Christmas Channel
@@ -459,8 +437,6 @@ http://18153.live.streamtheworld.com/WLUPFM_SC
 https://ice64.securenetsystems.net/WLBM
 #EXTINF:-1,The Mix 101.9
 http://14943.live.streamtheworld.com/WTMXFM_SC
-#EXTINF:-1,The Oldies Superstation
-https://ice23.securenetsystems.net/WPWQ
 #EXTINF:-1,The Oldies Superstation 106.7
 http://ice23.securenetsystems.net/WPWQ
 #EXTINF:-1,The Valley
@@ -473,8 +449,6 @@ https://streamdb3web.securenetsystems.net/v5/index.cfm?stationCallSign=WVYN
 http://29309.live.streamtheworld.com/WXCLFM_SC
 #EXTINF:-1,THE WORD - WPEO AM 1020
 https://ice64.securenetsystems.net/WPEO
-#EXTINF:-1,The Word 98.3
-http://ice64.securenetsystems.net/WPEO
 #EXTINF:-1,The Wow Factor
 https://streamdb3web.securenetsystems.net/v5/index.cfm?stationCallSign=KOAI
 #EXTINF:-1,The X
@@ -509,8 +483,6 @@ http://stream.vocalo.org/vocalo128
 https://prod-44-204-172-47.amperwave.net/audacy-wscramaac-imc?
 #EXTINF:-1,Vocalo Radio
 https://stream.wbez.org/vocalo128
-#EXTINF:-1,WAJK 99.3
-http://ice5.securenetsystems.net/WAJK
 #EXTINF:-1,Walls 102
 https://14923.live.streamtheworld.com/WALSFMAAC_SC
 #EXTINF:-1,WBBC Chicago 77.3 LIVE
@@ -521,8 +493,6 @@ https://prod-44-203-237-138.amperwave.net/audacy-wbbmamaac-imc?session-id=1a54e5
 http://stream.wbez.org/wbez128.mp3?ref=wve.lve
 #EXTINF:-1,WBGL
 https://nwm.streamguys1.com/WBGL-MP3-2
-#EXTINF:-1,WBIG 1280 AM
-http://ice24.securenetsystems.net/WBIG
 #EXTINF:-1,WBOM Streaming Radio
 http://quincy.torontocast.com:1220/stream
 #EXTINF:-1,WCCI 100.3 FM
@@ -553,8 +523,6 @@ https://audio-edge-vqwx4.yyz.g.radiomast.io/9446a7ef-e0a9-43b2-b34c-6e8a6bea9d58
 http://29318.live.streamtheworld.com/WFAVFM_SC
 #EXTINF:-1,WFMB 104.5
 http://27063.live.streamtheworld.com/WFMBFMAAC_SC
-#EXTINF:-1,WFMT 98.7
-http://wfmt.streamguys1.com/main-mp3
 #EXTINF:-1,WFMT 98.7 Chicago, IL (AAC)
 https://wowza.wfmt.com/live/smil:wfmt.smil/playlist.m3u8
 #EXTINF:-1,WGFA 94.1 FM &amp; 1360 AM
@@ -575,8 +543,6 @@ https://ice24.securenetsystems.net/WGTJ
 http://ice3.securenetsystems.net/WHCM
 #EXTINF:-1,WHCR-LP 101.5 Huntley Community Radio - Huntley, IL
 http://s7.viastreaming.net:8285/;
-#EXTINF:-1,WHPO 101 Country
-http://ice6.securenetsystems.net:80/WHPO
 #EXTINF:-1,WHRD 106.9 FM
 http://18863.live.streamtheworld.com/MB2_SC
 #EXTINF:-1,WIKK 103.5 The Rockin' Eagle
@@ -589,40 +555,24 @@ https://ice41.securenetsystems.net/WIQI
 https://c14.radioboss.fm:18041/stream
 #EXTINF:-1,WJWR Bloomington
 http://ais-sa1.streamon.fm/7086_24k.aac
-#EXTINF:-1,WKAN 1320 AM
-https://ice23.securenetsystems.net/WKAN
-#EXTINF:-1,WKRV 107.1 FM
-http://cromwell-ice.streamguys1.com/WKRVFM
 #EXTINF:-1,WKXQ 92.5 FM
 http://ice23.securenetsystems.net:80/WKXQ
-#EXTINF:-1,WLBM 105.7 FM
-http://ice64.securenetsystems.net/WLBM
 #EXTINF:-1,WLCB 101.5 FM
 https://seahorse.juststreamwith.us:8006/stream
-#EXTINF:-1,WLPO 1220 AM
-http://ice5.securenetsystems.net/WLPO
 #EXTINF:-1,WLS 890 AM
 https://18513.live.streamtheworld.com/WLSAMAAC.aac
 #EXTINF:-1,WLS FM 94.7 FM
 http://18153.live.streamtheworld.com/WLSFM_SC
-#EXTINF:-1,WLTL 88.1 FM
-https://ice24.securenetsystems.net/WLTL
 #EXTINF:-1,WLTL 88.1 Lagrange
 http://ice24.securenetsystems.net/WLTL
-#EXTINF:-1,WLUJ
-https://ais-sa1.streamon.fm/7086_24k.aac
 #EXTINF:-1,WMBD 1470 AM
 http://18863.live.streamtheworld.com/WMBDAM_SC
-#EXTINF:-1,WMCI
-https://cromwell-ice.streamguys1.com/WMCIFM
 #EXTINF:-1,WMHM92FM - MEGA MIX RADIO!
 https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,WMST - 1150 AM/106.9 FM
 https://streamdb7web.securenetsystems.net/v5/index.cfm?stationCallSign=WMST
 #EXTINF:-1,WMXM 88.9 FM
 http://wmxm.streamguys1.com/live
-#EXTINF:-1,WNUR 89.3
-http://stream.rcs.revma.com/w4pmmfkdx4zuv
 #EXTINF:-1,WNUR 89.3 FM
 https://stream.rcs.revma.com/w4pmmfkdx4zuv
 #EXTINF:-1,WONC 89.1 FM
@@ -641,16 +591,10 @@ https://ice64.securenetsystems.net/WPGUFM
 https://cromwell-ice.streamguys1.com/WPMBAM
 #EXTINF:-1,WPR's Ideas Network 88.9 Elgin
 http://wpr-ice.streamguys.net/wpr-ideas-mp3-64
-#EXTINF:-1,WQCY 104
-https://ice23.securenetsystems.net/WQCY
-#EXTINF:-1,WRAM 1330 AM
-http://ice7.securenetsystems.net:80/WRAM
 #EXTINF:-1,WRAM 1330AM / 94.1FM
 https://ice7.securenetsystems.net/WRAM
 #EXTINF:-1,WRLR 98.3
 http://usa5.fastcast4u.com:16372/stream.mp3
-#EXTINF:-1,WRMN 1410
-https://ice24.securenetsystems.net/WRMN
 #EXTINF:-1,WRMN 1410 AM
 http://ice24.securenetsystems.net/WRMN
 #EXTINF:-1,WRMS 94.3 FM
@@ -693,8 +637,6 @@ https://ice3.securenetsystems.net/WVIL
 http://15723.live.streamtheworld.com/VKC_SC
 #EXTINF:-1,WVON 1690 AM
 https://stream.revma.ihrhls.com/zc5304
-#EXTINF:-1,WXAN 103.9 FM
-https://ice8.securenetsystems.net/WXAN
 #EXTINF:-1,WXAN The Home of Southern Gospetality 103.9 FM
 http://ice8.securenetsystems.net:80/WXAN
 #EXTINF:-1,WXRX 104.9 FM

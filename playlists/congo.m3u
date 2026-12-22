@@ -42,9 +42,9 @@ https://listen.radioking.com/radio/654067/stream/717661
 #EXTINF:-1,Radio Gospel Ebenezer
 https://www.radiojar.com/g/404/
 #EXTINF:-1,Radio Kelelo
-http://dione.shoutca.st:8512/;
-#EXTINF:-1,Radio Kelelo
 http://dione.shoutca.st:8512/
+#EXTINF:-1,Radio Kelelo
+http://dione.shoutca.st:8512/;
 #EXTINF:-1,Radio Kivu
 http://serveur2.wanastream.com:25000/
 #EXTINF:-1,Radio Kivu 1
@@ -65,22 +65,22 @@ http://radio4.pro-fhi.net/live/RadioMotoButemboBeni?1638736489324
 http://cdnradio.streamakaci.com/radiomucodec.mp3
 #EXTINF:-1,Radio Ngoma
 https://african1paris.ice.infomaniak.ch/african1paris-64.mp3
-#EXTINF:-1,Radio Ngoma
-http://african1paris.ice.infomaniak.ch/african1paris-64.mp3
 #EXTINF:-1,Radio Nouvelle TendanceFM
 http://dione.shoutca.st:8648/;
 #EXTINF:-1,Radio Omega 102.0 FM - Democratic Republic of the Congo - Kindu
 https://a2.asurahosting.com:7070/radio.mp3/;
 #EXTINF:-1,Radio Pourim
-https://zoka.radioca.st
-#EXTINF:-1,Radio Pourim
 http://zoka.radioca.st:8301/stream
-#EXTINF:-1,Radio pourim
-https://zoka.radioca.st/stream?type=http&nocache=5882
+#EXTINF:-1,Radio Pourim
+https://zoka.radioca.st
 #EXTINF:-1,RADIO POURIM
-https://zoka.radioca.st/stream?type=http&nocache=1489
+https://zoka.radioca.st/index.html?sid=1
 #EXTINF:-1,Radio Pourim
 https://zoka.radioca.st/stream
+#EXTINF:-1,RADIO POURIM
+https://zoka.radioca.st/stream?type=http&nocache=1489
+#EXTINF:-1,Radio pourim
+https://zoka.radioca.st/stream?type=http&nocache=5882
 #EXTINF:-1,Radio Pourim - Democratic Republic of the Congo - Kinshasa
 https://zoka.radioca.st/;
 #EXTINF:-1,Radio RNS - Democratic Republic of the Congo - Lubumbashi
@@ -95,8 +95,6 @@ https://urbanfm.ice.infomaniak.ch/urbanfm-128.aac
 https://radio4.pro-fhi.net/live/RadioMotoButemboBeni?1712401009868
 #EXTINF:-1,Tamil Panpalai Africa
 https://tamilpanpalai.radioca.st/afr
-#EXTINF:-1,Top Congo FM
-https://topcongofm2.ice.infomaniak.ch/topcongofm2-64.mp3
 #EXTINF:-1,Top Congo FM 88.4 Kinshasa
 http://topcongofm2.ice.infomaniak.ch/topcongofm2-64.mp3
 #EXTINF:-1,Trace FM
