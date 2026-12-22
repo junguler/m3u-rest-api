@@ -4,13 +4,11 @@
  *
  * Vanilla Node.js (zero dependencies)
  *
- * Finds playlists with similar names, merges their contents,
- * names each merged playlist after the BIGGEST input file of its group,
- * and writes one new .m3u per group.  After all groups are written, every
- * output file gets a final dedup pass that removes duplicate streams
- * (keyed on a canonical form of the stream link) while keeping each
- * surviving stream's metadata (#EXTINF title + attributes + attached
- * option lines like #EXTGRP / #EXTVLCOPT) intact.
+ * Groups duplicate/variant playlist names, merges each group into one
+ * output playlist, and removes duplicate stream links WITHIN that output
+ * playlist. A stream may legitimately appear in multiple output playlists.
+ * Output names prefer the clean canonical label, not necessarily the largest
+ * source filename. Each duplicate keeps the richest available metadata.
  *
  * How two names are judged "the same kind" (strongest first):
  *   0. SLUG UNDERSTANDING: files named "lang_<code>" or "loca_<code>" are
@@ -27,7 +25,8 @@
  *      1:1 country (english ≠ uk, arabic ≠ sa, hindi ≠ in) stay separate.
  *   1. Identical after normalization: accents folded, separators → spaces,
  *      filler words dropped, decades canonicalized
- *      ("80s" = "80er" = "80_s" = "1980s" = "eighties" = "1980").
+ *      ("80s" = "80er" = "80_s" = "1980s" = "eighties" = "1980";
+ *      in this corpus, "20s" means the 1920s, while "2020s" stays distinct).
  *   2. Identical once spaces are removed ("hip hop" = "hiphop",
  *      "new age" = "newage", "top 40" = "top40").
  *   3. A shared start of 5+ characters ("chill" ≈ "chillout",
@@ -51,14 +50,12 @@
  * hybrid names like "rap metal" from bridging the rap and metal families
  * into one giant group.
  *
- * Stream-level dedup (applies to every output file):
- *   Two entries are the same stream when their links match after
+ * Per-playlist stream deduplication:
  *   canonicalization: trimmed, scheme/host lowercased, http vs https
  *   equated (configurable), default ports (:80/:443) dropped, trailing
  *   "/" dropped, "#fragment" dropped (and optionally the "?query").
- *   The surviving entry keeps the richest metadata: a real title is
- *   preferred, then the entry with the most #EXTINF attributes /
- *   attached lines, so the stream title is never lost.
+ *   Deduplication is scoped to one merged output playlist; the same stream
+ *   is retained in other output playlists when it belongs there too.
  *
  * Deliberately kept apart: names that only differ in a short tail code
  * that no table understands, look-alikes such as "chile"/"chill" or
@@ -104,6 +101,20 @@ const TOKEN_SYNONYMS = {
   darkpsy: 'dark', darkstep: 'dark', darksynth: 'dark',
   darktechno: 'dark', darkwave: 'dark',
   hungaria: 'hungary', hungarian: 'hungary',
+  jazzy: 'jazz',                                   // spelling/label variant
+  acores: 'azores',                                // Açores / Azores
+  balcan: 'balkan',
+  bosna: 'bosnia',
+  breakz: 'breaks',
+  kumbia: 'cumbia',
+  etnic: 'ethnic',
+  humour: 'humor',
+  konpa: 'kompa',
+  women: 'woman',
+  to40: 'top40',
+  games: 'game', songs: 'song', stars: 'star', teams: 'team',
+  shows: 'show', idols: 'idol', moods: 'mood', duets: 'duet',
+  mixes: 'mix', plays: 'play',
   lokal: 'local'                                    // German "local"
 };
 
@@ -165,7 +176,11 @@ const LANG_FAMILIES = {
   albanian: ['sq', 'alb', 'sqi', 'albanian', 'shqip', 'shqipe', 'al'],
   amharic: ['am', 'amh', 'amharic', 'abysinian', 'habesha'],
   // Arabic stays its own family (no 1:1 country)
-  arabic: ['ara', 'arabi', 'arabic', 'arabiya', 'arabe', 'arabiyah'],
+  arabic: ['ar', 'ara', 'arabi', 'arabic', 'arabiya', 'arabe', 'arabiyah'],
+  asturian: ['ast', 'asturian', 'asturianu'],
+  bashkir: ['bak', 'bashkir', 'bashkort'],
+  bavarian: ['bar', 'bavarian', 'boarisch'],
+  bambara: ['bm', 'bam', 'bamanankan', 'bambara'],
   armenian: ['hy', 'arm', 'hye', 'armenian', 'hayeren'],
   assamese: ['as', 'asm', 'assamese'],
   aymara: ['ay', 'aym', 'aymara'],
@@ -174,13 +189,17 @@ const LANG_FAMILIES = {
   belarusian: ['be', 'bel', 'belarusian', 'belarus', 'byelorussian'],
   bengali: ['bn', 'ben', 'bengali', 'bangla'],
   berber: ['ber', 'berber', 'tamazight'],
-  bosnian: ['bos', 'bosn', 'bosnian', 'bosanski', 'ba', 'bih', 'bosnia',
+  bosnian: ['bos', 'bosn', 'bs', 'bosnian', 'bosanski', 'ba', 'bih', 'bosnia',
             'herzegovina', 'bosne'],
   breton: ['bre', 'breton', 'brezhoneg'],
   bulgarian: ['bg', 'bul', 'bulgarian', 'bulgarski'],
   burmese: ['my', 'bur', 'mya', 'burmese', 'bamar'],
   cantonese: ['yue', 'cantonese'],
-  catalan: ['cat', 'catalan', 'catala', 'catalonian'],
+  catalan: ['ca', 'cat', 'catalan', 'catala', 'catalonian'],
+  cree: ['cr', 'cre', 'cree'],
+  chuvash: ['cv', 'chv', 'chuvash'],
+  dzongkha: ['dz', 'dzo', 'dzongkha'],
+  esperanto: ['eo', 'epo', 'esperanto'],
   chewa: ['nya', 'chewa', 'chichewa', 'nyanja'],
   chinese: ['zh', 'zho', 'chi', 'cmn', 'chinese', 'mandarin', 'hakka',
             'hak', 'putonghua', 'guoyu', 'cn', 'china', 'prc',
@@ -195,6 +214,8 @@ const LANG_FAMILIES = {
   english: ['en', 'eng', 'english', 'anglais', 'inglese', 'ingles'],
   estonian: ['et', 'est', 'ee', 'estonian', 'estonia', 'eesti'],
   faroese: ['fo', 'fao', 'faroese', 'faeroese', 'foroyar', 'faroe'],
+  fijian: ['fj', 'fij', 'fijian', 'vosa vakaviti'],
+  frisian: ['fry', 'fy', 'western frisian', 'frisian', 'frysk'],
   filipino: ['fil', 'tl', 'tgl', 'phi', 'filipino', 'tagalog', 'philippines',
              'philippine languages', 'pinoy', 'pilipino', 'ph',
              'ceb', 'cebuano', 'visayan'],
@@ -204,6 +225,8 @@ const LANG_FAMILIES = {
   fula: ['ff', 'ful', 'fula', 'fulah', 'fulfulde', 'peul', 'pular'],
   galician: ['gl', 'glg', 'galician', 'gallego', 'galego'],
   ganda: ['lug', 'lg', 'ganda', 'luganda', 'buganda'],
+  scottish_gaelic: ['gd', 'gla', 'scottish gaelic', 'gaelic', 'gàidhlig', 'gaidhlig'],
+  guarani: ['gn', 'grn', 'guarani', 'avañeẽ', 'avanee'],
   georgian: ['ka', 'geo', 'kat', 'ge', 'georgian', 'kartuli', 'georgia'],
   german: ['de', 'ger', 'deu', 'german', 'germany', 'deutschland',
            'deutsch', 'aleman', 'allemand', 'nemet', 'ddr',
@@ -232,13 +255,14 @@ const LANG_FAMILIES = {
   kinyarwanda: ['rw', 'kin', 'kinyarwanda', 'rwanda', 'rundi', 'kirundi',
                 'burundi', 'bi'],
   kirghiz: ['ky', 'kg', 'kir', 'kyrgyz', 'kirghiz', 'kyrgyzstan'],
+  kalaallisut: ['kl', 'kal', 'kalaallisut', 'greenlandic'],
   korean: ['ko', 'kor', 'kr', 'korean', 'korea', 'hangugeo', 'chosonmal',
            'rok', 'hanguk'],
   kurdish: ['ku', 'kur', 'kurdish', 'kurd', 'kordy', 'kurmanci', 'sorani'],
   lao: ['lo', 'lao', 'laotian', 'laos'],
   latin: ['la', 'lat', 'latin'],
   latvian: ['lv', 'lav', 'latvian', 'latvia', 'lettish', 'lettisch'],
-  lingala: ['lin', 'lingala'],
+  lingala: ['ln', 'lin', 'lingala'],
   lithuanian: ['lt', 'lit', 'lithuanian', 'lithuania', 'lietuviu'],
   luxembourgish: ['lb', 'ltz', 'lu', 'luxembourgish', 'letzeburgesch',
                   'letzebuerg'],
@@ -253,7 +277,9 @@ const LANG_FAMILIES = {
   mongolian: ['mn', 'mon', 'mongolian', 'mongolia', 'halh', 'khalkha'],
   multilingual: ['mul', 'multilingual', 'multi language', 'multi',
                  'misc', 'miscellaneous', 'various', 'var', 'other'],
-  nepali: ['nep', 'np', 'nepali', 'nepal', 'nepalese'],
+  nepali: ['ne', 'nep', 'np', 'nepali', 'nepal', 'nepalese'],
+  occitan: ['oc', 'oci', 'occitan', 'lenga d oc'],
+  oromo: ['om', 'orm', 'oromo', 'afaan oromoo'],
   norwegian: ['no', 'nor', 'nob', 'nno', 'norwegian', 'norway', 'norsk',
               'norge', 'nynorsk', 'bokmal'],
   odia: ['or', 'ori', 'odia', 'oriya'],
@@ -264,7 +290,10 @@ const LANG_FAMILIES = {
   polish: ['pl', 'pol', 'polish', 'poland', 'polski', 'polska'],
   portuguese: ['pt', 'por', 'br', 'portuguese', 'portugal', 'portugues',
                'brasil', 'brazil', 'brazilian', 'brasileiro'],
-  punjabi: ['pan', 'punjabi', 'panjabi'],
+  punjabi: ['pa', 'pan', 'punjabi', 'panjabi'],
+  papiamento: ['pap', 'papiamento', 'papiamentu'],
+  sardinian: ['sc', 'srd', 'sardinian', 'sardu'],
+  sino_tibetan: ['sit', 'sino tibetan', 'sino tibetan languages'],
   quechua: ['qu', 'que', 'quechua', 'quichua', 'runasimi'],
   romanian: ['ro', 'rum', 'ron', 'rou', 'romanian', 'romania', 'romana',
              'mol', 'moldovan', 'moldavia', 'md', 'mda', 'moldova',
@@ -275,7 +304,7 @@ const LANG_FAMILIES = {
   sami: ['se', 'sme', 'sami', 'saami', 'sapmi', 'samic'],
   sanskrit: ['sa', 'san', 'sanskrit', 'samskrta'],
   scots: ['sco', 'scots', 'scottish', 'scotland', 'alba'],
-  serbian: ['scc', 'srp', 'rs', 'serbian', 'serbia', 'srb', 'srpski',
+  serbian: ['sr', 'scc', 'srp', 'rs', 'serbian', 'serbia', 'srb', 'srpski',
             'srbija'],
   shona: ['sn', 'shona', 'chishona'],
   sindhi: ['sd', 'snd', 'sindhi'],
@@ -296,6 +325,7 @@ const LANG_FAMILIES = {
   swiss_german: ['gsw', 'ch', 'che', 'swiss german', 'swiss', 'suisse',
                  'schweiz', 'svizzera', 'helvetia', 'helvetic', 'svizra',
                  'schwyzerduetsch', 'schwyzertuetsch'],
+  tahitian: ['ty', 'tah', 'tahitian', 'reo tahiti'],
   tamil: ['ta', 'tam', 'tamil', 'thamizh'],
   tajik: ['tg', 'tgk', 'tj', 'tajik', 'tajiki', 'tojiki', 'tadjik'],
   tatar: ['tt', 'tat', 'tatar', 'tatarstan'],
@@ -307,7 +337,7 @@ const LANG_FAMILIES = {
   turkish: ['tr', 'tur', 'turkish', 'turkey', 'turkce', 'turk', 'türkçe'],
   turkmen: ['tk', 'tuk', 'tm', 'turkmen', 'turkoman', 'turkmenistan'],
   twi: ['twi', 'akan', 'fante', 'fanti', 'aki', 'aka'],
-  ukrainian: ['ua', 'ukr', 'ukrainian', 'ukraine', 'ukrajinska'],
+  ukrainian: ['uk', 'ua', 'ukr', 'ukrainian', 'ukraine', 'ukrajinska'],
   urdu: ['ur', 'urd', 'urdu'],
   uyghur: ['uig', 'uyghur', 'uighur', 'uigur', 'xinjiang'],
   uzbek: ['uz', 'uzb', 'uzbek', 'uzbekistan', 'ozbek'],
@@ -327,40 +357,45 @@ const LANG_FAMILIES = {
 const COUNTRY_FAMILIES = {
   afghanistan: ['af', 'afg', 'afghanistan', 'afghan'],
   aland: ['ax', 'ala', 'aland', 'åland'],
+  andorra: ['ad', 'andorra', 'andorran'],
   albania: 'albanian',
   algeria: ['dz', 'dza', 'algeria', 'algerie', 'algerien'],
   angola: ['ao', 'ago', 'angola', 'angolan'],
-  anguilla: ['aia', 'anguilla'],
+  anguilla: ['ai', 'aia', 'anguilla'],
   antigua: ['ag', 'atg', 'antigua', 'antigua and barbuda', 'barbuda'],
   argentina: ['ar', 'arg', 'argentina', 'argentinian', 'argentine'],
   armenia: 'armenian',
+  american_samoa: ['as', 'asm', 'american samoa', 'samoa americana'],
+  azerbaijan: 'azerbaijani',
   aruba: ['aw', 'abw', 'aruba', 'aruban'],
   australia: ['au', 'aus', 'australia', 'australian', 'aussie', 'oz'],
   austria: ['at', 'aut', 'austria', 'austrian', 'osterreich', 'österreich'],
   antarctica: ['aq', 'ata', 'antarctica', 'south pole'],
-  bahamas: ['bhs', 'bahamas', 'bahamian'],
+  bahamas: ['bs', 'bhs', 'bahamas', 'bahamian'],
   bahrain: ['bh', 'bhr', 'bahrain', 'bahraini', 'bahrein'],
   bangladesh: ['bd', 'bgd', 'bangladesh', 'bangladeshi', 'dhaka'],
-  barbados: ['brb', 'barbados', 'barbadian', 'bajan'],
+  barbados: ['bb', 'brb', 'barbados', 'barbadian', 'bajan'],
   belarus: ['by', 'blr', 'belarus', 'belorussia', 'belorussian'],
-  belgium: ['belgium', 'belgian', 'belge', 'belgique', 'belgie', 'belgië',
+  belgium: ['be', 'belgium', 'belgian', 'belge', 'belgique', 'belgie', 'belgië',
             'flanders', 'flandern', 'vlaanderen', 'wallonie', 'wallonia'],
   belize: ['bz', 'blz', 'belize', 'belizian', 'british honduras'],
   benin: ['bj', 'benin', 'beninese', 'dahomey'],
-  bermuda: ['bmu', 'bermuda', 'bermudian'],
+  bermuda: ['bm', 'bmu', 'bermuda', 'bermudian'],
   bhutan: ['bt', 'btn', 'bhutan', 'bhutanese', 'druk'],
   bolivia: ['bo', 'bol', 'bolivia', 'bolivian'],
   bonaire: ['bq', 'bes', 'bonaire', 'caribbean netherlands',
             'sint eustatius', 'saba island'],
   botswana: ['bw', 'bwa', 'botswana', 'botswanan', 'bechuanaland'],
+  bosnia_and_herzegovina: 'bosnian',
   brazil: 'portuguese',
-  brunei: ['brn', 'brunei', 'bruneian'],
+  brunei: ['bn', 'brn', 'brunei', 'bruneian'],
   bulgaria: 'bulgarian',
   burkina_faso: ['bf', 'bfa', 'burkina', 'burkina faso', 'upper volta'],
   burundi: 'kinyarwanda',
   cambodia: 'khmer',
   cameroon: ['cm', 'cmr', 'cameroon', 'cameroonian', 'kamerun'],
-  canada: ['can', 'canada', 'canadian', 'canadien', 'kanada'],
+  canada: ['ca', 'can', 'canada', 'canadian', 'canadien', 'kanada'],
+  central_african_republic: ['cf', 'caf', 'central african republic', 'car'],
   cape_verde: ['cv', 'cpv', 'cape verde', 'cabo verde', 'cap vert'],
   cayman_islands: ['cayman', 'cayman islands'],
   chad: ['td', 'tcd', 'chad', 'tchad', 'chadian'],
@@ -382,7 +417,7 @@ const COUNTRY_FAMILIES = {
   denmark: 'danish',
   djibouti: ['dji', 'djibouti', 'djiboutian'],
   dominica: ['dm', 'dma', 'dominica'],
-  dominican_republic: ['dom', 'dominican republic', 'dominican',
+  dominican_republic: ['do', 'dom', 'dominican republic', 'dominican',
                        'santo domingo'],
   ecuador: ['ec', 'ecu', 'ecuador', 'ecuadorian', 'equateur'],
   egypt: ['eg', 'egy', 'egypt', 'egyptian', 'eygpt', 'misr'],
@@ -397,6 +432,7 @@ const COUNTRY_FAMILIES = {
   falkland_islands: ['fk', 'flk', 'falkland', 'falklands', 'malvinas'],
   fiji: ['fj', 'fji', 'fiji', 'fijian', 'viti'],
   finland: 'finnish',
+  faroe_islands: 'faroese',
   france: 'french',
   french_guiana: ['gf', 'guf', 'french guiana', 'guyane', 'guiana'],
   french_polynesia: ['pf', 'pyf', 'french polynesia', 'tahiti', 'tahitian',
@@ -408,11 +444,11 @@ const COUNTRY_FAMILIES = {
   ghana: ['gh', 'gha', 'ghana', 'ghanaian', 'accra'],
   gibraltar: ['gi', 'gib', 'gibraltar', 'gibraltarian', 'llanito'],
   greece: 'greek',
-  greenland: ['kl', 'grl', 'greenland', 'greenlandic', 'kalaallit'],
-  grenada: ['grd', 'grenada', 'grenadian'],
+  greenland: 'kalaallisut',
+  grenada: ['gd', 'grd', 'grenada', 'grenadian'],
   guadeloupe: ['gp', 'glp', 'guadeloupe'],
   guam: ['gu', 'gum', 'guam', 'guamanian', 'chamorro'],
-  guatemala: ['gtm', 'guatemala', 'guatemalan', 'chapin'],
+  guatemala: ['gt', 'gtm', 'guatemala', 'guatemalan', 'chapin'],
   guernsey: ['gg', 'ggy', 'guernsey', 'channel islands'],
   guinea: ['gn', 'gin', 'guinea', 'guinean', 'guinee'],
   guinea_bissau: ['gw', 'gnb', 'guinea bissau', 'bissau',
@@ -427,8 +463,10 @@ const COUNTRY_FAMILIES = {
   iran: 'persian',
   iraq: ['iq', 'irq', 'iraq', 'iraqi', 'mesopotamia'],
   ireland: 'irish',
-  isle_of_man: ['imn', 'isle of man', 'mann', 'ellan vannin'],
+  isle_of_man: ['im', 'imn', 'isle of man', 'mann', 'ellan vannin'],
   israel: 'hebrew',
+  british_indian_ocean_territory: ['io', 'iot', 'british indian ocean territory', 'chagos islands'],
+  iceland: 'icelandic',
   italy: 'italian',
   ivory_coast: ['ci', 'civ', 'ivory coast', 'cote divoire', 'côte divoire',
                 'cote ivoire', 'ivoire'],
@@ -525,7 +563,7 @@ const COUNTRY_FAMILIES = {
   spain: 'spanish',
   sri_lanka: ['lk', 'lka', 'sri lanka', 'ceylon', 'serendib'],
   sudan: ['sd', 'sud', 'sudan', 'sudanese', 'nubia'],
-  suriname: ['suriname', 'surinam', 'surinamese', 'dutch guiana'],
+  suriname: ['sr', 'suriname', 'surinam', 'surinamese', 'dutch guiana'],
   svalbard: ['sj', 'sjm', 'svalbard', 'jan mayen', 'spitsbergen'],
   swaziland: 'swati',
   sweden: 'swedish',
@@ -554,8 +592,18 @@ const COUNTRY_FAMILIES = {
                   'u s a', 'stateside', 'yankee', 'yankees', 'murica'],
   uruguay: ['uy', 'ury', 'uruguay', 'uruguayan'],
   uzbekistan: 'uzbek',
+  saint_helena_ascension_tristan_da_cunha: ['sh', 'shn', 'saint helena', 'ascension', 'tristan da cunha'],
+  saint_kitts_and_nevis: ['kn', 'kna', 'saint kitts and nevis', 'saint kitts', 'nevis'],
+  saint_lucia: ['lc', 'lca', 'saint lucia', 'st lucia'],
+  saint_pierre_and_miquelon: ['pm', 'spm', 'saint pierre and miquelon', 'saint pierre', 'miquelon'],
+  saint_vincent_and_the_grenadines: ['vc', 'vct', 'saint vincent and the grenadines', 'saint vincent', 'the grenadines'],
+  san_marino: ['sm', 'smr', 'san marino', 'sanmarino'],
+  sao_tome_and_principe: ['st', 'stp', 'sao tome and principe', 'sao tome', 'principe'],
+  united_states_minor_outlying_islands: ['um', 'umi', 'united states minor outlying islands', 'us minor outlying islands'],
+  british_virgin_islands: ['vg', 'vgb', 'british virgin islands', 'british virgin-islands'],
+  mayotte: ['yt', 'myt', 'mayotte'],
   vanuatu: ['vu', 'vut', 'vanuatu', 'ni vanuatu', 'new hebrides'],
-  vatican: ['vat', 'vatican', 'holy see', 'papal state'],
+  vatican: ['va', 'vat', 'vatican', 'holy see', 'papal state'],
   venezuela: ['ve', 'ven', 'venezuela', 'venezuelan', 'venezolano'],
   vietnam: 'vietnamese',
   virgin_islands: ['vi', 'vir', 'virgin islands', 'st thomas', 'st croix'],
@@ -592,12 +640,13 @@ function decadeToken(t) {
       : `${y}s`;
   }
 
-  m = t.match(/^(\d{2})(s|er)?$/);                // 80, 80s, 80er, 00s, 70
+  m = t.match(/^(\d{2})(s|er)?$/);                // 80, 80s, 80er, 00s, 20s
   if (m) {
-    // 00s/10s/20s are understood as 2000s/2010s/2020s, 30s–99s as 1930s–1990s
+    // This corpus uses 00s = 2000s, 10s = 2010s, and 20s = 1920s;
+    // 30s–90s map to their twentieth-century decades. Full 2020s is explicit.
     const yy = parseInt(m[1], 10);
-    const base = yy <= 29 ? 2000 : 1900;
-    return `${base + yy}s`;
+    const year = yy === 0 ? 2000 : yy === 10 ? 2010 : 1900 + yy;
+    return `${year}s`;
   }
 
   return null;
@@ -643,12 +692,34 @@ function normalizeParts(filename) {
 
   let tokens = name.split(' ').filter(Boolean);
 
-  // Slug detection BEFORE any token stripping: "lang_de", "loca_mg",
-  // also "local_de" — but only the plain 2-token "prefix code" form, so
-  // descriptive names like "local news" never become a slug.
+  // Some source lists duplicate a complete decade token without a separator
+  // (for example 80s80s). Collapse only recognized decade repetitions; do not
+  // apply generic repeated-half folding to real words such as berber/chachacha.
+  if (tokens.length === 1) {
+    const repeated = tokens[0].match(/^(.+)\1$/);
+    if (repeated && decadeToken(repeated[1])) tokens[0] = repeated[1];
+  }
+
+  // Italian decade labels such as anni_80 / anni_90 are the same decade
+  // playlists as 80s / 90s, not separate names.
+  if (tokens.length === 2 && ['anni', 'anos', 'annees'].includes(tokens[0])) {
+    const decade = decadeToken(tokens[1]);
+    if (decade) tokens = [decade];
+  }
+
+  // Slug detection BEFORE any token stripping. The explicit "lang" /
+  // "language" / "loca" prefixes may carry a multi-word alias, e.g.
+  // loca_united_states. "local" is less specific and only accepts a
+  // one-token code so ordinary names such as local_news remain playlists.
   let slug = null;
-  if (tokens.length === 2 && SLUG_PREFIXES[tokens[0]]) {
-    slug = { kind: SLUG_PREFIXES[tokens[0]], code: tokens[1] };
+  if (tokens.length >= 2 && ['lang', 'language', 'loca'].includes(tokens[0])) {
+    slug = {
+      kind: SLUG_PREFIXES[tokens[0]],
+      code: tokens.slice(1).join(' '),
+      prefix: tokens[0]
+    };
+  } else if (tokens.length === 2 && tokens[0] === 'local') {
+    slug = { kind: 'loca', code: tokens[1], prefix: 'local' };
   }
 
   // Strip filler words from the end, and leading articles / "lang" codes.
@@ -711,6 +782,13 @@ function buildAliasIndexes() {
 }
 
 const { langIndex, countryIndex } = buildAliasIndexes();
+// ISO country codes that share a spelling with a language code, but belong to
+// the existing country/language family for explicit loca_* resolution.
+countryIndex.set('am', 'armenian');
+countryIndex.set('gl', 'kalaallisut');
+countryIndex.set('grl', 'kalaallisut');
+countryIndex.set('greenland', 'kalaallisut');
+countryIndex.set('kalaallit', 'kalaallisut');
 
 /**
  * The slug families a playlist belongs to, from its normalized name:
@@ -718,9 +796,9 @@ const { langIndex, countryIndex } = buildAliasIndexes();
  *     (prefix disambiguates, so lang_bel ≠ lang_ben and lang_sd = Sindhi
  *     even though bare "sd" is blocklisted);
  *   - "loca_xx" / "local_xx" resolve through the country index;
- *   - a bare single-token name resolves through either index, unless the
- *     token is on BARE_CODE_BLOCKLIST (word/brand collisions like "tv",
- *     "yt", "dj", "am", "ca", "la" …);
+ *   - a bare single-token name resolves through either index; 1–2 letter
+ *     names must resolve unambiguously, otherwise they are ignored;
+ *   - unknown lang_ / loca_ slugs are ignored instead of becoming playlists;
  *   - multi-word names only match multi-word aliases ("united kingdom").
  */
 function slugIdentities(item) {
@@ -735,6 +813,22 @@ function slugIdentities(item) {
 
   if (item.tokens.length === 1) {
     const t = item.tokens[0];
+
+    // One- and two-letter filenames are treated as codes, not ordinary
+    // playlist names. Keep them only when the code is known and unambiguous.
+    // The blocklist handles short strings that are also common words/brands.
+    if (t.length <= 2) {
+      if (BARE_CODE_BLOCKLIST.has(t)) return ids;
+
+      const langFam = langIndex.get(t);
+      const countryFam = countryIndex.get(t);
+      if (langFam && countryFam && langFam !== countryFam) return ids;
+
+      const fam = langFam || countryFam;
+      if (fam) ids.add(fam);
+      return ids;
+    }
+
     if (!BARE_CODE_BLOCKLIST.has(t)) {
       const fam = langIndex.get(t) || countryIndex.get(t);
       if (fam) ids.add(fam);
@@ -864,6 +958,11 @@ function weakMatch(member, cand) {
   const tb = cand.tokenSet;
   if (ta.size === 0 || tb.size === 0) return false;
 
+  // A bare 1–2 character token is a code, not a generic word anchor.
+  // Code relationships are handled only by Phase 0's explicit slug-family
+  // mapping; this prevents lang_ar (Arabic) from joining loca_ar (Argentina).
+  if ([...ta].every(token => token.length <= 2)) return false;
+
   let inter = 0;
   for (const t of ta) if (tb.has(t)) inter++;
 
@@ -894,7 +993,9 @@ const DEDUP_IGNORE_QUERY = false;
  * The ORIGINAL link text is always what gets written to the output.
  */
 function canonicalStreamUrl(url) {
-  const u = url.trim();
+  let u = url.trim();
+  // Protocol-relative links are equivalent to http/https when schemes are ignored.
+  if (u.startsWith('//')) u = `http:${u}`;
   const m = u.match(/^([a-z][a-z0-9+.\-]*):\/\/([^/?#]*)([^?#]*)(\?[^#]*)?(#.*)?$/i);
   if (!m) return u.replace(/#.*$/, '').replace(/\/+$/, '');
 
@@ -903,9 +1004,12 @@ function canonicalStreamUrl(url) {
   const pathPart = (m[3] || '').replace(/\/+$/, '');
   const query = DEDUP_IGNORE_QUERY ? '' : (m[4] || '');
 
-  if (DEDUP_IGNORE_SCHEME && scheme === 'https') scheme = 'http';
+  // Drop the default port before optionally equating http and https.
   if (scheme === 'http' && host.endsWith(':80')) host = host.slice(0, -3);
   if (scheme === 'https' && host.endsWith(':443')) host = host.slice(0, -4);
+  if (DEDUP_IGNORE_SCHEME && (scheme === 'http' || scheme === 'https')) {
+    scheme = 'http';
+  }
 
   return `${scheme}://${host}${pathPart}${query}`;
 }
@@ -967,6 +1071,39 @@ function isUrlLine(line) {
   return /^(https?|rtsp|rtmp|mms|udp|file):\/\//i.test(t) || t.startsWith('//');
 }
 
+/** Recursively collect playlists, excluding the output directory. */
+function collectPlaylistFiles(inputDir, outputDir) {
+  const files = [];
+  const outputPath = path.resolve(outputDir);
+
+  function visit(dir) {
+    let entries;
+    try {
+      entries = fs.readdirSync(dir, { withFileTypes: true });
+    } catch (err) {
+      console.warn(`  Warning: could not read directory ${dir}: ${err.message}`);
+      return;
+    }
+
+    for (const entry of entries) {
+      const fullPath = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        if (path.resolve(fullPath) === outputPath) continue;
+        if (entry.name === '.git' || entry.name === 'node_modules') continue;
+        visit(fullPath);
+      } else if (entry.isFile() && /\.m3u8?$/i.test(entry.name)) {
+        files.push(fullPath);
+      }
+    }
+  }
+
+  visit(inputDir);
+  return files.sort((a, b) =>
+    path.relative(inputDir, a).localeCompare(path.relative(inputDir, b), undefined,
+      { sensitivity: 'base' })
+  );
+}
+
 /**
  * Parse one m3u into entries that KEEP their metadata:
  *   { extinf:  full "#EXTINF:-1 tvg-id=… ,Title" line (or null),
@@ -1017,7 +1154,7 @@ function parseM3u(filePath) {
 }
 
 // ---------------------------------------------------------------------------
-// Choose the group name: the BIGGEST input file wins
+// Choose the group name: prefer the clean canonical label
 // ---------------------------------------------------------------------------
 
 function cleanBaseName(filename) {
@@ -1025,6 +1162,19 @@ function cleanBaseName(filename) {
     .replace(/[_\-\.\+]+/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
+}
+
+function normalizedBaseLabel(filename) {
+  return stripAccents(path.basename(filename, path.extname(filename)))
+    .toLowerCase()
+    .replace(/[_\-\.\+]+/g, ' ')
+    .replace(/[^a-z0-9\s]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function isBareShortCodeFilename(filename) {
+  return /^[a-z]{1,2}$/.test(normalizedBaseLabel(filename));
 }
 
 /** Tie-breaker score for files of (near) equal size */
@@ -1040,22 +1190,61 @@ function cleanlinessScore(clean) {
   return score;
 }
 
+/** Penalty for a non-canonical spelling/descriptor when choosing the label. */
+function nameVariantPenalty(clean, item) {
+  let penalty = item.attachedDescriptor ? 40 : 0;
+  const compactName = stripAccents(clean.toLowerCase()).replace(/[^a-z0-9]/g, '');
+  if (item.norm === '1920s' && compactName !== '1920s') penalty += 50;
+  const tokens = stripAccents(clean.toLowerCase())
+    .replace(/[^a-z0-9]+/g, ' ').trim().split(/\s+/).filter(Boolean);
+  for (const token of tokens) {
+    if (TOKEN_SYNONYMS[token] && TOKEN_SYNONYMS[token] !== token) penalty += 30;
+  }
+  const compact = clean.toLowerCase().replace(/[^a-z0-9]/g, '');
+  const repeated = compact.match(/^(.+)\1$/);
+  if (repeated && decadeToken(repeated[1])) penalty += 100;
+  return penalty;
+}
+
 /**
- * Pick the name from the largest file (byte size), breaking ties by
- * station count, cleanliness, and finally a stable comparison.
+ * Prefer a standalone/canonical label over a joined descriptor or spelling
+ * variant. Content is merged regardless of which source supplies the name,
+ * so the cleanest label is more useful than simply choosing the biggest file.
+ * Station count, file size, and stable comparison break remaining ties.
  */
 function chooseBestName(cluster) {
-  const ranked = cluster.map(item => {
+  const descriptive = cluster.filter(item => {
+    const base = path.basename(item.file, path.extname(item.file)).toLowerCase();
+    const shortBareCode = isBareShortCodeFilename(item.file);
+    return !item.slug && !shortBareCode && !/^loca[_-]/i.test(base) && !/^lang(?:uage)?[_-]/i.test(base);
+  });
+  const candidates = descriptive.length ? descriptive : cluster;
+
+  // If a group consists solely of recognized slug/code filenames, use the
+  // resolved family name rather than emitting an opaque code such as "loca_us".
+  if (!descriptive.length) {
+    const families = new Set();
+    for (const item of cluster) for (const family of (item.slugIds || [])) families.add(family);
+    if (families.size === 1) {
+      return { name: [...families][0], from: cluster[0].file, size: cluster[0].size };
+    }
+  }
+
+  const ranked = candidates.map(item => {
     const clean = cleanBaseName(item.file);
-    return { item, clean, size: item.size, entries: item.entries.length };
+    return {
+      item, clean, size: item.size, entries: item.entries.length,
+      penalty: nameVariantPenalty(clean, item)
+    };
   });
 
   ranked.sort((a, b) =>
-    b.size - a.size ||                                   // 1. biggest file
-    b.entries - a.entries ||                             // 2. most stations
-    cleanlinessScore(b.clean) - cleanlinessScore(a.clean) || // 3. cleaner
-    a.clean.length - b.clean.length ||                   // 4. shorter
-    a.clean.localeCompare(b.clean)                       // 5. stable
+    a.penalty - b.penalty ||                             // 1. canonical spelling
+    cleanlinessScore(b.clean) - cleanlinessScore(a.clean) || // 2. cleaner label
+    a.clean.length - b.clean.length ||                   // 3. shorter label
+    b.entries - a.entries ||                             // 4. most stations
+    b.size - a.size ||                                   // 5. biggest source
+    a.clean.localeCompare(b.clean)                       // 6. stable
   );
 
   const winner = ranked[0];
@@ -1072,6 +1261,45 @@ function chooseBestName(cluster) {
 
 function formatSize(n) {
   return n >= 1024 ? `${(n / 1024).toFixed(1)} KB` : `${n} B`;
+}
+
+/**
+ * Fold a joined-on generic descriptor onto an existing base playlist name.
+ * Examples: jazzradio → jazz, newsradio → news, lovesongs → love.
+ * This is deliberately conditional: the stripped base must itself exist as
+ * a playlist in the input corpus, and must be at least four characters long.
+ * Genre compounds such as afropop, punkrock, and rockabilly are not touched.
+ */
+function applyAttachedDescriptorAliases(items) {
+  const knownNames = new Set(
+    items.map(item => item.norm.replace(/\s+/g, ''))
+  );
+  const descriptors = [
+    'stations', 'station', 'playlist', 'classics', 'classic', 'oldies',
+    'radio', 'music', 'musique', 'muzik', 'muziek', 'muzika', 'musica',
+    'songs', 'song', 'hits', 'mix'
+  ];
+
+  for (const item of items) {
+    if (!item.norm || item.tokens.length !== 1) continue;
+    const compact = item.norm.replace(/\s+/g, '');
+
+    for (const suffix of descriptors) {
+      if (!compact.endsWith(suffix)) continue;
+      const stem = compact.slice(0, -suffix.length);
+      if (stem.length < 4) continue;
+
+      const base = normalizeParts(`${stem}.m3u`);
+      if (!knownNames.has(base.norm.replace(/\s+/g, ''))) continue;
+
+      item.norm = base.norm;
+      item.rawStripped = base.rawStripped;
+      item.tokens = base.tokens;
+      item.slug = base.slug;
+      item.attachedDescriptor = suffix;
+      break;
+    }
+  }
 }
 
 /** Serialize one deduped entry back to playlist lines */
@@ -1106,10 +1334,13 @@ function main() {
     process.exit(1);
   }
 
-  const files = fs.readdirSync(inputDir)
-    .filter(f => /\.m3u8?$/i.test(f))
-    .sort()
-    .map(f => path.join(inputDir, f));
+  if (path.resolve(inputDir) === path.resolve(outputDir)) {
+    console.error('Error: output-dir must be different from input-dir.');
+    process.exit(1);
+  }
+
+  const files = collectPlaylistFiles(inputDir, outputDir);
+  const sourceFilesScanned = files.length;
 
   if (files.length === 0) {
     console.error('No .m3u / .m3u8 files found.');
@@ -1138,12 +1369,43 @@ function main() {
     return item;
   });
 
+  // Joined generic descriptors (radio/music/hits/etc.) only fold onto a
+  // base when that exact base playlist also exists in the source corpus.
+  applyAttachedDescriptorAliases(items);
+
   // Precompute comparison data
   for (const it of items) {
     it.stripped = it.norm.replace(/\s+/g, '');
     it.tokenSet = new Set(it.tokens);
     it.bigrams = bigramSetOfTokens(it.tokens);
     it.slugIds = slugIdentities(it);
+  }
+
+  // Explicit lang_*/loca_* slugs and bare 1–2 letter names are code files.
+  // Do not emit a standalone playlist when their meaning is unknown or
+  // ambiguous; recognized codes are kept and joined to their family globally,
+  // even when the matching files live in different subdirectories.
+  const skippedSlugFiles = [];
+  const acceptedItems = [];
+  for (const item of items) {
+    const rawBaseName = path.basename(item.file, path.extname(item.file));
+    const hasExplicitSlugPrefix = /^(?:lang|loca)[_-]/i.test(rawBaseName);
+    const isExplicitSlug = hasExplicitSlugPrefix || Boolean(item.slug && !['local', 'language'].includes(item.slug.prefix));
+    const isShortBareCode = !hasExplicitSlugPrefix && !item.slug &&
+      isBareShortCodeFilename(item.file);
+    if ((isExplicitSlug || isShortBareCode) && item.slugIds.size === 0) {
+      skippedSlugFiles.push(item.file);
+      continue;
+    }
+    acceptedItems.push(item);
+  }
+  items.length = 0;
+  items.push(...acceptedItems);
+
+  if (skippedSlugFiles.length) {
+    console.log(`Ignored ${skippedSlugFiles.length} unknown/ambiguous slug or 1–2 letter file(s):`);
+    for (const file of skippedSlugFiles) console.log(`  - ${path.relative(inputDir, file)}`);
+    console.log('');
   }
 
   // --- union-find ----------------------------------------------------------
@@ -1262,31 +1524,38 @@ function main() {
     clusters.push(cluster);
   }
 
-  // --- Write one merged playlist per group ---------------------------------
+  // --- Merge each filename group; deduplication stays within that group ---
+
+  const totalSourceEntries = items.reduce((sum, item) => sum + item.entries.length, 0);
+  let mergedCount = 0;
+  let singletonCount = 0;
+  let totalEntriesOut = 0;
+  let duplicatesDropped = 0;
 
   fs.mkdirSync(outputDir, { recursive: true });
 
-  // Remove stale results from a previous run so reruns are idempotent
-  // (never touches the input directory itself)
-  if (path.resolve(outputDir) !== path.resolve(inputDir)) {
-    for (const f of fs.readdirSync(outputDir)) {
-      if (/\.m3u8?$/i.test(f)) {
-        try { fs.unlinkSync(path.join(outputDir, f)); } catch { /* ignore */ }
-      }
+  // Remove stale playlist outputs from a previous run. The input folder and
+  // its subfolders are never cleaned or modified.
+  for (const f of fs.readdirSync(outputDir)) {
+    if (/\.m3u8?$/i.test(f)) {
+      try { fs.unlinkSync(path.join(outputDir, f)); } catch { /* ignore */ }
     }
   }
 
-  let mergedCount = 0;
-  let singletonCount = 0;
-  let totalEntriesIn = 0;
-  let totalEntriesOut = 0;
-  let mergeDups = 0;
   const usedNames = new Set();
+  const expectedFiles = new Map();
 
   for (const cluster of clusters) {
     const best = chooseBestName(cluster);
+    const allEntries = [];
+    for (const item of cluster) allEntries.push(...item.entries);
 
-    // keep output names unique
+    // This is the only stream deduplication step. It applies to this output
+    // playlist alone; other filename groups may keep the same stream URL.
+    const { kept, duplicates } = dedupEntries(allEntries);
+    duplicatesDropped += duplicates;
+    totalEntriesOut += kept.length;
+
     let outName = best.name;
     if (usedNames.has(outName)) {
       let k = 2;
@@ -1294,65 +1563,62 @@ function main() {
       outName = `${outName}-${k}`;
     }
     usedNames.add(outName);
+
     const outPath = path.join(outputDir, `${outName}.m3u`);
-
-    // Collect all entries from every file in the cluster and dedup them by
-    // stream link, keeping the entry with the richest metadata
-    const allEntries = [];
-    for (const { entries } of cluster) {
-      for (const e of entries) allEntries.push(e);
-      totalEntriesIn += entries.length;
-    }
-    const { kept, duplicates } = dedupEntries(allEntries);
-    mergeDups += duplicates;
-    totalEntriesOut += kept.length;
-
     writePlaylist(outPath, kept);
+    expectedFiles.set(`${outName}.m3u`, kept.length);
 
-    const originalNames = cluster.map(c => path.basename(c.file));
+    const originalNames = cluster.map(item => path.basename(item.file));
     if (cluster.length > 1) {
       mergedCount++;
-      const fams = new Set();
-      for (const c of cluster) for (const f of c.slugIds) fams.add(f);
       console.log(`✓ Merged ${cluster.length} playlists → ${outName}.m3u`);
-      console.log(`    named after: ${path.basename(best.from)} (${formatSize(best.size)})`);
-      console.log(`    from: ${originalNames.join(', ')}`);
-      if (fams.size) console.log(`    slug families: ${[...fams].join(', ')}`);
+      console.log(`    named after: ${path.relative(inputDir, best.from)} (${formatSize(best.size)})`);
+      console.log(`    from: ${cluster.map(item => path.relative(inputDir, item.file)).join(', ')}`);
       console.log(`    stations: ${kept.length}` +
-        (duplicates ? ` (duplicate streams dropped: ${duplicates})` : '') + '\n');
+        (duplicates ? ` (within-playlist duplicates dropped: ${duplicates})` : '') + '\n');
     } else {
       singletonCount++;
-      if (duplicates) {
-        console.log(`✓ ${outName}.m3u: self-dedup removed ${duplicates} duplicate stream(s)\n`);
-      }
+      console.log(`✓ ${outName}.m3u: ${kept.length} stations` +
+        (duplicates ? ` (within-playlist duplicates dropped: ${duplicates})` : ''));
     }
   }
 
-  // --- Final per-file dedup pass --------------------------------------------
-  // Everything is combined now; re-read every written playlist and remove
-  // any remaining duplicate stream links (metadata-richest entry wins).
-  // The merge step above already dedups within each group, so this usually
-  // finds nothing – it guarantees the promise, also for hand-edited files.
-  let finalPassDups = 0;
-  for (const f of fs.readdirSync(outputDir)) {
-    if (!/\.m3u8?$/i.test(f)) continue;
-    const outPath = path.join(outputDir, f);
-    const { kept, duplicates } = dedupEntries(parseM3u(outPath));
-    if (duplicates > 0) {
-      finalPassDups += duplicates;
-      writePlaylist(outPath, kept);
-      console.log(`✓ dedup pass: ${f}: removed ${duplicates} duplicate stream(s)`);
+  // Verify each output independently. Do NOT share a Set between files:
+  // repeated streams across different playlists are intentional and valid.
+  let outputDuplicateCheck = 0;
+  for (const [fileName, expectedCount] of expectedFiles) {
+    const entries = parseM3u(path.join(outputDir, fileName));
+    const fileKeys = new Set();
+    let fileDuplicates = 0;
+
+    for (const rec of entries) {
+      const key = canonicalStreamUrl(rec.url);
+      if (fileKeys.has(key)) fileDuplicates++;
+      else fileKeys.add(key);
+    }
+
+    outputDuplicateCheck += fileDuplicates;
+    if (fileDuplicates || entries.length !== expectedCount) {
+      throw new Error(
+        `Output verification failed for ${fileName}: ` +
+        `${fileDuplicates} duplicate references; ${entries.length}/${expectedCount} entries found.`
+      );
     }
   }
 
   console.log('────────────────────────────────────────');
-  console.log(`Groups that were merged  : ${mergedCount}`);
-  console.log(`Left as singletons       : ${singletonCount}`);
-  console.log(`Total output playlists   : ${clusters.length}`);
-  console.log(`Streams in               : ${totalEntriesIn}`);
-  console.log(`Streams out (unique)     : ${totalEntriesOut}`);
-  console.log(`Duplicates dropped       : ${mergeDups}` +
-    (finalPassDups ? ` (+${finalPassDups} in final pass)` : ''));
+  console.log(`Source files discovered  : ${sourceFilesScanned}`);
+  console.log(`Unknown/ambiguous codes skipped: ${skippedSlugFiles.length}`);
+  console.log(`Playlists retained       : ${items.length}`);
+  console.log(`Filename groups formed   : ${clusters.length}`);
+  console.log(`Groups merged            : ${mergedCount}`);
+  console.log(`Groups left as singletons: ${singletonCount}`);
+  console.log(`Output playlists         : ${expectedFiles.size}`);
+  console.log(`Stream references in     : ${totalSourceEntries}`);
+  console.log(`Stream references out    : ${totalEntriesOut}`);
+  console.log(`Within-playlist duplicates removed: ${duplicatesDropped}`);
+  console.log(`Within-playlist duplicates found  : ${outputDuplicateCheck}`);
+  console.log(`Cross-playlist repeats  : allowed`);
   console.log(`Output directory         : ${outputDir}`);
   console.log(`Elapsed                  : ${((Date.now() - t0) / 1000).toFixed(1)}s`);
   console.log('────────────────────────────────────────');

@@ -3193,6 +3193,8 @@ http://www.streamcontrol.net:14000/live
 http://www.streamcontrol.net:14000/stream/1/
 #EXTINF:-1,Golfbreker Radio
 https://stream.golfbreker.nl/
+#EXTINF:-1,goLOUNGE - 128 - Romania - funky - jazzy - lounge
+https://radio.musorok.org/listen/jazzy/jazzy.mp3
 #EXTINF:-1,Good Fellas Music Station
 http://onair7.xdevel.com:7322/stream/
 #EXTINF:-1,Good For The Soul
@@ -3867,8 +3869,6 @@ http://jazz-wr03.ice.infomaniak.ch/jazz-wr03-128.mp3
 http://jzr-wr99.ice.infomaniak.ch/jzr-wr99.mp3
 #EXTINF:-1,Jazz Radio - Nouveautés Soul
 https://jzr-wr19.ice.infomaniak.ch/jzr-wr19-128.mp3
-#EXTINF:-1,JAZZ RADIO - Only Woman
-http://jazz-wr16.ice.infomaniak.ch/jazz-wr16-128.mp3
 #EXTINF:-1,Jazz Radio - Orleans
 https://jazz-wr03.ice.infomaniak.ch/jazz-wr03-64.aac?i=55878
 #EXTINF:-1,Jazz Radio - Saxo Jazz
@@ -4143,6 +4143,8 @@ http://groovefm.stream.laut.fm/groovefm?t302=2026-10-28_14-19-17&uuid=91fbc8c6-d
 http://listen.mrg.fm:8040/stream?n=d8107e110fbecd16aa2f
 #EXTINF:-1,JazzRadio MRGfm
 http://62.149.196.16:8040/listen.mp4
+#EXTINF:-1,JazzRadio Only Women {powered by Infomaniak.net}
+https://jazz-wr16.ice.infomaniak.ch/jazz-wr16-128.mp3
 #EXTINF:-1,Jazzradio Schwarzenstein
 http://fluxfm.streamabc.net/flx-jazzradio-aacplus-64-1366806?sABC=6nr20q3n%230%2322oq27o465s159ps1277997r5n759777%23gharva&aw_0_1st.playerid=tunein&amsparams=playerid:tunein;skey:1793199418
 #EXTINF:-1,Jazzradio Schwarzenstein
@@ -4235,8 +4237,6 @@ https://ais-sa3.cdnstream1.com/2558_128.mp3
 https://radio.musorok.org/listen/jazzycool/jazzycool.mp3
 #EXTINF:-1,Jazzy Groove - 192 - Hungary - groove - smooth jazz
 https://radio.musorok.org/listen/jazzygroove/jazzygroove.mp3
-#EXTINF:-1,Jazzy Rádió
-https://radio.musorok.org/listen/jazzy/jazzy.mp3
 #EXTINF:-1,Jazzy Soul - 192 - Hungary - jazz - smooth jazz - soul
 https://radio.musorok.org/listen/jazzysoul/jazzysoul.mp3
 #EXTINF:-1,JazzySoul Radio

@@ -1525,8 +1525,6 @@ http://radio.itelects.com:8002/
 http://3.231.50.144/goodkarma-weflammp3-ibc2?session-id=5a5031fcb0cdf3b334b4166cd5fd377c&source=tunein
 #EXTINF:-1,77 FM 95.8 radio
 https://str0.creacast.com/oxy-meaux
-#EXTINF:-1,77 WABC
-https://17563.live.streamtheworld.com:443/WABCAM.mp3
 #EXTINF:-1,77 WABC Radio
 https://17563.live.streamtheworld.com/WABCAM.mp3?dist=onlineradiobox
 #EXTINF:-1,77 WABC Radio
@@ -1707,8 +1705,6 @@ https://18533.live.streamtheworld.com/XHMFMAAC_SC?dist=onlineradiobox
 https://22983.live.streamtheworld.com/XHMFMAAC_SC?dist=onlineradiobox
 #EXTINF:-1,88.9 Radio Light
 https://streamall.alsolnet.com:443/radiolightfm
-#EXTINF:-1,88.9 Radio Light
-https://streamall.alsolnet.com/radiolightfm
 #EXTINF:-1,88.9 WRDL Radio
 https://das-edge62-live365-dal03.cdnstream.com/a12400
 #EXTINF:-1,88.9fm Tamworth
@@ -1991,8 +1987,6 @@ https://14223.live.streamtheworld.com/KCLYFM_SC
 https://ais-sa15.cdnstream1.com/5060_64.aac
 #EXTINF:-1,91.7 Montana Public Radio
 https://playerservices.streamtheworld.com/pls/KUFMFM.pls?DIST=TuneIn&amp;TGT=TuneIn&amp;maxServers=2&amp;gdpr=1&amp;partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc4MTg4NTI1NSwiaXNzIjoidGlzcnYifQ.ldrqUW31XU4LHe41gHUN1wqateG3F7fvGIxJQ6Mi0GE
-#EXTINF:-1,91.7 WUGA
-https://wuga-ice.streamguys1.com:443/live-mp3
 #EXTINF:-1,91.9 CBC Radio One Ottawa
 https://17813.live.streamtheworld.com/CBOFM_CBC.mp3?DIST=TuneIn&amp;TGT=TuneIn&amp;maxServers=2&amp;gdpr=1&amp;partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc4MTkwNDA3NiwiaXNzIjoidGlzcnYifQ.CIk8j5pHSiBzRDNFWzS4wkRTGGmvDGnAIdjLnnXWmzw
 #EXTINF:-1,91.9 CBC Radio One Sudbury
@@ -2885,6 +2879,8 @@ https://abcmedia.akamaized.net/radio/local_sydney/audio/202203/pam-2022-03-28.mp
 https://streaming.abc-cdn.net.au/audio/hls/newsradio.m3u8
 #EXTINF:-1,ABC NewsRadio MP3
 http://streaming.abc-cdn.net.au/audio/ice/newsradio.pls
+#EXTINF:-1,ABC NewsRadio MP3
+https://abc.streamguys1.com/live/newsradio/icecast.audio
 #EXTINF:-1,ABC North and West Radio
 https://streaming.abc-cdn.net.au/audio/hls/localnorthandwest.m3u8
 #EXTINF:-1,ABC North Coast Radio
@@ -12903,8 +12899,6 @@ https://streaming6.locucionar.com:24386/stream
 http://streaming1.locucionar.com:12668/stream/
 #EXTINF:-1,FM America
 https://streamall.alsolnet.com:443/fmamerica
-#EXTINF:-1,FM America
-https://streamall.alsolnet.com/fmamerica
 #EXTINF:-1,FM Anta 96.1
 https://stream.radioinfo.ar/p/8092/stream
 #EXTINF:-1,FM Artika 99.5
@@ -15027,8 +15021,6 @@ https://streamdb8web.securenetsystems.net/v5/KHGTDB
 https://n06a-eu.rcs.revma.com/wevb267khf9uv?rj-ttl=5&rj-tok=AAABf2x-CV4AjJnR93YA7G5G4
 #EXTINF:-1,Hír FM
 https://n34a-eu.rcs.revma.com/wevb267khf9uv?rj-ttl=5&amp;rj-tok=AAABnZd5-KEAvca0veOvcEeJDw
-#EXTINF:-1,Hír FM
-https://stream.rcs.revma.com:443/wevb267khf9uv
 #EXTINF:-1,Hír FM - Eger / Gyöngyös
 https://n23-eu.rcs.revma.com/3zbwnap8b2uvv
 #EXTINF:-1,His Channel
@@ -16415,8 +16407,6 @@ https://a11.asurahosting.com:8540/radio.mp3
 http://jeremylegtlauf.stream.laut.fm/jeremylegtlauf
 #EXTINF:-1,jerichowerland
 http://jerichowerland.stream.laut.fm/jerichowerland
-#EXTINF:-1,Jerusalem FM
-https://radio.streamgates.net:443/stream/101fm
 #EXTINF:-1,Jess FM
 http://95.85.21.223:8000/sid=1
 #EXTINF:-1,JessFM Menen
@@ -24746,8 +24736,6 @@ https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8
 #EXTINF:-1,Observatorio OGDI Guatemala
 https://radio.forensedigital.gt:8000/stream
 #EXTINF:-1,OceaneFM
-http://abc.streamguys1.com/live/newsradio/icecast.audio
-#EXTINF:-1,OceaneFM
 https://stream.rcs.revma.com/4q26yzaf0v3vv
 #EXTINF:-1,Océano FM radio
 http://streamingcwsradio10.com:9336/
@@ -25464,8 +25452,6 @@ https://orf-live.ors-shoutcast.at/ooe-q1a
 #EXTINF:-1,ORF Radio Salzburg
 https://orf-live.ors-shoutcast.at:443/sbg-q1a
 #EXTINF:-1,ORF Radio Salzburg
-https://orf-live.ors-shoutcast.at/sbg-q1a
-#EXTINF:-1,ORF Radio Salzburg
 https://orf-live.ors-shoutcast.at/sbg-q2a?player=radiothek_v1&referer=salzburg.orf.at&userid=1f8aa8a4-aaa7-46a9-abaf-e80e8d615577
 #EXTINF:-1,ORF Radio Slovenci
 https://orf-live.ors-shoutcast.at/slo-q1a
@@ -25481,10 +25467,6 @@ https://orf-live.ors-shoutcast.at/wie-q1a
 http://orf-live.ors-shoutcast.at/wie-q2a
 #EXTINF:-1,ORF Slovenski spored HQ
 http://ors-sn03.ors-shoutcast.at/slo-q2a
-#EXTINF:-1,ORF Tirol HQ
-http://orf-live.ors-shoutcast.at/tir-q2a
-#EXTINF:-1,ORF Wien
-https://orf-live.ors-shoutcast.at:443/wie-q2a
 #EXTINF:-1,Oriat Dono Radio
 https://live.oriatdono.uz/dono/shoutcast
 #EXTINF:-1,Orient Radio
@@ -53228,8 +53210,6 @@ https://29312.live.streamtheworld.com/WOUBFM.mp3
 #EXTINF:-1,WOUB AM – WOUB
 http://18103.live.streamtheworld.com/WOUBAM
 #EXTINF:-1,WOUB FM
-https://26223.live.streamtheworld.com:443/WOUBFM.mp3
-#EXTINF:-1,WOUB FM
 https://26223.live.streamtheworld.com/WOUBFM.mp3?dist=onlineradiobox
 #EXTINF:-1,WOUB FM – WOUB-FM
 http://29312.live.streamtheworld.com/WOUBFM
@@ -54123,8 +54103,6 @@ http://stream.wusb.stonybrook.edu:8080/listen.pls?n=4683522f72afea55323f
 http://stream.wusb.stonybrook.edu:8090/.mp3?n=36d7e1cfd2715c2e3886
 #EXTINF:-1,WUSF NPR
 https://wusf.streamguys1.com/wusf?n=f91877f45ce06895fdc0
-#EXTINF:-1,WUSF Public Media
-https://wusf.streamguys1.com:443/wusf
 #EXTINF:-1,WUSF Public Media radio
 https://wusf.streamguys1.com/wusf
 #EXTINF:-1,WUSF Public Radio 89.7 FM
@@ -54523,8 +54501,6 @@ https://listen.warpradio.com:8005/WYSL
 https://listen.warpradio.com:8005/WYSL?type=http&nocache=773711
 #EXTINF:-1,WYSL 92.1 FM/AM 1040 Radio
 https://listen.warpradio.com:8005/WYSL?type=http&ampnocache=773711
-#EXTINF:-1,WYSO
-https://26223.live.streamtheworld.com:443/WYSOFM.mp3
 #EXTINF:-1,WYSO
 https://26423.live.streamtheworld.com/WYSOFM.mp3
 #EXTINF:-1,WYSO 91.3 FM
@@ -55345,8 +55321,6 @@ http://media.govoritmoskva.ru:8880/ru64.mp3
 https://media.govoritmoskva.ru/rufm.mp3
 #EXTINF:-1,Говорит Севастополь
 https://sevfm.ru:9006/govsev
-#EXTINF:-1,Голос Бирмы
-https://listen4.myradio24.com:443/39982
 #EXTINF:-1,Голос надії Radio
 https://s4.radio.co/s052c88338/listen
 #EXTINF:-1,Громадське радіо / Hromadske radio

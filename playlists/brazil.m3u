@@ -13,8 +13,6 @@ https://s16.maxcast.com.br:8406/live
 https://s16.maxcast.com.br:8406/live?
 #EXTINF:-1,00's RFM
 http://centova.radios.pt:8401/;listen.pls
-#EXTINF:-1,00's RFM
-https://27793.live.streamtheworld.com/LIVESTREAMAAC.aac
 #EXTINF:-1,012 News - Brazil - São José dos Campos SP
 https://9881.brasilstream.com.br/stream
 #EXTINF:-1,012 Rock News
@@ -1549,8 +1547,6 @@ https://sv10.hdradios.net:8616/stream?n=b91dedc34c0c955c053a
 https://26573.live.streamtheworld.com/BHFMAAC.aac
 #EXTINF:-1,BH FM
 https://27443.live.streamtheworld.com/BHFMAAC.aac
-#EXTINF:-1,BH FM Radio
-https://27403.live.streamtheworld.com/BHFMAAC.aac
 #EXTINF:-1,BHFM
 http://14073.live.streamtheworld.com/BHFM.mp3
 #EXTINF:-1,BHFM
@@ -4426,8 +4422,6 @@ http://24253.live.streamtheworld.com/ES_RADIOONLINEAAC_SC
 #EXTINF:-1,IPDA - Rádio Deus é Amor
 https://26663.live.streamtheworld.com/RJ_RADIOONLINE_SC
 #EXTINF:-1,IPDA - Rádio Deus é Amor (Florianópolis)
-https://26573.live.streamtheworld.com/SC_RADIOONLINEAAC.aac
-#EXTINF:-1,IPDA - Rádio Deus é Amor (Florianópolis)
 https://27423.live.streamtheworld.com/SC_RADIOONLINEAAC.aac
 #EXTINF:-1,IPDA - Rádio Deus é Amor (Rio de Janeiro)
 https://24373.live.streamtheworld.com/RJ_RADIOONLINE_SC
@@ -4492,8 +4486,6 @@ https://liverd102fm.rbsdirect.com.br/primary/ita_poa.sdp/chunklist_0ac85862-caaa
 #EXTINF:-1,Itapema 102.3 FM
 https://liverd102fm.rbsdirect.com.br/primary/ita_poa.sdp/chunklist_0ac85862-caaa-446f-93bf-3e12816c36a0.m3u8?n=d17ce80f8ef31288510b
 #EXTINF:-1,Itapema FM
-https://24383.live.streamtheworld.com/ITA_FLO.mp3
-#EXTINF:-1,Itapema FM
 https://26493.live.streamtheworld.com/ITA_FLO.mp3
 #EXTINF:-1,Itapema FM  Floreanopolis
 https://24383.live.streamtheworld.com:443/ITA_FLO.mp3
@@ -4503,8 +4495,6 @@ https://26493.live.streamtheworld.com/ITA_FLO.mp3?n=8fa3391e5d3e76296812
 https://27393.live.streamtheworld.com:443/ITA_FLO.mp3
 #EXTINF:-1,Itapema FM radio
 https://24383.live.streamtheworld.com/ITA_FLO.mp3?dist=onlineradiobox
-#EXTINF:-1,Itapema FM Radio
-https://27393.live.streamtheworld.com/ITA_FLO.mp3
 #EXTINF:-1,Itapema FM radio
 https://27393.live.streamtheworld.com/ITA_FLO.mp3?dist=onlineradiobox
 #EXTINF:-1,Itapicuru FM
@@ -6050,8 +6040,6 @@ https://24493.live.streamtheworld.com/MIXFM_FOZIGUACUAAC.aac
 #EXTINF:-1,Mix FM Radio
 https://26493.live.streamtheworld.com/MIXFM_RIOPRETO975AAC.aac
 #EXTINF:-1,Mix FM Radio
-https://26563.live.streamtheworld.com/MIXFM_ATIBAIAAAC.aac
-#EXTINF:-1,Mix FM Radio
 https://26563.live.streamtheworld.com/MIXFM_CAMPINAGDEAAC.aac
 #EXTINF:-1,Mix FM Radio
 https://26563.live.streamtheworld.com/MIXFM_VITORIAAAC.aac
@@ -6085,8 +6073,6 @@ https://27443.live.streamtheworld.com/MIXRIOAAC.aac?dist=radioly
 https://24233.live.streamtheworld.com/MIXRIOAAC_SC
 #EXTINF:-1,Mix FM Santarém – 100.9 FM – Santarém – BR-PA
 https://27403.live.streamtheworld.com/MIXFM_SANTAREMAAC_SC?dist=mix-web-player-radio-ao-vivo
-#EXTINF:-1,Mix FM São Paulo
-http://26573.live.streamtheworld.com/MIXFM_SAOPAULO.mp3
 #EXTINF:-1,Mix FM São Paulo
 https://24443.live.streamtheworld.com/MIXFM_SAOPAULOAAC_SC
 #EXTINF:-1,Mix FM São Paulo
@@ -27801,8 +27787,6 @@ https://24283.live.streamtheworld.com/SP_RADIOONLINE2AAC.aac?dist=onlineradiobox
 https://stm24.xcast.com.br:9142/stream
 #EXTINF:-1,Rádio Universo, São Bernardo do Campo
 https://24283.live.streamtheworld.com/SP_RADIOONLINE2AAC.aac
-#EXTINF:-1,Rádio Universo, São Bernardo do Campo
-https://26573.live.streamtheworld.com/SP_RADIOONLINE2AAC.aac
 #EXTINF:-1,Rádio Up
 http://s05.w3bserver.com:10112/stream/
 #EXTINF:-1,Rádio Up - 80s
@@ -29569,8 +29553,6 @@ http://channels.radionos.com:80/stream/8/
 http://channels.radionos.com:9954/stream/8/
 #EXTINF:-1,RadioNOS - Reggae & Dub Channel - Radio NOS
 https://nos.radio.br:443/stream/8/
-#EXTINF:-1,RadioNOS - Reggae && Dub Channel
-https://nos.radio.br/stream/8/
 #EXTINF:-1,RadioNOS - Relaxing Channel
 http://channels.radionos.com:80/stream/10/
 #EXTINF:-1,RadioNOS - Word Music Channel
@@ -29578,13 +29560,9 @@ http://channels.radionos.com:80/stream/12/
 #EXTINF:-1,RadioNOS - World Music Channel
 https://nos.radio.br/stream/12/
 #EXTINF:-1,RadioNos Ambient Channel
-https://nos.radio.br/stream/1/
-#EXTINF:-1,RadioNos Ambient Channel
 https://nos.radio.br/stream/13/;
 #EXTINF:-1,RadioNos Ambient Channel radio
 https://nos.radio.br/stream/13/
-#EXTINF:-1,RadioNos Blues Channel
-https://nos.radio.br/stream/4/
 #EXTINF:-1,RadioNos Blues Channel
 https://nos.radio.br/stream/4/;
 #EXTINF:-1,RadioNos Chiptune Channel
@@ -29608,15 +29586,9 @@ https://nos.radio.br/stream/9/
 #EXTINF:-1,RadioNos Experimental Channel
 https://nos.radio.br/stream/9/;
 #EXTINF:-1,RadioNos Jazz Channel
-https://nos.radio.br/stream/3/
-#EXTINF:-1,RadioNos Jazz Channel
 https://nos.radio.br/stream/3/;
 #EXTINF:-1,RadioNos Modern Classical Channel
-https://nos.radio.br/stream/5/
-#EXTINF:-1,RadioNos Modern Classical Channel
 https://nos.radio.br/stream/5/;
-#EXTINF:-1,RadioNos New age Channel
-https://nos.radio.br/stream/2/
 #EXTINF:-1,RadioNos New age Channel
 https://nos.radio.br/stream/2/;
 #EXTINF:-1,RadioNos Reggae &amp; Dub Channel
@@ -29987,8 +29959,6 @@ http://suaradio1.dyndns.ws:10410/stream
 http://suaradio1.dyndns.ws:10074/stream?type=.mp3
 #EXTINF:-1,Rdio Nova FM Campinas
 https://26563.live.streamtheworld.com/NOVA_CAMPINASAAC.aac
-#EXTINF:-1,Rdio Nova FM Campinas
-https://27443.live.streamtheworld.com/NOVA_CAMPINASAAC.aac
 #EXTINF:-1,Rdio Nova Sul Fluminense
 http://euroticast5.euroti.com.br:8142/
 #EXTINF:-1,Rdio Nova Ubirat FM
@@ -30515,8 +30485,6 @@ https://22603.live.streamtheworld.com/GR80SRFMAAC_SC
 https://25223.live.streamtheworld.com/GR80SRFMAAC_SC
 #EXTINF:-1,RFM - 80s RFM
 http://22533.live.streamtheworld.com:80/GR80SRFMAAC_SC
-#EXTINF:-1,RFM - 80s RFM
-https://22533.live.streamtheworld.com:443/GR80SRFMAAC_SC
 #EXTINF:-1,RFM - Dance IT - Portugal - Lisbon
 https://27903.live.streamtheworld.com:443/DANCEONTHEFLOORAAC.aac
 #EXTINF:-1,RFM - Dancefloor
@@ -30603,8 +30571,6 @@ http://25633.live.streamtheworld.com/OCEANPACIFIC_SC
 https://22653.live.streamtheworld.com/OCEANPACIFICAAC_SC
 #EXTINF:-1,RFM Oceano Pacífico
 https://22653.live.streamtheworld.com/OCEANPACIFICAAC.aac
-#EXTINF:-1,RFM Oceano Pacifico
-https://23543.live.streamtheworld.com/OCEANPACIFICAAC.aac
 #EXTINF:-1,RFM On The Rock
 http://27873.live.streamtheworld.com/RFMONTHEROCK_SC
 #EXTINF:-1,RFM On The Rock

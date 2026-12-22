@@ -20,6 +20,8 @@ http://edge-audio-02-gos1.sharp-stream.com/ssvcbfbs3.mp3
 #EXTINF:-1,BFBS Gurkha Radio
 http://edge-audio-02-gos1.sharp-stream.com/ssvcbfbs3.mp3?i=ssvcbfbs3.mp3.m3u
 #EXTINF:-1,BFBS Gurkha Radio
+http://edge-audio-07-gos2.sharp-stream.com/ssvcbfbs3.mp3
+#EXTINF:-1,BFBS Gurkha Radio
 https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs3.aac
 #EXTINF:-1,BFBS Gurkha Radio
 https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs3.mp3
@@ -63,6 +65,8 @@ http://live.itechnepal.com:8380/stream
 http://streaming.softnep.net:8003/
 #EXTINF:-1,Butwal FM 94.4
 https://www.surfmusic.de/m3u/butwal-fm-94-4,18031.m3u
+#EXTINF:-1,Butwal FM 94.4
+https://www.surfmusic.de/m3u/butwal-fm-94-4,18031.m3u?n=d96fe97f37cbc37753f9
 #EXTINF:-1,Capital FM - 92.4 MHz FM, Kathmandu, Nepal
 https://streaming.softnep.net:10982/stream.nsv&type=mp3&volume=10
 #EXTINF:-1,Capital FM 92.4
@@ -93,6 +97,8 @@ https://live.itech.host:8471/stream
 https://streaming.softnep.net:10996/;stream.nsv&type=mp3&volume=60
 #EXTINF:-1,CIN Khabar
 https://streaming.softnep.net:10996/stream.nsv&ampamptype=mp3&ampampvolume=60
+#EXTINF:-1,CIN Khabar
+https://streaming.softnep.net:10996/stream.nsv&type=mp3&volume=60?n=cb4f18c74888f1652c6c
 #EXTINF:-1,CIN Khabar - 48 - Nepal - entertainment - news - pop - talk
 https://streaming.webhostnepal.com/8018/stream
 #EXTINF:-1,CIN Khabar radio
@@ -109,6 +115,8 @@ https://stream.hamropatro.com/8112
 http://live.itech.host:8834/stream
 #EXTINF:-1,Eagle FM
 https://18193.live.streamtheworld.com/EAGLE_FMAAC_SC
+#EXTINF:-1,Family FM 88.5
+https://ice64.securenetsystems.net/WGNV?playSessionID=A8F60F1E-E713-A068-CB2D5A77934E3211
 #EXTINF:-1,Free FM 80s
 https://freefm80.radioca.st/stream?sid=1
 #EXTINF:-1,Free FM Classics
@@ -205,8 +213,12 @@ http://kalika-stream.softnep.com:7740/
 http://kalika-stream.softnep.com:7740/stream
 #EXTINF:-1,Kalika FM 95.2 FM
 https://www.surfmusic.de/m3u/kalika-fm-95-2-fm,16363.m3u
+#EXTINF:-1,Kalika FM 95.2 FM
+https://www.surfmusic.de/m3u/kalika-fm-95-2-fm,16363.m3u?n=e096be42abed6225974c
 #EXTINF:-1,Kalinchowk FM
 http://streaming.softnep.net:8109
+#EXTINF:-1,Kantipur FM
+https://radio-broadcast.ekantipur.com/stream?n=fa15d6cae83a07bd4935
 #EXTINF:-1,Kantipur FM 96.1
 http://broadcast.radiokantipur.com:7248/stream
 #EXTINF:-1,Keeps FM
@@ -249,6 +261,8 @@ https://live.itech.host:9376/stream
 http://live.itech.host:1110/
 #EXTINF:-1,Naya Radio
 http://live.itech.host:1110/;
+#EXTINF:-1,Naya Radio
+http://live.itech.host:1110/?n=a06bda2ed79576b5863f
 #EXTINF:-1,Neelkantha FM 98.5 - Nepal - Dhading
 https://streaming.softnep.net:10872/stream
 #EXTINF:-1,Nepal FM 91.8
@@ -336,9 +350,9 @@ https://stream.appradiofm.com/stream?url=http://live.itechnepal.com:9168/stream
 #EXTINF:-1,Radio Birat 885
 http://live.itechnepal.com:9168/stream
 #EXTINF:-1,Radio Birgunj
-http://streaming.softnep.net:8017/
-#EXTINF:-1,Radio Birgunj
 http://streaming.softnep.net:8017/stream.nsv&amptype=mp3&ampvolume=10
+#EXTINF:-1,Radio Birgunj FM
+http://streaming.softnep.net:8017/
 #EXTINF:-1,Radio Buddha Awaaz
 http://live.itechnepal.com:9353/stream
 #EXTINF:-1,Radio Buddha Awaaz (Kapilavastu)
@@ -637,6 +651,8 @@ http://streaming.hamropatro.com:8427/
 http://eu1.fastcast4u.com:3084/
 #EXTINF:-1,RadioSagar
 http://eu1.fastcast4u.com:3084/;stream.mp3
+#EXTINF:-1,RFI 1 AFRIQUE
+https://rfiafrique96k.ice.infomaniak.ch/rfiafrique-96k.mp3
 #EXTINF:-1,RTHK Radio 3
 https://rthkradio3-live.akamaized.net/hls/live/2040079/radio3/master.m3u8
 #EXTINF:-1,Sajha Sabal Online Radio
@@ -651,6 +667,8 @@ https://mbc.thestreamtech.com:8086/index.html/stream
 https://streaming.webhostnepal.com/8028/;
 #EXTINF:-1,Shuklaphanta FM radio
 https://streaming.webhostnepal.com/8010/stream
+#EXTINF:-1,Singhalila FM 97.3
+https://live.itech.host:3330/stream
 #EXTINF:-1,Sky FM 106.6
 https://onlineradio.websoftitnepal.com/8022/stream
 #EXTINF:-1,Sky FM 106.6 radio
@@ -691,6 +709,8 @@ https://streaming.softnep.net:10854/stream.nsvtype=mp3&ampampampvolume=70
 https://streaming.softnep.net:10854/stream.nsvtype=mp3\u0026ampvolume=70
 #EXTINF:-1,Tinau FM Radio
 https://streaming.softnep.net:10854/streamtype=mp3&ampampvolume=70
+#EXTINF:-1,Tinau Radio
+http://streaming.softnep.net:8293/
 #EXTINF:-1,True Life In God Radio Nepali
 https://stream.tligradio.org/listen/nepali/radio.mp3
 #EXTINF:-1,Ultimaě radio
@@ -727,5 +747,7 @@ http://live.itech.host:9006/live
 http://live.itechnepal.com:9144/stream?type=.mp3
 #EXTINF:-1,रेडियो हिमालय
 http://live.itechnepal.com:8541/
+#EXTINF:-1,रेडियो हिमालय
+https://live.itech.host/himalayaradio?n=59e4f58a20edc2bb28e1
 #EXTINF:-1,रेडियो हिमालय
 https://streaming.softnep.net:10854/;stream.nsv;type=mp3&volume=70
