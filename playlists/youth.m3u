@@ -29,7 +29,7 @@ https://streaming.abc-cdn.net.au/audio/hls/abckids.m3u8
 https://streaming.abc-cdn.net.au/audio/hls/triplejnsw.m3u8
 #EXTINF:-1,ABC Triple J Queensland 20220701
 https://streaming.abc-cdn.net.au/audio/hls/triplejqld.m3u8
-#EXTINF:-1,Abiding Radio Kids&#039; songs and Bible stories
+#EXTINF:-1,Abiding Radio Kids' songs and Bible stories
 http://streams.abidingradio.org:7810/1
 #EXTINF:-1,Activa 89.7
 http://www.tuasesorweb.com:8032/;
@@ -85,6 +85,8 @@ http://ebsonairios.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
 https://ice.cr1.streamzilla.xlcdn.com:8000/sz=efteling=hdstream
 #EXTINF:-1,El Lobo (Chihuahua) - 106.1 FM - XHSU-FM - Sistema Radio Lobo - Chihuahua, CH
 http://streamingcwsradio30.com/8172/stream
+#EXTINF:-1,ESSENTIEL kidz
+http://essentielradioing.streamakaci.com/essentielkidz.mp3
 #EXTINF:-1,ESSENTIEL Radio - Kids
 https://essentielradioing.streamakaci.com:80/essentielkidz.mp3
 #EXTINF:-1,EXA FM 101.1 (Monclova) - 101.1 FM - XHWGR-FM - NRT México - Monclova, Coahuila
@@ -163,7 +165,7 @@ https://drive.uber.radio/uber/forkidzpophits/icecast.audio
 https://drive.uber.radio/uber/forkidzsleep/icecast.audio
 #EXTINF:-1,For Kids Toddler Tunes
 https://drive.uber.radio/uber/forkidztoddlertunes/icecast.audio
-#EXTINF:-1,For Kids Wake &amp; Shake
+#EXTINF:-1,For Kids Wake & Shake
 https://drive.uber.radio/uber/forkidzwakeandshake/icecast.audio
 #EXTINF:-1,Free FM 80s
 https://freefm80.radioca.st/stream?sid=1
@@ -187,11 +189,11 @@ https://ice.cr6.streamzilla.xlcdn.com:8000/sz=Hallokidsradio=mp3?token=2e1eefc4c
 http://vod.tv7.fi:1935/tv7-se/mp4:tv7-se.stream_720p/playlist.m3u8
 #EXTINF:-1,HOTT 95.3 FM
 https://ice64.securenetsystems.net/HOTT953
-#EXTINF:-1,Illertal FM -  Kidsclub Illerfrösche
+#EXTINF:-1,Illertal FM - Kidsclub Illerfrösche
 https://kidsclub-illerfroesche.stream.laut.fm/kidsclub-illerfroesche
 #EXTINF:-1,INTERFERENCIA: Tomamos el control
 https://securestreams7.autopo.st/?uri=https://s2.mexside.net/8022/stream
-#EXTINF:-1,International Children&#039;s Arts Network
+#EXTINF:-1,International Children's Arts Network
 https://allclassical-ord.streamguys1.com/ICAN
 #EXTINF:-1,Jawanan 97.5 FM
 http://s3.radio.co/s3a13a855f/listen
@@ -243,10 +245,10 @@ https://cast.zuperdns.net/8030/stream/
 http://sigmaradio.stream:9004/index?ver=249101
 #EXTINF:-1,LOS40 Guadalajara - 102.7 FM - XEHL-FM - Radiópolis - Guadalajara, JC
 https://26223.live.streamtheworld.com:443/LOS40_GDLAAC.aac
-#EXTINF:-1,LOS40 León - 93.1 FM - XHERZ-FM - Grupo Audiorama Comunicaciones  - León, GT
-https://ss1.audiorama.com.mx:6634/stream
 #EXTINF:-1,LOS40 León - 93.1 FM - XHERZ-FM - Grupo Audiorama Comunicaciones - León, GT
 https://ss1.audiorama.com.mx:6634/;
+#EXTINF:-1,LOS40 León - 93.1 FM - XHERZ-FM - Grupo Audiorama Comunicaciones - León, GT
+https://ss1.audiorama.com.mx:6634/stream
 #EXTINF:-1,LOS40 Xalapa - 104.1 FM - XHGR-FM - Xalapa, VE
 https://streaming.servicioswebmx.com/8138/stream
 #EXTINF:-1,M Radio - Disney
@@ -281,7 +283,7 @@ https://radio-hls.mdr.de/hls/live/2112913/mdr-991101-0-hls/index.m3u8
 https://fluxfm.streamabc.net/flx-kinder1-mp3-128-2866827
 #EXTINF:-1,Moranbah 4RFM 96.6MHz FM Community Radio Central Queensland
 https://stream.4rfm.com.au/1
-#EXTINF:-1,Mouv&#039; (LQ)
+#EXTINF:-1,Mouv' (LQ)
 http://icecast.radiofrance.fr/mouv-lofi.mp3
 #EXTINF:-1,N-JOY
 https://d141.rndfnk.com/ard/ndr/njoy/live/mp3/128/stream.mp3?cid=01FBRKKTM6TVGA3B3W6Y8NMXK8&sid=3LDqLPx7hTfC31tSHGR8DeRJ4BO&token=mbFAr4VipK94S58RxzKIUfXH08_iKvXd1dALHSy_tiI&tvf=yhLt46sW4hhkMTQxLnJuZGZuay5jb20
@@ -371,7 +373,7 @@ https://irmedia.streamabc.net/irm-rtzuckowski-mp3-128-1807802?sABC=644812q1%231%
 https://irmedia.streamabc.net/irm-channel08-mp3-128-6687022
 #EXTINF:-1,Radio TEDDY - Weihnachtslieder
 https://irmedia.streamabc.net/irm-rtweihnachtslieder-mp3-128-1989390
-#EXTINF:-1,Radio TEDDY Cool - Bibi &amp; Tina
+#EXTINF:-1,Radio TEDDY Cool - Bibi & Tina
 https://irmedia.streamabc.net/irm-rtteddycool-mp3-128-5525267
 #EXTINF:-1,Radio TEDDY Cool - Eure Superstars
 https://irmedia.streamabc.net/irm-channel11-mp3-128-4428188
@@ -417,22 +419,22 @@ https://s25.myradiostream.com/:15172/listen.mp3?nocache=1682450342
 https://securestream.mxradio.xyz/cozumel/
 #EXTINF:-1,SRF Virus
 http://livestreaming-node-4.srg-ssr.ch/srgssr/srfvirus/mp3/128
-#EXTINF:-1,SUPER (Acapulco) - 94.5 FM - XHNU-FM - Grupo Audiorama Comunicaciones  - Acapulco, GR
-https://ss1.audiorama.com.mx:6608/super
 #EXTINF:-1,SUPER (Acapulco) - 94.5 FM - XHNU-FM - Grupo Audiorama Comunicaciones - Acapulco, GR
 https://ss1.audiorama.com.mx:6608/;
-#EXTINF:-1,SUPER (Chilpancingo) - 102.7 FM / 680 AM - XHCHG-FM / XECHG-AM - Grupo Audiorama Comunicaciones  - Chilpancingo, GR
-https://ss1.audiorama.com.mx:6616/super
+#EXTINF:-1,SUPER (Acapulco) - 94.5 FM - XHNU-FM - Grupo Audiorama Comunicaciones - Acapulco, GR
+https://ss1.audiorama.com.mx:6608/super
 #EXTINF:-1,SUPER (Chilpancingo) - 102.7 FM / 680 AM - XHCHG-FM / XECHG-AM - Grupo Audiorama Comunicaciones - Chilpancingo, GR
 https://ss1.audiorama.com.mx:6616/;
+#EXTINF:-1,SUPER (Chilpancingo) - 102.7 FM / 680 AM - XHCHG-FM / XECHG-AM - Grupo Audiorama Comunicaciones - Chilpancingo, GR
+https://ss1.audiorama.com.mx:6616/super
 #EXTINF:-1,SUPER (Colima) - 98.9 FM - XHERL-FM - Radiorama - Colima, CL
 http://s1.audiorama.mx:6644/stream
 #EXTINF:-1,SUPER (Colima) - 98.9 FM - XHERL-FM - Radiorama - Colima, Colima
 https://ss1.audiorama.com.mx:6644/stream
-#EXTINF:-1,SUPER (Mexicali) - 89.9 FM - XHSOL-FM - Grupo Audiorama Comunicaciones  - Mexicali, BC
-https://ss1.audiorama.com.mx:6590/super
 #EXTINF:-1,SUPER (Mexicali) - 89.9 FM - XHSOL-FM - Grupo Audiorama Comunicaciones - Mexicali, BC
 https://ss1.audiorama.com.mx:6590/;
+#EXTINF:-1,SUPER (Mexicali) - 89.9 FM - XHSOL-FM - Grupo Audiorama Comunicaciones - Mexicali, BC
+https://ss1.audiorama.com.mx:6590/super
 #EXTINF:-1,Superloustic
 https://radio.superloustic.com/listen
 #EXTINF:-1,Sveriges Radio - P3

@@ -15,9 +15,11 @@ http://195.154.217.103:8175/
 https://a9newhits-a9media.radioca.st/stream
 #EXTINF:-1,ABINAYAM FM
 http://192.99.170.8:5756/
-#EXTINF:-1,Adithya Tamil Fm
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1002579/logo_vBB4gqxgjt.jpg?v=20260529-media-restore",ABINAYAM FM
+http://192.99.170.8:5756/;
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/82585/logo_lMo13gtvxN.jpg?v=20260529-media-restore",Adithya Tamil Fm
 https://adithyatamilfm01.radioca.st/;
-#EXTINF:-1,Adithya Tamil Fm Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/82585/logo_IhCYFlXP0o.png",Adithya Tamil Fm Radio
 https://adithyatamilfm01.radioca.st/
 #EXTINF:-1,Adithya Tunes FM
 https://a4.asurahosting.com:7450/radio.mp3
@@ -29,13 +31,13 @@ https://air.pc.cdn.bitgravity.com/air/live/pbaudio021/playlist.m3u8
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8
 #EXTINF:-1,AIR Madurai FM
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio126/chunklist.m3u8
-#EXTINF:-1,AIR Madurai PC
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/10763108.jpg",AIR Madurai PC
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio127/playlist.m3u8
 #EXTINF:-1,AIR Nagercoil
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio129/chunklist.m3u8
 #EXTINF:-1,AIR PUDUCHERRY FM
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio098/chunklist.m3u8
-#EXTINF:-1,AIR Tirunelveli FM Rainbow
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/50646897.jpg",AIR Tirunelveli FM Rainbow
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio062/playlist.m3u8
 #EXTINF:-1,AIR Tuticorin
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/masterlist.m3u8
@@ -57,7 +59,7 @@ https://stream.arulvakku.com/radio/8000/radio.mp3?1519501500
 https://stream.arulvakku.com/radio/8000/radio.mp3?1519500152&1536326335065
 #EXTINF:-1,Arulvakku Internet Radio
 https://stream.arulvakku.com/radio/8000/radio.mp3
-#EXTINF:-1,ATBC - Australia's Tamil Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/atbc-australias-tamil-radio-173467-logo.jpg",ATBC - Australia's Tamil Radio
 http://s7.viastreaming.net:7920/;
 #EXTINF:-1,ATBC Radio
 http://s7.viastreaming.net:7920/
@@ -75,21 +77,21 @@ https://hello.citrus3.com:2020/stream/britishindiantamilradio
 https://ec2.yesstreaming.net:2545/stream
 #EXTINF:-1,Canada Tamil Radio
 http://ec2.yesstreaming.net:2540/stream
-#EXTINF:-1,Canadian Tamil Broadcasting Corporation
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/X9HBW.png",Canadian Tamil Broadcasting Corporation
 http://ctbcfmradio.primcast.com:4086/
-#EXTINF:-1,Canadian Tamil Broadcasting Corporation
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/88665/logo_ZizYqpiwNO.jpg?v=20260529-media-restore",Canadian Tamil Broadcasting Corporation
 http://ctbcfmradio.primcast.com:4086/;stream.mp3
 #EXTINF:-1,Canadian Tamil Broadcasting Corporation
 http://ctbcfmradio.primcast.com:4086/;stream.mp3/;
-#EXTINF:-1,Canadian Tamil Broadcasting Corporation
-http://ctbcfmradio.primcast.com:4086/stream.mp3/
-#EXTINF:-1,Canadian Tamil Radio
-http://198.27.66.225:8498/stream/
-#EXTINF:-1,Capital 94.0 FM
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/11737.v2.png",Canadian Tamil Broadcasting Corporation
+http://ctbcfmradio.primcast.com:4086/stream.mp3
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/canadian-tamil-radio-568268-logo.jpg",Canadian Tamil Radio
+http://198.27.66.225:8498/stream
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/97353857.jpg",Capital 94.0 FM
 https://sp14.instainternet.com/8084/
 #EXTINF:-1,Catholic Tamil Radio
 https://listen.radioking.com/radio/224683/stream/268186
-#EXTINF:-1,Chellam FM
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/50070/logo_zWn3vwjgZR.jpg?v=20260529-media-restore",Chellam FM
 https://sugu.radioca.st/stream/;stream/1
 #EXTINF:-1,Chennai FM Rainbow
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio022/chunklist.m3u8
@@ -99,14 +101,14 @@ http://air.pc.cdn.bitgravity.com/air/live/pbaudio022/playlist.m3u8
 http://ec4.yesstreaming.net:1990/stream
 #EXTINF:-1,cmr-tamil-hd-radio
 http://136.243.44.41:8513/stream
-#EXTINF:-1,Comforter Radio
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/UN940F.png",Comforter Radio
 https://s4.radio.co/sd9738032b/listen
 #EXTINF:-1,Devaprasannam Radio
 https://devaprasannam-a9media.radioca.st/stream
-#EXTINF:-1,Durham Tamil Radio
-http://ec3.yesstreaming.net:3460/stream
-#EXTINF:-1,Eagle FM HD
-http://streaming.radio.co/sf833cd785/listen
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/89144/logo_yyG1kSFIQq.png",Durham Tamil Radio
+https://ec3.yesstreaming.net:3460/stream
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1005153/logo_IoIYW9JZKT.jpg?v=20260529-media-restore",Eagle FM HD
+https://streaming.radio.co/sf833cd785/listen
 #EXTINF:-1,eaglefm
 https://streaming.boomtamil.com/Toronto
 #EXTINF:-1,East FM 102.7 - CJRK-FM
@@ -143,8 +145,6 @@ https://freefmrock.radioca.st/stream
 https://rocafmadrid.radioca.st/stream
 #EXTINF:-1,Friends Tamil Chat FM
 http://167.114.131.90:5750/
-#EXTINF:-1,Friends Tamil Chat FM
-http://167.114.131.90:5750/;
 #EXTINF:-1,FTC FM
 http://167.114.131.90:5750/stream
 #EXTINF:-1,Galeed FM
@@ -152,11 +152,9 @@ http://178.33.135.245:3502/stream
 #EXTINF:-1,Geethavani FM
 http://149.56.234.138:2199/tunein/eastfmcj.pls?n=b390b1e36ce783b1ccb5
 #EXTINF:-1,Geethavani FM
-http://149.56.234.138:8037/;
-#EXTINF:-1,Geethavani FM
 http://149.56.234.138:8037/stream/
 #EXTINF:-1,Geethavani Tamil Radio
-http://149.56.234.138:8037
+http://149.56.234.138:8037/
 #EXTINF:-1,germantamilfm
 https://gtr-unicast2u.radioca.st/stream
 #EXTINF:-1,Golden Vanavilfm
@@ -177,23 +175,23 @@ http://psrlive2.listenon.in/hjr?station=harrishjeyarajradio
 https://c13.radioboss.fm:8552/healerradio
 #EXTINF:-1,Hi 2 FM
 http://media2.lankasri.fm/
-#EXTINF:-1,Housemasters Radio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/43211.png",Housemasters Radio
 https://listen.housemasters-radio.com:8000/radio.mp3
 #EXTINF:-1,IBC Tamil
 http://10454.cloudrad.io:6176/
 #EXTINF:-1,IBC Tamil
-http://10454.cloudrad.io:6176/live
-#EXTINF:-1,IBC Tamil
 https://rbx2.hnux.com/http://10454.cloudrad.io:6176/stream.mp3
+#EXTINF:-1,IBC Tamil radio
+http://10454.cloudrad.io:6176/live
 #EXTINF:-1,ibc-tamil-radio
 https://rbx2.hnux.com/http://10454.cloudrad.io:6176/;stream.mp3
-#EXTINF:-1,idhayam fm
+#EXTINF:-1,Idhayam FM
 http://stream11.shoutcastsolutions.com:8262/stream
 #EXTINF:-1,Ilaiyaraaja Radio
 https://sp14.instainternet.com/8090/stream
 #EXTINF:-1,Ilayamaan radio - Tamil Hits Radio
 http://psrlive3.listenon.in/irlite?station=ilayarajalite
-#EXTINF:-1,Ilayaraja Radio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/119992948.jpg",Ilayaraja Radio
 http://psrlive1.listenon.in/ir3d?station=raajankam3d
 #EXTINF:-1,Ilayaraja Radio
 https://psrlive2.listenon.in/ir?ah=0e81749e37789e5fb8c290926ce87e3f
@@ -207,19 +205,19 @@ http://indifun.net:7000/
 http://cp1.hostcrate.com:8910/stream
 #EXTINF:-1,isaiyaruvifm
 https://cp1.hostcrate.com/8910/stream
-#EXTINF:-1,iYaliSai FM
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1005151/logo_SWjyaFxclQ.jpg?v=20260529-media-restore",iYaliSai FM
 https://radio.iyalisai.top/listen/tamil/songs.mp3
-#EXTINF:-1,iYaliSai Jaffna HiTS
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/103940/logo_bYkEha7Cdv.jpg?v=20260529-media-restore",iYaliSai Jaffna HiTS
 https://radio.iyalisai.top/listen/jaffna/hits.mp3
-#EXTINF:-1,iYaliSai இயலிசை பக்தி வானொலி
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/103938/logo_RpOltDoxaz.jpg?v=20260529-media-restore",iYaliSai இயலிசை பக்தி வானொலி
 https://radio.iyalisai.top/listen/bhakti/songs.mp3
-#EXTINF:-1,JAFFNA RADIO
-https://strl1.openstream.co/789?aw_0_1st.collectionid%3D3556%26stationId%3D3556%26publisherId%3D813%26k%3D1792956617
 #EXTINF:-1,Jaffna Radio
 https://strl1.openstream.co/789?aw_0_1st.collectionid%3D3556%26stationId%3D3556%26publisherId%3D813%26k%3D1793041940
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/E0BU13.png",JAFFNA RADIO
+https://strl1.openstream.co/789?aw_0_1st.collectionid%3D3556%26stationId%3D3556%26publisherId%3D813%26k%3D1792956617
 #EXTINF:-1,Jaffna Tamil Radio
-http://jtrfm.ddnss.de:8000/
-#EXTINF:-1,Jayam Fm 7.1 Radio
+http://jtrfm.ddnss.de:8000
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/103280/logo_CpBQaZQqbU.png",Jayam Fm 7.1 Radio
 https://jayamfm-prabak78.radioca.st/stream
 #EXTINF:-1,JehovahRapha FM radio
 https://c22.radioboss.fm/stream/532
@@ -237,7 +235,7 @@ http://live.jesuscomingfm.com:8230/stream/
 http://psrlive2.listenon.in/kjy?station=kjyesudas
 #EXTINF:-1,Kaathoram Live
 https://c30.radioboss.fm:18560/stream
-#EXTINF:-1,KADAL OSAI FM 90.4 FM
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/28874530.jpg",KADAL OSAI FM 90.4 FM
 https://d3ctxlq1ktw2nl.cloudfront.net/staging/2022-5-17/1917b861-8121-a235-c5df-463003866d7d.mp3
 #EXTINF:-1,Kathiravan FM
 https://kathiravanfm-prabak78.radioca.st/stream
@@ -249,39 +247,39 @@ https://air.pc.cdn.bitgravity.com/air/live/pbaudio022/master.m3u8
 https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,kummalamradio
 https://kummalam.stream.laut.fm/kummalam
-#EXTINF:-1,Lankasri FM
-http://media1.lankasri.fm:8032
 #EXTINF:-1,Lankasri fm
 http://media2.lankasri.fm/;stream.mp3
+#EXTINF:-1,Lankasri FM
+http://media1.lankasri.fm:8032
 #EXTINF:-1,lankasri-fm
 https://rbx2.hnux.com/http://5984.cloudrad.io:8032/;stream.mp3
-#EXTINF:-1,Lord Radio
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/80490/logo_KtQHTMJlvm.jpg?v=20260529-media-restore",Lord Radio
 https://lordsradio.radioca.st/;
-#EXTINF:-1,Lord Radio
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/78695.v10.png",Lord Radio
 https://lordsradio.radioca.st/stream
 #EXTINF:-1,maduraifm
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio126/playlist.m3u8
 #EXTINF:-1,Malayagam FM radio
 https://c13.radioboss.fm/stream/552
-#EXTINF:-1,Mantra 91.9 FM Jalandhar
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/20522137.jpg",Mantra 91.9 FM Jalandhar
 https://streamlky.alsolnet.com/mantrafm
 #EXTINF:-1,MBC Taal FM
 https://radio.mbconline.xyz/hls/tallfm.m3u8
 #EXTINF:-1,Media Waves Communications
 http://66.183.140.177:8000/
-#EXTINF:-1,MegaZone South Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/78699/logo_Ie6G5vQaCU.png",MegaZone South Radio
 https://vm65162.streamerr.co/listen/megazone_south/radio.mp3
-#EXTINF:-1,MELLISAI MANNAR
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/79482442.jpg",MELLISAI MANNAR
 https://s390.podbean.com/pb/1e0892b46f6bcfb766988f30c4888f97/6adfa7d0/data1/fs134/6231222/uploads/MSV_FULL.mp3?pbss=ac230d9b-cc89-521d-aad3-99c92f957c95
-#EXTINF:-1,Minnal FM
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/103101434.jpg",Minnal FM
 https://28093.live.streamtheworld.com/MINNAL_FMAAC.aac
 #EXTINF:-1,Montreal Thaemathura Radio
 http://s20.myradiostream.com:9004/
-#EXTINF:-1,Montreal Thaemathura Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/montreal-thaemathura-radio-597125-logo.jpg",Montreal Thaemathura Radio
 http://s20.myradiostream.com:9004/;
 #EXTINF:-1,mtrfm
 https://radio.mediacp.eu/stream/mtr-fm/stream
-#EXTINF:-1,Muthamil HD3
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1005157/logo_csLO7vWV09.jpg?v=20260529-media-restore",Muthamil HD3
 https://radio.massstream.net/8050/stream
 #EXTINF:-1,muthamil-fm-88-9-hd3
 https://17643.live.streamtheworld.com/RADIO_SUNO_TAMIL_S01.mp3
@@ -303,18 +301,16 @@ https://a9oldhits-a9media.radioca.st/stream
 http://159.203.111.241:8002/stream
 #EXTINF:-1,Oli 96.8 FM
 https://28373.live.streamtheworld.com/OLI968FMAAC.aac?dist=streema
-#EXTINF:-1,Oli 96.8 FM
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/14530.png",Oli 96.8 FM
 https://28453.live.streamtheworld.com/OLI968FMAAC.aac
-#EXTINF:-1,Oli 968
-https://14033.live.streamtheworld.com:443/OLI968FMAAC.aac
 #EXTINF:-1,OLI 968
 https://28333.live.streamtheworld.com/OLI968FM_PREM.aac
+#EXTINF:-1,Oli 968 radio
+https://22393.live.streamtheworld.com/OLI968FMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Oli 968 Radio
 http://22903.live.streamtheworld.com:80/OLI968FMAAC.aac
 #EXTINF:-1,Oli 968 Radio
 http://28323.live.streamtheworld.com/OLI968FMAAC.aac
-#EXTINF:-1,Oli 968 radio
-https://22393.live.streamtheworld.com/OLI968FMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Oli FM 96.8
 http://28313.live.streamtheworld.com/OLI968FM_PREM_SC
 #EXTINF:-1,Om Radio Singapore
@@ -327,13 +323,13 @@ http://23203.live.streamtheworld.com/3PVRAAC.aac
 http://28863.live.streamtheworld.com/3PVR.mp3
 #EXTINF:-1,Pollachi FM
 http://104.200.16.182:8000/
-#EXTINF:-1,Pollachi FM
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1005146/logo_zCmy0nVTYF.jpg?v=20260529-media-restore",Pollachi FM
 http://104.200.16.182:8000/;
 #EXTINF:-1,Pollachi FM
 http://104.200.16.182:8000/stream/
 #EXTINF:-1,pothikaifm
 https://mars.streamerr.co/8274/stream
-#EXTINF:-1,PuradsiFM
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1005148/logo_2X9PS1Nw20.jpg?v=20260529-media-restore",PuradsiFM
 http://psrlive2.listenon.in/fmpuradsi
 #EXTINF:-1,Puthu Paadal Radio - Tamil New
 http://psrlive2.listenon.in/newh?station=puthupaadalradio
@@ -341,41 +337,43 @@ http://psrlive2.listenon.in/newh?station=puthupaadalradio
 https://stream.rcs.revma.com/1ut6qwtbv4uvv/hls.m3u8
 #EXTINF:-1,Raagam AIR 24*7
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8
-#EXTINF:-1,Radio ABINAYAM FM
-http://192.99.170.8:5756/;
 #EXTINF:-1,Radio Central 24
 https://casper.radioca.st/;
-#EXTINF:-1,Radio Hi 2 FM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/friends-tamil-chat-fm-601436-logo.jpg",Radio Friends Tamil Chat FM
+http://167.114.131.90:5750/;
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/geethavani-fm-159639-logo.jpg",Radio Geethavani FM
+http://149.56.234.138:8037/;
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hi-2-fm-581088-logo.jpg",Radio Hi 2 FM
 http://media2.lankasri.fm/;
 #EXTINF:-1,Radio Islam
 http://radioislamin.out.airtime.pro:8000/radioislamin_a
-#EXTINF:-1,Radio Lankasri FM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/uk-lankasri-fm-logo.jpg",Radio Lankasri FM
 http://media1.lankasri.fm:8032/;stream.nsv
-#EXTINF:-1,Radio Lankasri FM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/lankasri-fm-157521-logo.jpg",Radio Lankasri FM
 http://media1.lankasri.fm:8032/stream
-#EXTINF:-1,Radio Lankasri TV
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/lankasri-tv-580320-logo.jpg",Radio Lankasri TV
 https://lankasri.com/us
 #EXTINF:-1,Radio Maestro
 https://s7.yesstreaming.net:8092/stream
 #EXTINF:-1,Radio Malayalam
 http://radiomalayalamfm.com/radio/8000/radio.mp3
-#EXTINF:-1,Radio Marina
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/42626/logo_0YdNCsESKJ.jpg?v=20260529-media-restore",Radio Marina
 https://streaming.enacast.com/radiomarina128.mp3
-#EXTINF:-1,Radio Oli FM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/oli-fm-163455-logo.jpg",Radio Oli FM
 http://28393.live.streamtheworld.com/OLI968FMAAC.aac?tdtok=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6ImZTeXA4In0.eyJpc3MiOiJ0aXNydiIsInN1YiI6IjIxMDY0IiwiaWF0IjoxNTY4OTk4MjMyLCJ0ZC1yZWciOmZhbHNlfQ.iP5TkFtLC27P_YfUdbcHz7RT3wiptkK7g_sxDika1cc
-#EXTINF:-1,Radio Sooriyan
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/46446854.jpg",Radio Sooriyan
 https://radio.lotustechnologieslk.net:8006/stream.mp3
-#EXTINF:-1,Radio Sooriyan FM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/sooriyan-fm-157139-logo.jpg",Radio Sooriyan FM
 https://radio.lotustechnologieslk.net:2020/stream/sooriyanfmgarden
-#EXTINF:-1,Radio Suno Tamil
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/80110/logo_EUP5V2CL2t.png",Radio Suno Tamil
 https://14613.live.streamtheworld.com/RADIO_SUNO_TAMIL_S01AAC.aac
 #EXTINF:-1,Radio Suno Tamil
 https://14623.live.streamtheworld.com/RADIO_SUNO_TAMIL_S01AAC.aac?dist=onlineradiobox
 #EXTINF:-1,Radio Suno Tamil
 https://22533.live.streamtheworld.com/SUNO917.mp3
-#EXTINF:-1,Radio Tamilkuyil FM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/tamilkuyil-fm-584117-logo.jpg",Radio Tamilkuyil FM
 http://live.tamilkuyilradio.com:8095/;
-#EXTINF:-1,Radio Vaanam
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/GHWGPH.png",Radio Vaanam
 http://hyades.shoutca.st:8717/stream
 #EXTINF:-1,Radiosai Bhajan
 http://stream.radiosai.net:8000/
@@ -393,12 +391,12 @@ https://azuracast.vibesounds.in:8000/radio.mp3
 http://162.244.80.106:11385/stream
 #EXTINF:-1,Shaiva Lahari
 https://radio.shaivam.org/listen/shaiva-lahari/radio.mp3
-#EXTINF:-1,Shaivam Radio
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1004847/logo_UYP746cloy.jpg?v=20260529-media-restore",Shaivam Radio
 https://26343.live.streamtheworld.com/SP_R2923580_SC
-#EXTINF:-1,Shakthi FM
-https://mbc.thestreamtech.com:8086/index.html/stream
 #EXTINF:-1,Shakthi Fm
 https://mbc.thestreamtech.com:8086/stream
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/15011.png",Shakthi FM
+https://mbc.thestreamtech.com:8086/index.html/stream
 #EXTINF:-1,Shakthi FM 103.9
 http://live.trusl.com:1160/
 #EXTINF:-1,ShalomBeats Radio - Tamil
@@ -437,11 +435,11 @@ http://psrlive3.listenon.in/talite
 http://psrlive3.listenon.in/ysr?station=ysrradio
 #EXTINF:-1,Southside FM radio
 https://southsidefmkzn.out.airtime.pro/southsidefmkzn_a
-#EXTINF:-1,Star FM Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/80368/logo_C1Qkf5UhWM.png",Star FM Radio
 https://stream.starfm.lk:12025/stream
-#EXTINF:-1,SUPER STAR RADIO
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/57646032.png",SUPER STAR RADIO
 https://jakeradi-gecko.radioca.st/stream%3E
-#EXTINF:-1,Suryan FM 93.5
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/93106694.jpg",Suryan FM 93.5
 https://28853.live.streamtheworld.com/T_RAD_GRTST_HITS_S01AAC.aac?dist=radioly
 #EXTINF:-1,Swiss Tamil Radio
 http://usa19.fastcast4u.com/swiss
@@ -465,6 +463,8 @@ http://media1.lankasri.fm:8032/stream.nsv
 https://15113.live.streamtheworld.com/SP_R2925215_SC?dist=onlineradiobox
 #EXTINF:-1,Tamil Olli radio
 https://lordsradio.radioca.st/
+#EXTINF:-1,TAMIL ONLINE RADIO | OLI 968
+https://14033.live.streamtheworld.com:443/OLI968FMAAC.aac
 #EXTINF:-1,Tamil Panpalai
 https://tamilpanpalai.radioca.st/stream
 #EXTINF:-1,Tamil Panpalai Africa
@@ -485,7 +485,7 @@ https://servidor18-4.brlogic.com:7740/live
 http://159.203.111.241:8035/stream
 #EXTINF:-1,tamilkaterumbufm - 128 - India -
 https://tamilkaterumbufm-prabak78.radioca.st/stream
-#EXTINF:-1,TamilKuyil Radio
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/station-logo-no.png",TamilKuyil Radio
 http://live.tamilkuyilradio.com:8095/
 #EXTINF:-1,TamilKuyil Radio
 http://live.tamilkuyilradio.com:8095/tamilkuyil
@@ -507,9 +507,9 @@ https://c11.radioboss.fm/stream/33
 https://thenralw.radioca.st/LiveStream
 #EXTINF:-1,Thenral World Radio (TWR)
 http://thenralw.radioca.st:9116/stream/
-#EXTINF:-1,ThenralWorldRadio(TWR-Germany)
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/PTEE2.png",ThenralWorldRadio(TWR-Germany)
 http://sc1.sytes.net:9116/
-#EXTINF:-1,ThenralWorldRadio(TWR-Germany)
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/thenralworldradiotwr-germany-591760-logo.jpg",ThenralWorldRadio(TWR-Germany)
 http://sc1.sytes.net:9116/;
 #EXTINF:-1,Theophony Tamil Christian Radio
 https://usa19.fastcast4u.com/ttcrp443
@@ -517,26 +517,26 @@ https://usa19.fastcast4u.com/ttcrp443
 https://usa19.fastcast4u.com:5480//stream
 #EXTINF:-1,Thiruneriya Thamizhosai
 https://radio.shaivam.org/listen/thiruneriya-thamizhosai/radio.mp3
-#EXTINF:-1,THR Raaga
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41714812.jpg",THR Raaga
 https://stream-eu-a.rcs.revma.com/1ut6qwtbv4uvv/4_qy5qjlvyz3ck02/playlist.m3u8
 #EXTINF:-1,Thuli Tamil FM
 http://149.56.157.81:20047/stream
 #EXTINF:-1,Thuthi Fm
 https://streams.radio.co/s790fe269d/listen
 #EXTINF:-1,Time FM
-https://neramfm.com:8000/stream
-#EXTINF:-1,Tn96fm
+http://neramfm.com:8000/stream
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/JQNRDW.png",Tn96fm
 http://hyades.shoutca.st:8072/
 #EXTINF:-1,TSR Live – Channel 1
 http://tsrlive.com/v4/?pl=winamp&c=SwaggerBeat%20Clubhouse%20Radio
 #EXTINF:-1,ttrfm
 https://radio.massstream.net/8010/stream
-#EXTINF:-1,Ullasam FM
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/SPNKXY.png",Ullasam FM
 https://eu10.fastcast4u.com:6740/stream
 #EXTINF:-1,US Tamil FM
-http://streaming.radio.co/s0cfc93915/listen
-#EXTINF:-1,US Tamil FM
 http://streaming.radio.co/s0cfc93915/listen?n=06126be60787e0737e45
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/6209892.jpg",US Tamil FM
+https://streaming.radio.co/s0cfc93915/listen
 #EXTINF:-1,Vaanam FM
 https://stream.vaanamfm.com/listen/vaanam_fm/radio.mp3
 #EXTINF:-1,Vaanpura Tamil Radio
@@ -549,7 +549,7 @@ http://psrlive3.listenon.in/vadivu?station=vadivelucomedyradio&cb=1682446538
 https://securestreams7.autopo.st/?uri=http://comet.shoutca.st:8185/stream
 #EXTINF:-1,Vallamaiyin Alaikal - Waves of Power
 https://radio.pixelinmedia.com/vallamai?n=ded74c7c7e8ce067f114
-#EXTINF:-1,Vallamayin Alaikal - Waves of Power Radio & TV
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/vallamayin-alaikal-waves-of-power-radio-and-tv-582926-logo.jpg",Vallamayin Alaikal - Waves of Power Radio & TV
 https://radio.pixelinmedia.com/vallamai
 #EXTINF:-1,Vanavil Hits Radio
 https://s7.yesstreaming.net:8094/stream
@@ -557,7 +557,7 @@ https://s7.yesstreaming.net:8094/stream
 https://s7.yesstreaming.net:8062/stream?n=edb83f37368af1cb5243
 #EXTINF:-1,Vanavilfm
 https://s8.yesstreaming.net:17000/stream
-#EXTINF:-1,Vanavilfm -  90&amp#39s Hits Radio
+#EXTINF:-1,Vanavilfm - 90&amp#39s Hits Radio
 https://s7.yesstreaming.net:8062/stream
 #EXTINF:-1,Vanavilfm - ARR Radio
 https://s7.yesstreaming.net:8038/stream?n=586afea288e2c8305864
@@ -569,12 +569,12 @@ https://s7.yesstreaming.net:9000/stream
 http://192.99.170.8:5756/?1459402803139.mp3?type=.mp3
 #EXTINF:-1,Vasantham FM
 http://cp12.serverse.com:7229/stream/
-#EXTINF:-1,VBS AIR Chennai
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/74085765.jpg",VBS AIR Chennai
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio024/playlist.m3u8
 #EXTINF:-1,Vijay FM
 https://vijayfm-prabak78.radioca.st/stream?type=http&nocache=14
-#EXTINF:-1,Vijay FM 8.1
-https://vijayfm-prabak78.radioca.st/stream
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/114778881.jpg",Vijay FM
+https://vijayfm-prabak78.radioca.st/stream#
 #EXTINF:-1,Vividh Bharati Chennai
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio024/chunklist.m3u8
 #EXTINF:-1,Vividh Bharati Chennai

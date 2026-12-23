@@ -129,7 +129,7 @@ http://playerservices.streamtheworld.com/m3u/KBIAFM.m3u
 https://das-sa43.cdnstream1.com/6063_256k.aac
 #EXTINF:-1,KBIA HD3
 https://das-sa43.cdnstream1.com/6064_256k.aac
-#EXTINF:-1,KBRW  680 AM
+#EXTINF:-1,KBRW 680 AM
 https://tektite.streamguys1.com:5345/live
 #EXTINF:-1,KBRW 91.9 FM - Barrow Alaska
 http://tektite.streamguys1.com:5340/live
@@ -149,10 +149,10 @@ http://playerservices.streamtheworld.com/m3u/KCCUFM.m3u
 https://18123.live.streamtheworld.com/KCCUFM.mp3
 #EXTINF:-1,KCFR 90.1 - Colorado Public Radio News - Denver, CO AAC+
 https://livestream.cprnetwork.org/pls/live_newsinfo_aac.pls
-#EXTINF:-1,KCFR 90.1 Colorado Public Radio - News  - Denver, CO  MP3
-https://livestream.cprnetwork.org/pls/live_newsinfo_mp3.pls
 #EXTINF:-1,KCFR 90.1 Colorado Public Radio - News - Denver, CO MP3
 http://stream2.cprnetwork.org:8000/cpr1_lo
+#EXTINF:-1,KCFR 90.1 Colorado Public Radio - News - Denver, CO MP3
+https://livestream.cprnetwork.org/pls/live_newsinfo_mp3.pls
 #EXTINF:-1,KCHO 91.7 "North State Public Radio" Chico, CA
 http://playerservices.streamtheworld.com/m3u/KCHOFM_64.m3u
 #EXTINF:-1,KCIE 90.5 FM
@@ -295,7 +295,7 @@ https://17653.live.streamtheworld.com/KTOOFMAAC.aac
 https://provisioning.streamtheworld.com/pls/KTOOFMAAC.pls
 #EXTINF:-1,KTTZ 89.1 "Texas Tech Public Media" Lubbock, TX
 http://playerservices.streamtheworld.com/m3u/KTTZHD1.m3u
-#EXTINF:-1,KTTZ-HD2 "Texas Tech Public Media "Classical 24" Lubbock, TX
+#EXTINF:-1,KTTZ-HD2 Texas Tech Public Media Classical 24 Lubbock, TX
 http://playerservices.streamtheworld.com/m3u/KTTZHD2.m3u
 #EXTINF:-1,KTXK 91.5 Texarkana, TX
 http://ktxkweb.texarkanacollege.edu:8000/
@@ -333,7 +333,7 @@ https://peridot.streamguys1.com:7145/live
 http://peridot.streamguys.com:7140/live
 #EXTINF:-1,KVNV 89.1 FM
 https://18363.live.streamtheworld.com/KNPRFMAAC.aac
-#EXTINF:-1,KVOQ 102.3 -Colorado Public Radio "OpenAir" - Denver, CO  AAC
+#EXTINF:-1,KVOQ 102.3 -Colorado Public Radio "OpenAir" - Denver, CO AAC
 http://stream2.cprnetwork.org:8000/cpr3_aac
 #EXTINF:-1,KVPR 89.3 "Valley Public Radio" Fresno, CA (AAC)
 http://playerservices.streamtheworld.com/m3u/KVPRFMAAC.m3u
@@ -421,7 +421,7 @@ http://playerservices.streamtheworld.com/m3u/WAERHD2.m3u
 http://playerservices.streamtheworld.com/m3u/WAERHD3.m3u
 #EXTINF:-1,WAMC 90.3 "Northeast Public Radio" Albany, NY
 https://provisioning.streamtheworld.com/pls/WAMCFMAAC.pls
-#EXTINF:-1,WAMC-HD2 Northeast Public Radio - Albany -  NY - 64 - The United States Of America - albany - classical - npr - public radio
+#EXTINF:-1,WAMC-HD2 Northeast Public Radio - Albany - NY - 64 - The United States Of America - albany - classical - npr - public radio
 https://radio.wanderingsheep.net:8044/goldenpraise
 #EXTINF:-1,WAMC-HD2 Northeast Public Radio - Albany, NY
 https://provisioning.streamtheworld.com/pls/WAMCHD2AAC.pls
@@ -451,7 +451,7 @@ https://provisioning.streamtheworld.com/pls/WDDEFM.pls
 https://26423.live.streamtheworld.com/WDDEFM.mp3
 #EXTINF:-1,WDET 101.9 FM Detroit Public Radio
 https://wdet.cdnstream1.com/4550_256.aac?esPlayer&cb=893951.m4a
-#EXTINF:-1,WDIY 88.1 Allentown -  PA - 128 - The United States Of America - allentown - community radio - lehigh valley - npr
+#EXTINF:-1,WDIY 88.1 Allentown - PA - 128 - The United States Of America - allentown - community radio - lehigh valley - npr
 https://ais-sa8.cdnstream1.com/pzq1td4dnpr/c0graemkznm
 #EXTINF:-1,WDIY 88.1 Allentown, PA
 http://war.str3am.com:7880/wdiy_7880
@@ -489,7 +489,7 @@ https://18073.live.streamtheworld.com/WUAL_HD1.mp3
 https://29317.live.streamtheworld.com/WUAL_HD2.mp3
 #EXTINF:-1,WHIL HD3 - APR News & Talk
 https://18313.live.streamtheworld.com/WUAL_HD3.mp3
-#EXTINF:-1,WHYY 90.9  Philadelphia, PA
+#EXTINF:-1,WHYY 90.9 Philadelphia, PA
 http://whyy.streamguys1.com/whyy-mp3
 #EXTINF:-1,WILL FM
 http://26443.live.streamtheworld.com:3690/KBUTFM_SC

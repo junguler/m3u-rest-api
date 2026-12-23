@@ -13,13 +13,13 @@ https://24deagosto-zikoxweb.radioca.st/stream?n=633c1af4f73c1baa2540
 https://24deagosto-zikoxweb.radioca.st/stream
 #EXTINF:-1,88.1 FM Naturaleza
 http://stm.gmpro.top:7006/1
-#EXTINF:-1,88.7 FM Claridad
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/65053/logo_1wlqlJ0lNr.jpg?v=20260529-media-restore",88.7 FM Claridad
 https://streaming3.hostingmontevideo.com/8020/stream;stream.mp3
 #EXTINF:-1,91.3 FM San Ramón
 https://sanramon-zikoxweb.radioca.st/stream/
 #EXTINF:-1,95.1 FM
 https://radioonlinelive.com/wp-content/uploads/2022/08/Radio-Online-live.mp3
-#EXTINF:-1,95.5 FM LA COMUNA Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/65110/logo_3seyLKwbaf.png",95.5 FM LA COMUNA Radio
 https://s2.servicioderadio.com:7041/stream
 #EXTINF:-1,99.1 FM
 http://rr5100.globalhost1.com:8454/stream
@@ -27,7 +27,7 @@ http://rr5100.globalhost1.com:8454/stream
 http://stream.aceguafm.com/aceguafm
 #EXTINF:-1,Acuario FM 94.9 – 94.9 FM – UY-RO
 https://server-usa2.radioseninternet.net/8012/stream
-#EXTINF:-1,Acuario FM 94.9 Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/65108/logo_UgOqJMcywT.png",Acuario FM 94.9 Radio
 https://radio25-zikoxstream.radioca.st/stream
 #EXTINF:-1,Adeom (Florida)
 http://s4.mexside.net:2142/stream/1/
@@ -35,7 +35,9 @@ http://s4.mexside.net:2142/stream/1/
 http://s4.mexside.net:2142/?n=508367e65fe7323af8fd
 #EXTINF:-1,Adeom FM radio
 http://s4.mexside.net:2142/stream.nsv
-#EXTINF:-1,Aire FM 100.3
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/64999/logo_SlRVz6pKgF.png",Adeom FM Radio
+http://s4.mexside.net:2142/stream
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/65114/logo_EPBD81yJJS.jpg?v=20260529-media-restore",Aire FM 100.3
 https://streaming3.hostingmontevideo.com/8064/stream
 #EXTINF:-1,Alas FM
 https://player.audiovox.pw/proxy/7094/stream
@@ -53,7 +55,7 @@ https://27403.live.streamtheworld.com/COLONIA_ADP.aac?dist=onlineradiobox
 http://24233.live.streamtheworld.com/MAGICA.mp3
 #EXTINF:-1,Antenna Web Montevideo
 https://italiavera.radioca.st/stream
-#EXTINF:-1,Antenna Web Montevideo Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/64985/logo_ITXMkaafmh.png",Antenna Web Montevideo Radio
 https://halo.streamerr.co/listen/italiavera/stream.mp3
 #EXTINF:-1,Aspen FM
 http://radiolatina.live:9206/
@@ -71,22 +73,22 @@ https://azul-2.nty.uy/?n=4292e36fd7822a4b0fc7
 https://radios.iwstreaming.uy/8030/stream?n=9382f55f2ffa9b42e1e7
 #EXTINF:-1,Babel 97.1 FM
 http://radios.iwstreaming.uy/8030/stream
-#EXTINF:-1,BACHI STREAMING
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/W5TKGD.png",BACHI STREAMING
 https://sp.tvcontrolcp.com/8014/stream
 #EXTINF:-1,Bachi Streaming – Cerro Colorado – UY-FD
 https://sonic.tvcontrolcp.com/8210/stream
 #EXTINF:-1,Boliche Radio 89.7 FM
 http://streaming1.locucionar.com:13470/stream
-#EXTINF:-1,Brava FM, Punta del Este
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/130019.v1.png",Brava FM, Punta del Este
 https://fmbrava-2.nty.uy/
-#EXTINF:-1,Buenas Charqueada FM Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/65058/logo_hPSNUe0QcR.png",Buenas Charqueada FM Radio
 https://sonic.cloudstreaming.eu/8140/stream
 #EXTINF:-1,Cadena del Sol FM 91.7 - Uruguay - Rocha
 https://streaming01.radiosenlinea.com.ar/8928/stream
-#EXTINF:-1,Café Express Radio
-https://player.gmpro.top/proxy/7064
 #EXTINF:-1,Cafe Express Radio
 https://tustreamingradios2.com/8052/stream
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/EL927D.png",Café Express Radio
+https://player.gmpro.top/proxy/7064
 #EXTINF:-1,Canto y Fogon Radio - Uruguay - Montevideo
 https://radio.servidorstreaming.com/8082/stream
 #EXTINF:-1,Causes FM 89.1
@@ -97,7 +99,7 @@ https://sonic.cloudstreaming.eu/8144/
 https://sonic.cloudstreaming.eu/8144/stream
 #EXTINF:-1,Celestial Fm 90.7
 https://cloudstream2036.conectarhosting.com/8032/stream
-#EXTINF:-1,Cerro de Nico Perez
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/NFG9SI.png",Cerro de Nico Perez
 https://radiosar.com/9358/stream
 #EXTINF:-1,Cerro de Nico Perez
 https://s7.myradiostream.com/:10764/listen.mp3?ver=156741?nocache=1645034790
@@ -125,7 +127,7 @@ https://conectperu.com/8012/stream
 https://listen-misoul.sharp-stream.com/783_mi_soul_house_320_mp3
 #EXTINF:-1,CW31 Radio Salto 1120 AM – 1210 AM – UY-SA
 http://agenda.org.uy/emite/emite_radiosalto.m3u
-#EXTINF:-1,CW33 La Nueva 1200 AM Radio Florida
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/65042/logo_TxLVuHZv0e.jpg?v=20260529-media-restore",CW33 La Nueva 1200 AM Radio Florida
 https://streaming1.hostingmontevideo.com:7017/;stream.mp3
 #EXTINF:-1,CW33 La Nueva Radio Florida
 https://streaming1.hostingmontevideo.com:7017/stream.mp3
@@ -138,22 +140,22 @@ http://radiolatina.live:7906/1?n=cf9adb0386ee21c483f9
 #EXTINF:-1,CXX Radio
 http://server-uk1.radioseninternet.net:8110/
 #EXTINF:-1,De la Nuca 107.7 FM – 107.7 FM – UY-MO
-http://stm.gmpro.top:7070/
-#EXTINF:-1,De La Nuca FM Radio
+http://stm.gmpro.top:7070
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/65002/logo_3LJx8tGhf0.png",De La Nuca FM Radio
 https://stm.gmpro.top:7070/stream
 #EXTINF:-1,Del Molino 89.3 FM
 https://sp2.servidorrprivado.com:10878/stream/1/
 #EXTINF:-1,Del Molino 89.3 FM – 89.3 FM – UY-MO
 https://sp2.servidorrprivado.com:10878/?ver=239051
-#EXTINF:-1,Del Molino FM Radio
-https://sp2.servidorrprivado.com:10878/stream
 #EXTINF:-1,Del Molino FM radio
 https://sp2.servidorrprivado.com:10878/stream.nsv
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/65011/logo_I6ZJPP9clq.png",Del Molino FM Radio
+https://sp2.servidorrprivado.com:10878/stream
 #EXTINF:-1,Del Sol
 http://radio3.dl.uy:9950/
 #EXTINF:-1,Del Sol FM
 http://radio.dl.uy:9950/radio
-#EXTINF:-1,Del Sol FM
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1005357/logo_SIVavdsxii.jpg?v=20260529-media-restore",Del Sol FM
 https://delsol-2.nty.uy/stream/1/
 #EXTINF:-1,DelSol 96.7 FM
 http://radio.dl.uy:9950/Qa/
@@ -171,13 +173,13 @@ http://server.laradio.online:9114/stream/
 http://server.laradio.online:9114/
 #EXTINF:-1,Difusora Rochense radio
 https://rochense-1.nty.uy/
-#EXTINF:-1,Difusora Treinta y Tres
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/65027/logo_pUcp7xIfB9.jpg?v=20260529-media-restore",Difusora Treinta y Tres
 http://server-uk1.radioseninternet.net:8132/;stream/1
 #EXTINF:-1,Difusora Treinta Y Tres
 http://server-usa2.radioseninternet.net/8132/stream
 #EXTINF:-1,Digital 100.1 FM – 100.1 FM – UY-MO
 https://sh1.radioonlinehd.com:8001/stream
-#EXTINF:-1,Dotworking Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/65077/logo_bShkxbN3EG.png",Dotworking Radio
 https://radiosuy.mooo.com:7443/dotworking
 #EXTINF:-1,El Espectador 810
 https://espectador-1.nty.uy/
@@ -238,7 +240,7 @@ http://radio.saopaulo01.com.br:9020/stream/
 #EXTINF:-1,FM DelSol 99.5 - Uruguay - Montevideo
 https://delsol-4.nty.uy/stream/1/
 #EXTINF:-1,FM HIT 90.3 radio
-https://hit-1.nty.uy/stream/
+https://hit-1.nty.uy/stream
 #EXTINF:-1,Fm Inolvidable 93.1
 https://delsol-1.nty.uy/?type=httpu0026nocache=2780u0026dbl=0
 #EXTINF:-1,Fm Inolvidable 93.1
@@ -269,7 +271,7 @@ http://nvradios.com:9442/
 https://radios.iwstreaming.uy/8012/stream
 #EXTINF:-1,FM Tiempo 101.7 - Uruguay - Tacuarembó
 https://as100.globalhost1.com/8144/stream
-#EXTINF:-1,FM Toros
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/65005/logo_VgWY5zKSgw.jpg?v=20260529-media-restore",FM Toros
 https://streaming3.hostingmontevideo.com/8034/stream;
 #EXTINF:-1,FM Tranqueras 107.3
 https://sp1.streamingssl.com/8038/stream
@@ -287,11 +289,11 @@ https://shoutcast.k-planet.eu/9996/
 https://stream.lacurulla.com/8030/stream
 #EXTINF:-1,Hits FM 89.9 radio
 https://srv2.radiostreamuy.com/8008/stream
-#EXTINF:-1,I love Minimal Techno
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/104062/logo_f1C79w5Obu.jpg?v=20260529-media-restore",I love Minimal Techno
 https://tower.hayva.ru/dt0o9-96
 #EXTINF:-1,Info Ideas - Uruguay - José Pedro Varela
 https://infoideas-zikoxweb2.radioca.st/stream
-#EXTINF:-1,Info Ideas Radio
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/65062/logo_8oebhdoHUE.jpg?v=20260529-media-restore",Info Ideas Radio
 https://infoideas-zikoxweb2.radioca.st/stream;.mp3
 #EXTINF:-1,Info Ideas Radio – José Pedro Varela – Lavalleja Department – UY
 https://infoideas-zikoxweb2.radioca.st/stream.mp3
@@ -301,7 +303,7 @@ http://inolvidable-2.nty.uy:8080/stream
 https://inolvidable-1.nty.uy/
 #EXTINF:-1,Inolvidable FM radio
 http://inolvidable-2.nty.uy:8080/stream.nsv
-#EXTINF:-1,Inolvidable FM, Las Piedras
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/80340.v9.png",Inolvidable FM, Las Piedras
 http://inolvidable-2.nty.uy:8080/
 #EXTINF:-1,Internacional AM 1480 - Uruguay - Rivera
 https://srv2.radiostreamuy.com/8024/stream
@@ -321,7 +323,7 @@ http://rvn01.painelstream.net:8412/
 http://streaming2.locucionar.com:10031/stream/
 #EXTINF:-1,La Ley 106.7 FM – 106.7 FM – UY-MO
 http://rvn01.painelstream.net:8412/listen.pls?sid=1
-#EXTINF:-1,La Noticia Radio
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/65122/logo_i5X3HUHXmd.jpg?v=20260529-media-restore",La Noticia Radio
 https://s2.servicioderadio.com/8580/stream
 #EXTINF:-1,La Paloma FM 102.1 - Uruguay - La Paloma
 https://stream.radioinfo.ar/p/6112/
@@ -331,7 +333,7 @@ http://server-usa2.radioseninternet.net:8024
 https://server-usa2.radioseninternet.net/8044/stream
 #EXTINF:-1,La Torre FM
 http://radios-online.info:2960/
-#EXTINF:-1,La Vereda WebRadio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/65074/logo_1umB33NdPP.png",La Vereda WebRadio
 https://srv2.radiostreamuy.com/8012/stream
 #EXTINF:-1,La Voz de Melo – Melo – UY-CL
 https://rr5100.globalhost1.com/8448/stream
@@ -341,7 +343,7 @@ https://server7.hostradios.com/8044/stream
 http://radios-online.info:2940/
 #EXTINF:-1,Laser Fm
 http://server.laradio.online:8691/stream.nsv
-#EXTINF:-1,Laser Fm Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/65054/logo_9PTQVfmCeW.png",Laser Fm Radio
 http://server.laradio.online:8691/stream
 #EXTINF:-1,Latido FM – Rodríguez – UY-SJ
 http://shaincast.caster.fm:13259/listen.mp3?authn9c966b5e33c601429edf85a0ef164a8d
@@ -353,7 +355,7 @@ https://liderfm-zikoxweb2.radioca.st/stream/1/
 https://liderfm-zikoxweb2.radioca.st/
 #EXTINF:-1,Luna FM 93.3 - Uruguay - Young
 https://radio.servidorstreaming.com/8012/stream
-#EXTINF:-1,M24 · La radio que nos mueve 97.9  / 102.5
+#EXTINF:-1,M24 · La radio que nos mueve 97.9 / 102.5
 https://streaming1.hostingmontevideo.com/8034/stream?n=c38ff19bb8e839e76823
 #EXTINF:-1,M24 radio
 https://streaming1.hostingmontevideo.com/8034/stream
@@ -361,7 +363,7 @@ https://streaming1.hostingmontevideo.com/8034/stream
 https://s1.radiosenialesfm.com:8020/radio.mp3
 #EXTINF:-1,Máxima FM
 https://laradiossl.online:10674/stream.nsv
-#EXTINF:-1,Máxima FM, Montevideo
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/92509.v2.png",Máxima FM, Montevideo
 https://laradiossl.online:10674/
 #EXTINF:-1,MCI Radio Uruguay
 http://panel.lifestreammedia.net:8064/stream
@@ -397,7 +399,7 @@ https://server-usa2.radioseninternet.net/9508/stream
 https://server-usa2.radioseninternet.net:7047/;
 #EXTINF:-1,Musica en el Aire – Juan L. Lacaze – UY-CO
 https://server-usa2.radioseninternet.net:7047
-#EXTINF:-1,Némesis Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/65112/logo_oGxWBkvPcM.png",Némesis Radio
 https://c21.radioboss.fm/stream/171
 #EXTINF:-1,Neri De Los Santos - Despertar Producciones
 https://stm6.xcast.com.br:9494/stream
@@ -407,15 +409,15 @@ https://srv2.radiostreamuy.com/8010/stream
 http://sp.dattavolt.com:8050/stream/
 #EXTINF:-1,Neutral FM 101.1 – 101.1 FM – UY-FD
 https://sp.dattavolt.com/8050/stream
-#EXTINF:-1,Nostalgia Radio Montevideo
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/F9KQ8O.png",Nostalgia Radio Montevideo
 https://centova2.svdns.com.br:20034/stream
-#EXTINF:-1,Nostalgia Radio Montevideo
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/uy-nostalgia-radio-montevideo-logo.jpg",Nostalgia Radio Montevideo
 https://stm6.xcast.com.br:9494/;stream.nsv
 #EXTINF:-1,Nostalgia Radio Montevideo - Uruguay - Montevideo
 https://stm6.xcast.com.br:9494/;
 #EXTINF:-1,Nostalgia Radio Montevideo – UY-MO
-https://stm6.xcast.com.br:9494/
-#EXTINF:-1,Nostalgie Radio Show
+https://stm6.xcast.com.br:9494
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/65093/logo_t8RM8YmBZd.png",Nostalgie Radio Show
 http://opportunity.shoutca.st:8175/stream
 #EXTINF:-1,Nostalgie Radio Show
 http://opportunity.shoutca.st:8175/stream.nsv
@@ -433,11 +435,11 @@ https://oceano-2.nty.uy/netradio/listen.mp3:8000/;?download=false
 https://oceano-2.nty.uy/
 #EXTINF:-1,Oldies FM (FM HIT 90.3)
 https://radios.iwstreaming.uy/8010/stream
-#EXTINF:-1,Onda Marina 106.3 FM
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/130016.v1.png",Onda Marina 106.3 FM
 https://marina-2.nty.uy/
 #EXTINF:-1,Oriental AM 770
 http://radiolatina.live:7906/stream/
-#EXTINF:-1,Paso de los Toros
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/65000/logo_7Vshr8PaO7.jpg?v=20260529-media-restore",Paso de los Toros
 https://streaming3.hostingmontevideo.com/8032/stream;
 #EXTINF:-1,Perfil FM
 http://radiosar.com:8086/
@@ -447,10 +449,10 @@ https://radiosar.com:8086/stream/;
 https://radiosar.com:8086/stream
 #EXTINF:-1,psyradio * fm - alternativechannel
 http://streamer.psyradio.org:8010/stream
-#EXTINF:-1,PsyRadio Alternative
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/psyradio-alternative-579737-logo.jpg",PsyRadio Alternative
 http://streamer.psyradio.org:8040/;
 #EXTINF:-1,PsyRadio Alternative – UY-MO
-http://streamer.psyradio.org:8040
+http://streamer.psyradio.org:8040/
 #EXTINF:-1,PsyRadio Chillout
 http://streamer.psyradio.org:8020/
 #EXTINF:-1,PsyRadio Chillout – UY-MO
@@ -459,7 +461,7 @@ http://streamer.psyradio.org:8120/
 http://streamer.psyradio.org:8010/stream.mp3
 #EXTINF:-1,PsyRadio Progressive
 http://streamer.psyradio.org:8010/
-#EXTINF:-1,PsyRadio PsyTrance
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/psyradio-psytrance-567735-logo.jpg",PsyRadio PsyTrance
 http://streamer.psyradio.org:8030/;
 #EXTINF:-1,PsyRadio PsyTrance
 http://streamer.psyradio.org:8030/listen.mp3
@@ -469,23 +471,21 @@ http://streamer.psyradio.org:8030/
 https://stream1.svrdedicado.org:7017/stream
 #EXTINF:-1,Radiarte
 http://streaming1.hostingmontevideo.com:8052/stream/
-#EXTINF:-1,Radio 01Global.com
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/01globalcom-174838-logo.jpg",Radio 01Global.com
 http://radios-online.info:7010/;
 #EXTINF:-1,Radio Activa Florida 101.1
 https://streaming1.hostingmontevideo.com:7014/
-#EXTINF:-1,Radio Acuarela
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/65051/logo_8uNdLaobkr.png",Radio Acuarela
 https://emisora.zonasinergia.com/8042/stream
-#EXTINF:-1,Radio Adeom 98.1
-http://s4.mexside.net:2142/stream/
 #EXTINF:-1,Radio Adeom 98.1 FM – 98.1 FM – UY-FD
 http://s4.mexside.net:2142/#.mp3
-#EXTINF:-1,Radio Al Rojo Vivo
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/uy-al-rojo-vivo-logo.jpg",Radio Al Rojo Vivo
 https://radio11.servidorderadio.net/8024/stream
-#EXTINF:-1,Radio Amanecer FM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/amanecer-fm-635708-logo.jpg",Radio Amanecer FM
 http://myradiostream.com/amanecerfmuy
-#EXTINF:-1,Radio Aspen
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/64965/logo_vdKnijGHHL.jpg?v=20260529-media-restore",Radio Aspen
 https://streaming3.hostingmontevideo.com:7010/;
-#EXTINF:-1,Radio Atlantida FM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/atlantida-fm-184116-logo.jpg",Radio Atlantida FM
 http://server-uk1.radioseninternet.net:8034/;
 #EXTINF:-1,Radio Atlántida FM (Canelones)
 http://server-uk1.radioseninternet.net:8034/stream/1/
@@ -495,11 +495,11 @@ http://198.204.234.10:8229/stream
 http://198.204.234.10:8229/stream/1/
 #EXTINF:-1,Radio Boliche
 http://streaming1.locucionar.com:13470/stream/1/
-#EXTINF:-1,Radio Carve 850 AM
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/64969/logo_fGSovQsl5s.png",Radio Carve 850 AM
 https://icecast24.innovanexo.com:9000/radiocarve850.mp3
-#EXTINF:-1,Radio Cauces FM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/cauces-fm-578305-logo.jpg",Radio Cauces FM
 http://myradiostream.com/station/flashplayer.php?s=s18u0026p=8916
-#EXTINF:-1,Radio Ceibo Blanco FM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/uy-ceibo-blanco-fm-0-logo.jpg",Radio Ceibo Blanco FM
 https://sonic.cloudstreaming.eu/8144/;
 #EXTINF:-1,Radio Charrua 95.1 AM
 https://cast.youngtech.radio.br/radio/8780/am
@@ -509,16 +509,16 @@ https://cast.youngtech.radio.br/radio/8780/fm
 https://comodin.uy/listen/chiveo/320.mp3
 #EXTINF:-1,Radio Chiveo
 https://comodin.uy/listen/chiveo/320.mp3?n=ca7b23c1d27e1697f782
-#EXTINF:-1,Rádio Cien
-http://radios-online.info:3290/
 #EXTINF:-1,Radio Cien
+http://radios-online.info:3290/
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-cien-174837-logo.jpg",Radio Cien
 http://radios-online.info:3290/;
-#EXTINF:-1,Radio Cien Santa Lucía
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/64976/logo_cpBLgOY0BF.png",Radio Cien Santa Lucía
 https://stream.xweb.ar:8096/
-#EXTINF:-1,Radio Ciudad Live
-https://sonicpanel.oficialserver.com:7184/;
 #EXTINF:-1,radio ciudad live
 https://sonicpanel.oficialserver.com/8300/stream
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/uy-radio-ciudad-live-logo.jpg",Radio Ciudad Live
+https://sonicpanel.oficialserver.com:7184/;
 #EXTINF:-1,Radio Ciudad Live radio
 https://sonicpanel.oficialserver.com:7184/
 #EXTINF:-1,Radio Clasica 650
@@ -535,19 +535,19 @@ https://radios.iwstreaming.uy/8034/stream?n=df699c900fbf5261bb6e
 https://radios.iwstreaming.uy/8034/stream?n=46ebfa29decd3edcad62
 #EXTINF:-1,Radio CW 39 La Voz de Paysandú
 http://salida.stream.com.uy:8508/stream
-#EXTINF:-1,Radio Del Este
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/uy-radio-del-este-logo.jpg",Radio Del Este
 https://emisorasdigitales2.com:7005/;stream.nsv
-#EXTINF:-1,Radio Del Este
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/65057/logo_sh0y1IwccZ.png",Radio Del Este
 https://emisorasdigitales2.com:7005/stream
 #EXTINF:-1,Radio del Este FM 94.3 - Uruguay - Punta del Este
 https://emisorasdigitales2.com:7005/;
-#EXTINF:-1,Radio Del Molino FM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/del-molino-fm-578298-logo.jpg",Radio Del Molino FM
 https://sp2.servidorrprivado.com:10878/;stream.nsv
 #EXTINF:-1,Radio del Oeste 1490 AM - Uruguay - Nueva Helvecia
 https://radiolatina.live/8106/stream
-#EXTINF:-1,Radio Delirio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/65060/logo_S5xOwgD4ZX.png",Radio Delirio
 https://srv2.radiostreamuy.com/8004/stream
-#EXTINF:-1,Radio Dias de Gloria
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/uy-dias-de-gloria-logo.jpg",Radio Dias de Gloria
 http://server.laradio.online:9114/;
 #EXTINF:-1,Radio Disney
 https://26653.live.streamtheworld.com/DISNEY_URY_MV.mp3
@@ -559,9 +559,9 @@ https://27573.live.streamtheworld.com/DISNEY_URY_MVAAC/HLS/playlist.m3u8?dist=on
 https://27383.live.streamtheworld.com/DISNEY_URY_MV.mp3
 #EXTINF:-1,Radio Disney Uruguay – UY-MO
 https://24493.live.streamtheworld.com/DISNEY_URY_MV_SC
-#EXTINF:-1,Radio Disney, Montevideo
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/28012.v6.png",Radio Disney, Montevideo
 https://24273.live.streamtheworld.com/DISNEY_URY_MVAAC/HLS/playlist.m3u8
-#EXTINF:-1,Radio El Libertador AM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/el-libertador-am-582529-logo.jpg",Radio El Libertador AM
 http://s4.viastreaming.net:7200/;
 #EXTINF:-1,Radio Espirita Uruguay - Uruguay - Montevideo
 https://servidor21-3.brlogic.com:8462/live
@@ -571,14 +571,14 @@ https://sonic.sistemahost.es/8022/stream
 https://sp3.servidorrprivado.com/8070/
 #EXTINF:-1,Radio Fenix 1330 AM - Uruguay - Montevideo
 https://sp3.servidorrprivado.com/8070/;
-#EXTINF:-1,Radio FM Tranqueras 107.3
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/uy-fm-tranqueras-1073-logo.jpg",Radio FM Tranqueras 107.3
 https://sp1.streamingssl.com/8038/stream;
-#EXTINF:-1,RADIO HIT
-http://stm1.ifantasy.com.br:7088/
-#EXTINF:-1,RADIO HIT
-http://stm1.ifantasy.com.br:7088/;
 #EXTINF:-1,Radio Hit
 http://stm1.ifantasy.com.br:7088/stream/1/
+#EXTINF:-1,RADIO HIT
+http://stm1.ifantasy.com.br:7088/
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-hit-588193-logo.jpg",RADIO HIT
+http://stm1.ifantasy.com.br:7088/;
 #EXTINF:-1,Radio Hits – UY-MO
 http://hoth.alonhosting.com:1450/stream
 #EXTINF:-1,Radio Hosting Web – Melo – UY-CL
@@ -587,13 +587,13 @@ https://rr5100.globalhost1.com/8500/stream
 https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,Radio La Variada
 http://stm.gmpro.top:7008/stream/1/
-#EXTINF:-1,Radio La Variada
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/64978/logo_IUGEw3808Y.png",Radio La Variada
 https://live.turadiotv.com:8136/stream
 #EXTINF:-1,Radio La Zurda
 https://radios.solumedia.com:6270/stream
 #EXTINF:-1,Radio La Zurda
 https://radios.solumedia.com:6270/stream?n=0c218aed4de5345b5461
-#EXTINF:-1,Radio Laser Fm
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/uy-laser-fm-logo.jpg",Radio Laser Fm
 http://server.laradio.online:8691/;stream.nsv
 #EXTINF:-1,Radio Lavalleja 1420 AM
 http://server-uk1.radioseninternet.net:8320/
@@ -603,12 +603,12 @@ https://panel.wilhost.com:8050/stream
 http://dreamsiteradiocp2.com:8070/stream/1/
 #EXTINF:-1,Radio María (Montevideo)
 http://dreamsiteradiocp.com:8088/stream/1/
-#EXTINF:-1,RADIO MARIA URUGUAY
-http://dreamsiteradiocp.com:8088/stream?n=22d9a373dc280cf840d7
 #EXTINF:-1,Radio Maria Uruguay
 http://dreamsiteradiocp2.com:8070/
 #EXTINF:-1,Radio Maria Uruguay
 http://dreamsiteradiocp2.com:8070/stream/
+#EXTINF:-1,RADIO MARIA URUGUAY
+http://dreamsiteradiocp.com:8088/stream?n=22d9a373dc280cf840d7
 #EXTINF:-1,Radio Maria Uruguay 104.5 FM
 http://dreamsiteradiocp.com:8088/
 #EXTINF:-1,Radio María Uruguay radio
@@ -659,40 +659,40 @@ http://198.49.65.43:10396/
 http://198.49.65.43:10396/?n=0b92525959dca5797c60
 #EXTINF:-1,Radio San Carlos
 http://198.49.65.43:10396/stream/
-#EXTINF:-1,Radio San Salvador
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-san-salvador-567535-logo.jpg",Radio San Salvador
 http://server-uk1.radioseninternet.net:8270/;
 #EXTINF:-1,Radio San Salvador AM 1580 – 1580 AM – Dolores – UY-SO
 https://server-usa2.radioseninternet.net/8270/stream
 #EXTINF:-1,Radio San Salvador radio
 http://server-uk1.radioseninternet.net:8270/
-#EXTINF:-1,Radio Sarandí del Yi
-http://server-uk1.radioseninternet.net:8074/
 #EXTINF:-1,Radio Sarandi del Yi
 https://server-usa2.radioseninternet.net/8074/stream
+#EXTINF:-1,Radio Sarandí del Yi
+http://server-uk1.radioseninternet.net:8074/
 #EXTINF:-1,Radio Scoop Bourg 89.2 Listen live
 https://radioscoopbourg-en-bresse.ice.infomaniak.ch/radioscoop-bourg-128.mp3
-#EXTINF:-1,Radio selecttafm
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/selecttafm-603798-logo.jpg",Radio selecttafm
 http://eu4.fastcast4u.com:5156/;
-#EXTINF:-1,Radio Señales
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/64979/logo_TU3GUJjBG6.png",Radio Señales
 https://s1.radiosenialesfm.com:8030/radio.mp3
 #EXTINF:-1,Radio Señales – UY-MO
 https://radios.iwstreaming.uy/8002/stream
-#EXTINF:-1,Radio Ungidos
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/65097/logo_OkEHtFm8ul.jpg?v=20260529-media-restore",Radio Ungidos
 https://radios.solumedia.com:6448/stream?icy=http
-#EXTINF:-1,Radio Uno 100.7
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-uno-1007-625311-logo.jpg",Radio Uno 100.7
 http://radio.hostlagarto.com:9822/;
+#EXTINF:-1,Radio Uno Digital
+http://server-usa2.radioseninternet.net/8000/stream
 #EXTINF:-1,Radio UNO Digital
 http://server-uk1.radioseninternet.net:8000/
 #EXTINF:-1,Radio UNO Digital
 http://server-usa2.radioseninternet.net:8000
-#EXTINF:-1,Radio Uno Digital
-http://server-usa2.radioseninternet.net/8000/stream
-#EXTINF:-1,Radio UNO Digital
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/99903.v1.png",Radio UNO Digital
+https://server-usa2.radioseninternet.net:10979/
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-uno-digital-591347-logo.jpg",Radio UNO Digital
 https://server-usa2.radioseninternet.net:10979/;stream.nsv
-#EXTINF:-1,Radio UNO Digital
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/65099/logo_NnkxYX2aH5.png",Radio UNO Digital
 https://server-usa2.radioseninternet.net:10979/stream
-#EXTINF:-1,Radio UNO Digital – UY
-https://server-usa2.radioseninternet.net:10979
 #EXTINF:-1,Radio UNO Digital radio
 https://server-usa2.radioseninternet.net:10979/stream.nsv
 #EXTINF:-1,Radio Uno FM – Tala – UY-CA
@@ -705,25 +705,23 @@ https://radios.iwstreaming.uy/8036/stream?n=1d319e07832a47645f7e
 https://server.streamingradios.net:7038
 #EXTINF:-1,Radio Young AM 680 - Uruguay - Young
 https://radio.servidorstreaming.com/8014/stream
-#EXTINF:-1,Radio Zorrilla 1400 AM
-http://server-usa2.radioseninternet.net/9312/stream
-#EXTINF:-1,Radio Zorrilla de San Martin
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/uy-radio-zorrilla-de-san-martin-logo.jpg",Radio Zorrilla de San Martin
 http://server-uk1.radioseninternet.net:9312/;
 #EXTINF:-1,Radio Zorrilla de San Martin 1400
 http://server-uk1.radioseninternet.net:9312/
 #EXTINF:-1,RadioCaféTeatro
 http://us4.internet-radio.com:8143/
-#EXTINF:-1,RadioCaféTeatro
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radiocafeteatro-643147-logo.jpg",RadioCaféTeatro
 http://us4.internet-radio.com:8143/;
 #EXTINF:-1,Radiocero 104.3 FM
 http://streamingcasazorrilla.innovanexo.com:9000/radiocero.mp3
-#EXTINF:-1,Radioplay Uruguay
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/uy-radioplay-uruguay-logo.jpg",Radioplay Uruguay
 https://radio11.servidorderadio.net/8090/stream
 #EXTINF:-1,Ramcer Fm
 https://strm112.1.fm/spanishparty_mobile_mp3
-#EXTINF:-1,Recital Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/uy-recital-radio-logo.jpg",Recital Radio
 https://recital-zikoxweb2.radioca.st/;
-#EXTINF:-1,redilfm
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/6BYGZ1.png",redilfm
 http://live-icy.gslb01.dr.dk:80/A/A06H.mp3
 #EXTINF:-1,Reflejos FM 90.7 - Uruguay - Nueva Helvecia
 https://radiolatina.live/8108/stream
@@ -759,12 +757,12 @@ http://eu4.fastcast4u.com:5156/
 https://vivo.miradio.in/8004/stream
 #EXTINF:-1,Señal Zoe
 https://ny.mysonicserver.com/8102/stream
-#EXTINF:-1,Senal Zoe Radio
-https://panel.lifestreammedia.net:8010/stream
 #EXTINF:-1,Senal Zoe radio
 https://sp.unoredcdn.net/8012/stream
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/65030/logo_P6gx96c2tx.png",Senal Zoe Radio
+https://panel.lifestreammedia.net:8010/stream
 #EXTINF:-1,Sirio FM 89.5 – 89.5 FM – Melo – UY-CL
-https://streaming01.shockmedia.com.ar/8204/stream/
+https://streaming01.shockmedia.com.ar/8204/stream
 #EXTINF:-1,Skorpio
 https://server-usa2.radioseninternet.net/8272/stream
 #EXTINF:-1,Skorpio FM 89.7 – 89.7 FM – Dolores – UY-SO
@@ -779,7 +777,7 @@ https://www.sport890.com.uy/
 https://dattavolt.com/8268/stream
 #EXTINF:-1,TACUAREMBO FM
 https://tacuarembo-zikoxweb2.radioca.st/stream
-#EXTINF:-1,Tacuaremboradio  95.5 FM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/uy-tacuaremboradio-955-fm-logo.jpg",Tacuaremboradio 95.5 FM
 https://radio14.servidorderadio.net/8552/stream
 #EXTINF:-1,Tedmusic
 https://recital-zikoxweb2.radioca.st/
@@ -805,6 +803,8 @@ https://sonic01.instainternet.com/8028/stream
 https://sslstream.online/8038/stream
 #EXTINF:-1,web Piriápolis
 https://stream1.svrdedicado.org/8036/stream
+#EXTINF:-1,Zorrilla de San Martin
+https://server-usa2.radioseninternet.net/9312/stream
 #EXTINF:-1,Φ Radio – UY-MO
 https://cruradio.stream.laut.fm/cruradio
 #EXTINF:-1,Φ.Radio

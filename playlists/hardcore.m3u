@@ -80,7 +80,7 @@ https://bigrradio.cdnstream1.com/5149_128
 #EXTINF:-1,bigbeats
 http://bigbeats.stream.laut.fm/bigbeats
 #EXTINF:-1,BillFM
-http://visual.shoutca.st:8122/stream
+https://visual.shoutca.st:8122/stream
 #EXTINF:-1,bizarre radio
 http://bizarre-radio.stream.laut.fm/bizarre-radio
 #EXTINF:-1,black tapes on air
@@ -95,12 +95,16 @@ https://ais-sa2.cdnstream1.com/1370_128
 http://bluecore.stream.laut.fm/bluecore
 #EXTINF:-1,blutoniumradio
 http://blutoniumradio.stream.laut.fm/blutoniumradio
+#EXTINF:-1,bnkr
+http://bnkr.stream.laut.fm/bnkr
 #EXTINF:-1,bodensatzradio
 http://bodensatzradio.stream.laut.fm/bodensatzradio
 #EXTINF:-1,born79
 http://born79.stream.laut.fm/born79
 #EXTINF:-1,Bouncy Vibes Radio
 https://bouncy-host.co.uk/radio/8000/radio.mp3
+#EXTINF:-1,bpmcast
+http://bpmcast.stream.laut.fm/bpmcast
 #EXTINF:-1,burnyourears
 http://burnyourears.stream.laut.fm/burnyourears
 #EXTINF:-1,chaos bude
@@ -133,6 +137,8 @@ http://79.120.39.202:8000/hardcorerap
 https://ais-sa2.cdnstream1.com/1369_128
 #EXTINF:-1,Cyndicut Radio
 https://securestreams6.autopo.st:2260/stream.mp3/
+#EXTINF:-1,dancefloor vibes
+http://dancefloor-vibes.stream.laut.fm/dancefloor-vibes
 #EXTINF:-1,dancezone
 http://dancezone.stream.laut.fm/dancezone
 #EXTINF:-1,Dancezone
@@ -147,8 +153,6 @@ http://decke31-abfahrt.stream.laut.fm/decke31-abfahrt
 http://destroyed.stream.laut.fm/destroyed
 #EXTINF:-1,DFM - The Prodigy
 https://dfm-prodigy.hostingradio.ru/prodigy96.aacp
-#EXTINF:-1,DFM Tiesto
-https://dfm-tiesto.hostingradio.ru/tiesto96.aacp
 #EXTINF:-1,dgs
 http://dgs.stream.laut.fm/dgs
 #EXTINF:-1,different beats
@@ -173,7 +177,7 @@ https://fluxfm.streamabc.net/flx-metalfm-mp3-320-9154971?sABC=6202r2p8%230%23sor
 https://fluxfm.streamabc.net/flx-event04-mp3-320-5268754?sABC=6202r047%230%23sorr1p583723p06268o324o2ps5n399q%23fgernzf.syhksz.qr&amsparams=playerid:streams.fluxfm.de;skey:1644355655
 #EXTINF:-1,Dublab Radio
 https://dublabde.out.airtime.pro/dublabde_a
-#EXTINF:-1,Dunkerque Street Radio Jeune
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/34702.png",Dunkerque Street Radio Jeune
 https://azuracast.conceptradio.fr/listen/dunkerque_street_radio/radio.mp3
 #EXTINF:-1,DutchCore.FM
 http://centova.pure-isp.eu:8100/ultra
@@ -191,14 +195,14 @@ http://electronicsoundsfm.stream.laut.fm/electronicsoundsfm
 http://emoscene.stream.laut.fm/emoscene
 #EXTINF:-1,etradio
 http://etradio.stream.laut.fm/etradio
-#EXTINF:-1,Exclusively 50 Cent
-https://streaming.exclusive.radio/er/50cent/icecast.audio
 #EXTINF:-1,Exclusively Belinda Carlisle
 https://streaming.exclusive.radio/er/belindacarlisle/icecast.audio
 #EXTINF:-1,Exode Records Radio
 https://s2.free-shoutcast.com/stream/18136
 #EXTINF:-1,EXPERIMENTAL TV RADIO
 https://s44.myradiostream.com:8890/listen.mp3?nocache=1793013249
+#EXTINF:-1,f4bix
+http://f4bix.stream.laut.fm/f4bix
 #EXTINF:-1,Fadenightcore
 http://fadenightcore.stream.laut.fm/fadenightcore?t302=2026-10-26_12-15-17&uuid=95da1468-bf7e-1eb1-d4fa-301880a45eda
 #EXTINF:-1,fatamorgana
@@ -245,19 +249,21 @@ http://green1.stream.laut.fm/green1
 http://grundrauschen.stream.laut.fm/grundrauschen
 #EXTINF:-1,gutelaune
 http://gutelaune.stream.laut.fm/gutelaune
-#EXTINF:-1,H A P P Y H A R D C O R E - HappyHardcore.com DJ Mixes, UK Happy Hardcore, NuNRG & oldskool
-https://free.rcast.net/253055
 #EXTINF:-1,handsuploverstrance
 http://handsuploverstrance.stream.laut.fm/handsuploverstrance
 #EXTINF:-1,Happy FM - Nightscore
 http://happyfmnightscore.stream.laut.fm/happyfmnightscore?t302=2026-10-26_12-15-17&uuid=ae6eb52a-44d3-a42a-809e-681a1833f0d3
-#EXTINF:-1,HAPPY HARDCORE   by rautemusik (rm.fm) - 192 - Germany - hardcore - hardstyle - hits - hot - hot hits - speedcore
+#EXTINF:-1,HAPPY HARDCORE by rautemusik (rm.fm) - 192 - Germany - hardcore - hardstyle - hits - hot - hot hits - speedcore
 https://rautemusik.stream12.radiohost.de/happyhardcore?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMDE0MDY2JmQ9NGU4Y2ZiNWNmYzI4MThhZWIwNTc
 #EXTINF:-1,Happy Rave Radio [90s Happy Hardcore]
 https://happyrave-rex.radioca.st/stream
+#EXTINF:-1,happyfeelings
+http://happyfeelings.stream.laut.fm/happyfeelings
+#EXTINF:-1,happyhardcore
+https://rautemusik.stream12.radiohost.de/happyhardcore?upd-meta&upd-scheme=https&_art=dD0xNzkyOTEyMTY2JmQ9ZGE2NzdmY2E4OWQ3ZWM0OTkzZTk
 #EXTINF:-1,happyhardcore
 https://rautemusik.stream12.radiohost.de/happyhardcore?upd-meta&upd-scheme=https&_art=dD0xNzkzMDEzOTM2JmQ9YzA2ZTA0MmRkZWI0ZDA0Mjk0N2E
-#EXTINF:-1,HappyHardcore.com - 128 -  - dance - electronic - happy hardcore - hardcore - upbeat
+#EXTINF:-1,HappyHardcore.com - 128 - - dance - electronic - happy hardcore - hardcore - upbeat
 https://www.happyhardcore.com/livestreams/hardcore.pls
 #EXTINF:-1,hard fm
 http://hard-fm.stream.laut.fm/hard-fm
@@ -311,6 +317,8 @@ http://idobi-live-a.cdnstream1.com/10724_128.mp3?/;stream.mp3
 https://mediaserv68.live-streams.nl:18012/HardRockChannel/
 #EXTINF:-1,ISKC Radio Group – ISKC Hardrock Channel
 http://mediaserv68.live-streams.nl:8012/HardRockChannel/
+#EXTINF:-1,j nation
+http://j-nation.stream.laut.fm/j-nation
 #EXTINF:-1,J Town Hardstyle
 http://jtown-hardstyle.stream.laut.fm/jtown-hardstyle?t302=2023-04-25_19-51-03&uuid=0f530024-34ba-40b0-883b-d3a604a5b3c9
 #EXTINF:-1,J-Rocks Metal Zone
@@ -405,7 +413,7 @@ http://mma-radio.stream.laut.fm/mma-radio
 https://stream3.radiogoose.ru/listen/hardcore/play
 #EXTINF:-1,motorbreath
 http://motorbreath.stream.laut.fm/motorbreath
-#EXTINF:-1,music   4   world
+#EXTINF:-1,music 4 world
 http://music---4---world.stream.laut.fm/music---4---world
 #EXTINF:-1,music of dream
 http://music-of-dream.stream.laut.fm/music-of-dream
@@ -481,6 +489,8 @@ http://punk4all.stream.laut.fm/punk4all
 http://punkratz.stream.laut.fm/punkratz
 #EXTINF:-1,Q-dance Radio
 https://22723.live.streamtheworld.com:443/Q_DANCEAAC.aac
+#EXTINF:-1,quackfm
+http://quackfm.stream.laut.fm/quackfm
 #EXTINF:-1,RadCap - Hardcore Melodic - 48 - The Russian Federation - hardcore melodic - metal - radio caprice
 http://79.111.14.76:8002/hardcoremetal
 #EXTINF:-1,radio blue mountain
@@ -491,8 +501,6 @@ https://listen.radioking.com/radio/489875/stream/546695
 http://79.111.119.111:8000/posthardcore
 #EXTINF:-1,Radio Caprice [Happy / Uk Hardcore / Happy Rave / Happycore] - 48 - The Russian Federation - happy hardcore
 http://79.120.77.11:8002/happyhardcore
-#EXTINF:-1,Radio Dope Soundz
-https://radiodopesoundzfm.stream.laut.fm/radiodopesoundzfm
 #EXTINF:-1,Radio Endstation - Deine Skinhead Nr. 1 in Oi! Punk und Ska
 http://funkturm.radio-endstation.de:8000/radio.mp3
 #EXTINF:-1,Radio Free Americana [64kbps AAC+]
@@ -531,6 +539,10 @@ http://s2.mexside.net:6010/stream/
 http://radio368.stream.laut.fm/radio368
 #EXTINF:-1,radio5live
 http://radio5live.stream.laut.fm/radio5live
+#EXTINF:-1,radiodopesoundzfm
+http://radiodopesoundzfm.stream.laut.fm/radiodopesoundzfm
+#EXTINF:-1,RadioPartypl Trance Progressive Psychedelic Goa
+http://s2.radioparty.pl:8000/stream
 #EXTINF:-1,radiorockxy
 http://radiorockxy.stream.laut.fm/radiorockxy
 #EXTINF:-1,radiowb
@@ -541,7 +553,7 @@ http://radiox91.stream.laut.fm/radiox91
 http://85.234.143.182:8002/
 #EXTINF:-1,Raute Musik HappyHardcore
 https://rautemusik.stream48.radiohost.de/happyhardcore?upd-meta&upd-scheme=https&_art=dD0xNzkzMDEzNTM0JmQ9ZGM3OTkxZGQ5NjcwNDllODZkYWI
-#EXTINF:-1,RauteMusik - HardeR
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/9L6F96.png",RauteMusik - HardeR
 http://rautemusik.stream48.radiohost.de/harder?upd-meta&upd-scheme=http&_art=dD0xNzkzMDE0MTA0JmQ9MzYwODIwY2I5OGFhMjhiN2IyMTU
 #EXTINF:-1,RauteMusik - HardeR
 https://rautemusik.stream38.radiohost.de/harder?ref=streema&upd-meta&upd-scheme=https&_art=dD0xNzkzMDEzNTY1JmQ9OWRjMzNjOWI0OGM4YmM2OThiN2M
@@ -553,12 +565,12 @@ https://rautemusik.stream25.radiohost.de/happyhardcore?ref=radiotrucker&upd-meta
 http://rautemusik.stream17.radiohost.de/happyhardcore?upd-meta&upd-scheme=http&_art=dD0xNzkzMDE0MDcyJmQ9MmI5MTdhOWM2MzFkM2RlMjAzNDk
 #EXTINF:-1,RauteMusik HappyHardcore
 https://rautemusik.stream48.radiohost.de/happyhardcore?upd-meta&upd-scheme=https&_art=dD0xNzkzMDEzNTQ4JmQ9NTBlNTZhM2VkNmM0NDYyZjI3YmU
-#EXTINF:-1,Real Hardcore Radio
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/LNJ9C.png",Real Hardcore Radio
 http://shoutcast2.hardcoreradio.nl/
-#EXTINF:-1,Real Hardstyle Radio
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/728IN.png",Real Hardstyle Radio
 http://server-23.stream-server.nl:8326/
 #EXTINF:-1,Real Hardstyle Radio (RHR)
-http://server-23.stream-server.nl:8326/stream
+http://server-23.stream-server.nl:8326/stream/
 #EXTINF:-1,rebelradioeu
 http://rebelradioeu.stream.laut.fm/rebelradioeu
 #EXTINF:-1,Record Hard Bass
@@ -603,6 +615,8 @@ http://s-o-b.stream.laut.fm/s-o-b
 https://schmusehaeschen-records.stream.laut.fm/schmusehaeschen-records?uuid=9d716107-4cc9-bf0f-a998-db7070bae60b&ref=radiode&t302=2026-10-26_12-14-10
 #EXTINF:-1,schranz
 http://schranz.stream.laut.fm/schranz
+#EXTINF:-1,scooterfanradio
+http://scooterfanradio.stream.laut.fm/scooterfanradio
 #EXTINF:-1,sdl gaming
 http://sdl-gaming.stream.laut.fm/sdl-gaming
 #EXTINF:-1,sludge 427
@@ -619,6 +633,8 @@ https://starfm.streamabc.net/30-hardrock-mp3-192-6928617?sABC=6nqs3603%230%23qp3
 http://184.154.145.114:8032/
 #EXTINF:-1,studio brandenburg
 http://studio-brandenburg.stream.laut.fm/studio-brandenburg
+#EXTINF:-1,studioneunzig
+http://studioneunzig.stream.laut.fm/studioneunzig
 #EXTINF:-1,Subculture 69 Radio
 https://azuracast.subculture69radio.com/radio/8000/sbc69r
 #EXTINF:-1,sync
@@ -631,12 +647,16 @@ http://listener1.mp3.tb-group.fm/tb.mp3
 http://techno-paradize.stream.laut.fm/techno-paradize
 #EXTINF:-1,Techno Paradize
 http://techno-paradize.stream.laut.fm/techno-paradize?t302=2026-10-26_12-14-22&uuid=4e0000fc-e89f-a79f-a334-324b7724a8e7
+#EXTINF:-1,TechnoBase.FM
+https://listener3.mp3.tb-group.fm/tb.mp3
 #EXTINF:-1,technofmsound
 http://technofmsound.stream.laut.fm/technofmsound
 #EXTINF:-1,Technolovers - FRENCHCORE
 https://0nlineradio.stream13.radiohost.de/technolovers-frenchcore?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMDEzOTYxJmQ9ZWMzYzQ5YzlmZmZlZmVjMWM3NDY
 #EXTINF:-1,Technolovers - FRENCHCORE
 https://0nlineradio.stream42.radiohost.de/technolovers-frenchcore?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTE5NTE1JmQ9ZTQ3YmI4Nzg2MzlmOTBjN2Y3ZWY
+#EXTINF:-1,Technolovers - FRENCHCORE
+https://0nlineradio.stream42.radiohost.de/technolovers-frenchcore?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTIzMDg3JmQ9OGNiMWU5NDdhODdlOTM1NTM5ZDk
 #EXTINF:-1,Technolovers - PSYTRANCE
 https://0nlineradio.stream13.radiohost.de/technolovers-psytrance?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMDE0MDA4JmQ9MjVjYmZjZWUzMTAwMjVlNGYyM2I
 #EXTINF:-1,Technolovers HARDCORE
@@ -645,6 +665,8 @@ https://0nlineradio.stream13.radiohost.de/technolovers-hardcore?ref=radiobrowser
 https://0nlineradio.stream42.radiohost.de/technolovers-hardcore?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTE2OTM1JmQ9NzliY2JiYWI0MjhlYTZmMGQ0OTc
 #EXTINF:-1,Technolovers HARDCORE
 https://0nlineradio.stream42.radiohost.de/technolovers-hardcore?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTE5NTE1JmQ9ODBkMjNlZWQyMzk2Y2Y4MTg2NGM
+#EXTINF:-1,Technolovers HARDCORE
+https://0nlineradio.stream42.radiohost.de/technolovers-hardcore?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTIzMDg4JmQ9ZDcwZGZjYWU4NmJlZTA1N2UxOTU
 #EXTINF:-1,Technolovers HARDSTYLE
 https://0nlineradio.stream13.radiohost.de/technolovers-hardstyle?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMDEzOTY5JmQ9NmJlZjYzYmM3NTUwMTY1M2Q0MzA
 #EXTINF:-1,Technolovers.fm - Hardcore
@@ -659,10 +681,10 @@ https://technoszene.stream.laut.fm/technoszene?pl=m3u&t302=2023-05-10_12-36-39&u
 http://technozonefm.stream.laut.fm/technozonefm
 #EXTINF:-1,teddyradio
 http://teddyradio.stream.laut.fm/teddyradio
-#EXTINF:-1,Tekknosucht
-https://tekknosucht.stream.laut.fm/tekknosucht?ref=web-app\u0026start_time=1677513331052&uuid=e71b2ed9-dfcc-628b-e2c6-ad5513be64b8&t302=2026-10-25_08-04-43
 #EXTINF:-1,terrorpiet1radio
 http://terrorpiet1radio.stream.laut.fm/terrorpiet1radio
+#EXTINF:-1,teufels familie club
+http://teufels-familie-club.stream.laut.fm/teufels-familie-club
 #EXTINF:-1,The Krow 101.1 - KROW
 http://nebcoradio.com:1010/KROW
 #EXTINF:-1,thrashking
@@ -683,6 +705,8 @@ http://tunebass.stream.laut.fm/tunebass
 http://turbobeats.stream.laut.fm/turbobeats
 #EXTINF:-1,typischangelo
 http://typischangelo.stream.laut.fm/typischangelo
+#EXTINF:-1,UK Bass Radio
+https://s2.ssl-stream.com/listen/uk_bass_radio/stream
 #EXTINF:-1,Vagalume.FM - Hardcore & Metalcore
 https://stream.vagalume.fm/hls/1474034184429476/aac.m3u8
 #EXTINF:-1,Vagalume.FM - O Melhor de Pink Floyd
@@ -703,7 +727,9 @@ https://live.turadio.stream:7016/veaHD
 http://webradio-phoenixfeuer.stream.laut.fm/webradio-phoenixfeuer
 #EXTINF:-1,welovebeatz
 http://welovebeatz.stream.laut.fm/welovebeatz
-#EXTINF:-1,WHCM 88.3 &quot;Hawk Radio&quot; - Harper College - Palatine, IL
+#EXTINF:-1,Welovebeatz
+https://welovebeatz.stream.laut.fm/welovebeatz?ref=radiode&t302=2026-10-25_08-04-25&uuid=3ceb0cf1-0d3c-a779-2154-94abbb4282ea
+#EXTINF:-1,WHCM 88.3 "Hawk Radio" - Harper College - Palatine, IL
 http://ice3.securenetsystems.net/WHCM
 #EXTINF:-1,Wolves Den Radio
 http://listen.radioking.com/radio/209827/stream/252796
@@ -723,5 +749,7 @@ https://wzbt.streamguys1.com/live
 http://youplayradio.stream.laut.fm/youplayradio
 #EXTINF:-1,Z 98.9 - CIZZ-FM
 http://newcap.leanstream.co/CIZZFM
+#EXTINF:-1,zoundshine
+http://zoundshine.stream.laut.fm/zoundshine
 #EXTINF:-1,Аплюс - Beat
 http://s.aplus.fm:9000/aplus_beat_128
