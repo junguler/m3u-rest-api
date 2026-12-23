@@ -91,11 +91,11 @@ http://media-ice.musicradio.com:80/CapitalYorkshireSouthWestMP3
 https://castlefm.stream.laut.fm/castlefm?t302=2023-04-25_19-39-45&uuid=4c719eb4-a3fa-4797-b282-87755cc8d50e
 #EXTINF:-1,Classic Hits 109 - Soft Rock
 https://broadcast.classichits109.com/softrock
-#EXTINF:-1,Cool FM - 2010&#039;s
+#EXTINF:-1,Cool FM - 2010's
 https://mediagw.e-tiger.net/stream/zc02
 #EXTINF:-1,COOLFM 2010-es évek
 https://18073.live.streamtheworld.com/XHENOFMAAC.aac
-#EXTINF:-1,Country Music Radio - 10&#039;s Country
+#EXTINF:-1,Country Music Radio - 10's Country
 https://drive.uber.radio/uber/cmr10scountry/icecast.audio
 #EXTINF:-1,DFM Dance Gold 2010s
 https://dfm-dancegold10.hostingradio.ru/dancegold1096.aacp
@@ -117,7 +117,7 @@ http://regiocast.streamabc.net/regc-radiobobprogrock1964104-mp3-192-1423777?sABC
 http://regiocast.streamabc.net/regc-radiobobrockhits4737502-mp3-192-8003058?sABC=6nqr5392%230%23p177788soq53oq7osnp7n360r7o0r560%23zrqvncynlre&aw_0_1st.playerid=mediaplayer&amsparams=playerid:mediaplayer;skey:1792955282
 #EXTINF:-1,DrGnu - Soft Rock
 http://regiocast.streamabc.net/regc-radiobobkuschelrock7157763-mp3-192-3881289?sABC=6nqr5389%230%23p177788soq53oq7osnp7n360r7o0r560%23zrqvncynlre&aw_0_1st.playerid=mediaplayer&amsparams=playerid:mediaplayer;skey:1792955273
-#EXTINF:-1,Easy 10&#039;s
+#EXTINF:-1,Easy 10's
 https://streaming.exclusive.radio/uber/easy2010/icecast.audio
 #EXTINF:-1,Easy 105.3
 https://sh.onweb.gr:7073/
@@ -299,8 +299,6 @@ https://audiotainment-sw.streamabc.net/atsw-flashback-mp3-128-3846633?sABC=6nqr5
 http://rsvt.stream.laut.fm/rsvt
 #EXTINF:-1,scooryfm
 http://scooryfm.stream.laut.fm/scooryfm
-#EXTINF:-1,SomaFM Black Rock FM
-https://ice5.somafm.com/brfm-128-aac
 #EXTINF:-1,Spokane Radio OnLine
 https://ice6.securenetsystems.net/KGA
 #EXTINF:-1,SturmWellenSender-retro
@@ -345,5 +343,5 @@ http://zockfm.stream.laut.fm/zockfm
 http://128.199.35.208:8000/radio.mp3??n=8f6474042b996aff39d7
 #EXTINF:-1,Радіо Промінь
 http://91.218.213.49:8000/ur2-mp3
-#EXTINF:-1,Самара 450
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1008178/logo_hVNMsf9Ugl.jpg?v=20260529-media-restore",Самара 450
 http://46.20.71.66:8000/fm

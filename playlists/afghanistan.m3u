@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1,_Afgan Fm
+https://canli.arabeskinmerkezi.com/9180/stream?n=91616e39bf3e89a95eb8
 #EXTINF:-1,.Quran
 https://backup.qurango.net/radio/ahmad_khader_altarabulsi
 #EXTINF:-1,.إذاعة ماهر المعيقلي
@@ -33,11 +35,13 @@ http://afghanradio.org:8000/
 http://live-hls-audio-web-aja.getaj.net/VOICE-AJA/01.m3u8
 #EXTINF:-1,Ambient Space
 http://immortalharmony.out.airtime.pro:8000/immortalharmony_a
+#EXTINF:-1,Ambient Space
+http://immortalharmony.out.airtime.pro:8000/immortalharmony_a?n=8b8a18f76e3a3e44ab0e
 #EXTINF:-1,Ariana FM
 https://streams.radio.co/sa3345aaa8/listen
 #EXTINF:-1,AsiaFM
 https://live.ximalaya.com/radio-first-page-app/live/999/64.m3u8?transcode=ts
-#EXTINF:-1,Athena 9.84 FM
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/TMR0T.png",Athena 9.84 FM
 http://athina984.live24.gr/athina984
 #EXTINF:-1,ATN News Ariana FM
 https://edge-audio-03-gos2.sharp-stream.com/ssvcbfbs9.mp3?i=ssvcbfbs9.mp3
@@ -51,9 +55,9 @@ http://hydra.cdnstream.com/1822_128
 https://s5.radio.co/se6264cb34/listen
 #EXTINF:-1,BFBS Afghanistan
 http://icy-e-01-cr.sharp-stream.com/ssvcbfbs9.mp3
-#EXTINF:-1,BFBS Afghanistan
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/9B20GF.png",BFBS Afghanistan
 https://edge-audio-01-cr.sharp-stream.com:80/ssvcbfbs9.mp3
-#EXTINF:-1,BFBS Afghanistan
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/FH00LQ.png",BFBS Afghanistan
 https://icy-e-04.sharp-stream.com/ssvcbfbs9.mp3?s=1449427357
 #EXTINF:-1,BFBS Afghanistan 102.1
 http://icy-e-03-boh.sharp-stream.com/ssvcbfbs9.mp3
@@ -61,7 +65,7 @@ http://icy-e-03-boh.sharp-stream.com/ssvcbfbs9.mp3
 https://edge-audio-05-gos2.sharp-stream.com/ssvcbfbs9.mp3?i=ssvcbfbs9.mp3
 #EXTINF:-1,BFBS Afghanistan radio
 http://stream.pamirradio.com:8000/live
-#EXTINF:-1,BFBS Gurkha
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/JKGN53.png",BFBS Gurkha
 https://icy-e-04.sharp-stream.com/ssvcbfbs3.mp3
 #EXTINF:-1,BFBS Radio 1 Afghanistan
 https://icy-e-04.sharp-stream.com:80/ssvcbfbs7.mp3
@@ -71,7 +75,7 @@ http://gurbani.out.airtime.pro:8000/gurbani_a
 https://admin.biasradio.com/radio/8000/flac
 #EXTINF:-1,Blues Radio Greece
 http://cast3.radiohost.ovh:8352/
-#EXTINF:-1,BRUZZ
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/P03DXS.png",BRUZZ
 https://ice.cr2.streamzilla.xlcdn.com:8000/sz=fmbrussel=fmb988.mp3
 #EXTINF:-1,Bt
 https://bigtunesradio.com:8100/trance.mp3
@@ -95,6 +99,8 @@ http://deutschrapradio.stream.laut.fm/deutschrapradio?t302=2026-10-26_12-27-36&u
 http://deutscherrap.stream.laut.fm/deutscherrap?t302=2026-10-26_12-27-36&uuid=46c65b6d-fb01-81fc-05b9-00d4ca3680db
 #EXTINF:-1,DirtyBass.FM
 http://dirtybass.fm:8000/dirtybass.mp3
+#EXTINF:-1,DirtyBass.FM
+http://dirtybass.fm:8000/dirtybass.mp3?n=6f411e3802b3bb036d97
 #EXTINF:-1,djfelixradiozone Listen live
 https://djfelixradiozone.stream.laut.fm/djfelixradiozone?t302=2026-10-26_12-29-06&uuid=8e876f63-a310-ac42-09bb-556784168398
 #EXTINF:-1,esRADIO
@@ -109,6 +115,8 @@ https://streaming.exclusive.radio/er/vanmorrison/icecast.audio
 http://icecast.radiofrance.fr/fbhautenormandie-midfi.mp3
 #EXTINF:-1,flac
 http://stream.radioparadise.com/mellow-flac
+#EXTINF:-1,flac
+http://stream.radioparadise.com/mellow-flac?n=49b42377a679447b77a4
 #EXTINF:-1,fm
 http://stm11.streaming.profesional.bo:11300/Fb
 #EXTINF:-1,fm
@@ -123,13 +131,13 @@ https://gaita.radioca.st/stream
 https://freefmrock.radioca.st/stream
 #EXTINF:-1,Free FM World
 https://rocafmadrid.radioca.st/stream
-#EXTINF:-1,FROGGY
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/KMWQM.png",FROGGY
 https://14613.live.streamtheworld.com/KVOXFM_SC
 #EXTINF:-1,GAYFM
 https://libertaddigital-radio-live1.flumotion.com/libertaddigital/ld-live1-med.aac?listenerid=0c6b1192515b0c9e2f0697d3ecbf43c6u0026awparams=companionAds%3Atrueu0026aw_0_1st.version=1.1.7%3Ahtml5u0026aw_0_1st.playerid=jPlayer%202.9.2u0026aw_0_1st.skey=1601646790
-#EXTINF:-1,Gelre FM
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/RNLYN8.png",Gelre FM
 http://stream.gelre.fm/
-#EXTINF:-1,Houston Public Media Classical
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/CSEDG.png",Houston Public Media Classical
 https://stream.houstonpublicmedia.org/classical-mp3
 #EXTINF:-1,i F
 http://quincy.torontocast.com:1920/stream
@@ -143,9 +151,11 @@ http://stream.joyhits.online:8070/joyhits.mp3
 https://regiocast.streamabc.net/regc-80s80srock2191507-mp3-192-4255750?sABC=653oq0qr%230%2397s6949n50qrq44rs8q2sqqp0o630470%23gharva&aw_0_1st.playerid=tunein&amsparams=playerid:tunein;skey:1698418910
 #EXTINF:-1,Jus' Blues
 http://192.99.8.192:3444/
-#EXTINF:-1,Kringvarp Føroya
+#EXTINF:-1,KQED
+http://streams.kqed.org/kqedradio.m3u?n=8b96f22dd4acf85a0aa1
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/E2Y1JG.png",Kringvarp Føroya
 http://netvarp.kringvarp.fo:443/uvhm
-#EXTINF:-1,La Nueva FM
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/EL6V.png",La Nueva FM
 http://procyon.shoutca.st:8807/stream
 #EXTINF:-1,louange radio
 https://radio13.pro-fhi.net:19079/
@@ -153,29 +163,35 @@ https://radio13.pro-fhi.net:19079/
 https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/66a01759c5aa2b85d66b5933/playlist.m3u8?aid=6673187c6f5d5e97c952d9c6&pid=f4ZjccjVpdcftV1ZX9snSCb66N3sbnIZ&sid=n0ZgZxexC85Zr2XklCXMonlnGqBmGQTD&uid=sSiZe4zTe8r3vGEF8zIApQsGP6oYC36K&es=us-b4-p-e-zs14-audio.cdn.mdstrm.com&ote=1793100808339&ot=xuHDGM1i1JOWkGT6z2H80Q&proto=https&pz=us&cP=128000&awCollectionId=6673187c6f5d5e97c952d9c6&liveId=66a01759c5aa2b85d66b5933&listenerId=sSiZe4zTe8r3vGEF8zIApQsGP6oYC36K
 #EXTINF:-1,Melody Radio Telugu
 https://a1.asurahosting.com:9580/radio.mp3
-#EXTINF:-1,Mix 93.8 FM
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/1JN7QG.png",Mix 93.8 FM
 https://edge.iono.fm/xice/113_medium.aac?p=embed
 #EXTINF:-1,name
 https://listen11.myradio24.com/5129
+#EXTINF:-1,Ndr Info
+https://www.ndr.de/resources/metadaten/audio/aac/ndrinfo_hh.m3u?n=7ac17be70503d0fa408c
 #EXTINF:-1,Neshat FM
 https://fdsfdsfdsf.radio12345.com/intro.mp3
+#EXTINF:-1,Nick Jr. 102.9 FM Wayback Machine
+http://web.archive.org/web/20250805081657if_/https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream_7.m3u8?n=02d5cf62741086d8988f
 #EXTINF:-1,o
 https://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=653op5q6%230%235p58nn084q38sp434n9907261qno32q0%23gharva&aw_0_1st.playerid=tunein&amsparams=playerid:tuneinskey:1698416086
 #EXTINF:-1,o
 https://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=653op5q6%230%235p58nn084q38sp434n9907261qno32q0%23gharvau0026aw_0_1st.playerid=tuneinu0026amsparams=playerid:tunein;skey:1698416086
-#EXTINF:-1,Oak 107
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/XMA89A.png",Oak 107
 http://icecast.maxxwave.co.uk:8000/fosseloughbrohq
 #EXTINF:-1,p
 https://sonic.onlineaudience.co.uk/8114/stream?listening-from-radio-garden=1657427657
-#EXTINF:-1,Pamir Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/80041/logo_rzB3qd2Emc.png",Pamir Radio
 https://stream.pamirradio.com/
 #EXTINF:-1,Paradise
 http://stream-uk1.radioparadise.com/aac-32
+#EXTINF:-1,Paradise
+http://stream-uk1.radioparadise.com/aac-32?n=efb69bd2e388df3d8654
 #EXTINF:-1,PIRAT FM
 https://c22.radioboss.fm:18416/piratfm
 #EXTINF:-1,PIRAT FM
 https://libertaddigital-radio-live1.flumotion.com/libertaddigital/ld-live1-med.aac?listenerid=0c6b1192515b0c9e2f0697d3ecbf43c6
-#EXTINF:-1,Powerhitz.com - 90's Area
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/O9Z3PD.png",Powerhitz.com - 90's Area
 https://live.powerhitz.com/90sarea?aw_0_req.gdpr=true
 #EXTINF:-1,Qamişlo
 http://dengeqamishlo.stream.laut.fm/dengeqamishlo?pl=m3u&t302=2026-01-15_01-18-57&uuid=bdfe18ca-cad4-4ceb-bc20-998c5fb19855
@@ -185,11 +201,13 @@ https://quik.stream.laut.fm/quik?uuid=d5bba9e4-24c3-ac83-45fa-59bb6a5f07fe&ref=r
 http://213.141.131.10:8002/jazzmetal
 #EXTINF:-1,radio Bandeirantes goiania
 http://suaradio2.dyndns.ws:13633/stream
+#EXTINF:-1,radio Bandeirantes goiania
+http://suaradio2.dyndns.ws:13633/stream?n=b81d398364e70c4915cc
 #EXTINF:-1,radio capital
 https://www.surfmusik.de/m3u/station/radio-capital,5821.m3u
-#EXTINF:-1,Radio Energy
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/AJ1OGZ.png",Radio Energy
 http://149.13.0.80/nrj128
-#EXTINF:-1,Radio Galaxia
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/RXAN.png",Radio Galaxia
 https://laradiossl.online:8020/stream.mp3
 #EXTINF:-1,Radio Jawanan
 https://s3.radio.co/s3a13a855f/listen
@@ -197,13 +215,15 @@ https://s3.radio.co/s3a13a855f/listen
 http://dreamsiteradiocp4.com:8046/stream
 #EXTINF:-1,Rádio Nevasca 104.1 FM
 https://cast2.youngtech.radio.br/radio/8110/radio
+#EXTINF:-1,Rádio Nevasca 104.1 FM
+https://cast2.youngtech.radio.br/radio/8110/radio?n=ea63deba1188d8a9f7b2
 #EXTINF:-1,RADIO NORA OLDIES
 https://regiocast.streamabc.net/regc-noraoldie-mp3-192-4426850?sABC=69682so9%231%2305rr3oqro60pr97o7o5n8q8261306o0o%23ubzrcntr&mode=preroll&aw_0_req.gdpr=true&aw_0_1st.kuid=vhyh95oqv&aw_0_1st.ksg=[
 #EXTINF:-1,Radio Salam Watandar
 http://s10.myradiostream.com:12238/
 #EXTINF:-1,Radio Salam Watandar radio
 https://s10.myradiostream.com/:12238/
-#EXTINF:-1,Radio Sedaye Zandegi
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-sedaye-zandegi-174049-logo.jpg",Radio Sedaye Zandegi
 http://sadayezindagi.com:8000/;.mp3
 #EXTINF:-1,Radio Sedaye Zandegi
 http://sadayezindagi.com:8000/.mp3
@@ -213,7 +233,7 @@ https://stream.radiosrood.com/
 http://stream.cloud.radiosrood.com:8000/live
 #EXTINF:-1,radiowelle24
 http://rw24.stream.laut.fm/rw24?t302=2026-10-26_12-33-15&uuid=d0cc5e0a-2e22-8d60-4a84-3ba63ae38290
-#EXTINF:-1,Resavski radio
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/P823VM.png",Resavski radio
 http://78.129.199.49:80/
 #EXTINF:-1,Retró rádió
 https://icast.connectmedia.hu/5001/live.mp3
@@ -221,7 +241,7 @@ https://icast.connectmedia.hu/5001/live.mp3
 https://edge-audio-02-gos1.sharp-stream.com/ssvcbfbs7.aac
 #EXTINF:-1,Sadaye Zindagi – Afghan Christian Radio – Kabul – AF
 http://afghanradio.org:8000/.mp3
-#EXTINF:-1,SalamWatandar Radio Station
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/salamwatandar-radio-station-603700-logo.jpg",SalamWatandar Radio Station
 http://s10.myradiostream.com:12238/;
 #EXTINF:-1,SalamWatandar Radio Station
 http://stream.radiosrood.com:8000/live
@@ -231,8 +251,12 @@ https://radiolive.sbs.co.kr/powerpc/powerfm.stream/playlist.m3u8?token=eyJ0eXAiO
 https://ice10.securenetsystems.net/KHHKHD3
 #EXTINF:-1,Sha3by FM
 https://radio95.radioca.st/stream/1/
+#EXTINF:-1,Sha3by FM
+https://radio95.radioca.st/stream/1/?n=a1198e258491102b0a84
 #EXTINF:-1,Simulator FM
 https://simulatorfm.stream:8025/320Kbps
+#EXTINF:-1,Simulator FM
+https://simulatorfm.stream:8025/320Kbps?n=093c0ed1067211a929e8
 #EXTINF:-1,Solar Radio
 https://listen-msmn.sharp-stream.com/solarlow.mp3
 #EXTINF:-1,sunshine-live fokus
@@ -241,12 +265,16 @@ http://sunsl.streamabc.net/sunsl-sunslxzzupaaj5xv63-mp3-128-1516575?sABC=6nqs3n7
 http://stream.ntktv.ua/syaivo.mp3
 #EXTINF:-1,TATLISES
 https://sslyayin.radyoyayini.com:7009/default
+#EXTINF:-1,twst
+https://lounge-radio.com/listen64aac.m3u
 #EXTINF:-1,Vesti FM
 http://icecast.vgtrk.cdnvideo.ru/vestifm_mp3_128kbps
-#EXTINF:-1,Viva FM
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/UKNBQV.png",Viva FM
 http://s3.onweb.gr:8030/
 #EXTINF:-1,WAYF 88.1 - Way FM Christian Radio West Palm Beach, FL
 https://rastamusic.streamguys1.com/rastamusic
+#EXTINF:-1,WAYF 88.1 - Way FM Christian Radio West Palm Beach, FL
+https://rastamusic.streamguys1.com/rastamusic?n=a224befa1dc10249cd6f
 #EXTINF:-1,WDSW 88.1 - The Trail Roots, Blues & Rock Cleveland, MS
 http://dengeqamishlo.stream.laut.fm/dengeqamishlo?pl=m3u&t302=2026-09-10_15-02-13&uuid=ba426ee8-8db1-49ce-be7a-c5c89f6073d9
 #EXTINF:-1,Русское радио ВЛ
@@ -255,6 +283,8 @@ http://glzwizzlv.bynetcdn.com/glglz_classicil_mp3?awCollectionId=miscu0026awEpis
 http://glzwizzlv.bynetcdn.com/glglz_classicil_mp3?awCollectionId=misc&awEpisodeId=glglz_classicil
 #EXTINF:-1,גלגלצ להיטים חמים
 http://glzwizzlv.bynetcdn.com/glglz_hits_mp3?awCollectionId=misc&awEpisodeId=glglz_hits
+#EXTINF:-1,גלגלצ להיטים חמים
+http://glzwizzlv.bynetcdn.com/glglz_hits_mp3?awCollectionId=misc&awEpisodeId=glglz_hits?n=e27999ced2741046df61
 #EXTINF:-1,سلام وطندار Radio Salam Watandar FM 98.9 - Afghanistan - Kabul
 https://s10.myradiostream.com/:12238/;
 #EXTINF:-1,مختصر التفسير
