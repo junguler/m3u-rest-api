@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1,A.M. America's Old Time Radio Comedy Channel
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/am-americas-old-time-radio-comedy-channel-616539-logo.jpg",A.M. America's Old Time Radio Comedy Channel
 http://hemnos.cdnstream.com/1666_32
 #EXTINF:-1,Bons Tempos FM
 https://server02.ouvir.radio.br:8050/stream?1609720768800
@@ -29,11 +29,11 @@ https://listen.powerapp.com.tr/powerturkslow/abr/playlist.m3u8
 https://listen2.myradio24.com/8118
 #EXTINF:-1,Radio Caroline
 http://sc6.radiocaroline.net:8040/;stream.mp3
-#EXTINF:-1,Radio Crypt Theater
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/crypt-theater-584436-logo.jpg",Radio Crypt Theater
 http://das-edge93-live365-dal05.cdnstream.com/a29186
 #EXTINF:-1,Radio Energy - 90s Only
 https://play.global.audio/energy-90s.aac
-#EXTINF:-1,Radio KSEL
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/ksel-575502-logo.jpg",Radio KSEL
 https://radio.securenetsystems.net/v5/index.cfm?CFID=a8330e3a-f936-4db1-a2f4-0cae22f911c0&CFTOKEN=0&stationCallSign=KSELAM
 #EXTINF:-1,Radio México Internacional
 https://s2.mexside.net:7017/;
@@ -47,17 +47,17 @@ http://172.82.160.250:8083/stream
 http://radionostalgiagr.dyndns.org:2314/listen.pls
 #EXTINF:-1,Rádio Velho Brasil
 https://servidor39-3.brlogic.com:8572/live
-#EXTINF:-1,Radio WCRO
+#EXTINF:-1 tv-logo="",Radio WCRO
 https://radio.securenetsystems.net/v5/index.cfm?CFID=63eaad05-df38-4441-84a8-f360a3871b95&CFTOKEN=0&stationCallSign=WCRO
-#EXTINF:-1,Radio WCRS
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/wcrs-572534-logo.jpg",Radio WCRS
 https://radio.securenetsystems.net/v5/index.cfm?CFID=162780a1-cf6b-455e-9a79-001d586b65c1&CFTOKEN=0&stationCallSign=WCRS
-#EXTINF:-1,Radio WIOS
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/wios-573228-logo.jpg",Radio WIOS
 https://radio.securenetsystems.net/v5/index.cfm?CFID=c2d9aad2-5b31-47b5-b961-fd7fd37bd23c&CFTOKEN=0&stationCallSign=WIOSM
-#EXTINF:-1,Radio WMKV
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/wmkv-573774-logo.jpg",Radio WMKV
 https://streamdb3web.securenetsystems.net/v5/WMKVFM
-#EXTINF:-1,Radio WPLK
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/wplk-570317-logo.jpg",Radio WPLK
 https://listen.streamon.fm/wplk
-#EXTINF:-1,Radio WROA
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/wroa-570549-logo.jpg",Radio WROA
 http://ice9.securenetsystems.net/WROA
 #EXTINF:-1,Radyo 45'lik
 https://stream.radyo45lik.com:4545/stream

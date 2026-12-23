@@ -87,16 +87,14 @@ http://ice10.securenetsystems.net/KRQX
 http://15053.live.streamtheworld.com/KPCWFM_SC
 #EXTINF:-1,KPLD Planet 94.1 FM
 http://ice10.securenetsystems.net/KPLD
-#EXTINF:-1,KSL NewsRadio
-https://bonneville.cdnstream1.com/2704_48.aac
 #EXTINF:-1,KSL Newsradio
 https://bonneville.cdnstream1.com/2704_48.aac?aw_0_1st_playerid=Tuner
+#EXTINF:-1,KSL NewsRadio
+https://bonneville.cdnstream1.com/2704_48.aac
 #EXTINF:-1,KSUB
 https://prod-52-91-27-46.amperwave.net/townsquare-ksubamaac-ibc3?
 #EXTINF:-1,KUBL Bull 93
 http://18433.live.streamtheworld.com/KUBLFM_SC
-#EXTINF:-1,KUDD Mix 105.1 FM
-http://ais-sa1.streamon.fm/7350_48k.aac
 #EXTINF:-1,KUER-FM
 https://kuer.streamguys1.com/high_icy
 #EXTINF:-1,KUTR 820 AM
@@ -121,6 +119,8 @@ https://nmcdn-lds.msvdn.net/icecastRelay/101157/V2Pm3WE/icecast
 https://audio-edge-sb7rk.ams.i.radiomast.io/8a1ae985-ae96-4108-9b6c-331200e337a9?referer=onlinetingfm
 #EXTINF:-1,Mix 103.1 Utah
 http://ice10.securenetsystems.net/KURR
+#EXTINF:-1,Mix 105.1 & 103.9
+https://ais-sa1.streamon.fm/7350_48k.aac
 #EXTINF:-1,My 99.5
 https://stream.revma.ihrhls.com/zc2385
 #EXTINF:-1,News Talk 890
@@ -143,6 +143,8 @@ http://ice9.securenetsystems.net/KBLQ
 https://streamer.radio.co/s68e7b4d75/listen
 #EXTINF:-1,Radio Calea Spre Cer
 https://panel.radiocaleasprecer.com/radio/8000/radio.mp3
+#EXTINF:-1,Radio KCPW
+https://kcpw.org/files/2015/02/leg-update.mp3
 #EXTINF:-1,Relevant Radio KINU 1010 AM
 http://29327.live.streamtheworld.com/RR_MAIN_SC
 #EXTINF:-1,Retro Media Allstars
@@ -165,6 +167,8 @@ https://stream.revma.ihrhls.com/zc2389
 http://ice42.securenetsystems.net/KUTC
 #EXTINF:-1,The Fox FM 98.5
 https://ais-sa1.streamon.fm/7921_96k.aac
+#EXTINF:-1,The SPLAT!! Radio
+https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,The Troublemaker Experience
 https://das-edge93-live365-dal05.cdnstream.com/a20906
 #EXTINF:-1,Thunder 91

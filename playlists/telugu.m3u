@@ -17,8 +17,6 @@ https://stream.ap9fm.in/radio/8000/radio.mp3
 https://stream.ap9fm.in/radio/8000/radio.mp3?n=e1a36c45a7f1c757f4ca
 #EXTINF:-1,AP9FM
 http://stream.ap9fm.in:8000/radio.mp3
-#EXTINF:-1,AWA FM
-https://wowza.iwi.radio/icecast-to-hls/ngrp:AwaFM.stream/playlist.m3u8
 #EXTINF:-1,CMS Radio
 https://c13.radioboss.fm:18190/stream
 #EXTINF:-1,FM Rainbow Hyderabad
@@ -33,8 +31,6 @@ https://gaita.radioca.st/stream
 https://freefmrock.radioca.st/stream
 #EXTINF:-1,Free FM World
 https://rocafmadrid.radioca.st/stream
-#EXTINF:-1,Kia Ora
-https://wowza.iwi.radio/icecast-to-hls/ngrp:KiaOraFM.stream/playlist.m3u8
 #EXTINF:-1,London Telugu Radio
 http://c8.radioboss.fm/stream/33
 #EXTINF:-1,Media Waves Communications
@@ -47,8 +43,6 @@ http://28103.live.streamtheworld.com/MINNAL_FMAAC_SC
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8
 #EXTINF:-1,Radio Caravan
 https://stream.voxx.pro/radio/8260/radio.mp3
-#EXTINF:-1,Radio Kahungunu
-https://wowza.iwi.radio/icecast-to-hls/ngrp:Kahungunu.stream_all/playlist.m3u8
 #EXTINF:-1,Radio sai
 http://stream.radiosai.net:8000/
 #EXTINF:-1,Radio Sai - TeluguStream
@@ -59,15 +53,13 @@ https://stream.sssmediacentre.org:8443/telugu
 http://stream.radiosai.net:8008/?n=3d73c11b097219e684b7
 #EXTINF:-1,Radiosai Telugu
 http://stream.radiosai.org:8020/
-#EXTINF:-1,Raukawa FM
-https://wowza.iwi.radio/icecast-to-hls/ngrp:RaukawaFM.stream/playlist.m3u8
 #EXTINF:-1,Shaiva Lahari
 https://radio.shaivam.org/listen/shaiva-lahari/radio.mp3
 #EXTINF:-1,ShalomBeats Radio - Telugu
 http://rd.shalombeatsradio.com:9190/stream/
 #EXTINF:-1,Tamil Christian Radio
 https://usa19.fastcast4u.com:5480//stream?n=8cf130a29063f3e482f5
-#EXTINF:-1,Telangana NRI Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/uk-telangana-nri-radio-logo.jpg",Telangana NRI Radio
 https://listen.radioking.com/radio/371251/stream/421342
 #EXTINF:-1,TORI - Telugu One Radio
 http://173.203.133.187:9700/;stream/1
@@ -77,8 +69,6 @@ http://173.203.133.187:9700/
 http://173.203.133.187:9700/?n=e4e9506317c161c21763
 #EXTINF:-1,TORi Radio
 http://173.203.133.187:9700/TORi_Live
-#EXTINF:-1,Tuwharetoa FM
-https://wowza.iwi.radio/icecast-to-hls/ngrp:TuwharetoaFM.stream_all/playlist.m3u8
 #EXTINF:-1,VB Telugu Hyderabad
 https://d3hrxqn1tritdh.cloudfront.net/89969ad91f106dde/89969ad91f106dde.m3u8
 #EXTINF:-1,Vijay FM 8.1

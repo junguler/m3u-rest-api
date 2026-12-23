@@ -45,16 +45,12 @@ https://christianindustrial.net/public/radio/playlist.pls
 http://usa17.fastcast4u.com:5784/stream
 #EXTINF:-1,ChroniX Radio Metalcore
 http://usa17.fastcast4u.com:5508/stream
-#EXTINF:-1,chronixradio.com: Aggression
-https://das-edge93-live365-dal05.cdnstream.com/a55211
 #EXTINF:-1,CIA Radio
 https://cia-radio.stream.laut.fm/cia-radio?t302=2023-04-25_19-32-57&uuid=f3ce3dca-6e32-43f1-a83a-2dfd4e88171b
 #EXTINF:-1,cia-radio
 http://cia-radio.stream.laut.fm/cia-radio?t302=2026-10-25_22-24-02&uuid=9f243c8b-60c3-50ed-ad80-0d4d75497297
 #EXTINF:-1,Concertzender - X-Rated
 https://streams.greenhost.nl:8006/concertzenderlive
-#EXTINF:-1,DangerRadio
-https://das-edge14-live365-dal02.cdnstream.com/a93069
 #EXTINF:-1,Dark Lupu
 https://darklupu.stream.laut.fm/darklupu
 #EXTINF:-1,Dark Muzic
@@ -74,10 +70,8 @@ https://darkclubradio.stream.laut.fm/darkclubradio
 #EXTINF:-1,Darklupu
 http://darklupu.stream.laut.fm/darklupu?t302=2023-04-25_19-35-59&uuid=72f2e781-1a15-4694-95e5-9c2d73c522be
 #EXTINF:-1,DarkRadio
-https://dunklewelle.spcast.eu/?time=1792912342
-#EXTINF:-1,DarkRadio
 https://radiofunandmore.spcast.eu/?time=1792963488
-#EXTINF:-1,Darksynthradio
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/5PXL5G.png",Darksynthradio
 http://darksynthradio.stream.laut.fm/darksynthradio?t302=2026-10-25_22-25-21&uuid=806d97da-ec6f-9d71-5af8-bc8925714fd5
 #EXTINF:-1,darkwave-sounds
 http://darkwave-sounds.stream.laut.fm/darkwave-sounds?t302=2026-10-25_22-24-02&uuid=fbb94c71-ce94-c8ea-b38b-38950e74694a
@@ -257,8 +251,6 @@ https://technoszene.stream.laut.fm/technoszene?pl=m3u&t302=2023-05-10_12-36-39&u
 https://tekno1.radioca.st/stream/1/stream/1
 #EXTINF:-1,Terahertzwellen
 https://terahertzwellen.stream.laut.fm/terahertzwellen
-#EXTINF:-1,The Foundry
-https://das-edge93-live365-dal05.cdnstream.com/a01853
 #EXTINF:-1,The Tube | NTS
 https://audio-edge-sb7rk.ams.i.radiomast.io/4983780e-6e6d-4a8b-9b68-8c4d6bdb86dc
 #EXTINF:-1,Ultra Dark Radio
@@ -275,5 +267,3 @@ https://na-radio.stream.laut.fm/na-radio
 http://x1.xsminternet.com:58090/stream/3/
 #EXTINF:-1,X360 FM
 https://streamer.radio.co/s3001cdde2/listen
-#EXTINF:-1,Радио Maximum - Linkin Park
-https://maximum-linkinpark.hostingradio.ru/linkinpark96.aacp

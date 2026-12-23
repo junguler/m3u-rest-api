@@ -135,11 +135,11 @@ https://ssl.voxhd.com.br:7962/;
 http://wz6.dnip.com.br/futurahdfm/futurahdfm.stream/playlist.m3u8
 #EXTINF:-1,Rádio Giga
 https://servidor32-4.brlogic.com:8572/live
-#EXTINF:-1,Rádio Gospel  FM
-http://shoutcast2.s12.com.br:16000/;stream.nsv&type=mp3
 #EXTINF:-1,Rádio Gospel Campinas
 http://centova.nardele.com.br:4343/stream.mp3
-#EXTINF:-1,Rádio Hinos Antigos &amp; Atuais
+#EXTINF:-1,Rádio Gospel FM
+http://shoutcast2.s12.com.br:16000/;stream.nsv&type=mp3
+#EXTINF:-1,Rádio Hinos Antigos & Atuais
 https://ssl.xcast.com.br:8544/;stream.nsv
 #EXTINF:-1,Rádio Imprensa
 https://cloud1.cdnseguro.com:20024/stream;
@@ -151,7 +151,7 @@ https://listen.radiojhero.com/radio.mp3
 https://player.xcast.com.br/proxy/7794
 #EXTINF:-1,Radio Leve - Santos
 https://s09.maxcast.com.br:8098/live
-#EXTINF:-1,Rádio Mano Véio &amp; Mano Novo
+#EXTINF:-1,Rádio Mano Véio & Mano Novo
 https://servidor39-1.brlogic.com:8604/live
 #EXTINF:-1,Rádio Master Vision Anos 90
 https://centova4.transmissaodigital.com:20176/stream
@@ -203,7 +203,7 @@ http://wz4.dnip.com.br/fmunitau/fmunitau.stream/chunklist_w798344957.m3u8
 https://s37.maxcast.com.br:8112/live
 #EXTINF:-1,Radio Vibe Mundial
 https://servidor13.brlogic.com:7262/live
-#EXTINF:-1,Radio Web Cidade  969
+#EXTINF:-1,Radio Web Cidade 969
 https://live8.livemus.com.br:27592/stream
 #EXTINF:-1,Rádio WEB Star Music
 http://stm4.voxhd.com.br:8206/stream

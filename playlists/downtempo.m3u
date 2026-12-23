@@ -173,7 +173,7 @@ http://listen.radioking.com/radio/416299/stream/469237
 http://lounge.stream.laut.fm/lounge
 #EXTINF:-1,Lounge.FM Kanal 2 - Wien
 https://s35.derstream.net/ukwwien.mp3
-#EXTINF:-1,Maqui Radio Señal Tres - Chillout
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/65770/logo_ZaOyMsgaDA.jpg?v=20260529-media-restore",Maqui Radio Señal Tres - Chillout
 https://sonic-cl.arkeo.cl/8114/stream
 #EXTINF:-1,Melodies For Your Soul
 https://das-edge13-live365-dal02.cdnstream.com/a11546
@@ -190,7 +190,7 @@ https://mountain-chill.radiocult.fm/stream
 #EXTINF:-1,MRG.fm - DroneRadio
 http://62.149.196.16:8070/stream/
 #EXTINF:-1,MRG.fm - Lounge Radio
-http://62.149.196.16:8060/stream
+http://62.149.196.16:8060/stream/
 #EXTINF:-1,my105 - Nightbeats Deluxe
 https://my105.stream16.radiohost.de/my105-nightbeatsdeluxe_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzkzMDAxNzUxJmQ9MTdlMDAxZTA0ZDlmNzFlZTExYTQ
 #EXTINF:-1,nachtaktiv
@@ -251,15 +251,15 @@ https://stream.rcs.revma.com/1grpmk88n98uv
 http://145.239.26.146:7328/
 #EXTINF:-1,Radio MRG / AmbientRadio.net
 http://listen.mrg.fm:8888/stream2
-#EXTINF:-1,Radio PsyStation - Downtempo
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/de-psystation-downtempo-logo.jpg",Radio PsyStation - Downtempo
 https://listen.adtonos.com/psystation-downtempo
 #EXTINF:-1,Radio Raheem
 https://radioraheem.out.airtime.pro/radioraheem_a
-#EXTINF:-1,Radio Rudina
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/104048/logo_2h7M5F359Q.jpg?v=20260529-media-restore",Radio Rudina
 https://azuracast.datea.services:8000/radio.mp3
 #EXTINF:-1,Radio Titine
 https://listen.radioking.com/radio/435545/stream/489533
-#EXTINF:-1,Radiolla
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/103842/logo_D8zXcTl95m.jpg?v=20260529-media-restore",Radiolla
 https://air.radiolla.com/radiolla.128k.mp3?
 #EXTINF:-1,Radiolla
 https://air.radiolla.com/radiolla.128k.mp3?seed=77533903
@@ -387,5 +387,5 @@ https://listen10.myradio24.com/atmo
 https://radio.kamchatkalive.ru:8100/chillout
 #EXTINF:-1,Радио Вечерний Бриз
 http://listen6.myradio24.com/82666
-#EXTINF:-1,Радио ГУСЬ.Хардкор
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/103728/logo_hxFPsT3dte.jpg?v=20260529-media-restore",Радио ГУСЬ.Хардкор
 https://stream3.radiogoose.ru/listen/hardcore/play

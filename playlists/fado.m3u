@@ -19,7 +19,7 @@ https://premiumrockpop.stream.laut.fm/premium_rockpop?ref=radiode&uuid=604af1fb-
 http://c3.radioboss.fm:8106/stream
 #EXTINF:-1,Radio Allis
 http://51.254.29.39/stream/2/
-#EXTINF:-1,Rádio Amália
+#EXTINF:-1 tvg-logo="https://www.radio.net/images/broadcasts/ea/be/14833/c300.png",Rádio Amália
 http://centova.radios.pt:9496/stream
 #EXTINF:-1,Radio Clube da Feira
 http://centova.radio.com.pt:9544/;
@@ -35,11 +35,11 @@ http://centova.radios.pt:8459/stream/;
 http://das-edge63-live365-dal03.cdnstream.com/a26017
 #EXTINF:-1,Radio Portugal Florida
 http://streamer.radio.co/sd0e836b91/listen
-#EXTINF:-1,Rádio RDS
+#EXTINF:-1 tvg-logo="https://rds.pt/wp-content/uploads/2026/03/cropped-rds_icon_2026-32x32.png",Rádio RDS
 https://s9.yesstreaming.net:7070/stream
-#EXTINF:-1,Rádio Regional de Arouca
-http://centova.radio.com.pt:8485/;
 #EXTINF:-1,Radio Regional De Arouca
 http://centova.radios.pt:8485/stream/;
+#EXTINF:-1,Rádio Regional de Arouca
+http://centova.radio.com.pt:8485/;
 #EXTINF:-1,Radio RLCB Tuga
 http://stm6.conectastreaming.com:8272/

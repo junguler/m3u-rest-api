@@ -5,20 +5,12 @@ https://radio.stereoscenic.com/asp-h
 http://62.149.196.16:8888/stream
 #EXTINF:-1,BirdSong Radio
 https://stream03.pcradio.app/song_bird-med
-#EXTINF:-1,Byblos Radio
-http://byblosnights.com:70/relay
-#EXTINF:-1,Cat Radio - iCat
-https://shoutcast.ccma.cat/ccma/icat.mp3
 #EXTINF:-1,Cosmic Noise Radio
 https://stream03.pcradio.app/cosmic_noise-med
 #EXTINF:-1,Dolphins Radio
 https://stream03.pcradio.app/dolphins_radio-med
-#EXTINF:-1,Hairenik Armenian Radio
-https://streaming.radio.co/sb64369622/listen
 #EXTINF:-1,Healthy Sleep Radio
 https://stream03.pcradio.app/healthy_sleep-med
-#EXTINF:-1,Lam Rim Radio
-http://199.180.72.2:9141/lamrimhd_autodj
 #EXTINF:-1,MRG.fm - DroneRadio
 http://62.149.196.16:8070/stream/
 #EXTINF:-1,Nature Radio
@@ -27,15 +19,15 @@ https://stream03.pcradio.app/nature_radio-med
 https://stream03.pcradio.app/Priroda-med
 #EXTINF:-1,Positively Meditation -om
 https://nl4.mystreaming.net/pr/posimeditation/icecast.audio
-#EXTINF:-1,Radio Bhaktiworld Media Devi Maa
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/in-bhaktiworld-media-devi-maa-logo.jpg",Radio Bhaktiworld Media Devi Maa
 https://ibadat.out.airtime.pro/ibadat_a
-#EXTINF:-1,Radio Caprice - Meditation Music - 48 -  - meditation - new age - relax - yoga - zen
+#EXTINF:-1,Radio Caprice - Meditation Music - 48 - - meditation - new age - relax - yoga - zen
 http://79.120.77.11:8002/meditation
-#EXTINF:-1,Radio Copt4G Fm (For Meditiation)
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/79502/logo_vwawZFHRrn.jpg?v=20260529-media-restore",Radio Copt4G Fm (For Meditiation)
 http://66.70.249.70:5784/;stream.mp3
-#EXTINF:-1,Radio Copt4G Fm (For Meditiation)
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79502/logo_eUoOwA0Ya4.png",Radio Copt4G Fm (For Meditiation)
 http://66.70.249.70:5784/stream.mp3
-#EXTINF:-1,Radio intraNature
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/us-intranature-logo.jpg",Radio intraNature
 http://nap.casthost.net:8793/;stream.nsv
 #EXTINF:-1,Radio Saint Germain radio
 http://173.255.205.241:8200/

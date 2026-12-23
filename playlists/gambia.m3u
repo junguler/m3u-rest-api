@@ -3,20 +3,16 @@
 https://al-dente.stream.laut.fm/al-dente?t302=2026-10-25_17-52-25&uuid=2dc891f9-2a48-40ad-a47e-2d8832ac3a32
 #EXTINF:-1,Al Falaah FM
 https://manager4.streamradio.fr:1780/stream
-#EXTINF:-1,Antenna Web Banjul Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/76980/logo_je0yGVfUyX.png",Antenna Web Banjul Radio
 https://halo.streamerr.co/listen/italiavera/stream.mp3
-#EXTINF:-1,Choice FM – 106.4 FM – Brikama – Western – The Gambia
-http://uk3-pn.webcast-server.net/:8276/stream.mp3
 #EXTINF:-1,Exclusively Diana Krall Listen live
 https://streaming.exclusive.radio/er/dianakrall/icecast.audio
 #EXTINF:-1,Glow Radio Gambia
 https://www.radiojar.com/g/404/
-#EXTINF:-1,Hero Radio (Gambia)
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/76981/logo_KAjZ7GiPOo.png",Hero Radio (Gambia)
 https://a2.asurahosting.com:6790/gambia.mp3
-#EXTINF:-1,HOT FM RADIO The Gambia - 104.3
-http://uk3-pn.mixstream.net:8062/;
-#EXTINF:-1,HOT FM Radio The Gambia 104.3 – 104.3 FM – Banjul – City of Banjul – The Gambia
-http://uk3-pn.mixstream.net:8062/
+#EXTINF:-1,Hot FM Gambia 104.3
+http://uk3-pn.mixstream.net:8062
 #EXTINF:-1,Karantaa Baa Radio
 http://live.mp3quran.net:9720/
 #EXTINF:-1,Manding Boulundala

@@ -1,13 +1,9 @@
 #EXTM3U
-#EXTINF:-1,80's music
-https://str3.openstream.co/572?aw_0_1st.collectionid%3D3119%26stationId%3D3119%26publisherId%3D596%26k%3D1686906169
-#EXTINF:-1,92.1 Capital FM Listen live
-https://cfm.albaservers.com:8012/live.m4a
 #EXTINF:-1,Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
-#EXTINF:-1,Antenna Web Nouakchott
+#EXTINF:-1,Antenna Web Port Louis
 https://italiavera.radioca.st/stream
-#EXTINF:-1,Antenna Web Nouakchott Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79475/logo_g1KGMVlOek.png",Antenna Web Port Louis Radio
 https://halo.streamerr.co/listen/italiavera/stream.mp3
 #EXTINF:-1,Best FM Mauritius
 https://radio.mbconline.xyz/hls/bestfm.m3u8
@@ -21,11 +17,11 @@ http://s3.radio.co/s135e9edde/listen
 https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,Exclusively Pet Shop Boys Listen live
 https://streaming.exclusive.radio/er/petshopboys/icecast.audio
-#EXTINF:-1,Faith Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/mu-faith-radio-logo.jpg",Faith Radio
 http://mu1stream.mushost.com:8230/;stream.nsv
 #EXTINF:-1,Faith Radio
 http://mu1stream.mushost.com:8230/128kbps
-#EXTINF:-1,Faith Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79467/logo_mfy16jbBYN.png",Faith Radio
 http://mu1stream.mushost.com:8230/stream
 #EXTINF:-1,Faith Radio, Quatre Bornes
 http://mu1stream.mushost.com:8230/stream.nsv
@@ -39,12 +35,8 @@ https://gaita.radioca.st/stream
 https://freefmrock.radioca.st/stream
 #EXTINF:-1,Free FM World
 https://rocafmadrid.radioca.st/stream
-#EXTINF:-1,Hero Radio (Mauritania)
-https://a2.asurahosting.com:6790/mauritania%20
 #EXTINF:-1,HITFM WEBRADIO
 https://www.radiojar.com/g/404/
-#EXTINF:-1,kinki-palace Listen live
-https://kinki-palace.stream.laut.fm/kinki-palace?ref=radiode&t302=2026-08-23_18-59-46&uuid=bd22e71d-8893-42f9-9958-6e4968e127e5
 #EXTINF:-1,Klassik Radio - Klassik zum Weinabend Listen live
 https://klassikr.streamabc.net/klr_5l7umldw02n_p4gf-mp3-192-6346675?sABC=6nqr4orp%230%237s00sr71s506532pp64o899956o6326q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792953324
 #EXTINF:-1,Kool FM
@@ -53,7 +45,7 @@ https://radio.mbconline.xyz/hls/koolfm.m3u8
 https://statics-v2.streema.com/static/audios/sample.ea78c3d52389.mp3
 #EXTINF:-1,MBC FM Mauritius
 https://nordfm.ice.infomaniak.ch/nordfm-128.mp3
-#EXTINF:-1,MBC Radio Mauritius
+#EXTINF:-1 tv-logo="",MBC Radio Rodrigues
 https://www.mbc.mu/
 #EXTINF:-1,MBC RM1
 https://radio.mbcplay.tv/koolfm.m3u8
@@ -63,19 +55,13 @@ https://radio.mbcplay.tv/bestfm.m3u8
 https://radio.mbcplay.tv/radiomauritus.m3u8
 #EXTINF:-1,MBC Rodrigues FM
 http://mu1stream.mushost.com:8080/stream.nsv
-#EXTINF:-1,MBC Taal FM
-https://radio.mbconline.xyz/hls/tallfm.m3u8
-#EXTINF:-1,Medi1 Radio Afrique
-http://live.medi1.com/medi3/playlist.m3u8
 #EXTINF:-1,Mio Radio Listen live
 https://s2.myradiostream.com:13662/
 #EXTINF:-1,Muzik Moris
 http://24293.live.streamtheworld.com/SAM09AAC110_SC
 #EXTINF:-1,NRJ Maurice
 https://radio.mbconline.xyz/hls/musicfm.m3u8
-#EXTINF:-1,NRJ Maurice
-https://streaming.nrjaudio.fm/oudbea2h9r57
-#EXTINF:-1,OUI Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/mu-oui-radio-logo.jpg",OUI Radio
 http://mu1stream.mushost.com:8080/;stream.nsv
 #EXTINF:-1,OUI Radio
 http://mu1stream.mushost.com:8080/stream2
@@ -83,6 +69,8 @@ http://mu1stream.mushost.com:8080/stream2
 http://mu1stream.mushost.com:8080/stream
 #EXTINF:-1,Planet FM Mauritius
 https://hitradio-maroc.ice.infomaniak.ch/hitradio-maroc-128.mp3
+#EXTINF:-1,Plus FM
+https://azc.radiomoris.com:8010/radio.mp3
 #EXTINF:-1,Radio 7 Mauritius
 https://c2.radioboss.fm/stream/1056
 #EXTINF:-1,Radio ADO
@@ -91,19 +79,15 @@ http://mu1stream.mushost.com:8230/
 http://mu1stream.mushost.com:8230/;
 #EXTINF:-1,Radio Maurice
 https://radio.mbconline.xyz/hls/radiomaurice.m3u8
-#EXTINF:-1,Radio Mauritanie
-https://ec6.yesstreaming.net:2760/stream
 #EXTINF:-1,Radio Mauritius
 https://radio.mbconline.xyz/hls/radiomauritus.m3u8
-#EXTINF:-1,Radio Moris
-https://azc.radiomoris.com:8010/radio.mp3
 #EXTINF:-1,Radio Moris en direct
 https://azc.radiomoris.com:8020/radio.mp3
 #EXTINF:-1,Radio Moris Love – MU-PL
 https://azc.radiomoris.com:8030/radio.mp3
 #EXTINF:-1,Radio Moris Street – MU
 https://azc.radiomoris.com:8040/radio.mp3
-#EXTINF:-1,Radio One
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79456/logo_1SpPDZv2jH.png",Radio One
 http://centova57.instainternet.com:9278/stream
 #EXTINF:-1,Radio Plus
 https://stream.radio.co/s8cc7a5da4/listen
@@ -125,16 +109,14 @@ https://s3.free-shoutcast.com/stream/18150/
 https://azc.radiomoris.com:8000/radio.mp3
 #EXTINF:-1,Radioplus Fever
 https://streamer.radio.co/s3fe39a4a4/listen?n=c7faac94ff8c5527356c
-#EXTINF:-1,Radyo Nabiz - Yabancı Radyo Listen live
-https://ip169.ozelip.com/9966/server
 #EXTINF:-1,RFI Afrique
 https://rfiafrique64k.ice.infomaniak.ch/rfiafrique-64.mp3
 #EXTINF:-1,Rodrigues FM
 https://radio.mbconline.xyz/hls/rodrigusfm.m3u8
 #EXTINF:-1,SENSUELLE RADIO
 https://radio10.pro-fhi.net/radio/9169/stream.mp3
-#EXTINF:-1,Soul Factory Radio Listen live
-https://listen.radioking.com/radio/181987/stream/223816
+#EXTINF:-1,Taal FM
+https://radio.mbconline.xyz/hls/tallfm.m3u8
 #EXTINF:-1,Taj 92.3 FM – 92.3 FM – Chemin Grenier – MU-SA
 https://ice66.securenetsystems.net/TAJ
 #EXTINF:-1,Tamizen
@@ -146,10 +128,8 @@ https://c34.radioboss.fm:18023/autodj
 #EXTINF:-1,Zen Radio
 http://15113.live.streamtheworld.com/SAM09AAC160_SC
 #EXTINF:-1,Zero Alpha Radio
-https://15113.live.streamtheworld.com/SAM10AAC078_SC?dist=radioly
-#EXTINF:-1,Zero Alpha Radio
 https://26343.live.streamtheworld.com/SAM10AAC078_SC
-#EXTINF:-1,Zero Alpha Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/mu-zero-alpha-radio-logo.jpg",Zero Alpha Radio
 https://26343.live.streamtheworld.com/SAM10AAC078_SC?dist=onlineradiobox
 #EXTINF:-1,Zero Alpha Radio
 https://26343.live.streamtheworld.com/SAM10AAC079_SC

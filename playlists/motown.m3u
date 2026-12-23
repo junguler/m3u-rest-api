@@ -43,8 +43,8 @@ https://das-edge12-live365-dal02.cdnstream.com/a05862
 https://das-edge13-live365-dal02.cdnstream.com/a49866
 #EXTINF:-1,Hotmix Motown
 https://streaming.hotmixradio.com/hotmix-motown-en-mp3?
-#EXTINF:-1,Jazz Radio - Stax and Motown
-https://jazz-wr15.ice.infomaniak.ch/jazz-wr15-128.mp3
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/C8NKXV.png",Jazz Radio - Stax and Motown
+http://jazz-wr15.ice.infomaniak.ch/jazz-wr15-128.mp3
 #EXTINF:-1,Jazzrepublicradio
 http://relay.sonixcast.com:80/9172/stream/1
 #EXTINF:-1,Keep The Faith Internet Radio
@@ -57,10 +57,10 @@ http://loudcaster.com/channels/797-klw
 http://jenny.torontocast.com:9002/stream/1/
 #EXTINF:-1,kxok630
 https://das-edge15-live365-dal02.cdnstream.com/a82743
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/Z9T1Y9.png",Leo's Casino Radio
+https://das-edge13-live365-dal02.cdnstream.com/a45657?ver=554306
 #EXTINF:-1,LEO'S CASINO RADIO
 https://das-edge13-live365-dal02.cdnstream.com/a45657
-#EXTINF:-1,Leo's Casino Radio
-https://das-edge13-live365-dal02.cdnstream.com/a45657?ver=554306
 #EXTINF:-1,LifeGate Music Listen live
 https://stream4.xdevel.com/audio0s975809-345/stream/icecast.audio
 #EXTINF:-1,Motown Alumni Assoc.
@@ -97,8 +97,8 @@ http://cupcake.citrus3.com:8006/stream
 https://ais-sa2.cdnstream1.com/2383_128.mp3
 #EXTINF:-1,Rock With The Shock
 http://s1.wohooo.net:9072/stream
-#EXTINF:-1,Rockin' Hot Radio
-http://s4.radio.co/s634c1993c/listen
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/BATNH1.png",Rockin' Hot Radio
+https://s4.radio.co/s634c1993c/listen
 #EXTINF:-1,rova - Magic Beach Hop
 http://18253.live.streamtheworld.com/MAGIC_BEACHHOP_S01.aac
 #EXTINF:-1,Silver 60s

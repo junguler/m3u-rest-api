@@ -23,17 +23,17 @@ https://streamingcwsradio30.com:7046/;
 https://streamingcwsradio30.com:7019/;
 #EXTINF:-1,Mexiquense Radio (Valle de Bravo) - 104.5 FM - XHVAL-FM - Sistema Mexiquense de Medios Públicos - Valle de Bravo, EM
 https://streamingcwsradio30.com:7048/;
-#EXTINF:-1,Mexiquense Radio (Zumpango)  - 88.5 FM - XHZUM-FM - Sistema Mexiquense de Medios Públicos - Zumpango, EM
-https://streamingcwsradio30.com:7049/mexiquense
 #EXTINF:-1,Mexiquense Radio (Zumpango) - 88.5 FM - XHZUM-FM - Sistema Mexiquense de Medios Públicos - Zumpango, EM
 https://streamingcwsradio30.com:7049/;
+#EXTINF:-1,Mexiquense Radio (Zumpango) - 88.5 FM - XHZUM-FM - Sistema Mexiquense de Medios Públicos - Zumpango, EM
+https://streamingcwsradio30.com:7049/mexiquense
 #EXTINF:-1,Missouri State Senate
 http://chamber.senate.mo.gov/stream
-#EXTINF:-1,Radio Bayrak R1
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/bayrak-r1-162526-logo.jpg",Radio Bayrak R1
 http://sc.brtk.net:8002/;
 #EXTINF:-1,Radio Capiro
 http://51.15.160.78:9061/stream/
-#EXTINF:-1,Radio City of Vacaville
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/city-of-vacaville-615827-logo.jpg",Radio City of Vacaville
 http://peridot.streamguys.com:5370/VacavilleCityInfo
 #EXTINF:-1,Radio Ciudad AM 1110
 http://media.radios.ar:1110/
@@ -41,17 +41,17 @@ http://media.radios.ar:1110/
 http://peridot.streamguys.com:5370/RadioCupertinoLive
 #EXTINF:-1,Radio Mexiquense
 https://streamingcwsradio30.com:7050/;
-#EXTINF:-1,Radio MR5-Parlament
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/mr5-parlament-167395-logo.jpg",Radio MR5-Parlament
 http://mr-stream.mediaconnect.hu/4769/mr5.ogg
-#EXTINF:-1,Radio New Zealand Parliament
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-new-zealand-parliament-580573-logo.jpg",Radio New Zealand Parliament
 http://radionz-ice.streamguys.com/parliament
 #EXTINF:-1,Radio Pakistan - World Service
 http://whmsonic.radio.gov.pk:8012/stream
 #EXTINF:-1,Radio Pakistan Larkana
 https://whmsonic.radio.gov.pk:8050/stream/
-#EXTINF:-1,Radio Ràdio Abrera
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-abrera-581741-logo.jpg",Radio Ràdio Abrera
 http://streaming.enantena.com:8000/radioabrera128.mp3
-#EXTINF:-1,Radio Rádio Câmara FM (Brasília)
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-camara-fm-brasilia-568774-logo.jpg",Radio Rádio Câmara FM (Brasília)
 https://stream3.camara.leg.br/radiocamara1t64
 #EXTINF:-1,Rádio Senado
 https://www12.senado.leg.br/radiosenado/fmaac/playlist.m3u8

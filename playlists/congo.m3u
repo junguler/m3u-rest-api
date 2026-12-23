@@ -1,15 +1,15 @@
 #EXTM3U
 #EXTINF:-1,Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
-#EXTINF:-1,Antenna Web Brazzaville Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79142/logo_XFeyuivoWF.png",Antenna Web Brazzaville Radio
 https://halo.streamerr.co/listen/italiavera/stream.mp3
 #EXTINF:-1,Antenna Web Kinshasa
 https://italiavera.radioca.st/stream
 #EXTINF:-1,Arta FM Listen live
 https://edge.mixlr.com/channel/qtgru
-#EXTINF:-1,Congo Planet Radio
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/GL0YZP.png",Congo Planet Radio
 https://icecast.radiofrance.fr/fbpaysbasque-midfi.mp3?ID=76zqey582k
-#EXTINF:-1,Favor Radio (Congo)
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/cd-favor-radio-congo-logo.jpg",Favor Radio (Congo)
 https://a10.asurahosting.com:7660/congo.mp3
 #EXTINF:-1,Free FM 80s
 https://freefm80.radioca.st/stream?sid=1
@@ -17,19 +17,19 @@ https://freefm80.radioca.st/stream?sid=1
 https://xxdelgado.radioca.st/stream
 #EXTINF:-1,Free FM Gaita Venezuela
 https://gaita.radioca.st/stream
-#EXTINF:-1,GEANT RADIO
-https://servidor31.brlogic.com:7070/live
-#EXTINF:-1,GEANT RADIO
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79207/logo_Tue2Fje5Be.png",GEANT RADIO
 https://servidor37.brlogic.com:7080/live
-#EXTINF:-1,Hero Radio (Congo DRC)
+#EXTINF:-1,Geant Radio - Democratic Republic of the Congo - Kolwezi
+https://servidor31.brlogic.com:7070/live
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79230/logo_gxKN1y19ii.png",Hero Radio (Congo DRC)
 https://a2.asurahosting.com:6790/congodrc.mp3
-#EXTINF:-1,Hero Radio (Congo)
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79143/logo_HR4vP8lClK.png",Hero Radio (Congo)
 https://a2.asurahosting.com:6790/congo.mp3
-#EXTINF:-1,KIN MONDE Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/103204/logo_CmmGvDwSm3.png",KIN MONDE Radio
 https://kinmonde.out.airtime.pro/kinmonde_a
-#EXTINF:-1,Light Fm Ecologie Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79214/logo_ugK71ROvrl.png",Light Fm Ecologie Radio
 https://listen.radioking.com/radio/485195/stream/541826
-#EXTINF:-1,Nouvelle TendanceFM Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79220/logo_Bp35RLYi7c.png",Nouvelle TendanceFM Radio
 http://dione.shoutca.st:8648/
 #EXTINF:-1,PRcongo in brazil live
 https://stream1.svrdedicado.org/8258/stream
@@ -41,9 +41,9 @@ http://soukous.org/ht.asx
 https://listen.radioking.com/radio/654067/stream/717661
 #EXTINF:-1,Radio Gospel Ebenezer
 https://www.radiojar.com/g/404/
-#EXTINF:-1,Radio Kelelo
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79217/logo_GxncydfxCA.png",Radio Kelelo
 http://dione.shoutca.st:8512/
-#EXTINF:-1,Radio Kelelo
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/cd-radio-kelelo-logo.jpg",Radio Kelelo
 http://dione.shoutca.st:8512/;
 #EXTINF:-1,Radio Kivu
 http://serveur2.wanastream.com:25000/
@@ -51,36 +51,38 @@ http://serveur2.wanastream.com:25000/
 http://serveur2.wanastream.com:25000/stream/1/
 #EXTINF:-1,Radio Maria 88.7 FM radio
 http://dreamsiteradiocp.com:8120/stream
-#EXTINF:-1,Radio Maria Congo – 88.7 FM – Brazzaville – Brazzavile Department – Republic of the Congo
-https://cdn.cloudrad.io/radiomariacongobraz/listen.pls
 #EXTINF:-1,Radio Maria Congo Centrale
 http://dreamsiteradiocp2.com:8114/stream/
 #EXTINF:-1,RADIO MARIA DEM.REP. CONGO
 http://dreamsiteradiocp.com:8116/stream
+#EXTINF:-1,RADIO MARIA DEM.REP. CONGO
+http://dreamsiteradiocp.com:8116/stream?n=d3d81f16c373ff4bfb79
+#EXTINF:-1,Radio Maria Democratic Rep. Congo
+https://dreamsiteradioplayer.it/wf/wfrepdemcongo/?pl=vlc&c=Radio%20Maria%20R%C3%A9p%20.D%C3%A9m.%20du%20Congo?n=867e5376f57a02c604a6
 #EXTINF:-1,Radio Moto
 http://radio4.pro-fhi.net/live/RadioMotoButemboBeni
 #EXTINF:-1,Radio moto Butembo Beni
 http://radio4.pro-fhi.net/live/RadioMotoButemboBeni?1638736489324
 #EXTINF:-1,Radio Mucodec
 http://cdnradio.streamakaci.com/radiomucodec.mp3
-#EXTINF:-1,Radio Ngoma
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79193/logo_MGY0dqka5A.png",Radio Ngoma
 https://african1paris.ice.infomaniak.ch/african1paris-64.mp3
-#EXTINF:-1,Radio Nouvelle TendanceFM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/cd-nouvelle-tendancefm-logo.jpg",Radio Nouvelle TendanceFM
 http://dione.shoutca.st:8648/;
 #EXTINF:-1,Radio Omega 102.0 FM - Democratic Republic of the Congo - Kindu
 https://a2.asurahosting.com:7070/radio.mp3/;
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/HPEKK7.png",Radio pourim
+https://zoka.radioca.st/stream?type=http&nocache=5882
 #EXTINF:-1,Radio Pourim
 http://zoka.radioca.st:8301/stream
 #EXTINF:-1,Radio Pourim
 https://zoka.radioca.st
-#EXTINF:-1,RADIO POURIM
-https://zoka.radioca.st/index.html?sid=1
-#EXTINF:-1,Radio Pourim
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79206/logo_N0LQQFqTFp.png",Radio Pourim
 https://zoka.radioca.st/stream
 #EXTINF:-1,RADIO POURIM
+https://zoka.radioca.st/index.html?sid=1
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/KYUXXU.png",RADIO POURIM
 https://zoka.radioca.st/stream?type=http&nocache=1489
-#EXTINF:-1,Radio pourim
-https://zoka.radioca.st/stream?type=http&nocache=5882
 #EXTINF:-1,Radio Pourim - Democratic Republic of the Congo - Kinshasa
 https://zoka.radioca.st/;
 #EXTINF:-1,Radio RNS - Democratic Republic of the Congo - Lubumbashi
@@ -89,14 +91,18 @@ https://listen.radioking.com/radio/314909/stream/362240
 https://radiosvein2.ice.infomaniak.ch/radiosvein2-64.mp3
 #EXTINF:-1,Radio Universelle
 https://listen.radioking.com/radio/437315/stream/491360
-#EXTINF:-1,Radio Urban FM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/cd-urban-fm-logo.jpg",Radio Urban FM
 https://urbanfm.ice.infomaniak.ch/urbanfm-128.aac
 #EXTINF:-1,rmbb
 https://radio4.pro-fhi.net/live/RadioMotoButemboBeni?1712401009868
-#EXTINF:-1,Tamil Panpalai Africa
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79199/logo_HIOIDFwA5C.png",Tamil Panpalai Africa Radio
 https://tamilpanpalai.radioca.st/afr
+#EXTINF:-1,Top Congo FM
+https://topcongofm2.ice.infomaniak.ch/topcongofm2-64.mp3?n=17e5ffc1c97d6634e674
 #EXTINF:-1,Top Congo FM 88.4 Kinshasa
-http://topcongofm2.ice.infomaniak.ch/topcongofm2-64.mp3
+http://topcongofm2.ice.infomaniak.ch/topcongofm2-64.mp3?n=c94501c7a7ae7935cf75
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79194/logo_aTGOBedDRA.png",Top Congo FM Radio
+https://topcongofm2.ice.infomaniak.ch/topcongofm2-64.mp3
 #EXTINF:-1,Trace FM
 https://stream.rcs.revma.com/u98b8f5q54zuv
 #EXTINF:-1,Waza Radio

@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1,Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
-#EXTINF:-1,Antenna Web Mamoudzou Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79541/logo_LRpI3tKMHc.png",Antenna Web Mamoudzou Radio
 https://halo.streamerr.co/listen/italiavera/stream.mp3
 #EXTINF:-1,Chiconi FM – Koungou – YT
 https://radio.mayotte-streaming.com/8004/stream
@@ -17,7 +17,7 @@ https://gaita.radioca.st/stream
 https://freefmrock.radioca.st/stream
 #EXTINF:-1,Free FM World
 https://rocafmadrid.radioca.st/stream
-#EXTINF:-1,Hero Radio (Mayotte)
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79542/logo_e4TiFAAoih.png",Hero Radio (Mayotte)
 https://a2.asurahosting.com:6790/radio/mayotte.mp3
 #EXTINF:-1,Mayotte La 1ère - 128 - Mayotte -
 http://mayotte.ice.infomaniak.ch/mayotte-128.mp3
@@ -41,7 +41,7 @@ https://radio.mayotte-streaming.com/8006/stream
 https://radio.mayotte-streaming.com/8008/stream
 #EXTINF:-1,Studio h prod
 https://listen.radioking.com/radio/675910/stream/740167
-#EXTINF:-1,SUN FM Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79543/logo_ax2RwXMeCa.png",SUN FM Radio
 https://listen.radioking.com/radio/669814/stream/733864
 #EXTINF:-1,WQIQ - Radio IQ 88.3 FM Listen live
 https://wvtf.streamguys1.com/wvtf-edge/radioiq-mp3-64/icecast.audio

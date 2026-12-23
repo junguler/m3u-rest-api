@@ -1,8 +1,20 @@
 #EXTM3U
 #EXTINF:-1,Aplus Beat - 128 - Belarus -
-http://107.173.210.247:9000/aplus beat 128.m3u
+http://107.173.210.247:9000/aplus%20beat%20128.m3u
 #EXTINF:-1,Aplus Progressive Techno - 128 - Belarus -
-https://shoutcast.aplus.fm/aplus progressive-techno 128.m3u
+https://shoutcast.aplus.fm/aplus%20progressive-techno%20128.m3u
+#EXTINF:-1,Europa Plus - 100.5 FM
+http://eptop128server.streamr.ru:8033/eptop128
+#EXTINF:-1,Europa Plus Light
+http://europaplus.hostingradio.ru:8014/ep-light128.mp3
+#EXTINF:-1,Europa Plus New
+http://emg02.hostingradio.ru/ep-new128.mp3
+#EXTINF:-1,Europa Plus Tver
+https://ep256.hostingradio.ru:8052/europaplus256.mp3
+#EXTINF:-1,Europa Plus Urban
+http://ep64server.streamr.ru:8033/ep-urban128.mp3
+#EXTINF:-1,Europa Plus Volgodonsk
+https://listen.vdfm.ru:8000/europaplus
 #EXTINF:-1,EuropaPplus Urban - 128 - The Russian Federation - 128 - urban
 http://streams.ffh.de/ffhplus/mp3/hqxmas.m3u
 #EXTINF:-1,FM Plus 93.1 Rosario - 64 - Argentina - fm plus 93.1 rosario
@@ -11,7 +23,7 @@ http://fmplus.radio.rosario3.com:8006/
 http://b2.stream19.radiohost.de/b2-loungeplus_mp3-192?addradio&upd-meta&upd-scheme=http&_art=dD0xNzkyOTE2NzU3JmQ9ODAxYWQwOTBhYWVmNGFkYWE2ZTU
 #EXTINF:-1,Marrakechplus - 128 - Morocco -
 https://server26678.streamplus.de/;?type=http&nocache=20
-#EXTINF:-1,MRC:-Radio plus	 - 128 - Morocco - country
+#EXTINF:-1,MRC:-Radio plus - 128 - Morocco - country
 http://munichhh.streamabc.net/munichhh-mhhlive-aacplus-64-1296605
 #EXTINF:-1,Musicaplus Radio - 128 - Germany - latin
 http://musicaplus.stream.laut.fm/musicaplus?uuid=292cb21f-429b-ba6e-1c22-adb5f59628cf&t302=2026-10-25_09-20-52
@@ -21,6 +33,10 @@ http://live.okplus.rs:8000/;stream.nsv
 https://listen.powerapp.com.tr/powerplus/abr/playlist.m3u8
 #EXTINF:-1,Radio 40plus Forty Plus - 320 - Poland -
 http://europaplus.hostingradio.ru:8014/radiosept320.mp3
+#EXTINF:-1,Radio Europa Plus
+http://ep64server.streamr.ru:8033/europaplus32.mp3
+#EXTINF:-1,Radio Europe Plus Izhevsk - 103.0 FM
+http://online2.gkvr.ru:8000/europa_izh_64.aac
 #EXTINF:-1,Radio ISW plus - 128 - Germany - international
 http://radioisw.icecaststream.de/stream/radioiswplus
 #EXTINF:-1,Radio Lib' - La plus cool des radios - 320 - France - techno

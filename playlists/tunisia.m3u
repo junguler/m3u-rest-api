@@ -13,9 +13,11 @@ https://backup.qurango.net/radio/ahmad_khader_altarabulsi
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
 #EXTINF:-1,AlHayet FM
 https://manager8.streamradio.fr:2885/stream
+#EXTINF:-1,AlHayet FM
+https://manager8.streamradio.fr:2885/stream?n=cfc6c4e4b837b6581b1c
 #EXTINF:-1,Allenbach Rock Radio Listen live
 https://allenbach-rock-radio.stream.laut.fm/allenbach-rock-radio?t302=2026-10-25_22-47-04&uuid=5704fcd1-2e72-500a-4441-13f81a275f9b
-#EXTINF:-1,Antenna Web Tunisi Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79578/logo_kAHB8MlCTa.png",Antenna Web Tunisi Radio
 https://halo.streamerr.co/listen/italiavera/stream.mp3
 #EXTINF:-1,Babnet Tunisia radio
 https://radio.babnet.net/?type=https
@@ -31,22 +33,28 @@ https://gaita.radioca.st/stream
 https://freefmrock.radioca.st/stream
 #EXTINF:-1,Free FM World
 https://rocafmadrid.radioca.st/stream
-#EXTINF:-1,Hero Radio (Tunisia)
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79581/logo_xnFeZvzte7.png",Hero Radio (Tunisia)
 https://a2.asurahosting.com:6790/tunisia.mp3
 #EXTINF:-1,Hits 1 Tunisie
 https://radio12.pro-fhi.net/listen-whmnrlow-stream1.mp3
 #EXTINF:-1,Hits 1 Tunisie – 102 FM – TN-11
 https://str3.openstream.co/1182?aw_0_1st.collectionid%3D4339%26stationId%3D4339%26publisherId%3D1206%26k%3D1792964927
-#EXTINF:-1,Radio ard Tunisia
+#EXTINF:-1,Lotfi Slama
+https://azuracast.conceptradio.fr:8000/radio.mp3?n=34454e26c7e8e9987e8e
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/ZH0TKZ.png",Radio ard Tunisia
 http://radiooberland.stream11.radiohost.de/radiooberland-live_mp3-192?addradio&upd-meta&upd-scheme=http&_art=dD0xNzkyOTY1MjU5JmQ9MjNjM2RkMmNkMDI0OWRjYWRiNDc
 #EXTINF:-1,Radio Babnet Tunisie
 https://radio.babnet.net/?type=http
-#EXTINF:-1,Radio Forum readers of the Koran
-http://live.Mp3quran.net:9846
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/0OZ7Z.png",Radio Forum readers of the Koran
+http://live.Mp3quran.net:9846/
 #EXTINF:-1,Radio fouedb Music
 https://das-edge12-live365-dal02.cdnstream.com/a82574
+#EXTINF:-1,Radio fouedb Music
+https://das-edge62-live365-dal03.cdnstream.com/a82574?n=fd9cdd1b66b56b5ef3ce
 #EXTINF:-1,Radio Tunisia Med
 https://azuracast.conceptradio.fr:8000/radio.mp3
+#EXTINF:-1,Radio Tunisia Med
+https://azuracast.conceptradio.fr:8000/radio.mp3?n=a8d185fcdd0790e303b6
 #EXTINF:-1,Radio TunisiaMed
 https://azuracast.conceptradio.fr/radio/8000/radio.mp3
 #EXTINF:-1,Radio Tunisie 360
@@ -57,6 +65,8 @@ https://streaming.brol.tech/rtfmlounge
 https://manager7.streamradio.fr:1310/stream
 #EXTINF:-1,Sabra FM
 https://manager5.streamradio.fr:1905/stream
+#EXTINF:-1,Sabra FM
+https://manager5.streamradio.fr:1905/stream?n=cf65efe7db2b75bc348c
 #EXTINF:-1,Skyrock Tunis - Tunisia - Tunis
 https://icecast.skyrock.net/s/tunis_aac_128k?tvr_name=radiogarden&tvr_section1=64aac
 #EXTINF:-1,Sodais
@@ -73,6 +83,8 @@ https://qurango.net/radio/fatwa
 https://radio.al7eah.net/8042/stream
 #EXTINF:-1,إذاعة محمد أيوب
 https://qurango.net/radio/mohammed_ayyub
+#EXTINF:-1,إذاعة محمد أيوب
+https://qurango.net/radio/mohammed_ayyub?n=5a1af95af8371e07f624
 #EXTINF:-1,إذاعة ميراث الأنبياء
 https://radio.al7eah.net/8028/
 #EXTINF:-1,الإختيارات الفقهية لإبن باز
@@ -83,7 +95,7 @@ https://qurango.net/radio/slaah_bukhatir
 https://qurango.net/radio/fares_abbad
 #EXTINF:-1,المختصر في التفسير
 https://qurango.net/radio/mukhtasartafsir
-#EXTINF:-1,راديو جنجر للاطفال
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/JKU5VK.png",راديو جنجر للاطفال
 https://arabkidsradio.art/radio/8000/radio.mp3
 #EXTINF:-1,ستة شوال
 https://qurango.net/radio/SixDaysOfShawwal

@@ -9,8 +9,6 @@ http://hemnos.cdnstream.com/1666_32
 https://listen.181fm.com/181-xswing_128k.mp3
 #EXTINF:-1,181.FM - Christmas Swing - 128 - The United States Of America - christmas music - jazz - swing - waynesboro
 http://www.181.fm/stream/pls/181-xswing.pls
-#EXTINF:-1,181.FM – Christmas Swing
-http://relay4.181.fm:8120/
 #EXTINF:-1,181.FM Christmas Swing
 https://ec4.yesstreaming.net:2135/stream
 #EXTINF:-1,1920
@@ -31,6 +29,8 @@ https://aminosound.stream.laut.fm/aminosound?t302=2026-10-25_22-38-28&uuid=f0e41
 https://aphilia.stream.laut.fm/aphilia?ref=radiode&uuid=a3a9070d-6f67-69c9-3cb5-8b12b6d20a71&t302=2026-10-25_22-37-39
 #EXTINF:-1,balticdance
 http://balticdance.stream.laut.fm/balticdance
+#EXTINF:-1,Beatzby808.com
+https://s2.citrus3.com:8312/stream
 #EXTINF:-1,Bellissima Jazz
 https://strw3.openstream.co/2174?aw_0_1st.collectionid%3D6091%26stationId%3D6091%26publisherId%3D2198%26k%3D1792964321
 #EXTINF:-1,Bellissima Relax
@@ -65,6 +65,8 @@ https://classicempire-radio.stream.laut.fm/classicempire-radio?ref=web-app&ampst
 https://classicempire-radio.stream.laut.fm/classicempire-radio?ref=radiode&uuid=3c6e6d96-a1fb-b14d-fa75-334bcd6e9a08&t302=2026-10-25_22-37-41
 #EXTINF:-1,Couleurs Jazz Radio
 https://listen.radioking.com/radio/127546/stream/167344
+#EXTINF:-1,Country Radio
+https://a5.asurahosting.com:6670/radio.mp3
 #EXTINF:-1,Country Road Radio
 http://hyades.shoutca.st:8960/http:/stream/1
 #EXTINF:-1,Crooner Radio Barbra Streisand
@@ -89,7 +91,7 @@ http://178.238.223.39:8000/swing.m3u
 http://djr.stream.laut.fm/djr
 #EXTINF:-1,dorfdisko
 http://dorfdisko.stream.laut.fm/dorfdisko
-#EXTINF:-1,Electro Swing
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/102812/logo_JGRZuo082Z.jpg?v=20260529-media-restore",Electro Swing
 https://tower.hayva.ru/mv8tx-96
 #EXTINF:-1,Electro Swing by Jazz Radio {Powered by Infomaniak.Net}
 https://jazz-wr04.ice.infomaniak.ch/jazz-wr04-64.aac
@@ -103,17 +105,15 @@ https://streaming.exclusive.radio/er/glennmiller/icecast.audio
 https://streaming.exclusive.radio/er/paulmccartney/icecast.audio
 #EXTINF:-1,Exclusively Perry Como Listen live
 https://streaming.exclusive.radio/er/perrycomo/icecast.audio
-#EXTINF:-1,France Musique – Webradio La Jazz
-https://stream.radiofrance.fr/francemusiquelajazz/francemusiquelajazz_hifi.m3u8
 #EXTINF:-1,Frank Sinatra Radio
 http://94.23.159.187:9998/
 #EXTINF:-1,Gdynia
 http://51.255.8.139:8064/stream.nsv
 #EXTINF:-1,Gdynia Radio
 http://51.255.8.139:8064/;
-#EXTINF:-1,Gdynia Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/gdynia-radio-640459-logo.jpg",Gdynia Radio
 http://51.255.8.139:8064/;stream.nsv
-#EXTINF:-1,Gdynia Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/36375/logo_zlyVmJ92sk.png",Gdynia Radio
 http://51.255.8.139:8064/stream
 #EXTINF:-1,Gdynia Radio
 http://51.255.8.139:8064/stream/1/
@@ -123,8 +123,6 @@ http://genreswitch.stream.laut.fm/genreswitch
 https://pureplay.cdnstream1.com/6004_64.aac/playlist.m3u8
 #EXTINF:-1,GotRadio - Musical Magic
 http://gr02.cdnstream.com:8540/
-#EXTINF:-1,GotRadio – Big Band Land
-http://gr02.cdnstream.com:8430/
 #EXTINF:-1,GregRadio 1650: The Great American Songbook
 https://c21.radioboss.fm:8055/stream
 #EXTINF:-1,hairrockradio Listen live
@@ -139,7 +137,7 @@ https://listen.radioking.com/radio/90379/stream/128782
 https://indiesoko.stream.laut.fm/indiesoko?ref=radiode&uuid=789d0d0c-423e-8730-e18c-eae3bde29ae9&t302=2026-10-25_22-38-39
 #EXTINF:-1,Instrumentals Forever
 https://quincy.torontocast.com:1925/stream
-#EXTINF:-1,J-Club Bandstand Radio
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/88225.v8.png",J-Club Bandstand Radio
 https://cast1.torontocast.com:2060/
 #EXTINF:-1,jazz
 http://jazz.stream.laut.fm/jazz
@@ -147,9 +145,9 @@ http://jazz.stream.laut.fm/jazz
 https://cast1.torontocast.com:2060/.mp3
 #EXTINF:-1,Jazz Manouche
 https://jazz-wr02.ice.infomaniak.ch/jazz-wr02-128.mp3
-#EXTINF:-1,Jazz Radio -  Electro Swing
+#EXTINF:-1,Jazz Radio - Electro Swing
 https://jazz-wr04.ice.infomaniak.ch/jazz-wr04-128.mp3
-#EXTINF:-1,Jazz Radio - Happy Hour
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/98XJU8.png",Jazz Radio - Happy Hour
 https://jazz-wr14.ice.infomaniak.ch/jazz-wr14-128.mp3
 #EXTINF:-1,Jazz Radio - Saxo
 https://jzr-saxo.ice.infomaniak.ch/jzr-saxo.mp3
@@ -165,9 +163,9 @@ https://ais-sa2.cdnstream1.com/2346_128.mp3?
 http://radio.jazz.moscow:8000
 #EXTINF:-1,JazzRad.io
 http://62.149.196.16:8040/stream/1/
-#EXTINF:-1,JAZZRADIO.com - Gypsy Jazz
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/us-jazzradiocom-gypsy-jazz-logo.jpg",JAZZRADIO.com - Gypsy Jazz
 https://www.jazzradio.com/gypsyjazz
-#EXTINF:-1,JAZZRADIO.com - Swing &amp; Big Band
+#EXTINF:-1,JAZZRADIO.com - Swing & Big Band
 https://www.jazzradio.com/swingnbigband
 #EXTINF:-1,jazzrockfusion
 http://jazzrockfusion.stream.laut.fm/jazzrockfusion
@@ -181,26 +179,28 @@ http://jettech-fm.stream.laut.fm/jettech-fm
 http://dj91.hostingnuclear.com:8146/stream
 #EXTINF:-1,jukejoint
 http://jukejoint.stream.laut.fm/jukejoint
-#EXTINF:-1,Jukejoint Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/29698/logo_cWNqM0PTGJ.png",Jukejoint Radio
 https://jukejoint.stream.laut.fm/jukejoint?t302=2026-10-25_22-41-19&uuid=34bfaa9b-5838-8630-0ccd-869fccbec106
 #EXTINF:-1,k50p
 http://k50p.stream.laut.fm/k50p
-#EXTINF:-1,KCSM FM – KCSM
-http://ice5.securenetsystems.net/KCSM
 #EXTINF:-1,KDKI
 http://204.12.238.138:14800
-#EXTINF:-1,Klassik Radio - 60ies Bar Lounge
+#EXTINF:-1,KDKT SPORTSRADIO
+http://ice6.securenetsystems.net/KDKT
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/29486/logo_l1oF6HSRj9.png",Klassik Radio - 60ies Bar Lounge
 https://klassikr.streamabc.net/klr-60iesbarlounge-aacplus-64-7100628
 #EXTINF:-1,Klassik Radio - Swinging Christmas - 0 - Germany - christmas - swing
 https://live.m40radio.fr/listen/m40-electro-swing/m40-electro-swing-128.mp3
 #EXTINF:-1,Klassik Radio - Till Brönner
 https://klassikr.streamabc.net/klr-tillbrnner-mp3-128-8848574?sABC=6nqr76n4%230%237s00sr71s506532pp64o899956o6326q%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1792964260
-#EXTINF:-1,Konecta Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/43431/logo_tXGMSVbXjA.png",Konecta Radio
 https://konectaradio.es:8000/radio.mp3
 #EXTINF:-1,Kosmos Jazz
 https://radiostreaming.ert.gr/ert-webjazz
 #EXTINF:-1,KTL Radio Listen live
 https://server8714.streamplus.de/stream.mp3
+#EXTINF:-1,KVNF Community Radio
+https://peridot.streamguys1.com:7145/live
 #EXTINF:-1,KWPX Cowpoke Country Radio
 https://pavo.prostreaming.net:8034/stream?hash=1631464002154.mp3
 #EXTINF:-1,limbimusic
@@ -211,8 +211,6 @@ http://limeloungefm.stream.laut.fm/limeloungefm
 https://jazz.stream.laut.fm/jazz?t302=2026-10-25_22-38-11&uuid=ccfce748-4411-e2a1-7c84-8797f30d933d
 #EXTINF:-1,MEGATON CAFE RADIO
 http://us2.internet-radio.com:8443/stream
-#EXTINF:-1,Music4Ever – Oldies Music4Ever
-https://radio.streemlion.com:2570/stream
 #EXTINF:-1,musik butik
 http://musik-butik.stream.laut.fm/musik-butik
 #EXTINF:-1,NJS Radio - New Jack Swing
@@ -221,10 +219,10 @@ https://stream.njsradio.com/njs
 https://nofate.stream.laut.fm/nofate?ref=radiode&uuid=139999cc-b33f-b6f5-40f0-37c5a42082ba&t302=2026-10-25_22-37-41
 #EXTINF:-1,Old Friends Radio
 https://ice64.securenetsystems.net/OFRN
+#EXTINF:-1,OLDIES MUSIC 4 EVER
+https://radio.streemlion.com:2570/stream
 #EXTINF:-1,ONAIR66 CANAL 01
 https://manager8.streamradio.fr:1670/stream
-#EXTINF:-1,Onlina
-http://sp2.servidorrprivado.com:8040/stream/
 #EXTINF:-1,pinguin11
 http://pinguin11.stream.laut.fm/pinguin11
 #EXTINF:-1,Positively 1940’s Listen live
@@ -263,16 +261,12 @@ http://stream1.early1900s.org:8080
 https://cloud1.cdnseguro.com:5520/
 #EXTINF:-1,Rádio Feliz FM - Teresina Listen live
 https://cloud1.cdnseguro.com:19374/
-#EXTINF:-1,Rádio GVC 106.1 FM
-http://cast.youngtech.radio.br/radio/8065/radio
 #EXTINF:-1,Radio Jazz
 http://c4.auracast.net:8060/stream
 #EXTINF:-1,Radio Magiztral
 https://sonicstream-puntual.grupozgh.cl/8200/;
 #EXTINF:-1,Radio Music Club
 https://sonic1-rbx.cloud-center.ro/8024/stream
-#EXTINF:-1,Radio Sausalito
-http://quarrel.str3am.com:7090/live
 #EXTINF:-1,radio schabernack
 http://radio-schabernack.stream.laut.fm/radio-schabernack
 #EXTINF:-1,Radio WMKV (Reading)
@@ -291,7 +285,7 @@ https://rautemusik.stream48.radiohost.de/volksmusik?upd-meta&upd-scheme=https&_a
 https://mars.streamerr.co/8108/stream
 #EXTINF:-1,ROCK ANTENNE Hamburg Listen live
 https://s3-webradio.rockantenne.hamburg/rockantenne-hamburg
-#EXTINF:-1,Rock n Roll FM
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1005180/logo_7OoZ1n4CuF.jpg?v=20260529-media-restore",Rock n Roll FM
 https://a6.radioheart.ru:9046/RH1972
 #EXTINF:-1,Rockabilly Radio
 https://rradio.fastserv.com/hifi
@@ -299,7 +293,7 @@ https://rradio.fastserv.com/hifi
 http://rockandrollradio.stream.laut.fm/rockandrollradio
 #EXTINF:-1,Rockin 247 Radio
 https://s4.radio.co/s0f3a44a66/listen
-#EXTINF:-1,Rockin&#039; Rhythm and Blues Radio
+#EXTINF:-1,Rockin' Rhythm and Blues Radio
 https://croonerradio_swing.ice.infomaniak.ch/croonerradio-swing-midfi.mp3
 #EXTINF:-1,Rockin50s Radio
 https://eu10.fastcast4u.com/rockin50s
@@ -311,8 +305,6 @@ http://cast.streams.ovh:14116/stream
 https://showtime.stream.laut.fm/showtime
 #EXTINF:-1,skate
 http://skate.stream.laut.fm/skate
-#EXTINF:-1,Smart Radio
-http://stream.glueckserver.de:8000/smartradio.mp3
 #EXTINF:-1,SOS - Sound Of The Strand - Beach and Shag
 https://das-edge93-live365-dal05.cdnstream.com/a20149
 #EXTINF:-1,soundboxe
@@ -323,7 +315,7 @@ https://ais-sa2.cdnstream1.com/2346_128.mp3
 https://das-edge11-live365-dal03.cdnstream.com/a51615
 #EXTINF:-1,Static X Radio Reloaded
 https://strw3.openstream.co/1533?aw_0_1st.collectionid%3D4745%26stationId%3D4745%26publisherId%3D1557%26k%3D1792964295
-#EXTINF:-1,Static X Radio Reloaded
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/97389/logo_ntrTSaiqlF.jpg?v=20260529-media-restore",Static X Radio Reloaded
 https://strw3.openstream.co/1533?aw_0_1st.collectionid%3D4745%26stationId%3D4745%26publisherId%3D1557%26k%3D1792964485
 #EXTINF:-1,Streamee – Salt Radio
 https://politismedia-sec.live24.gr/streameesalt
@@ -351,12 +343,8 @@ https://tanzplatz.stream.laut.fm/tanzplatz?ref=radiode&uuid=101a1143-8d10-876d-6
 https://ssl.nexuscast.com:9046/
 #EXTINF:-1,Trombone Jazz Radio
 http://das-edge14-live365-dal02.cdnstream.com/a63077
-#EXTINF:-1,United Music – Jazz – E Swing
-http://icy.unitedradio.it/um062.mp3
 #EXTINF:-1,Vanilla Radio - Smooth Flavors
 https://smooth.vanillaradio.com:8006/stream
-#EXTINF:-1,Vanilla Radio – Fresh Flavors
-http://i7.streams.ovh:17074/stream
 #EXTINF:-1,Vanilla Radio Smooth Flavors
 https://smooth.vanillaradio.com:8032/live
 #EXTINF:-1,Vintage Broadcast
@@ -379,7 +367,7 @@ https://aphilia.stream.laut.fm/aphilia?t302=2020-04-23_12-18-13&uuid=b334afdb-b6
 https://puma.streemlion.com:3825/stream
 #EXTINF:-1,WRJR Real Jamz Radio
 https://s3.radio.co/s851f21496/low
-#EXTINF:-1,WZQR Gold
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/0QSV6.png",WZQR Gold
 http://c3.radioboss.fm:8065/stream
 #EXTINF:-1,WZQR.FM Big Band
 https://das-edge12-live365-dal02.cdnstream.com/a21353
@@ -393,7 +381,7 @@ http://youngpirateradio.stream.laut.fm/youngpirateradio
 https://stream.zuccaradio.com/stream
 #EXTINF:-1,Zucca Radio
 https://stream.zuccaradio.com/stream/1/
-#EXTINF:-1,Винтаж Электро Свинг
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1006455/logo_CKV5zZFuoR.jpg?v=20260529-media-restore",Винтаж Электро Свинг
 https://stream03.pcradio.app/Vintage-hi
 #EXTINF:-1,Радио Голос Бирмы Listen live
 https://listen4.myradio24.com/39982

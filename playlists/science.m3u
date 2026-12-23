@@ -11,19 +11,19 @@ https://n13.rcs.revma.com/7mnq8rt7k5zuv?rj-ttl=5&rj-tok=AAABiLP5aGoAB7WD-f6eTKUS
 http://scifi.stream.laut.fm/scifi?t302=2023-04-25_19-28-32&uuid=1f4aa583-7e8f-4e70-a3dd-b9a8274d77c0
 #EXTINF:-1,Periszkóp Rádió
 http://sztrim.periszkopradio.hu:8088/
-#EXTINF:-1,Radio 4 Brainport
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-4-brainport-635606-logo.jpg",Radio 4 Brainport
 http://server-66.stream-server.nl:8852/;
 #EXTINF:-1,Radio 4 Brainport
 http://server-67.stream-server.nl:8852/stream/
-#EXTINF:-1,Radio CCTV-10
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/cctv-10-577513-logo.jpg",Radio CCTV-10
 https://tv.cctv.com/live/cctv10/
 #EXTINF:-1,Radio La Vida - Voces de Italia
 http://195.154.79.204:8650/stream/
 #EXTINF:-1,Radio Mirage - Space
 http://91.232.4.33:9563/stream/
-#EXTINF:-1,Radio NASA Space Station
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/nasa-space-station-580830-logo.jpg",Radio NASA Space Station
 https://video.ibm.com/channel/live-iss-stream
-#EXTINF:-1,Radio The GGR
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/the-ggr-588836-logo.jpg",Radio The GGR
 http://www.radiobash.com/streaming/tunein.php/thegeek1/playlist.pls
 #EXTINF:-1,Radio Universidad de Navarra
 http://s2.radio.co/sb23429e9f/listen

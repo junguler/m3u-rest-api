@@ -52,15 +52,11 @@ http://s2.radio.co/s3373d9131/listen
 #EXTINF:-1,bunker radio
 http://bunker-radio.stream.laut.fm/bunker-radio
 #EXTINF:-1,ByteFM | HH-UKW
-http://bytefm.stream14.radiohost.de/bytefm-hamburg_mp3-128?addradio&_art=dD0xNzkyOTExNTM4JmQ9MzMzOTQ3NTFiYzMzZmM2NGI2ZTc&upd-meta&upd-scheme=http
-#EXTINF:-1,ByteFM | HH-UKW
 http://bytefm.stream14.radiohost.de/bytefm-hamburg_mp3-128?addradio&_art=dD0xNzkyOTk5MDEwJmQ9Njg4MzljOTZjOWM0ZmIzOTBhYTU&upd-meta&upd-scheme=http
 #EXTINF:-1,Canada At Large
 https://radio.canadaatlarge.com/listen/canada_at_large/radio.mp3
 #EXTINF:-1,Cashmere Radio
 http://cashmereradio.out.airtime.pro:8000/cashmereradio_b
-#EXTINF:-1,Cashmere Radio
-https://cashmereradio.out.airtime.pro/cashmereradio_a
 #EXTINF:-1,Clyde Built Radio
 http://clydebuiltradio.out.airtime.pro/clydebuiltradio_a
 #EXTINF:-1,Combo Radio
@@ -178,7 +174,7 @@ http://fra-pioneer08.dedicateware.com:2240/stream
 #EXTINF:-1,GZS 197.7 OMVFM
 https://radio.groundzerosum.com/listen/gzs_radio/radio.mp3
 #EXTINF:-1,Hexx 9 Radio
-http://46.105.124.120:8604/stream
+http://46.105.124.120:8604/stream/
 #EXTINF:-1,Hong Kong Community Radio
 https://hkcr.live/audio/index.m3u8
 #EXTINF:-1,Intergalactic FM - Murdercapital FM
@@ -305,8 +301,6 @@ http://stream.radioparadise.com/serenity-flac
 https://streamer.radio.co/sd6131729c/listen
 #EXTINF:-1,Radio StoneFM
 https://radiostonefm.spcast.eu/stream
-#EXTINF:-1,Radio Sunrise
-http://streams.radiosunrise.de:8006/aac
 #EXTINF:-1,Radio Sunrise 202
 http://streams.radiosunrise.de:8006/mp3/
 #EXTINF:-1,Radio Thamesmead (RTM)
@@ -329,8 +323,6 @@ http://rareguitar.stream.laut.fm/rareguitar
 http://rdt.stream.laut.fm/rdt
 #EXTINF:-1,Redback Radio
 https://redback.mywire.org/stream.mp3
-#EXTINF:-1,Refuge Worldwide
-https://streaming.radio.co/s3699c5e49/listen
 #EXTINF:-1,RMF ON – RMF Rock progresywny
 http://195.150.20.242:8000/rmf_rock_progresywny
 #EXTINF:-1,RMF ON – RMF Trend sounds

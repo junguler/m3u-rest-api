@@ -9,12 +9,14 @@ https://strm112.1.fm/spa_mobile_mp3?stream
 https://strm112.1.fm/ibizachill_mobile_mp3?stream
 #EXTINF:-1,5MBS Stream 64kbps aac+
 https://stream04.sigile.net/5mbs-64-aac
-#EXTINF:-1,98satRN
-http://45.225.80.20:8010/stream
 #EXTINF:-1,ABC Lounge Radio - Relaxing Tunes from France
 https://str3.openstream.co/1332?aw_0_1st.collectionid%3D4457%26stationId%3D4457%26publisherId%3D1356%26k%3D1792923992
 #EXTINF:-1,Airtime!
 https://tubecityonline.out.airtime.pro/tubecityonline_a
+#EXTINF:-1,Antena 1 FM 103.7 Rio de Janeiro
+https://antena1campanha.crossradio.com.br:29090/camp3
+#EXTINF:-1,Antena 1 FM 94.7 São Paulo
+http://antena1.newradio.it/stream
 #EXTINF:-1,BAGeL Radio
 https://ais-sa3.cdnstream1.com/2606_64.aac
 #EXTINF:-1,bestdeepfm.ru
@@ -27,22 +29,26 @@ https://nl-playerservices.streamtheworld.com/pls/CANDLELIGHT.pls
 https://28983.live.streamtheworld.com/CANDLELIGHT.mp3
 #EXTINF:-1,Classic - Radio Antenna Due
 https://radio.radioantennadue.it/classic
-#EXTINF:-1,Classic Hits 109 - Yacht Rock and Mellow Gold
-http://144.217.79.175:6984/stream
 #EXTINF:-1,Classic Vinyl HD Opus - 192 - The United States Of America - 1930 - 1940 - 1950 - 1960 - beautiful music - big band - classic hits - crooners - easy - easy listening - hd - jazz - light orchestral - lounge - oldies - opus - orchestral - otr - relaxation - strings - swing - unwind - walm
 http://chicagolighthouse.streamguys1.com/Live
 #EXTINF:-1,Concertgebouworkest Webradio
 https://ice.cr5.streamzilla.xlcdn.com:8000/sz=RCOLiveWebradio=aac64
+#EXTINF:-1,CyC Radio (Instituto Caro y Cuervo) - 128 - Colombia - classical - college radio - culture - jazz - languages - literature - music - university radio
+http://streaming5.elitecomunicacion.es:8230/;
+#EXTINF:-1,Delite Radio - 512 - The United Kingdom Of Great Britain And Northern Ireland -
+https://stream.deliteonline.com/live320
 #EXTINF:-1,Easy Radio - Relaxing Tunes from Bulgaria
 https://live.easyradio.bg/192?type=.mp3
 #EXTINF:-1,Easy Radio WEZV 105.9 Myrtle Beach - 32 - The United States Of America - adult contemporary - light favorites
 http://emg02.hostingradio.ru/ep-light128.mp3
+#EXTINF:-1,Elite Radio Guadix - 32 - Spain -
+https://streaming2.elitecomunicacion.es:2199/tunein/eliteguadix.pls
 #EXTINF:-1,Fun Radio Chill - Relaxing Tunes from Slovakia
 https://stream.funradio.sk:8000/chill128.mp3
 #EXTINF:-1,Gaslight Square R&B - 0 - The United States Of America -
 https://amg01076-lightningintern-gbnews-samsunguk-0lu52.amagi.tv/playlist/amg01076-lightningintern-gbnews-samsunguk/playlist.m3u8
-#EXTINF:-1,Hard Rock by Rock FM Romania
-https://live.rockfm.ro/hard.rock
+#EXTINF:-1,https://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8?wsSession=99789a08add4ecdbfe9421e3-173752435390509&wsIPSercert=74983ed8210fffe44d53c2a258bb9a5d - 0 - China -
+https://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8?wsSession=99789a08add4ecdbfe9421e3-173752435390509&wsIPSercert=74983ed8210fffe44d53c2a258bb9a5d
 #EXTINF:-1,Hunter.FM - Tropical
 https://live.hunter.fm/tropical_high
 #EXTINF:-1,i98FM
@@ -62,15 +68,9 @@ https://audio-edge-jfbmv.sin.d.radiomast.io/c66c5770-cd6f-46cd-884d-bd7dbda7da9a
 #EXTINF:-1,Light FM 103.9 MHz ZYC699 (Belo Horizonte - MG) - 64 - Brazil - light classics
 https://stream.thelight.com.au:8130/listen.asx
 #EXTINF:-1,LiSTNR - Light Rain [Soundscapes] - 130 - Australia - light rain - soundscape
-http://wz0liw.scahw.com.au/live/lightrain 128.stream/playlist.m3u8
-#EXTINF:-1,Magic FM
-https://live.magicfm.ro/magicfm.aacp
-#EXTINF:-1,Megarock Radio
-https://stream1.megarockradio.net
-#EXTINF:-1,Mellow Rock Florida
-https://streamingv2.shoutcast.com/mellow-rock-florida
-#EXTINF:-1,Mellow Rock Florida HD
-https://streamingv2.shoutcast.com/mellow-rock-florida-hd
+http://wz0liw.scahw.com.au/live/lightrain%20128.stream/playlist.m3u8
+#EXTINF:-1,literal - 128 - Türkiye - international
+https://live.magicfm.ro/magic.lite
 #EXTINF:-1,Metal Invasion Radio
 https://radio.metal-invasion.fr/listen/metal_invasion_radio/stream.mp3
 #EXTINF:-1,Moonlight-Radio - 192 - The Netherlands - music - variety
@@ -83,12 +83,22 @@ https://business.playfm.al:8070/playresto
 https://streaming.positivity.radio/pr/enlightening/icecast.audio
 #EXTINF:-1,Radio Blacklight - 192 - The Netherlands - 24/7 - internet radio - song requests - various music
 http://yayin.radiolight.net:8005/live
+#EXTINF:-1,Radio Elite 99.7 FM - 128 - Ecuador -
+https://streamingecuador.net:8135/radioelite
+#EXTINF:-1,Radio Elite 99.7 FM - 128 - Ecuador - music - musica - news - noticias
+https://streamingecuador.net:8135/radioelite.m3u
 #EXTINF:-1,Radio Grischa
 https://somedia-1.streaming.deliver.media/radiogrischa_mp3_128
+#EXTINF:-1,Radio Sidewinder - 64 - The United States Of America - electronic - elite dangerous - fictional news - music - video game
+http://streaming2.elitecomunicacion.es:8202/;
 #EXTINF:-1,RadioFunAndMore
 https://radiofunandmore.spcast.eu/stream
+#EXTINF:-1,RMF Piosenka literacka - 128 - Poland -
+https://app.rmfon.pl/n/piosenkaliteracka.pls
 #EXTINF:-1,RMF Styl - Relaxing Tunes from Poland
 https://rs201-krk-cyfronet.rmfstream.pl/STYL
+#EXTINF:-1,rockSateliteONE - 192 - Spain - 80's - 90s - oldies - pop - rock
+https://stream.tunerplay.com/radio/8050/rocksateliteradio.mp3
 #EXTINF:-1,SFLINY Spotlight Radio - 320 - The United States Of America - christmas - pop - rock
 http://sokakarecos.com/sokakarecoslight.m3u
 #EXTINF:-1,Smooth Chill - Relaxing Tunes from Great Britain
@@ -109,9 +119,9 @@ https://ice.zradio.org/r/high.mp3
 https://assets.wireless.radio/audio/georestriction-barkers/virgin-stations.mp3
 #EXTINF:-1,Willy Class X
 https://audio-streaming.willy.radio/willy-class-x.aac
-#EXTINF:-1,Wow Music Rock
-https://stream.vyshka24.ru/wowrock
-#EXTINF:-1,Yacht Rock Music
-https://streamingv2.shoutcast.com/yacht-rock-music
 #EXTINF:-1,Your City Radio - Relaxing Tunes from Latvia
 https://c28.radioboss.fm:18234/stream
+#EXTINF:-1,安康综合广播 - 0 - China - literature - news - public radio
+https://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8
+#EXTINF:-1,滁州文艺广播 - 0 - China - culture - literature - storytelling
+https://satellitepull.cnr.cn/live/wxszzs/playlist.m3u8?wsSession=d966c1f28016a758d88ba0c2-174761731342853&wsIPSercert=270c8446fe14303f2433a2f164ccd9e5

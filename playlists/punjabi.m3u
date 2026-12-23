@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1,5 Rivers Radio
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/84973.v5.png",5 Rivers Radio
 https://hello.citrus3.com:2020/stream/5riversradio
 #EXTINF:-1,87.6 Fresh FM
 http://radio12.shoutcast.net.au:8044/stream
@@ -9,10 +9,8 @@ https://19273.live.streamtheworld.com/KOFXFMAAC.aac?dist=onlineradiobox
 http://c2.radioboss.fm:8276/stream
 #EXTINF:-1,Akash Radio (London)
 http://radio.canstream.co.uk:8161/stream
-#EXTINF:-1,Akhand Path Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/akhand-path-radio-606604-logo.jpg",Akhand Path Radio
 http://punjabrocks.com:9968/;.mp3
-#EXTINF:-1,Akhand Path Radio
-http://radio.punjabrocks.com:9968
 #EXTINF:-1,All India Radio - AIR Punjabi
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/playlist.m3u8
 #EXTINF:-1,All India Radio AIR Punjabi
@@ -27,7 +25,7 @@ https://stream.sssmediacentre.org:8443/bhajan
 https://bolpunjabi-ekamsoftware.radioca.st/stream
 #EXTINF:-1,Bollybop radio
 https://s3.radio.co/s2f19d44d0/listen
-#EXTINF:-1,Bollywood Punjabi Radio
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/82669/logo_q2bqfZ1im8.jpg?v=20260529-media-restore",Bollywood Punjabi Radio
 https://mars.streamerr.co/8154/stream
 #EXTINF:-1,BritAsia Radio Punjabi
 https://s4.radio.co/sfefce156f/listen
@@ -44,19 +42,17 @@ http://stream.rcs.revma.com/ygxn9vgennruv
 #EXTINF:-1,CKYE-FM 93.1 "Red FM" Vancouver, BC
 https://casper.radioca.st/;
 #EXTINF:-1,CKYR-FM 106.7 "Red FM" Calgary, AB
-https://ice10.securenetsystems.net/CKYR
+http://radio.punjabrocks.com:9988/;
 #EXTINF:-1,Connect FM 91.5
 https://n04a-eu.rcs.revma.com/ygxn9vgennruv?rj-ttl=5&rj-tok=AAABiLQRuqQAw9ESKEktRF5OMw
 #EXTINF:-1,Connect FM 91.5
 https://n10.rcs.revma.com/ygxn9vgennruv
-#EXTINF:-1,Connect FM 91.5
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/7222686.png",Connect FM 91.5
 https://n11.rcs.revma.com/ygxn9vgennruv?rj-ttl=5&rj-tok=AAABepqyhAoAYiNOhInEGbR6Vw
 #EXTINF:-1,Connect FM Edmonton
 https://stream.rcs.revma.com/f6tn0q3t2f8uv
 #EXTINF:-1,Desi Radio
 http://desi.canstream.co.uk:8001/live.mp3.m3u
-#EXTINF:-1,Desi Radio 1602 AM
-http://desi.canstream.co.uk:8001/live.mp3
 #EXTINF:-1,Desi World Radio (HQ)
 https://desiworldradio.com/stream.m3u
 #EXTINF:-1,Dhol Radio, Chandigarh
@@ -83,8 +79,8 @@ https://freefmrock.radioca.st/stream
 https://rocafmadrid.radioca.st/stream
 #EXTINF:-1,Gurbani Kirtan
 https://live.sgpc.net:8443/;nocache=889869
-#EXTINF:-1,Gurbani Kirtan 24x7
-https://gurbanikirtan.radioca.st/start.mp3
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/18196.png",Gurbani Kirtan 24x7
+https://gurbanikirtan.radioca.st/start.mp3#
 #EXTINF:-1,Gurdwara Dukh Nivaran Sahib
 http://162.244.80.52:5294/stream
 #EXTINF:-1,Hamdosana radio
@@ -107,14 +103,10 @@ http://live.jesuscomingfm.com:8288/
 http://live.jesuscomingfm.com:8212/
 #EXTINF:-1,KRPI Ferndale 1550 AM
 https://18253.live.streamtheworld.com/KRPIAM_SC
-#EXTINF:-1,KRPI Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/us-krpi-radio-logo.jpg",KRPI Radio
 https://18543.live.streamtheworld.com/KRPIAMAAC.aac?dist=onlineradiobox
-#EXTINF:-1,KRPI Sher E Punjab Radio 1550 AM
-http://18543.live.streamtheworld.com/KRPIAM_SC
 #EXTINF:-1,Live Gurbani - Sri Darbar Sahib (SGPC)
 https://live.sgpc.net:8443/;stream.mp3
-#EXTINF:-1,Live Kirtan Sri Harmandir Sahib
-https://live.sgpc.net:8443/;nocache=889896
 #EXTINF:-1,Live Kirtan Sri Harmandir Sahib
 https://live.sgpc.net:8443/nocache=889869
 #EXTINF:-1,masalabeats
@@ -125,18 +117,12 @@ https://samaalhr107-itelservices.radioca.st/stream
 https://ais-sa1.streamon.fm/7681_48k.aac
 #EXTINF:-1,Parwaaz Radio (US)
 http://192.99.8.192:3404/
-#EXTINF:-1,Plenty Valley FM - Mill Park, Melbourne - 88.6 FM (AAC+)
-http://28803.live.streamtheworld.com/3PVRAAC.aac
-#EXTINF:-1,Plenty Valley FM - Mill Park, Melbourne - 88.6 FM (MP3)
-http://23193.live.streamtheworld.com/3PVR.mp3
 #EXTINF:-1,Potpourri Radio
 https://ice3.securenetsystems.net/PPOURRI
 #EXTINF:-1,Punjab Rocks Radio
 http://radio.punjabrocks.com:9988/
-#EXTINF:-1,Punjab Rocks Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/punjab-rocks-radio-600897-logo.jpg",Punjab Rocks Radio
 http://radio.punjabrocks.com:9988/punjab
-#EXTINF:-1,Punjab Rocks Radio - 64 - India - classic rock - rock
-http://radio.punjabrocks.com:9988/;
 #EXTINF:-1,Punjab Rocks Radio - Kirtan Radio
 http://radio.punjabrocks.com:9958/
 #EXTINF:-1,Punjabi Radio 102.7 FM - VF5111-FM
@@ -165,31 +151,31 @@ https://xlradio.co.uk:8000/&amp
 https://a7.asurahosting.com:8140/radio.mp3
 #EXTINF:-1,RED FM
 https://ice24.securenetsystems.net/CKYE?playSessionID=FEC6C3A5-AAAF-839F-F4F9CC684849AEA6
-#EXTINF:-1,RED FM Toronto 88.9 FM
-https://ice9.securenetsystems.net/CIRVFM
-#EXTINF:-1,RED FM Vancouver 89.1 FM / 93.1FM
+#EXTINF:-1,RED FM - CKYE-FM
 https://ice24.securenetsystems.net/CKYE
+#EXTINF:-1,RED FM 106.7 - CKYR-FM
+https://ice10.securenetsystems.net/CKYR
+#EXTINF:-1,RED FM 88.9 - CIRV-FM
+https://ice9.securenetsystems.net/CIRVFM
+#EXTINF:-1,RED FM Toronto 88.9 FM
+https://live.sgpc.net:8443/;nocache=889896
 #EXTINF:-1,Sabras Radio
 http://radio.canstream.co.uk:8025/live.mp3
 #EXTINF:-1,Sadeaala Radio
 https://shoutcast2.wirelessbelgie.be/christina
-#EXTINF:-1,Sanjhi Awaaz Radio
+#EXTINF:-1,Sanjhi Awaaz
 http://streamer.radio.co/sdea88e226/listen
 #EXTINF:-1,SHER E PUNJAB AM 600
 https://ais-sa1.streamon.fm/7676_48k.aac
-#EXTINF:-1,SHER E PUNJAB AM 600 - 95 - Canada - abbotsford - punjab - punjabi - sher - surrey
-http://radio.punjabrocks.com:9998/taal
 #EXTINF:-1,Sher E Punjab AM 600 - CKSP
 http://ais-sa1.streamon.fm/7676_48k.aac/playlist.m3u8
 #EXTINF:-1,Sher-E-Punjab Radio
 https://15233.live.streamtheworld.com/KRPIAMAAC.aac
-#EXTINF:-1,Sher-E-Punjab Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/sher-e-punjab-radio-578680-logo.jpg",Sher-E-Punjab Radio
 https://player.listenlive.co/37931
-#EXTINF:-1,Sikh Katha Radio
-http://radio.punjabrocks.com:9978
-#EXTINF:-1,Sikh Katha Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/sikh-katha-radio-604769-logo.jpg",Sikh Katha Radio
 http://radio.punjabrocks.com:9978/;.mp3
-#EXTINF:-1,Sikh Kirtan Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/sikh-kirtan-radio-601552-logo.jpg",Sikh Kirtan Radio
 http://radio.punjabrocks.com:9958/kirtan
 #EXTINF:-1,Singh naad
 https://s8.voscast.com/cdn/?k=67baed255b875&m=;stream1740303687963/1

@@ -13,7 +13,7 @@ https://sonic.whitelabelservers.co.uk/6254/stream.mp3
 https://ny.mysonicserver.com/8054/stream
 #EXTINF:-1,Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
-#EXTINF:-1,Abdulbasit Abdulsamad - MJAWOAD Radio
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/X5Z0TU.png",Abdulbasit Abdulsamad - MJAWOAD Radio
 http://streams.abidingradio.org:7820/1
 #EXTINF:-1,Al Arabiya FM
 https://fm.alarabiya.net/fm/myStream/playlist.m3u8
@@ -21,9 +21,9 @@ https://fm.alarabiya.net/fm/myStream/playlist.m3u8
 https://live.kwikmotion.com/sbrksasaudiaradiolive/ksasaudiaradio/chunks.m3u8
 #EXTINF:-1,Exclusively Shania Twain Listen live
 https://streaming.exclusive.radio/er/shaniatwain/icecast.audio
-#EXTINF:-1,Favradio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/sa-favradio-logo.jpg",Favradio
 http://stream.hornhost.com:8109/;stream.mp3
-#EXTINF:-1,Favradio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/80174/logo_rrkYz332PD.png",Favradio
 https://stream.hornhost.com:8109/stream.mp3
 #EXTINF:-1,Favradio FM 101.5
 http://stream.hornhost.com:8109/
@@ -351,8 +351,10 @@ https://listen.radioking.com/radio/453221/stream/508076
 https://stream.ufmradio.com:8003/;
 #EXTINF:-1,RD FM RADIO – SA
 https://mars.streamerr.co/8222/stream
-#EXTINF:-1,rdg البرازيل
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/128405.v1.png",rdg البرازيل
 https://stream2.svrdedicado.org/8354/stream
+#EXTINF:-1,Rotana FM
+http://curiosity.shoutca.st:6035/?n=0739d73705efa4429f51
 #EXTINF:-1,Rotana FM
 http://philae.shoutca.st:8250/stream
 #EXTINF:-1,Rotana FM – KSA
@@ -383,7 +385,7 @@ https://assets.wireless.radio/audio/georestriction-barkers/onic.mp3
 https://eu10.fastcast4u.com:6300/;?type=http&fbclid=IwY2xjawFqDntleHRuA2FlbQIxMQABHTTxwatDLaI3zkRXdSFYydXbOIRIvpABKZ_UJtqR3_vuCOvdsqzoeP80-Q_aem_slP_LtUYWwu6xNl3wmsesA
 #EXTINF:-1,schlager-radio-de-fleech Listen live
 https://schlager-radio-de-fleech.stream.laut.fm/schlager-radio-de-fleech?uuid=77214242-553f-1954-b20c-a5134bc55bfc&ref=radiode&t302=2026-10-26_07-59-21
-#EXTINF:-1,Shaik Abu Bakr Al Shatri Radio
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/I4IM89.png",Shaik Abu Bakr Al Shatri Radio
 http://janus.shoutca.st:8195/
 #EXTINF:-1,Studio 1 Saudi Aramco
 http://206.72.199.179:9992/
@@ -397,7 +399,9 @@ https://stream.ufmradio.com:8003/
 https://cast4.servcast.net/proxy/v81radioworldwide/live
 #EXTINF:-1,Voice Of Grace
 https://securestreams5.reliastream.com:1820/
-#EXTINF:-1,إذاعة الأخبار كل 5 دقائق   REPLAY NEWS - العربية
+#EXTINF:-1,Voice Of Grace
+https://securestreams5.reliastream.com:1820/?n=709a3bc576b8cd436de0
+#EXTINF:-1,إذاعة الأخبار كل 5 دقائق REPLAY NEWS - العربية
 https://replaynewsar.ice.infomaniak.ch/replaynewsar-128.mp3
 #EXTINF:-1,إذاعة نور على نور مباشر عربي – Mecca – Mecca Region – SA
 http://104.7.66.64:8011/?icy=http
@@ -405,3 +409,5 @@ http://104.7.66.64:8011/?icy=http
 https://radio-loud-fm.mbc.net/radio-loud-fm.m3u8
 #EXTINF:-1,مقدمة رسالة ابن أبي زيد القيرواني1
 https://www.al-badr.net/download/esound/choroohat/abuzaid_alkirawani/001.mp3
+#EXTINF:-1,مقدمة رسالة ابن أبي زيد القيرواني1
+https://www.al-badr.net/download/esound/choroohat/abuzaid_alkirawani/001.mp3?n=9616d155ed8f125ed6a3

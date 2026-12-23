@@ -45,18 +45,12 @@ https://stream.tunerplay.com/listen/jazz_radio_spain/jazzradiospain.mp3
 http://streaming.hdserver.biz:9300/;stream/1
 #EXTINF:-1,La Urban Radio
 https://st1.urbanrevolution.es:8443/laurbanfm.mp3
-#EXTINF:-1,Loca FM  Big Room
-http://s02.fjperezdj.com:8005/live
-#EXTINF:-1,Loca FM  Chillout
-http://s02.fjperezdj.com:8006/live
-#EXTINF:-1,Loca FM  Remember
-http://s02.fjperezdj.com:8035/live
-#EXTINF:-1,Loca FM  Tech House
-http://s02.fjperezdj.com:8046/live
-#EXTINF:-1,Loca FM  Trance
-http://s02.fjperezdj.com:8055/live
 #EXTINF:-1,Loca FM Ambient
 http://s02.fjperezdj.com:8036/live
+#EXTINF:-1,Loca FM Big Room
+http://s02.fjperezdj.com:8005/live
+#EXTINF:-1,Loca FM Chillout
+http://s02.fjperezdj.com:8006/live
 #EXTINF:-1,Loca FM Dance
 http://s02.fjperezdj.com:8025/live
 #EXTINF:-1,Loca FM Dub Techno
@@ -69,10 +63,16 @@ http://s02.fjperezdj.com:8076/live
 http://s02.fjperezdj.com:8056/live
 #EXTINF:-1,Loca FM Pride
 http://s02.fjperezdj.com:8070/live
+#EXTINF:-1,Loca FM Remember
+http://s02.fjperezdj.com:8035/live
 #EXTINF:-1,Loca FM Sessions
 http://s02.fjperezdj.com:8095/live
+#EXTINF:-1,Loca FM Tech House
+http://s02.fjperezdj.com:8046/live
 #EXTINF:-1,Loca FM Techno
 http://s02.fjperezdj.com:8050/live
+#EXTINF:-1,Loca FM Trance
+http://s02.fjperezdj.com:8055/live
 #EXTINF:-1,Loca FM Urban
 http://locafm02.we4stream.com:8015/live
 #EXTINF:-1,Los 40 Classic

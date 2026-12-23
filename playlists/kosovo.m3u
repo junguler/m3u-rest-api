@@ -9,7 +9,7 @@ https://cfm.albaservers.com:8012/live.m4a
 http://87.117.201.166:8000/
 #EXTINF:-1,Antenna Web Pristina
 https://italiavera.radioca.st/stream
-#EXTINF:-1,Antenna Web Pristina Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/41406/logo_ELDOfNelTd.png",Antenna Web Pristina Radio
 https://halo.streamerr.co/listen/italiavera/stream.mp3
 #EXTINF:-1,Club FM Kosovë
 http://cp1.sednastream.com:8022/stream/
@@ -29,11 +29,11 @@ https://stream.glamradio.fm:8443/glamcoffee
 https://stream.glamradio.fm:8443/glamradio
 #EXTINF:-1,Kent FM 95
 https://moondigitalmaster.radyotvonline.net/kentfm/playlist.m3u8
-#EXTINF:-1,KLAN Kosova FM
-http://s4.radio.co/sd1d1904dc/listen.m3u
 #EXTINF:-1,Klan Kosova FM
 https://s4.radio.co/sd1d1904dc/listen
-#EXTINF:-1,Kolektiv Radio
+#EXTINF:-1,KLAN Kosova FM
+http://s4.radio.co/sd1d1904dc/listen.m3u
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/41407/logo_TqppsiIX54.png",Kolektiv Radio
 https://kolektivstudio.com/listen/kolektiv_radio/radio.mp3
 #EXTINF:-1,Kosovos Independence
 http://richmedia.lse.ac.uk/publicLecturesAndEvents/20090218_1830_kosovosIndependenceOneYearOn.mp3?type=.mp3/stream.mp3
@@ -43,9 +43,9 @@ http://87.117.201.166:8000/stream.mp3
 https://stream.radio.co/s6bb9533cb/listen
 #EXTINF:-1,Positive Gold Radio FM 101.7 - Kosovo - Prishtina
 https://positivealtradio.streamguys1.com/positivegold
-#EXTINF:-1,Pri Radio
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/132999.v3.png",Pri Radio
 https://a1.asurahosting.com:8130/radio.mp3
-#EXTINF:-1,Pri Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/41408/logo_xAIEbefEAQ.png",Pri Radio
 https://a1.asurahosting.com:8780/radio.mp3
 #EXTINF:-1,Radio Alba
 http://server.radioalba.eu:8000/stream?type=http&ampautoplay=yes
@@ -65,7 +65,7 @@ http://uzivo.radiogora.org:8117/
 https://radyo1.radyo-dinle.tc/8276/stream
 #EXTINF:-1,Radio Helix 104.4
 https://radyo1.radyo-dinle.tc:8070/stream
-#EXTINF:-1,Radio K4
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/xk-radio-k4-logo.jpg",Radio K4
 http://fm.radiokfor.com:8080/;
 #EXTINF:-1,Radio K4 Shqip
 http://fm.radiokfor.com:8080/
@@ -75,7 +75,7 @@ http://fm.radiokfor.com:8090/
 http://fm.radiokfor.com:8080/stream.mp3
 #EXTINF:-1,Radio Kfor – Pristina – Kosovo
 http://fm.radiokfor.com:8090/stream.mp3
-#EXTINF:-1,Radio Kontakt Plus
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/41388/logo_oQhhSOrB3p.png",Radio Kontakt Plus
 https://radio.dukahosting.com:7005/%2A.mp3
 #EXTINF:-1,Radio Kontakt Plus FM 101.9 - Kosovo - Mitrovica
 https://radio.dukahosting.com:7005/;*.mp3
@@ -85,7 +85,7 @@ https://radio.dukahosting.com:7005/*.mp3
 http://82.114.72.2:8088/;
 #EXTINF:-1,Radio Kosova 1
 http://82.114.72.2:8088/?n=6c915f3d3c13693a63a3
-#EXTINF:-1,Radio Kosova 1
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/41385/logo_tnHfKuvdsd.png",Radio Kosova 1
 http://radio.rtklive.com:8088/
 #EXTINF:-1,Radio Kosova 2
 http://82.114.72.2:8098/
@@ -93,23 +93,23 @@ http://82.114.72.2:8098/
 http://82.114.72.2:8098/;
 #EXTINF:-1,Radio Kosova 2
 http://82.114.72.2:8098/?n=95eaceac4a3eb45b0e85
-#EXTINF:-1,Radio Kosova 2
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/41386/logo_6rlyzj0x0j.png",Radio Kosova 2
 http://radio.rtklive.com:8098/
 #EXTINF:-1,Radio Kosova E Lire
 http://quasar.shoutca.st:8018/
+#EXTINF:-1,Radio Kosova e lirë
+https://radiokos.radioca.st/
 #EXTINF:-1,Radio Kosova e Lirë 94.2 FM
 http://quasar.shoutca.st:8018/stream
-#EXTINF:-1,Radio Kosova e Lirë 94.2 FM
-https://radiokos.radioca.st/
 #EXTINF:-1,Radio Kosova e Lirë 94.2 FM - Kosovo - Prishtina
 https://radiokos.radioca.st/;
 #EXTINF:-1,Radio Kosova Net
-http://82.114.72.2:8088/
-#EXTINF:-1,Radio Kosv
+http://82.114.72.2:8088
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/41397/logo_OhfE2oMzTO.png",Radio Kosv
 https://s38.radiolize.com/radio/8210/radio.mp3
 #EXTINF:-1,Radio Llapi
 http://radio.1dhe1.com:8555/
-#EXTINF:-1,Radio Llapi
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/xk-radio-llapi-logo.jpg",Radio Llapi
 http://radio.1dhe1.com:8555/;
 #EXTINF:-1,Radio Maria Kosovo
 http://dreamsiteradiocp2.com:8124/
@@ -117,7 +117,7 @@ http://dreamsiteradiocp2.com:8124/
 http://dreamsiteradiocp2.com:8124/stream
 #EXTINF:-1,Radio Maria Kosovo – Prizren – Kosovo
 http://dreamsiteradiocp.com:8110/
-#EXTINF:-1,Radio Peja
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/xk-radio-peja-logo.jpg",Radio Peja
 http://ns5.albaservers.com:8020/;?1516996701669.mp3
 #EXTINF:-1,Radio Peja
 http://radio.1dhe1.com:8555/stream.mp3
@@ -135,7 +135,7 @@ http://radio-zemra.eu:8010/folklor
 https://radio.1dhe1.com:2020/stream/radiostar
 #EXTINF:-1,Radio Vala 98.3
 http://185.82.109.71:8080/
-#EXTINF:-1,Radio Vala Rinore
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/xk-radio-vala-rinore-logo.jpg",Radio Vala Rinore
 http://ca3.rcast.net:8024/;
 #EXTINF:-1,Radio Vala Rinore
 http://ca3.rcast.net:8024/stream.mp3
@@ -143,16 +143,16 @@ http://ca3.rcast.net:8024/stream.mp3
 http://ca3.rcast.net:8024/
 #EXTINF:-1,Radio Vicianum Vushtrri Listen live
 https://s3.free-shoutcast.com/stream/18218
-#EXTINF:-1,Radio Vizioni
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/xk-radio-vizioni-logo.jpg",Radio Vizioni
 http://live.rcast.net:8864/;stream.mp3
 #EXTINF:-1,Radio Vizioni
 http://live.rcast.net:8864/stream.mp3
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/41380/logo_Gf4welexNa.png",Radio Zeri i Shtimes
+https://radio.1dhe1.com:8090/stream
 #EXTINF:-1,Radio Zëri i Shtimes
 http://radio.1dhe1.com:8090/listen.pls
 #EXTINF:-1,Radio Zëri i Shtimes
 https://radio.1dhe1.com:8090/radio.mp3
-#EXTINF:-1,Radio Zeri i Shtimes
-https://radio.1dhe1.com:8090/stream
 #EXTINF:-1,Radio Zëri radio
 https://mars.streamerr.co/8278/stream
 #EXTINF:-1,Radyo Hisar

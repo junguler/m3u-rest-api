@@ -1,16 +1,12 @@
 #EXTM3U
-#EXTINF:-1,104.3 Boss FM
-https://ice10.securenetsystems.net/KIJI?n=8e349f9a9a061eb58f61
 #EXTINF:-1,105.1 The Kat FM Listen live
 https://ice2.securenetsystems.net/KGUMFM?ver=795388
 #EXTINF:-1,Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
-#EXTINF:-1,Antenna Web Dededo Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/85571/logo_w8t0S3wGhg.png",Antenna Web Dededo Radio
 https://halo.streamerr.co/listen/italiavera/stream.mp3
 #EXTINF:-1,Boss 104.3 - KIJI
 http://ice10.securenetsystems.net:80/KIJI
-#EXTINF:-1,Dada Bhagwan
-https://stream70.hearthis.at/9b05940b9fb6250feeaf84a797b9d951.mp3
 #EXTINF:-1,Exclusively Frank Sinatra Listen live
 https://streaming.exclusive.radio/er/franksinatra/icecast.audio
 #EXTINF:-1,Free FM 80s
@@ -27,14 +23,14 @@ https://rocafmadrid.radioca.st/stream
 https://sonic01.instainternet.com/8314/server
 #EXTINF:-1,guam line in brazil
 https://stream1.svrdedicado.org/8368/stream
-#EXTINF:-1,Harvest Family Radio - Spiritual Sounds from Guam
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/85566/logo_5kJRANnj9M.png",Harvest Family Radio
 https://das-edge13-live365-dal02.cdnstream.com/a11295
 #EXTINF:-1,Harvest Family Radio Guam - 128 - Guam -
 https://provisioning.streamtheworld.com/pls/KGUAMAAC.pls
 #EXTINF:-1,i94-FM
 http://www.ophanim.net:8370/stream
-#EXTINF:-1,Isla 63  KUAM
-http://www.ophanim.net:9010/stream
+#EXTINF:-1,Isla 63 KUAM
+http://www.ophanim.net:9010/stream/
 #EXTINF:-1,Isla63-AM Listen live
 https://www.ophanim.net:8444/s/9010
 #EXTINF:-1,Joy FM
@@ -59,10 +55,8 @@ https://ice5.securenetsystems.net/JOYFM?playSessionID=3CE152BB-96A2-42F0-A1DA84A
 http://www.ophanim.net:8370/stream.mp3
 #EXTINF:-1,KUAM-AM 630 "Isla 63" Hagatna
 http://www.ophanim.net:9010/
-#EXTINF:-1,KUAM-AM 630 &quot;Isla 63&quot; Hagatna
+#EXTINF:-1,KUAM-AM 630 "Isla 63" Hagatna
 http://www.ophanim.net:9010/;
-#EXTINF:-1,KUSG
-https://ice10.securenetsystems.net/KUSG?n=28e667b2a810987e7a85
 #EXTINF:-1,KUSG ThePoint 1350 AM
 http://ice10.securenetsystems.net/KUSG
 #EXTINF:-1,One Fm - Scène française Listen live
@@ -75,20 +69,18 @@ https://streaming.positivity.radio/pr/posigold/icecast.audio
 https://ice3.securenetsystems.net/KZGZ?playSessionID=0EA88430-BCE9-4CAE-8F1AE75BD90087AF
 #EXTINF:-1,Power 98 - KZGZ
 http://ice3.securenetsystems.net:80/KZGZ
-#EXTINF:-1,Radio KIJI
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/kiji-580026-logo.jpg",Radio KIJI
 https://streamdb7web.securenetsystems.net/ce/index.cfm?stationCallSign=KIJI
-#EXTINF:-1,Radio KOLG
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/kolg-576074-logo.jpg",Radio KOLG
 https://vimeo.com/features/livestreaming
-#EXTINF:-1,Radio The Kat
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/the-kat-569762-logo.jpg",Radio The Kat
 https://streamdb7web.securenetsystems.net/v5/KGUMFM
-#EXTINF:-1,Radio The Point
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/the-point-602976-logo.jpg",Radio The Point
 https://streamdb8web.securenetsystems.net/ce/index.cfm?stationCallSign=KUSG
 #EXTINF:-1,Radio The Shark radio
 https://streamdb7web.securenetsystems.net/v5/KRSI
 #EXTINF:-1,Star 101 Listen live
 https://ice9.securenetsystems.net/KNUT
-#EXTINF:-1,TFC Guam
-https://tfcguam-abscbn-ono.amagi.tv/index.m3u8?n=4f77bdb562a51e48d0f4
 #EXTINF:-1,TFC Guam - 1872 - Guam - filipino
 https://tfcguam-abscbn-ono.amagi.tv/index.m3u8
 #EXTINF:-1,The Breeze 93.9FM Listen live

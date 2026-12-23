@@ -27,8 +27,6 @@ https://stream.revma.ihrhls.com/zc1937
 http://ice42.securenetsystems.net/KTRX
 #EXTINF:-1,93.5 The Jet
 https://stream.revma.ihrhls.com/zc5166
-#EXTINF:-1,94.1 KXOJ
-https://ice7.securenetsystems.net/KXOJ
 #EXTINF:-1,94.7 The Ref
 https://stream.revma.ihrhls.com/zc1901
 #EXTINF:-1,95.5 FM The Coyote
@@ -40,9 +38,13 @@ https://stream.revma.ihrhls.com/zc1929
 #EXTINF:-1,98.5 El Patron
 https://stream.revma.ihrhls.com/zc6969
 #EXTINF:-1,98.9 KISS FM
+https://14943.live.streamtheworld.com/KYISFMAAC.aac
+#EXTINF:-1,98.9 KISS FM
 https://18373.live.streamtheworld.com/KYISFMAAC.aac
 #EXTINF:-1,99.7 Hank FM
 https://ice8.securenetsystems.net/KNAH
+#EXTINF:-1,Air1 Radio
+https://emf-seg001029.cdnstream1.com/seg001029-i64.aac?platform=iheart&city=san-jose&country=united-states&geo_api=abstract_ip&latitude=37.3361663&longitude=-121.890591&opawg_result=false&region=california&segment=001029&t=1&k=GEenuunJAgaYBkCBOue03De3XM5KxQTdpcKbntrNJTiY0Bhpee8pjfPqkNR1mOW21mJ0DwBbRdRj6GiRFMOc97WCu0XkeYdns9g1KmEEeKZtZBkENO6KaBAdPGWKoryDi_gg
 #EXTINF:-1,Alice 104.9
 https://14933.live.streamtheworld.com/KKWDFMAAC.aac
 #EXTINF:-1,Alltime Oldies
@@ -81,6 +83,8 @@ https://ice9.securenetsystems.net/WJWZ?playSessionID=80FB371E-FD53-BC92-AA583F90
 https://utulsa.streamguys1.com/KWGSHD2-AAC
 #EXTINF:-1,K-HITS
 https://prod-3-89-229-254.amperwave.net/griffin-khttfmmp3-imc2?session-id=73931f0a3bd1e03e3ca62bbcb8f47660
+#EXTINF:-1,K-LOVE Radio
+https://emf-seg001222.cdnstream1.com/seg001222-i64.aac?platform=airable&city=san-jose&country=united-states&geo_api=abstract_ip&latitude=37.3361663&longitude=-121.890591&opawg_result=false&region=california&segment=001222&t=1&k=EjM9aoWbPpeVLiJdWGFSodokW-ERKMWCITKktxuXnKW-Oi-uhNYobsiWKWbgJ1szjnlMxHRMjCkhUye3NJSZ9TtGqoUKbmabPAlqtMrBstpEtzVr2QZxD3lEfxEnyxGFxux0
 #EXTINF:-1,K101
 https://prod-34-227-171-136.amperwave.net/omnimedia-kwoxfmaac-hlsc1.m3u8?
 #EXTINF:-1,KATT 100.5
@@ -107,6 +111,8 @@ https://26233.live.streamtheworld.com/KGOUFMAAC_SC
 http://26233.live.streamtheworld.com/KGOUFM_64_SC
 #EXTINF:-1,KGOU News
 https://26233.live.streamtheworld.com/KGOUFMAAC.aac
+#EXTINF:-1,KGOU News
+https://26443.live.streamtheworld.com/KGOUFMAAC.aac
 #EXTINF:-1,KHEV 90.3 FM
 http://ice41.securenetsystems.net/KHYM
 #EXTINF:-1,KJ103
@@ -125,6 +131,8 @@ http://18123.live.streamtheworld.com/KOSUFM_NEWS_SC
 https://18323.live.streamtheworld.com/KOSUFM_NEWS_SC
 #EXTINF:-1,KOSU HD2 Classics
 http://17793.live.streamtheworld.com/KOSUHD2_SC
+#EXTINF:-1,KOSU Radio
+https://26273.live.streamtheworld.com/KOSUFM_NEWS.mp3
 #EXTINF:-1,KRJS-DB 102.1 The R
 https://das-edge12-live365-dal02.cdnstream.com/a77813
 #EXTINF:-1,KTFX 101.7 FM
@@ -139,6 +147,8 @@ https://prod-100-26-100-53.amperwave.net/classiccomm-kwfxfmaac-ibc2?
 http://utulsa.streamguys1.com/KWGSHD2-MP3
 #EXTINF:-1,KWOW-Sunrise Radio OKC (Online)
 https://das-edge13-live365-dal02.cdnstream.com/a96705
+#EXTINF:-1,KXOJ 94.1
+http://ice7.securenetsystems.net/KXOJ
 #EXTINF:-1,KYIS 98.9
 http://18253.live.streamtheworld.com/KYISFM_SC
 #EXTINF:-1,La Diferente Tulsa
@@ -173,10 +183,10 @@ https://live365.com/listen
 https://streamer.radio.co/s86cabaeeb/listen
 #EXTINF:-1,Oldies.Gold
 https://das-edge62-live365-dal03.cdnstream.com/a17787
-#EXTINF:-1,OneWay RADIO
-http://server01.heplayer.com/9994/stream
 #EXTINF:-1,OneWay Radio
 https://server01.heplayer.com:7032/
+#EXTINF:-1,OneWay RADIO
+http://server01.heplayer.com/9994/stream
 #EXTINF:-1,Outlaw Radio
 http://69.64.46.54:8000
 #EXTINF:-1,Public Radio 89.5 FM
@@ -202,36 +212,48 @@ https://thegospelstation.streamguys1.com/live
 #EXTINF:-1,Radio The Ranch 105.5 FM Oklahoma City
 https://ice8.securenetsystems.net/KWCOHD2
 #EXTINF:-1,Rock 100.5 The KATT
+https://14013.live.streamtheworld.com/KATTFMAAC.aac
+#EXTINF:-1,Rock 100.5 The KATT
 https://17633.live.streamtheworld.com/KATTFMAAC.aac
 #EXTINF:-1,Rock 105
 http://ice6.securenetsystems.net/KTMCFM
 #EXTINF:-1,Sooner Classic Hits
 https://ais-sa1.streamon.fm/7841_128k.aac
+#EXTINF:-1,Sports Talk 1400 KREF
+https://ice9.securenetsystems.net/KREF
 #EXTINF:-1,SuperMercado Morelos Radio
 https://secure1.reliastream.com/SupermercadosMorelosRadio/stream
 #EXTINF:-1,The Brew 1240 AM
 http://ice42.securenetsystems.net/KOKL
 #EXTINF:-1,The Eagle AM 1640
 http://ice8.securenetsystems.net:80/KZLS
-#EXTINF:-1,The Gospel Station KZBS 104.3
-http://klvv-thehouse.streamguys1.com/TheHouse64kAAC
 #EXTINF:-1,The House 89.7 FM
 http://klvv-praise.streamguys1.com/Praise64kAAC
+#EXTINF:-1,The House FM, 88.5 OKC-Wichita
+https://klvv-thehouse.streamguys1.com/TheHouse64kAAC
 #EXTINF:-1,The Sports Animal
 https://27163.live.streamtheworld.com/WKYAMAAC_SC
 #EXTINF:-1,The Sports Animal 1240 AM
 http://18063.live.streamtheworld.com/WWLSAM_SC
 #EXTINF:-1,The Spy FM
+https://18303.live.streamtheworld.com/KOSUHD2AAC.aac
+#EXTINF:-1,The Spy FM
 https://26313.live.streamtheworld.com/KOSUHD2AAC.aac
 #EXTINF:-1,Today's Best Country 107.1 KNID
 http://ice6.securenetsystems.net/KNID
+#EXTINF:-1,UCentral Radio
+https://kzuc-stream.uco.edu/
 #EXTINF:-1,Viva 100.5
 https://streamcontrol.net:8444/s/12300
 #EXTINF:-1,Wild 104.9
 http://24153.live.streamtheworld.com/KKWDFM_SC
 #EXTINF:-1,WKY 930 AM The Sports Animal
 https://14933.live.streamtheworld.com/WKYAMAAC.aac
+#EXTINF:-1,WKY 930 AM The Sports Animal
+https://27163.live.streamtheworld.com/WKYAMAAC.aac
 #EXTINF:-1,WWLS The Sports Animal
 https://26353.live.streamtheworld.com/WWLSAMAAC.aac
+#EXTINF:-1,WWLS The Sports Animal
+https://26433.live.streamtheworld.com/WWLSAMAAC.aac
 #EXTINF:-1,Z 104.5 The Edge
 http://ice8.securenetsystems.net/KMYZ

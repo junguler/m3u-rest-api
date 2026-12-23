@@ -27,10 +27,6 @@ https://prod-34-227-171-136.amperwave.net/wvradio-wrvzfmaac-hlsc2.m3u8?
 https://ice41.securenetsystems.net/WWDW
 #EXTINF:-1,1440 WAJR / 1460 WBUC
 https://prod-34-227-171-136.amperwave.net/wvradio-wajramaac-hlsc2.m3u8?
-#EXTINF:-1,181.FM  Christmas Mix
-https://listen.181fm.com/181-xmix_128k.mp3
-#EXTINF:-1,181.FM  The Box (Urban)
-https://listen.181fm.com/181-thebox_128k.mp3
 #EXTINF:-1,181.fm - 80's Country
 http://relay5.181.fm:8134
 #EXTINF:-1,181.fm - 80's Hairband
@@ -77,6 +73,8 @@ http://uplink.duplexfx.com:8082/
 http://listen.181fm.com/181-xoldies_128k.mp3
 #EXTINF:-1,181.fm - Christmas Power
 http://listen.181fm.com/181-xpower_128k.mp3
+#EXTINF:-1,181.fm - Christmas R&B
+http://listen.181fm.com/181-xtrue_128k.mp3
 #EXTINF:-1,181.fm - Christmas Rock
 http://listen.181fm.com/181-xrock_128k.mp3
 #EXTINF:-1,181.fm - Christmas Smooth Jazz
@@ -115,6 +113,8 @@ http://relay.181.fm:8042/
 http://relay2.181.fm:8130/
 #EXTINF:-1,181.fm - Lite 80's
 http://relay.181.fm:8040/
+#EXTINF:-1,181.fm - Lite 90's
+http://listen.181fm.com/181-lite90s_128k.mp3
 #EXTINF:-1,181.fm - Mellow Gold
 http://relay.181.fm:8060/
 #EXTINF:-1,181.fm - Old School Hip Hop & R&B
@@ -181,11 +181,11 @@ http://uplink.duplexfx.com:8070
 http://listen.181fm.com/181-vocals_128k.mp3
 #EXTINF:-1,181.fm - Yacht Rock
 http://listen.181fm.com/181-yachtrock_128k.mp3
-#EXTINF:-1,181.FM 80&#039;s Country
+#EXTINF:-1,181.FM 80's Country
 https://listen.181fm.com/181-80scountry_128k.mp3
-#EXTINF:-1,181.FM 80&#039;s Lite RnB
+#EXTINF:-1,181.FM 80's Lite RnB
 https://listen.181fm.com/181-80sliternb_128k.mp3
-#EXTINF:-1,181.FM 80&#039;s RnB
+#EXTINF:-1,181.FM 80's RnB
 https://listen.181fm.com/181-80srnb_128k.mp3
 #EXTINF:-1,181.FM Chilled Out
 https://listen.181fm.com/181-chilled_128k.mp3
@@ -193,8 +193,8 @@ https://listen.181fm.com/181-chilled_128k.mp3
 https://listen.181fm.com/181-chloe_128k.mp3
 #EXTINF:-1,181.FM Christmas Kountry
 https://listen.181fm.com/181-xkkountry_128k.mp3
-#EXTINF:-1,181.FM Christmas R&amp;B
-https://listen.181fm.com/181-xtrue_128k.mp3
+#EXTINF:-1,181.FM Christmas Mix
+https://listen.181fm.com/181-xmix_128k.mp3
 #EXTINF:-1,181.FM Classic Buzz
 https://listen.181fm.com/181-classicbuzz_128k.mp3
 #EXTINF:-1,181.FM Classical Guitar
@@ -213,17 +213,15 @@ https://listen.181fm.com/181-frontporch_128k.mp3
 https://listen.181fm.com/181-highway_128k.mp3
 #EXTINF:-1,181.FM Jammin
 https://listen.181fm.com/181-jammin_128k.mp3
-#EXTINF:-1,181.FM Kickin&#039; Country
+#EXTINF:-1,181.FM Kickin' Country
 https://listen.181fm.com/181-kickincountry_128k.mp3
-#EXTINF:-1,181.FM Lite 90&#039;s
-https://listen.181fm.com/181-lite90s_128k.mp3
 #EXTINF:-1,181.FM Mellow Gold
 https://listen.181fm.com/181-mellow_128k.mp3
 #EXTINF:-1,181.FM Power 181 [Explicit Lyrics]
 https://listen.181fm.com/181-powerexplicit_128k.mp3
 #EXTINF:-1,181.FM Real Country
 https://listen.181fm.com/181-realcountry_128k.mp3
-#EXTINF:-1,181.FM Rock 40 (Rock &amp; Roll)
+#EXTINF:-1,181.FM Rock 40 (Rock & Roll)
 https://listen.181fm.com/181-rock40_128k.mp3
 #EXTINF:-1,181.FM Smooth AC
 https://listen.181fm.com/181-smoothac_128k.mp3
@@ -233,6 +231,8 @@ https://listen.181fm.com/181-soul_128k.mp3
 https://listen.181fm.com/181-star90s_128k.mp3
 #EXTINF:-1,181.FM Studio
 https://listen.181fm.com/181-ball_128k.mp3
+#EXTINF:-1,181.FM The Box (Urban)
+https://listen.181fm.com/181-thebox_128k.mp3
 #EXTINF:-1,181.FM The Breeze
 https://listen.181fm.com/181-breeze_128k.mp3
 #EXTINF:-1,181.FM The Mix
@@ -243,7 +243,7 @@ https://listen.181fm.com/181-office_128k.mp3
 https://listen.181fm.com/181-thepoint_128k.mp3
 #EXTINF:-1,181.FM The Vibe of Vegas
 https://listen.181fm.com/181-vibe_128k.mp3
-#EXTINF:-1,181.FM True R&amp;B
+#EXTINF:-1,181.FM True R&B
 https://listen.181fm.com/181-rnb_128k.mp3
 #EXTINF:-1,181.FM UK top 40
 https://listen.181fm.com/181-uktop40_128k.mp3
@@ -253,6 +253,8 @@ http://hi5.1980s.fm
 https://prod-54-86-8-179.amperwave.net/wvradio-wswwfmaac-ibc?
 #EXTINF:-1,3WZ Classic 96.7 FM
 http://ice41.securenetsystems.net/WWZW
+#EXTINF:-1,80's Child Radio
+https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,88.1 WMUL
 https://ais-sa1.streamon.fm/7128_24k.aac
 #EXTINF:-1,90.7 WEHC
@@ -273,7 +275,7 @@ http://das-edge16-live365-dal02.cdnstream.com/a98661
 https://prod-100-26-100-53.amperwave.net/wvradio-wkazfmaac-imc2?
 #EXTINF:-1,95.3 WHLF
 http://17573.live.streamtheworld.com/WHLFFM_SC
-#EXTINF:-1,96.5 &amp; 101.5 CTG
+#EXTINF:-1,96.5 & 101.5 CTG
 https://wctg.streamguys1.com/live
 #EXTINF:-1,97.9 The River
 https://ice23.securenetsystems.net/WMGA
@@ -287,14 +289,12 @@ https://prod-3-90-136-2.amperwave.net/alphabluefield-wkezfmaac-ibc2?session-id=3
 https://prod-54-144-235-90.amperwave.net/wvradio-wcstfmaac-imc?
 #EXTINF:-1,98.9 WDNE
 https://prod-98-94-23-38.amperwave.net/wvradio-wdnefmaac-ibc2?
-#EXTINF:-1,99-5 Jamz
-https://ice41.securenetsystems.net/WYTT
+#EXTINF:-1,99.5 JAMZ
+http://ice41.securenetsystems.net/WYTT
 #EXTINF:-1,99.5/102.7 The Box
 https://29306.live.streamtheworld.com/WXGIAMAAC.aac
 #EXTINF:-1,Allegheny Mountain Radio 107.1 FM
 http://amber.streamguys.com:5750
-#EXTINF:-1,AM 1290 WDZY
-http://ice9.securenetsystems.net/WDZY
 #EXTINF:-1,American Family Radio Talk 88.1 Richmond
 http://mediaserver3.afa.net:8000/talk.mp3
 #EXTINF:-1,Atlanta Blue Sky - Jazz Colors
@@ -365,8 +365,6 @@ https://ice10.securenetsystems.net/WEMM
 https://stream.radio.co/s51635a321/listen
 #EXTINF:-1,Holy Ghost and Fire Bros Radio
 http://das-edge62-live365-dal03.cdnstream.com/a01854
-#EXTINF:-1,Hot 107 Hitz
-https://das-edge93-live365-dal05.cdnstream.com/a66044
 #EXTINF:-1,HOT 91.1 WNSB
 https://26413.live.streamtheworld.com/WNSBFMAAC.aac
 #EXTINF:-1,IBGR - International Business Growth Radio Network
@@ -453,6 +451,8 @@ http://wvtf-ice.streamguys1.com/radioiq-mp3-128
 http://wvtf-ice.streamguys1.com/wvtfmusic-mp3-128
 #EXTINF:-1,Radio Peng
 http://studio24.radiolize.com/radio/8050/radio.mp3
+#EXTINF:-1,Real Oldies 97.9 the WREN
+https://ice64.securenetsystems.net/WREN?playSessionID=904E5EF9-B6A7-4B4D-D4959E10553C826A
 #EXTINF:-1,Reggaeton Radio
 https://stream.revma.ihrhls.com/zc7427
 #EXTINF:-1,Rejoice 100.9 FM
@@ -475,10 +475,14 @@ https://prod-3-231-50-144.amperwave.net/wvradio-wwlwfmaac-ibc2?
 http://positivealtradio.streamguys1.com/wrxt
 #EXTINF:-1,Sports Radio 1360
 http://26373.live.streamtheworld.com/WHGBAMAAC_SC
+#EXTINF:-1,Star 107 The Mix
+https://das-edge93-live365-dal05.cdnstream.com/a66044
 #EXTINF:-1,Star FM
 https://star95.stream.creek.fm/stream
 #EXTINF:-1,Star104 Comedy 104
 http://hestia2.cdnstream.com/1073_64
+#EXTINF:-1,Techno Radio Virginia
+https://techno.fm/live.mp3
 #EXTINF:-1,The Box 1240
 http://15693.live.streamtheworld.com/WXGIAM_SC
 #EXTINF:-1,The Eagle 100.9
@@ -505,6 +509,8 @@ https://stream.falconinternet.net:9026/
 https://s20.reliastream.com/stream/8106
 #EXTINF:-1,US 98.3 FM
 http://18863.live.streamtheworld.com/WLUSFM_SC
+#EXTINF:-1,US Sports Radio
+https://24293.live.streamtheworld.com/SAM02AAC196_SC
 #EXTINF:-1,V100
 https://prod-100-26-100-53.amperwave.net/wvradio-wvaffmaac-imc2?
 #EXTINF:-1,VIPradio Christmas
@@ -525,9 +531,11 @@ http://ice8.securenetsystems.net/WBTX
 https://prod-3-89-229-254.amperwave.net/wvradio-wchsamaac-imc2?
 #EXTINF:-1,WDCE
 https://das-edge11-live365-dal03.cdnstream.com/a39711
+#EXTINF:-1,WDZY 1290 AM
+https://ice9.securenetsystems.net/WDZY
 #EXTINF:-1,WELK
 https://prod-98-94-23-38.amperwave.net/wvradio-welkfmaac-ibc2?
-#EXTINF:-1,WEMC 91.7 FM
+#EXTINF:-1,WEMC Music Radio
 http://audio-edge-qse4n.yyz.g.radiomast.io/b118dabb-315c-4e9d-afb5-406896092df9
 #EXTINF:-1,WGOH 1370 AM
 https://ice8.securenetsystems.net/WGOH
@@ -559,6 +567,8 @@ https://das-edge93-live365-dal05.cdnstream.com/a60381
 https://das-edge93-live365-dal05.cdnstream.com/a64449
 #EXTINF:-1,WRCW Radio 2 - Home Of The Old Time Westerns
 https://das-edge93-live365-dal05.cdnstream.com/a75141
+#EXTINF:-1,WRIP.DB RippedRadio Smooth Jazz
+http://yayin.arabeskfm.biz:8042/
 #EXTINF:-1,WSVS Pure Country
 https://ice64.securenetsystems.net/WSVSAM
 #EXTINF:-1,WUGO 99.7 FM

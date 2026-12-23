@@ -1,32 +1,26 @@
 #EXTM3U
-#EXTINF:-1,Arin FM
-https://ilahi.ozelip.com/8042/stream
-#EXTINF:-1,Arta FM
-http://edge.mixlr.com/channel/qtgru
 #EXTINF:-1,Arta fm
 http://edge.mixlr.com/channel/qtgru?fbclid=IwAR1l9qMBusEENGOwhj4ltKLd
+#EXTINF:-1,Arta FM
+http://edge.mixlr.com/channel/qtgru
 #EXTINF:-1,Azadi Fm
 https://amed.ozelip.com/8040/;
 #EXTINF:-1,Bernama Kurdî
 http://0nlineradio.stream13.radiohost.de/0r-trending-charts?ref=tiny&path=addrad.io%2F4WRMVF&upd-meta&upd-scheme=http&_art=dD0xNzkyOTQ4Njg4JmQ9NzQwZjIwOTkxNzU1ZjRjMDRjNjc
 #EXTINF:-1,Bitlis FM 98.8
 https://ssl22.radyotelekom.com:8172/;
-#EXTINF:-1,Denge Cudi
+#EXTINF:-1,denge cudi
+https://denge-cudi.stream.laut.fm/denge-cudi?pl=m3u?n=91038f41f60b6b4b1ea0
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/58779.v3.png",Denge Cudi
 https://denge-cudi.stream.laut.fm/denge-cudi
 #EXTINF:-1,Denge Cudi
 https://denge-cudi.stream.laut.fm/denge-cudi?n=9ce609d90f63424602dc
-#EXTINF:-1,denge cudi
-https://denge-cudi.stream.laut.fm/denge-cudi?pl=m3u
-#EXTINF:-1,denge cudi
-https://denge-cudi.stream.laut.fm/denge-cudi?pl=m3u?n=91038f41f60b6b4b1ea0
-#EXTINF:-1,Denge Qamishlo
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/45222.v1.png",Denge Qamishlo
 https://dengeqamishlo.stream.laut.fm/dengeqamishlo
 #EXTINF:-1,Denge Qamishlo
 https://dengeqamishlo.stream.laut.fm/dengeqamishlo?n=ae73d4df77be6d4a25ae
 #EXTINF:-1,dengeqamishlo
 https://dengeqamishlo.stream.laut.fm/dengeqamishlo?n=be5c3af504a3d0f26138
-#EXTINF:-1,Dengi Kurdsat
-http://uk3.internet-radio.com:8011/
 #EXTINF:-1,Dengi Kurdsat
 http://uk3.internet-radio.com:8011/;
 #EXTINF:-1,Dengi Kurdsat
@@ -35,14 +29,10 @@ http://uk3.internet-radio.com:8011/stream
 http://uk3.internet-radio.com:8011/stream?type=http&nocache=74?n=bd7f498f93c7ba76f74a
 #EXTINF:-1,DerKimiHD
 https://derkimihd.stream.laut.fm/derkimihd?t302=2023-09-19_12-15-15&uuid=b4483d57-e104-4a85-8468-30e760cc467b
-#EXTINF:-1,DerKimiHD
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/58781.v5.png",DerKimiHD
 https://derkimihd.stream.laut.fm/derkimihd?t302=2026-10-25_08-19-35&uuid=0e23954b-d61f-511f-7d28-c2c50f73a2fe
-#EXTINF:-1,Dersim FM
-https://host.onlineradyotv.net/stream/dersimfm/
 #EXTINF:-1,Diyarbakır Can Radyo
 http://yayin1.yayindakiler.com:2028/
-#EXTINF:-1,Diyarbakır Can Radyo
-http://yayin1.yayindakiler.com:2028/stream
 #EXTINF:-1,Emek radyo
 http://yayin1.radyohizmeti.com:8585/;
 #EXTINF:-1,Emek radyo
@@ -53,12 +43,6 @@ http://yayin.firatfm.com:3065/
 https://freefm80.radioca.st/stream?sid=1
 #EXTINF:-1,Free FM Classics
 https://xxdelgado.radioca.st/stream
-#EXTINF:-1,Free FM Gaita Venezuela
-https://gaita.radioca.st/stream
-#EXTINF:-1,Free FM Rock
-https://freefmrock.radioca.st/stream
-#EXTINF:-1,Free FM World
-https://rocafmadrid.radioca.st/stream
 #EXTINF:-1,Gevaş Sesi Radyosu
 https://live.radyositesihazir.com:8056/stream
 #EXTINF:-1,Gundi FM
@@ -73,13 +57,11 @@ http://yayin6.radyohizmeti.com:7050/;stream.mp3
 http://yayin6.radyohizmeti.com:7050/stream.mp3
 #EXTINF:-1,Havin FM
 http://yayin6.radyohizmeti.com:7050/stream.mp3?n=8dd4c5df9c707abf903a
-#EXTINF:-1,K24 Kurdistan24
-https://audio-edge-vqwx4.yyz.g.radiomast.io/04b1ce4c-24f2-4172-b756-065832ef78bf
 #EXTINF:-1,Kurd1 FM
 https://listen.radioking.com/radio/119251/stream/158701
 #EXTINF:-1,Kurd1 FM
 https://listen.radioking.com/radio/119251/stream/158701?n=9c2fc0b4fc102cedb479
-#EXTINF:-1,Kurdistan 24
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/85569.v6.png",Kurdistan24
 https://audio-edge-3mayu.fra.h.radiomast.io/04b1ce4c-24f2-4172-b756-065832ef78bf
 #EXTINF:-1,KURDmix
 http://solid55.streamupsolutions.com:32000/stream
@@ -99,20 +81,14 @@ https://ssl123.ozelip.com:7000/;
 https://ssl123.ozelip.com:7000/?n=9ff13b4ac21c75d1c44b
 #EXTINF:-1,Parzink
 https://a1.asurahosting.com/listen/parzink/radio.mp3
-#EXTINF:-1,Radio 13
-http://yayin1.yayindakiler.com:3050/
 #EXTINF:-1,Radio Celebrated
 http://yayin.firatfm.com:3065/stream
-#EXTINF:-1,Radio DerKimiHD
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/ch-derkimihd-logo.jpg",Radio DerKimiHD
 https://derkimihd.stream.laut.fm/derkimihd?t302=2026-10-25_18-13-04&uuid=3b37c95a-d89a-22fa-09a4-fdcabd99e48c
 #EXTINF:-1,Radio Fırat Fm Pop
 http://yayin.firatfm.net:8016/stream
 #EXTINF:-1,Radio Mariam Iraq
 http://dreamsiteradiocp4.com:8044/stream.mp3
-#EXTINF:-1,Radyo 13 FM 96
-https://radyo.yayindakiler.com:3050/stream
-#EXTINF:-1,Radyo Delal
-https://wowza1.radyotvonline.com/idilpr/radyodelal.stream/playlist.m3u8
 #EXTINF:-1,Radyo Dengbej
 https://wesan.radyodengbej.com:8056
 #EXTINF:-1,Radyo Denge Kurdi
@@ -126,33 +102,21 @@ https://anadolu.liderhost.com.tr:10939/
 #EXTINF:-1,Radyo Kurdi FM
 https://anadolu.liderhost.com.tr:10939/;
 #EXTINF:-1,radyo mezopotamya
-https://anadolu.liderhost.com.tr/9404/stream
-#EXTINF:-1,radyo mezopotamya
 https://anadolu.liderhost.com.tr/9404/stream?n=00db1e5ad7eab44776b2
 #EXTINF:-1,Radyo Mori
-https://amed.ozelip.com/8040/stream
-#EXTINF:-1,Radyo Mori
 https://amed.ozelip.com/8040/stream?n=bc0d55ba472ea0c37fbb
-#EXTINF:-1,Radyo Munzur 97.7
-http://yayin1.yayindakiler.com:3002/stream.nsv
 #EXTINF:-1,Radyo Munzur Dersim
 https://anadolu.liderhost.com.tr:10939/;?1651228613876
 #EXTINF:-1,Radyo Munzur Dersim
 https://anadolu.liderhost.com.tr:10939/?1651228613876
-#EXTINF:-1,Radyo Sarıkamış
-https://live.radyositesihazir.com:8004/stream
 #EXTINF:-1,Rebaz FM
 https://rasti.out.airtime.pro/rasti_a?n=5cb6ab8d810e40135194
-#EXTINF:-1,Rêbaz FM 102.3
-http://rasti.out.airtime.pro:8000/rasti_a
 #EXTINF:-1,Rudaw TV
 http://svs.itworkscdn.net/rudawlive/rudawlive.smil/chunklist_b2000000.m3u8
 #EXTINF:-1,Rudaw TV
 http://svs.itworkscdn.net/rudawlive/rudawlive.smil/chunklist_b2000000.m3u8?n=a0a07782b44bc9c78c98
 #EXTINF:-1,Rumed FM
 https://live.radyositesihazir.com/8064/stream
-#EXTINF:-1,Star FM
-http://5.9.71.122:8204/
 #EXTINF:-1,Star FM 95.5
 https://anadolu.liderhost.com.tr/9078/stream
 #EXTINF:-1,Süper FM 99.9
@@ -163,13 +127,11 @@ https://radio-trtradyo6.live.trt.com.tr/master.m3u8
 https://radio-trtradyo6.medya.trt.com.tr/master.m3u8
 #EXTINF:-1,TRT Radyo Kurdî
 https://radio-trtradyo6.medya.trt.com.tr/master.m3u8?n=db43081520658bf88587
-#EXTINF:-1,Veng Radyo
-https://live.radyo.in/8012/stream
 #EXTINF:-1,Waar Radio
 https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,ZERGAN RADYO (47an)
 https://sslyayin.netyayin.net/radyozergan/;
 #EXTINF:-1,Zerguwan FM
 https://zerguwanfm.kesintisizyayin.com:7366/
-#EXTINF:-1,ڕادیۆ نەوا
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/31747.v6.png",ڕادیۆ نەوا
 https://www.radionawa.com/Live.aspx

@@ -31,7 +31,7 @@ https://listen.radioking.com/radio/96766/stream/136027
 https://listen.radioking.com/radio/96766/stream/136030
 #EXTINF:-1,Husna Radio
 https://radio-ssl.com:7002/
-#EXTINF:-1,JBC Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/jbc-radio-582065-logo.jpg",JBC Radio
 http://stream.arabiacell.biz:1935/JBCLive/audio/playlist.m3u8
 #EXTINF:-1,Jeish FM 107.9 - Jordan - Amman
 https://jeishfm-alrayamedia.radioca.st/;
@@ -67,9 +67,9 @@ http://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8?n=37d01ca6352509
 http://radio-ssl.com:8006/stream
 #EXTINF:-1,Rabee Al QLoub
 https://tunein.com/radio/Rabee-Al-Qloub-s247490/
-#EXTINF:-1,Radio Awqat fm
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/awqat-fm-590450-logo.jpg",Radio Awqat fm
 https://www.yoo7.com/search/radioramidj.yoo7.com
-#EXTINF:-1,Radio Hala
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/80158/logo_Fbts0LxWYl.png",Radio Hala
 https://hala-alrayamedia.radioca.st/
 #EXTINF:-1,Radio Hala - Jordan - Amman
 https://hala-alrayamedia.radioca.st/;
@@ -77,7 +77,7 @@ https://hala-alrayamedia.radioca.st/;
 http://jrtv-live.ercdn.net/jrradio/englishradiovideo.m3u8
 #EXTINF:-1,Radio Jordan 96.3
 https://jrtv-live.ercdn.net/jrradio/englishradiovideo.m3u8?n=de8bc3423674b49eb81f
-#EXTINF:-1,Radio Nashama 105.1
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/nashama-1051-580923-logo.jpg",Radio Nashama 105.1
 http://stream.arabiacell.biz:1935/NashamaFM/audio64/playlist.m3u8
 #EXTINF:-1,Radio Orient
 http://stream.rcs.revma.com/7hnrkawf4p8uv.mp3

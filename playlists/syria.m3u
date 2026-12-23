@@ -1,28 +1,52 @@
 #EXTM3U
+#EXTINF:-1,.. مختصر التفسير
+https://qurango.net/radio/mukhtasartafsir
 #EXTINF:-1,Al Asemeh Radio
 http://radio.farah.fm:8000/
-#EXTINF:-1,Al-Asemeh Radio
-http://asima.out.airtime.pro:8000/asima_a
+#EXTINF:-1,Al Karma FM
+https://broadcast.shoutstream.co.uk/stream/8112
 #EXTINF:-1,Arta fm
 http://edge.mixlr.com/channel/qtgru?fbclid=IwAR1l9qMBusEENGOwhj4ltKLd
 #EXTINF:-1,ARTA FM – Amude – Al-Hasakah Governorate – SY
 https://edge.mixlr.com/channel/qtgru
 #EXTINF:-1,ARTA FM 99.5
 https://radio.farah.fm/
-#EXTINF:-1,AsimaOnline
+#EXTINF:-1,Asima Online Radio
+http://asima.out.airtime.pro:8000/asima_a
+#EXTINF:-1,Asima Online Radio
 https://asima.out.airtime.pro/asima_a
 #EXTINF:-1,Dancemusic Listen live
 https://dancemusic.stream.laut.fm/dancemusic?t302=2026-10-25_19-28-08&uuid=759bf482-9fb0-8386-cafe-abce5d8dc6b2
+#EXTINF:-1,denge cudi
+https://denge-cudi.stream.laut.fm/denge-cudi?pl=m3u
+#EXTINF:-1,denge cudi
+https://streaming.exclusive.radio/er/meatloaf/icecast.audio
+#EXTINF:-1,Denge Qamishlo
+https://dengeqamishlo.stream.laut.fm/dengeqamishlo
 #EXTINF:-1,Dirbesiye FM - Syria - Ad Darbasiyah
 https://dirbesiyefm-rojavaradio.radioca.st/stream
+#EXTINF:-1,Exclusively Meat Loaf
+https://nl4.mystreaming.net/er/meatloaf/icecast.audio
 #EXTINF:-1,Farah FM
 https://radio.farah.fm/?type=http
+#EXTINF:-1,Free FM 80s
+https://freefm80.radioca.st/stream?sid=1
+#EXTINF:-1,Free FM Classics
+https://xxdelgado.radioca.st/stream
+#EXTINF:-1,Free FM Gaita Venezuela
+https://gaita.radioca.st/stream
+#EXTINF:-1,Free FM Rock
+https://freefmrock.radioca.st/stream
+#EXTINF:-1,Free FM World
+https://rocafmadrid.radioca.st/stream
 #EXTINF:-1,khatu almashmash
 https://stream1.svrdedicado.org:7175/stream
 #EXTINF:-1,Ninar FM
 http://ninarfm.grtvstream.com:8896/
 #EXTINF:-1,Ninar FM – نينار اف ام – Damascus – Damascus Governorate – SY
 http://ninarfm.grtvstream.com:8896/stream.mp3
+#EXTINF:-1,Ninar Radio
+http://ninarfm.grtvstream.com:8896/?n=d96e8bf7f0e53bdc99f1
 #EXTINF:-1,Nojoom FM
 http://185.105.4.53:4423/;stream.mp3
 #EXTINF:-1,Nojoom FM Syria نجوم اف ام سوريا – 103.2 FM – Aleppo – Aleppo Governorate – SY
@@ -32,10 +56,14 @@ https://svs.itworkscdn.net/orientradiolive/orlive/playlist.m3u8
 #EXTINF:-1,Orkes FM 103.0 - Syria - Amuda
 https://orks-rojavaradio.radioca.st/stream
 #EXTINF:-1,Orman Radio Jabal Alarab
+http://ormanland.no-ip.info:8200/mp3
+#EXTINF:-1,Orman Radio Jabal Alarab
 http://ormanland.no-ip.info:8200/stream/1/
-#EXTINF:-1,Radio MaYa FM
+#EXTINF:-1,Radio Helmna
+https://radiohelmna.com/stream/;
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/maya-fm-593223-logo.jpg",Radio MaYa FM
 https://www.krykey.com/Radio/PRSPage.aspx?id=21174
-#EXTINF:-1,Radio Ninar FM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/ninar-fm-588482-logo.jpg",Radio Ninar FM
 http://ninarfm.grtvstream.com:8896/;
 #EXTINF:-1,Radio Orient
 https://stream.rcs.revma.com/7hnrkawf4p8uv.mp3
@@ -49,15 +77,27 @@ http://192.99.8.192:3054/stream.mp3
 http://192.99.8.192:3054/stream.mp3/stream.mp3
 #EXTINF:-1,Radio Sada | Radio Echo
 http://192.99.8.192:3054/
-#EXTINF:-1,Radio Sham FM
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/80620/logo_u6VdQGaJeG.png",Radio Sham FM
 http://radioshamfm.grtvstream.com:8400/stream
 #EXTINF:-1,Radio Sham FM
 http://radioshamfm.grtvstream.com:8400/stream.nsv
+#EXTINF:-1,Rayan FM
+https://broadcast.shoutstream.co.uk:8078/stream
+#EXTINF:-1,Rebaz FM
+https://rasti.out.airtime.pro/rasti_a?n=5cb6ab8d810e40135194
+#EXTINF:-1,Sawt Al Farah
+https://l3.itworkscdn.net/itwaudio/9036/stream
 #EXTINF:-1,Sawt Al-Hayat
 https://sawtalhayat-rojavaradio.radioca.st/stream
+#EXTINF:-1,sham fm
+http://66.248.205.220:8400/stream
+#EXTINF:-1,Syria TV
+https://live.kwikmotion.com/syriatvlive/syriatv_audio/playlist.m3u8
 #EXTINF:-1,Voice of Grace - Syria - Damascus
 https://securestreams5.reliastream.com:1820/;
 #EXTINF:-1,راديو سما الشرق - Syria - Ar Raqqah
 https://radio.al7eah.net/8038/stream
+#EXTINF:-1,لا القارئ محمد أيوب
+https://qurango.net/radio/mohammed_ayyub
 #EXTINF:-1,نينار إف إم
 http://ninarfm.grtvstream.com:8896/stream

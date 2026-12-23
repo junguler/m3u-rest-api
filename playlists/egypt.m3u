@@ -65,11 +65,11 @@ https://streaming.brol.tech/rtfmlounge
 https://almalakradio.out.airtime.pro/almalakradio_a
 #EXTINF:-1,Antenna Web Il Cairo
 https://italiavera.radioca.st/stream
-#EXTINF:-1,Antenna Web Il Cairo Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79526/logo_kYDNkDKrjD.png",Antenna Web Il Cairo Radio
 https://halo.streamerr.co/listen/italiavera/stream.mp3
 #EXTINF:-1,Arabic 90s FM
 http://178.33.135.244:20095/
-#EXTINF:-1,Bible Society Egypt راديو الكتاب المقدس  - Egypt - Cairo
+#EXTINF:-1,Bible Society Egypt راديو الكتاب المقدس - Egypt - Cairo
 https://streamer.radio.co/s8cabad95b/listen
 #EXTINF:-1,Copt4g akbat el3alam
 http://66.70.249.70:5828/
@@ -82,18 +82,20 @@ http://66.70.249.70:5736/stream.mp3
 #EXTINF:-1,Copt4G Coptic - Voice Radio
 http://66.70.249.70:5832/stream.mp3
 #EXTINF:-1,Copt4G FM – Akbat Al’alam Radio
-http://66.70.249.70:5828/stream
+http://66.70.249.70:5828/stream/
 #EXTINF:-1,Copt4G Fm (For Meditation)
-http://66.70.249.70:5784/stream/
+http://66.70.249.70:5784/stream
 #EXTINF:-1,Copt4G Sermons
 http://66.70.249.70:5832/
-#EXTINF:-1,Days Old FM
+#EXTINF:-1,Coptic Orthodox
+http://66.70.249.70:5784/stream.mp3
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/QA2674.png",Days Old FM
 https://fps5.listen2myradio.com:2199/listen.php?ip=78.129.139.48&port=9682&type=s2&mount=1
 #EXTINF:-1,Egonair radio
 https://radio.socialgenix.com/8004/stream
 #EXTINF:-1,El Gauna FM
 http://82.201.132.237:8000/stream.mp3/
-#EXTINF:-1,El Gouna Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/el-gouna-radio-157765-logo.jpg",El Gouna Radio
 http://82.201.132.237:8000/;
 #EXTINF:-1,El Gouna Radio
 http://82.201.132.237:8000/?n=4013559e99cbdaeba6f7
@@ -119,22 +121,16 @@ https://rocafmadrid.radioca.st/stream
 https://www.radiojar.com/g/404/
 #EXTINF:-1,Hawaha Betary - راديو هواها بيطري
 https://s44.myradiostream.com/:9204/listen.mp3?nocache=1682446990
-#EXTINF:-1,Hero Radio (Egypt)
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79527/logo_ESoqMqKOd0.png",Hero Radio (Egypt)
 https://a2.asurahosting.com:6790/egypt.mp3
 #EXTINF:-1,Kan Zaman Radio
 http://spothitec.net/broadcast/kanzaman2.php
-#EXTINF:-1,MeloDiab Radio
-https://melodiab.com:8000/radio.mp3
 #EXTINF:-1,Nagham FM - نغم اف ام Listen live
 https://ahmsamir.radioca.st/server
-#EXTINF:-1,Nagham FM 105.3 (نغم إف إم)
-https://ahmsamir.radioca.st/stream
 #EXTINF:-1,Nature Radio Rain Listen live
 https://maggie.torontocast.com:2020/stream/natureradiorain
 #EXTINF:-1,Nile FM radio
 https://nilefm.com/listen-live
-#EXTINF:-1,Nineties FM
-https://c2.accu.fm/audio/sweeper/60805bfcab53e339e04fcae9.m4a
 #EXTINF:-1,Nogoum FM Mixx
 https://radiohits882.radioca.st/
 #EXTINF:-1,Nogoum FM radio
@@ -163,16 +159,10 @@ https://radio.mp3islam.com/listen/mishary/radio.mp3
 http://104.7.66.64:8088/?icy=http
 #EXTINF:-1,Radio 9090 FM
 https://9090streaming.mobtada.com/9090FMEGYPT
-#EXTINF:-1,Radio Al Jazeera Egypt
-https://live-hls-audio-web-aja.getaj.net/VOICE-AJA/01.m3u8
 #EXTINF:-1,Radio Al Jazeera English
 https://live-hls-audio-web-aje.getaj.net/VOICE-AJE/index.m3u8
-#EXTINF:-1,Radio Alrahma TV
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/alrahma-tv-583317-logo.jpg",Radio Alrahma TV
 https://alrahma.tv/Pages/Online/Details.aspx?ID=1
-#EXTINF:-1,Radio Beloghos
-http://beloghos.elkedeseen.com:8000/player
-#EXTINF:-1,Radio Copt4G FM
-http://66.70.249.70:5784/stream.mp3
 #EXTINF:-1,Radio Copt4G Fm (For Meditiation)
 http://66.70.249.70:5784/;stream.mp3
 #EXTINF:-1,Radio El-Tekia
@@ -183,14 +173,10 @@ https://s44.myradiostream.com:9204/listen.mp3?nocache=1793014195
 http://178.33.135.244:20095/;?DIST=TuneInu0026TGT=TuneInu0026maxServers=2u0026partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzNjA1OTE3OCwiaXNzIjoidGlzcnYifQ.Me0snc2PBcQhvlzte9L7zQxa-IHgNinhu3XdNJ6_Xa8
 #EXTINF:-1,Radio Hits FM 88.2 - Egypt - Cairo
 https://radiohits882.radioca.st/;
-#EXTINF:-1,Radio Masrawy - مصراوي
-https://9090streaming.mobtada.com/9090FMEGYPT?type=.mp3/;stream.mp3
-#EXTINF:-1,Radio Masrawy - مصراوي
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/79501/logo_DBdXW7xoW4.png",Radio Masrawy - مصراوي
 https://9090streaming.mobtada.com/9090FMEGYPT?type=.mp3%2F%3Bstream.mp3
 #EXTINF:-1,Radio Masrawy - مصراوي Listen live
 https://9090streaming.mobtada.com/9090FMEGYPT?type=.mp3/stream.mp3
-#EXTINF:-1,Radio Moga
-http://eu4.fastcast4u.com:5458/;.mp3
 #EXTINF:-1,Radio Moga
 http://eu4.fastcast4u.com:5458/.mp3
 #EXTINF:-1,Radio Sawa (راديوسوا) – 990 AM – Cairo – Cairo Governorate – EG
@@ -203,7 +189,7 @@ https://listen.usuarios.space/nicfelradio/?DIST=tradio&TGT=tradio&maxServers=2&p
 http://stream.robinsonfm.de/robinsonfm-aac.mp3
 #EXTINF:-1,Sha3by FM 95.0 - Egypt - Cairo
 https://radio95.radioca.st/;
-#EXTINF:-1,St. Markos Radio
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/US6YCH.png",St. Markos Radio
 http://server2.watahosting.com:8004/
 #EXTINF:-1,Tes3enat FM
 http://178.33.135.244:20095/?DIST=TuneIn\u0026TGT=TuneIn\u0026maxServers=2\u0026partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzNjA1OTE3OCwiaXNzIjoidGlzcnYifQ.Me0snc2PBcQhvlzte9L7zQxa-IHgNinhu3XdNJ6_Xa8
@@ -213,7 +199,7 @@ http://178.33.135.244:20095/?DIST=TuneIn&TGT=TuneIn&maxServers=2&partnertok=eyJh
 https://azuracast-nuremberg.myautodj.com/listen/station_660_1777579648/radio.mp3
 #EXTINF:-1,X_X
 http://82.201.132.237:8000/;stream.mp3
-#EXTINF:-1,إذاعة كلمة الله - DWG Radio
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/E3F5KE.png",إذاعة كلمة الله - DWG Radio
 https://server25531.streamplus.de/stream.mp3
 #EXTINF:-1,إذاعة محمود خليل الحصري
 https://qurango.net/radio/mahmoud_khalil_alhussary_warsh

@@ -1,11 +1,9 @@
 #EXTM3U
-#EXTINF:-1,1000 Gold Hits Listen live
-https://1000gold-hits.stream.laut.fm/1000gold-hits?t302=2026-10-25_09-38-49&uuid=2c90ec55-214b-9d96-a189-2da71b0847f5
 #EXTINF:-1,Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
-#EXTINF:-1,Antenna Web Fort-de-France Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/76044/logo_W2ZYMraxIw.png",Antenna Web Fort-de-France Radio
 https://halo.streamerr.co/listen/italiavera/stream.mp3
-#EXTINF:-1,Bel Radio Martinique
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/A7ZMNF.png",Bel Radio Martinique
 https://n02.rcs.revma.com/9b1a2gyspwzuv?rj-ttl=5&rj-tok=AAABc0Ik_AMA0ZyROiyl2gapDw
 #EXTINF:-1,Bel Radio Martinique
 https://n25-eu.rcs.revma.com/9b1a2gyspwzuv
@@ -13,18 +11,12 @@ https://n25-eu.rcs.revma.com/9b1a2gyspwzuv
 https://n11a-eu.rcs.revma.com/9b1a2gyspwzuv
 #EXTINF:-1,Bel' radio Martinique - Martinique - Fort-de-France
 https://n03a-eu.rcs.revma.com/9b1a2gyspwzuv
-#EXTINF:-1,Bel'Radio
-https://n10.rcs.revma.com/9b1a2gyspwzuv?rj-ttl=5&rj-tok=AAABg1VWB9IAwrh1YXtZgj6k9Q
+#EXTINF:-1,Bel'Radio - Martinique
+https://n16a-eu.rcs.revma.com/9b1a2gyspwzuv?rj-ttl=5&rj-tok=AAABiLP13hIAt8W_5JiYwQ_erw
 #EXTINF:-1,Bel’Radio Martinique
 https://stream.rcs.revma.com/9b1a2gyspwzuv
-#EXTINF:-1,Bel&#039;Radio - Martinique
-https://n16a-eu.rcs.revma.com/9b1a2gyspwzuv?rj-ttl=5&rj-tok=AAABiLP13hIAt8W_5JiYwQ_erw
 #EXTINF:-1,BSOFM
 https://listen.radioking.com/radio/643261/stream/706360
-#EXTINF:-1,Chill Out Zone Listen live
-https://chillout.zone/chillout
-#EXTINF:-1,Dublin's 98FM Listen live
-https://edgex.audioxi.com/98
 #EXTINF:-1,Eglise de Dieu Martinique
 https://listen.radioking.com/radio/73645/stream/111616
 #EXTINF:-1,Exclusively Jerry Lee Lewis Listen live
@@ -55,18 +47,16 @@ https://listen.radioking.com/radio/26860/stream/59584
 https://listen.radioking.com/radio/695612/stream/760481
 #EXTINF:-1,Look Radio Antilles
 https://listen.radioking.com/radio/180607/stream/222316
-#EXTINF:-1,martinique 1er - 128 -  -
-https://martinique.ice.infomaniak.ch/martinique-128.mp3
-#EXTINF:-1,Martinique 1ère
-http://martinique.ice.infomaniak.ch/martinique-128.mp3?n=6519a96f6fe88161c9bb
 #EXTINF:-1,Martinique 1ere
 https://audio.bfmtv.com/rmcradio_128.mp3
+#EXTINF:-1,Martinique 1ère
+http://martinique.ice.infomaniak.ch/martinique-128.mp3?n=6519a96f6fe88161c9bb
+#EXTINF:-1,Martinique la 1ère
+https://martinique.ice.infomaniak.ch/martinique-128.mp3
 #EXTINF:-1,MAXXI RMC
 http://france16.coollabel-productions.com:8276/;listen.m3u
-#EXTINF:-1,Mouv FM Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/76035/logo_f2kKJ59tpb.png",Mouv FM Radio
 https://listen.radioking.com/radio/255529/stream/300100
-#EXTINF:-1,Mouv'
-https://icecast.radiofrance.fr/mouv-midfi.mp3
 #EXTINF:-1,Mouv’ FM – 104.8 FM – Rivière-Pilote – MQ-MQ
 https://listen.radioking.com/radio/255529/stream/300106
 #EXTINF:-1,NEWDARKSIDE Listen live
@@ -87,16 +77,16 @@ https://radioalize.ice.infomaniak.ch/radioalize-128.mp3
 http://esperance.streamakaci.com/esperance.mp3
 #EXTINF:-1,Radio Expression de Vie
 https://listen.radioking.com/radio/360316/stream/409849
-#EXTINF:-1,RADIO FUSION
-http://france16.coollabel-productions.com:8276/;
 #EXTINF:-1,Radio Fusion
 http://france16.coollabel-productions.com:8276/listen.m3u
 #EXTINF:-1,Radio Fusion
 http://france16.coollabel-productions.com:8276/listen.m3u?n=da021a2cd1e02326460d
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-fusion-568486-logo.jpg",RADIO FUSION
+http://france16.coollabel-productions.com:8276/;
 #EXTINF:-1,Radio Fusion 95.3
 https://stunnel2.cyber-streaming.com:9276/stream
 #EXTINF:-1,Radio Inter Tropicale – Le Gros-Morne – MQ-MQ
-http://centova12.instainternet.com:8004/stream/
+http://centova12.instainternet.com:8004/stream
 #EXTINF:-1,Radio Lévé Doubout Matinik
 http://srv2.streaming-ingenierie.fr:8176/stream.mp3
 #EXTINF:-1,Radio Mojito
@@ -107,18 +97,12 @@ http://srv2.streaming-ingenierie.fr:8176/
 https://stunnel2.cyber-streaming.com:9142/;stream.mp3
 #EXTINF:-1,Radio Sud-Est 89.3 FM
 http://stream.vestaradio.com/RADIOSUDEST#.mp3
-#EXTINF:-1,Radio Transat
-http://n13.rcs.revma.com/dy09pqzctwzuv
-#EXTINF:-1,Radio Transat FM 105.9 - Collectivity of Saint Martin - Marigot
-https://stream.rcs.revma.com/dy09pqzctwzuv
 #EXTINF:-1,Radio Trinipondy
 https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,Radio Zoukla
 https://ecmanager4.pro-fhi.net:2605/stream
 #EXTINF:-1,Radio ZOUKLA - Martinique - Saint-Pierre
 https://ecmanager4.pro-fhi.net:2600/stream
-#EXTINF:-1,radio-weihnacht Listen live
-https://radio-weihnacht.stream.laut.fm/radio-weihnacht?ref=radiode&uuid=5908c131-ba34-30cb-e9df-f5ec4fb1495d&t302=2026-10-25_09-38-49
 #EXTINF:-1,raidfm Listen live
 https://raidfm.stream.laut.fm/raidfm?ref=radiode&uuid=69f691da-9f3a-6db0-fcc3-1cf08a8660d0&t302=2026-10-25_20-00-08
 #EXTINF:-1,RBR 103.4 FM
@@ -145,8 +129,6 @@ https://n08a-eu.rcs.revma.com/y77561rtpwzuv
 https://stream.rcs.revma.com/gf7d96rtpwzuv
 #EXTINF:-1,RCI Live - Martinique - Fort-de-France
 https://n02a-eu.rcs.revma.com/gf7d96rtpwzuv
-#EXTINF:-1,RCI Martinique
-https://n13.rcs.revma.com/t0abpqyspwzuv?rj-ttl=5&rj-tok=AAABiWNFaHoABCXgz6N7WBbr5A
 #EXTINF:-1,RCI MARTINIQUE
 https://stream.rcs.revma.com/t0abpqyspwzuv
 #EXTINF:-1,RCI Martinique - Martinique - Fort-de-France
@@ -169,8 +151,6 @@ http://srv2.streaming-ingenierie.fr:8176/stream
 http://srv2.streaming-ingenierie.fr:8176/;stream.mp3
 #EXTINF:-1,SEM Radio
 https://hosting.studioradiomedia.fr:1285/stream
-#EXTINF:-1,SOS Radio
-http://stream.sosradio959.com/
 #EXTINF:-1,Spy One Radio
 http://maevatropicale.com:8050/stream
 #EXTINF:-1,SuiteMélodie
@@ -183,12 +163,8 @@ http://stream.rcs.revma.com/1u2tgf744k0uv
 https://listen.radioking.com/radio/350059/stream/399202
 #EXTINF:-1,TRICÉPHALE RADIO MARTINIQUE
 https://listen.radioking.com/radio/350059/stream/399064
-#EXTINF:-1,Tropik FM
-https://stream.vestaradio.com/TROPIKFM
 #EXTINF:-1,Voice of Zion
 https://listen.radioking.com/radio/357865/stream/407290
-#EXTINF:-1,Youth Radio 92.5FM - Collectivity of Saint Martin - Concordia
-https://streamer.radio.co/s5d0220ae1/listen
 #EXTINF:-1,ZOUK FM
 http://france16.coollabel-productions.com:8276/
 #EXTINF:-1,Zoukla Rétro - Martinique - Saint-Pierre
