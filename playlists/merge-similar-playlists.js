@@ -37,7 +37,7 @@ const TYPO_MIN_BIG = 10;       // the correct spelling needs this many stations
 const TYPO_RATIO = 4;          // ...and this many times more than the typo
 
 // Whole names that must never be typo-merged into each other
-const KEEP_APART = new Set(['iceland', 'ireland', 'county', 'country', 'island',
+const KEEP_APART = new Set(['chillout', 'iceland', 'ireland', 'county', 'country', 'island',
   'chilli', 'chill', 'classic', 'classical', 'gothic', 'gospel', 'austria',
   'australia', 'niger', 'nigeria', 'slovak', 'slovene', 'indian', 'indiana',
   'swing', 'sing', 'trash', 'thrash', 'metal', 'mental', 'dance', 'trance']);
@@ -48,10 +48,12 @@ const PHRASES = [
   [/\brock ?(and|n)? ?roll\b|\brock n roll\b/g, 'rocknroll'],
   [/\b(r ?(and|n)? ?b|rhythm (and |n )?blues)\b/g, 'rnb'],
   [/\bhip ?hop\b|\bhip hip\b/g, 'hiphop'],
-  [/\blo ?fi\b/g, 'lofi'], [/\bchill ?out\b/g, 'chill'],
+  [/\blo ?fi\b/g, 'lofi'], [/\bchill ?out\b/g, 'chillout'],
+  [/\bmusic ?(?=(pop|regional|en)\b)/g, ''], [/\bpast decades\b/g, 'decades'],
   [/\btop ?(\d+)\b/g, 'top$1'], [/\b24 ?7\b/g, '247'],
   [/\beasy (listening|listning|listen)\b/g, 'easylistening'],
   [/\bin the mix\b/g, 'inthemix'],
+  [/\bunited kingdom\b/g, 'england'], [/\buk\b/g, 'england'],
   [/\bnative american\b/g, 'nativeamerican'],
   [/\bx mas\b/g, 'christmas'], [/\bchildren s\b/g, 'children'],
   [/\bt rkiye\b/g, 'turkish'], [/\bbaden wurttemberg\b/g, 'baden wuerttemberg'],
@@ -69,39 +71,121 @@ const PHRASES = [
 // Single-word spellings and typos -> canonical
 const SYNONYMS = {};
 for (const [good, bad] of Object.entries({
+  // popular name: every other spelling that folds into it
   alternative: 'alt alternativ alternatif alternativo alternitive alternate',
-  christian: 'chistian cristian cristiana christan cristiano',
+  christian: 'chistian cristian cristiana christan cristiano christ',
   contemporary: 'contempary contemporany',
-  reggaeton: 'raggaeton reggeaton reggaet', reggae: 'regge raggae',
-  christmas: 'xmas navidad', electronic: 'electronica elektronik electronical eletronic eletronica',
-  electro: 'elektro eletro', classical: 'clasical clasica klassik classique',
-  instrumental: 'instrumentals', romantic: 'romantica romanticas romantik',
-  news: 'noticias nachrichten actualites', sports: 'sport deportes',
+  reggaeton: 'raggaeton reggeaton reggaet',
+  reggae: 'regge raggae',
+  christmas: 'xmas navidad weihnachtslieder',
+  electronic: 'electronica elektronik electronical eletronic eletronica',
+  electro: 'elektro eletro',
+  classical: 'clasical clasica klassik classique',
+  instrumental: 'instrumentals',
+  romantic: 'romantica romanticas romantik romance',
+  news: 'noticias nachrichten actualites',
+  sports: 'sport deportes spor',
   folk: 'folklor folklore folclor folclore folkloric folkmusik',
-  love: 'amor', jazz: 'jazzy', oldies: 'oldie', relax: 'relaxing relaxation',
-  various: 'varoius variouys varios var', portuguese: 'portoguese portu portuguesa',
-  french: 'francaise frances', italian: 'italiana talian',
-  german: 'deutsche deutscher deutch', turkish: 'turkisch',
-  balkan: 'balcan', cumbia: 'kumbia', ethnic: 'etnic',
-  kompa: 'konpa', humor: 'humour comedy', hungary: 'hungaria hungarian',
-  azores: 'acores', local: 'lokal', creole: 'creol', seattle: 'seatle',
-  sertanejo: 'sertaneja', grupera: 'grupero', pirate: 'pirat', multikulti: 'multiculti',
-  carnival: 'carnaval', futbol: 'futebol', music: 'muzic muisc', violin: 'violon', belarusian: 'belarussian belaruskaia', ethno: 'etno', latinamerica: 'latinoamerica latinoamericana',
-  acapella: 'acappella accapella cappella', accordion: 'accordeon',
-  acadian: 'acadien', acdc: 'ac_dc', acoustic: 'acustic',
-  aggression: 'agressive aggressive', africa: 'afrique', arabesque: 'arabesk',
-  argentina: 'argentia', ballad: 'balada balade ballade ballady ballads',
-  baroque: 'barock barocco', bible: 'biblica bibel biblical', bebop: 'bebob bepop',
-  catholic: 'catolic catolica', children: 'kids kinder kind',
+  love: 'amor',
+  jazz: 'jazzy',
+  oldies: 'oldie',
+  relax: 'relaxing relaxation',
+  portuguese: 'portoguese portu portuguesa',
+  french: 'francaise frances',
+  italian: 'italiana talian',
+  german: 'deutsche deutscher deutch',
+  turkish: 'turkisch turkiye',
+  balkan: 'balcan',
+  cumbia: 'kumbia',
+  ethnic: 'etnic ehthnic ethno etno',
+  kompa: 'konpa',
+  hungary: 'hungaria hungarian',
+  azores: 'acores',
+  chillout: 'chill chil',
+  blues: 'blue',
+  hits: 'hit hitradio',
+  remixes: 'remix',
+  decades: 'years',
+  drumnbass: 'dnb drumandbass',
+  mix: 'mixed',
+  funk: 'funky',
+  culture: 'kult cultural',
+  local: 'lokal lokalradio',
+  greek: 'ellada',
+  croatian: 'hrvatska',
+  hungarian: 'magyarorszag',
+  dutch: 'nederland flammish',
+  czech: 'cestina',
+  slovak: 'slovensko',
+  spanish: 'espa espanish musicen',
+  ukrainian: 'ukrayinska ukranian ucrania',
+  japanese: 'japanish',
+  bulgarian: 'bielgarski',
+  greenlandic: 'kalaallisut',
+  england: 'gb british',
+  united_states: 'us usa',
+  comedy: 'humor humour',
+  variety: 'various varied variada varios varoius variouys var',
+  uncategorized: 'others',
+  information: 'info informativa informacion informaci',
+  internet: 'web webradio',
+  education: 'educational',
+  jewish: 'judaism',
+  romani: 'roma',
+  gothic: 'goth',
+  indie: 'indi',
+  light: 'lite',
+  hiphop: 'hip',
+  rnb: 'rb',
+  psytrance: 'psy',
+  synthpop: 'synthiepop',
+  children: 'kinderlieder kids kinder kind',
+  school: 'schulerradio',
+  creole: 'creol',
+  seattle: 'seatle',
+  sertanejo: 'sertaneja',
+  grupera: 'grupero',
+  pirate: 'pirat',
+  multikulti: 'multiculti',
+  carnival: 'carnaval',
+  futbol: 'futebol',
+  music: 'muzic muisc',
+  violin: 'violon',
+  belarusian: 'belarussian belaruskaia',
+  latinamerica: 'latinoamerica latinoamericana',
+  acapella: 'acappella accapella cappella',
+  accordion: 'accordeon',
+  acadian: 'acadien',
+  acdc: 'ac_dc',
+  acoustic: 'acustic',
+  aggression: 'agressive aggressive',
+  africa: 'afrique',
+  arabesque: 'arabesk',
+  argentina: 'argentia',
+  ballad: 'balada balade ballade ballady ballads',
+  baroque: 'barock barocco',
+  bible: 'biblica bibel biblical',
+  bebop: 'bebob bepop',
+  catholic: 'catolic catolica',
   documentary: 'documentaries documentaires documentation',
   easylistening: 'easylisten',
-  english: 'engilsh englisg englsih', entertainment: 'enterntainment entretenimiento',
-  gospel: 'gospell', gujarati: 'gujurati', information: 'informacion informaci',
-  nostalgia: 'nostalgie nostalgic nostalji', orthodox: 'ortodox orthodoxy orthodoxia',
-  ramadan: 'ramadam', tropical: 'tropicale tropic', tradition: 'trad traditional',
-  volksmusik: 'volk volks', weather: 'wetter', ukrainian: 'ukranian ucrania',
-  arabic: 'srabic', latino: 'latine latina', nortena: 'norteno',
-  religion: 'religious religous', talk: 'talking', university: 'universidad universitaria'
+  english: 'engilsh englisg englsih',
+  entertainment: 'enterntainment entretenimiento',
+  gospel: 'gospell',
+  gujarati: 'gujurati',
+  nostalgia: 'nostalgie nostalgic nostalji',
+  orthodox: 'ortodox orthodoxy orthodoxia',
+  ramadan: 'ramadam',
+  tropical: 'tropicale tropic',
+  tradition: 'trad traditional',
+  volksmusik: 'volk volks',
+  weather: 'wetter',
+  arabic: 'srabic',
+  latino: 'latine latina',
+  nortena: 'norteno',
+  religion: 'religious religous',
+  talk: 'talking',
+  university: 'universidad universitaria',
 })) for (const b of bad.split(' ')) SYNONYMS[b] = good;
 
 const MUSIC = new Set(['music', 'musik', 'musique', 'muzik', 'muziek', 'muzika',
@@ -121,7 +205,23 @@ const INNER_SKIP = new Set(('latin java creole gaelic jersey jordan kiwi platt p
 const NOT_PARENT = new Set(('new old top the all free live easy hard deep soft city ' +
   'island islands coast school time world art net big best fm 247 in on to my ' +
   'bay park valley beach springs hot cool sound sounds mix hits radio').split(' '));
-const DISPLAY = { swiss_german: 'swiss', haitian_creole: 'creole' };
+// Output names (matched against the name with spaces/underscores removed)
+const DISPLAY = {
+  swissgerman: 'swiss', haitiancreole: 'creole', england: 'united_kingdom', top40pop: 'pop_top40', classic: 'classics',
+  drumnbass: 'drum_and_bass', rocknroll: 'rock_n_roll', easylistening: 'easy_listening',
+  newwave: 'new_wave', newage: 'new_age', bossanova: 'bossa_nova', bigband: 'big_band',
+  triphop: 'trip_hop', newyork: 'new_york', neworleans: 'new_orleans',
+  newjersey: 'new_jersey', newmexico: 'new_mexico', newhampshire: 'new_hampshire',
+  nativeamerican: 'native_american', northamerica: 'north_america',
+  southamerica: 'south_america', latinamerica: 'latin_america', oldschool: 'old_school',
+  oldtime: 'old_time', kalaallisut: 'greenlandic', slowjam: 'slow_jams', talknews: 'news_talk'
+};
+const SPLIT = {};
+for (const pair of ('classic rock,hard rock,indie rock,pop rock,post rock,blues rock,' +
+  'post punk,deep house,dark techno,dub techno,tech house,italo disco,smooth jazz,' +
+  'heavy metal,news talk').split(',')) SPLIT[pair.replace(' ', '')] = pair.split(' ');
+// plurals that are the usual name, so never cut to singular
+const PLURAL_NAMES = new Set(['news', 'blues', 'hits', 'sports', 'oldies', 'remixes', 'decades']);
 
 // ----- your language / country tables --------------------------------------
 // Language families.  Keys are canonical family ids.
@@ -794,6 +894,7 @@ function words(file) {
     const fam = (slug[1][2] === 'c' ? countryIndex : langIndex).get(slug[2]);
     return [fam || s.replace(/ /g, '')];
   }
+  if (s === 'uk') return ['ukrainian'];   // ISO 639 code; the country is gb
   // whole name is a known code / demonym
   if (!SYNONYMS[s] && (s.length > 3 || BARE_SAFE.has(s))) {
     const fam = lookup(s);
@@ -812,6 +913,8 @@ function words(file) {
   keep(w => w !== 'music');
   while (t.length > 1 && TRAILING.has(t[t.length - 1])) t.pop();
 
+  // spaced form, so these fold into their parent like any other compound
+  t = t.flatMap(w => SPLIT[w] || w);
   t = t.map(w => decade(w) ||
     (w.length >= 4 && !INNER_SKIP.has(w) && lookup(w)) || w);
   // "rock en spanish" = "spanish rock"
@@ -823,12 +926,16 @@ function words(file) {
   if (t.includes('plurinational') || t.includes('federation')) {
     if (t.some(w => FAMILY_KEYS.has(w))) keep(w => !/^(plurinational|state|federation)$/.test(w));
   }
+  if (t.length > 1 && t.some(w => FAMILY_KEYS.has(w))) keep(w => w !== 'e');
+  // any mix of several decades is just "decades"
+  if (t.length > 1 && t.every(w => w === 'decades' || /^\d{4}s$/.test(w))) t = ['decades'];
   // "falklands islands" must not become falkland_islands + islands
   return [...new Set(t)].filter((w, i, a) => !a.some(o => o !== w && o.split('_').includes(w)));
 }
 
 const keyOf = w => [...w].sort().join(' ');
-const nameOf = w => w.map(x => DISPLAY[x] || x).join('_').replace(/[<>:"/\\|?*]/g, '');
+const nameOf = w => (DISPLAY[w.join('').replace(/_/g, '')] ||
+  w.map(x => (x !== 'classic' && DISPLAY[x.replace(/_/g, '')]) || x).join('_')).replace(/[<>:"/\\|?*]/g, '');
 
 // ----- groups --------------------------------------------------------------
 function makeGroup(w) {
@@ -893,7 +1000,7 @@ function main() {
   }
   // plural -> singular when both exist ("beats"/"beat")
   for (const p of parsed) {
-    p.w = p.w.map(w => (w.length > 4 && w.endsWith('s') && w !== 'news' &&
+    p.w = p.w.map(w => (w.length > 4 && w.endsWith('s') && !PLURAL_NAMES.has(w) &&
       known.has(w.slice(0, -1)) ? w.slice(0, -1) : w));
   }
 
@@ -916,6 +1023,10 @@ function main() {
       g = makeGroup(p.w);
       groups.set(g.key, g);
       joined.set(p.w.join(''), g);
+    }
+    if (keyOf(p.w) === g.key && p.entries.length > (g.best || 0)) {
+      g.best = p.entries.length;
+      g.words = p.w;
     }
     for (const e of p.entries) addEntry(g, e);
     g.sources.add(p.file);
