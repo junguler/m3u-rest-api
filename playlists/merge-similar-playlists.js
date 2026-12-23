@@ -2,7 +2,9 @@
 /**
  * merge-similar-playlists.js — zero dependencies
  *
- * Usage: node merge-similar-playlists.js [input-dir] [output-dir] [--min=20] [--prune]
+ * Usage: node merge-similar-playlists.js [input-dir] [output-dir] (no flags needed)
+ *
+ * Overrides: --min=N  --null=N (0 = off)  --no-prune
  *
  * 1. IDENTITY  Names that mean the same thing get the same key: ISO codes and
  *              demonyms, spellings/typos, filler words, plurals, decades,
@@ -12,8 +14,11 @@
  *              its parent(s): speed_metal -> metal, french_rap -> french + rap.
  * 4. CONTENT   Lists holding (nearly) the same links are combined.
  *
- * --prune      also drops lists under --min whose links ALL exist in other
+ * Pruning      also drops lists under --min whose links ALL exist in other
  *              lists, so an endpoint disappears but no station is lost.
+ *
+ * Null list    lists with fewer than --null stations are not written on their own;
+ *              their stations go into null.m3u (nothing is removed).
  *
  * Links are unique within each file; the same link may be in several files.
  * merge-map.json records where every source file went (use it for API aliases).
@@ -23,7 +28,9 @@ const fs = require('fs');
 const path = require('path');
 
 // ----- tune these ----------------------------------------------------------
-const DEFAULT_MIN = 20;        // compound lists smaller than this get folded
+const DEFAULT_MIN = 100;       // compound lists smaller than this get folded
+const DEFAULT_NULL = 10;       // lists smaller than this go into null.m3u
+const DEFAULT_PRUNE = true;    // drop small lists whose links all exist elsewhere
 const SAME_CONTENT = 0.8;      // link-set Jaccard that means "same playlist"
 const CONTENT_MIN_LINKS = 5;   // don't judge content on tiny lists
 const TYPO_MIN_BIG = 10;       // the correct spelling needs this many stations
@@ -914,6 +921,10 @@ function main() {
     g.sources.add(p.file);
   }
 
+  // null.m3u is the catch-all: keep it out of typo, folding and content merges
+  const sink = groups.get('null') || makeGroup(['null']);
+  groups.delete('null');
+
   // 2. typos
   const typoLog = [];
   const singles = [...groups.values()].filter(g => g.words.length === 1)
@@ -987,7 +998,7 @@ function main() {
 
   // 5. optional: drop small lists that add no station of their own
   const pruned = [];
-  if (args.includes('--prune')) {
+  if (DEFAULT_PRUNE && !args.includes('--no-prune')) {
     const count = new Map();
     const alive5 = list.filter(g => !g.dead);
     for (const g of alive5) for (const k of g.entries.keys()) count.set(k, (count.get(k) || 0) + 1);
@@ -1001,6 +1012,17 @@ function main() {
     }
   }
 
+  // 6. optional: move tiny lists into null.m3u
+  const nullFlag = args.find(a => a.startsWith('--null='));
+  const NULL_MIN = nullFlag ? Number(nullFlag.slice(7)) : DEFAULT_NULL;
+  let moved = 0;
+  for (const g of list) {
+    if (g.dead || g.entries.size >= NULL_MIN) continue;
+    pour(g, sink);
+    g.dead = true;
+    moved++;
+  }
+
   // write
   fs.mkdirSync(outDir, { recursive: true });
   for (const f of fs.readdirSync(outDir)) {
@@ -1011,6 +1033,7 @@ function main() {
   let refs = 0;
   let small = 0;
   const out = list.filter(g => !g.dead).sort((a, b) => a.key.localeCompare(b.key));
+  if (sink.entries.size) out.push(sink);
   for (const g of out) {
     let name = nameOf(g.words) || 'unnamed';
     for (let i = 2; used.has(name); i++) name = `${nameOf(g.words)}-${i}`;
@@ -1045,6 +1068,7 @@ function main() {
   console.log(`Endpoints written : ${out.length}`);
   console.log(`Folded compounds  : ${folded}`);
   console.log(`Pruned (redundant) : ${pruned.length}`);
+  console.log(`Moved to null.m3u : ${moved} lists (${sink.entries.size} stations in null.m3u)`);
   console.log(`Under ${MIN} stations : ${small}`);
   console.log(`Station entries   : ${refs}`);
   console.log(`Output            : ${outDir}`);
