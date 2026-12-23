@@ -45,6 +45,11 @@ const PHRASES = [
   [/\btop ?(\d+)\b/g, 'top$1'], [/\b24 ?7\b/g, '247'],
   [/\beasy (listening|listning|listen)\b/g, 'easylistening'],
   [/\bin the mix\b/g, 'inthemix'],
+  [/\bnative american\b/g, 'nativeamerican'],
+  [/\bx mas\b/g, 'christmas'], [/\bchildren s\b/g, 'children'],
+  [/\bt rkiye\b/g, 'turkish'], [/\bbaden wurttemberg\b/g, 'baden wuerttemberg'],
+  // usa_texas = texas (states only; georgia stays apart from the country)
+  [/\busa (?=(alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|hawaii|idaho|illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|mississippi|missouri|montana|nebraska|nevada|new ?hampshire|new ?jersey|new ?mexico|new ?york|north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|west virginia|wisconsin|wyoming)\b)/g, ''],
   [/\bnew (york|jersey|mexico|england|hampshire|orleans|age|wave|westminster)\b/g, 'new$1'],
   [/\bold (school|time)\b/g, 'old$1'],
   [/\b(latin|latino|south|north|central) america(n|na|no)?\b/g, '$1america'],
@@ -72,7 +77,9 @@ for (const [good, bad] of Object.entries({
   german: 'deutsche deutscher deutch', turkish: 'turkisch',
   balkan: 'balcan', cumbia: 'kumbia', ethnic: 'etnic',
   kompa: 'konpa', humor: 'humour comedy', hungary: 'hungaria hungarian',
-  azores: 'acores', local: 'lokal', music: 'muzic', violin: 'violon', belarusian: 'belarussian belaruskaia', ethno: 'etno', latinamerica: 'latinoamerica latinoamericana',
+  azores: 'acores', local: 'lokal', creole: 'creol', seattle: 'seatle',
+  sertanejo: 'sertaneja', grupera: 'grupero', pirate: 'pirat', multikulti: 'multiculti',
+  carnival: 'carnaval', futbol: 'futebol', music: 'muzic muisc', violin: 'violon', belarusian: 'belarussian belaruskaia', ethno: 'etno', latinamerica: 'latinoamerica latinoamericana',
   acapella: 'acappella accapella cappella', accordion: 'accordeon',
   acadian: 'acadien', acdc: 'ac_dc', acoustic: 'acustic',
   aggression: 'agressive aggressive', africa: 'afrique', arabesque: 'arabesk',
@@ -800,6 +807,15 @@ function words(file) {
 
   t = t.map(w => decade(w) ||
     (w.length >= 4 && !INNER_SKIP.has(w) && lookup(w)) || w);
+  // "rock en spanish" = "spanish rock"
+  if (t.length > 1 && t.some(w => FAMILY_KEYS.has(w))) keep(w => w !== 'en' && w !== 'in');
+  // official long forms: "bolivarian republic of venezuela" = venezuela
+  if (t.includes('republic') && t.some(w => FAMILY_KEYS.has(w))) {
+    keep(w => !/^(republic|democratic|bolivarian|islamic|arab|plurinational|state)$/.test(w));
+  }
+  if (t.includes('plurinational') || t.includes('federation')) {
+    if (t.some(w => FAMILY_KEYS.has(w))) keep(w => !/^(plurinational|state|federation)$/.test(w));
+  }
   // "falklands islands" must not become falkland_islands + islands
   return [...new Set(t)].filter((w, i, a) => !a.some(o => o !== w && o.split('_').includes(w)));
 }
