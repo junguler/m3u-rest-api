@@ -69,14 +69,10 @@ http://worship.lobpreisradio.de:8000/intern89486648977sdzuzigkztzi0plo9i8t7wm6f5
 https://andyfm.stream.laut.fm/andyfm
 #EXTINF:-1,Antenne Bayern
 https://s4-webradio.antenne.de/antenne
-#EXTINF:-1,Antenne Bayern  Après Ski
-https://s2-webradio.antenne.de/apres-ski/stream
 #EXTINF:-1,Antenne Bayern - 80er Kulthits
 http://s7-webradio.antenne.de/80er-kulthits
 #EXTINF:-1,Antenne Bayern - 90er
 http://s5-webradio.antenne.de/90er-hits
-#EXTINF:-1,Antenne Bayern - Bayern Sound
-https://s5-webradio.antenne.de/bayern-sound/stream/mp3
 #EXTINF:-1,Antenne Bayern - Black Beatz
 http://s2-webradio.antenne.de/black-beatz
 #EXTINF:-1,Antenne Bayern - Chillout
@@ -97,6 +93,8 @@ http://s2-webradio.antenne.de/top-40
 https://s2-webradio.antenne.de/70er-hits/stream/mp3
 #EXTINF:-1,Antenne Bayern 80er Hits
 https://s1-webradio.antenne.de/80er-kulthits
+#EXTINF:-1,Antenne Bayern Après Ski
+https://s2-webradio.antenne.de/apres-ski/stream
 #EXTINF:-1,Antenne Bayern Bayerische Weihnacht
 https://s7-webradio.antenne.de/bayerische-weihnacht/stream
 #EXTINF:-1,Antenne Bayern Chillout
@@ -195,8 +193,6 @@ https://brainradioklassik.stream.laut.fm/brainradioklassik
 https://bubble-radio.stream.laut.fm/bubble-radio
 #EXTINF:-1,Buntes Radio
 https://buntesradio.stream.laut.fm/buntesradio
-#EXTINF:-1,C.R. - Bavarian Radio Symphony Orchestra - 0 - The United Arab Emirates - classical
-http://drive.uber.radio/uber/crbavarianradioorchestra/icecast.audio
 #EXTINF:-1,Caprice 24/7
 https://caprice247.stream.laut.fm/caprice247?t302=2023-04-25_20-05-26&uuid=410942b4-a0ac-4365-bf1f-7447e630afb6
 #EXTINF:-1,Charivari 2 - Rosenheims Oldiesender
@@ -291,15 +287,15 @@ https://djohnny.stream.laut.fm/djohnny
 https://dorfradio-burghausen.stream.laut.fm/dorfradio-burghausen
 #EXTINF:-1,Drive-IT Radio
 https://drive-it-radio.stream.laut.fm/drive-it-radio
-#EXTINF:-1,ego FM H&amp;K
+#EXTINF:-1,ego FM H&K
 https://cast.egofm.de/egofmhk.aac
 #EXTINF:-1,Ego FM Kavka
 https://cast.egofm.de/egofmkavka.mp3
 #EXTINF:-1,egoFM Chillout
 https://cast.egofm.de/egofmchillout.mp3
-#EXTINF:-1,egoFM H&amp;K [HQ]
+#EXTINF:-1,egoFM H&K [HQ]
 https://cast.egofm.de/egofmhk.mp3?ar-distributor=ffa0
-#EXTINF:-1,egoFM H&amp;K [LQ]
+#EXTINF:-1,egoFM H&K [LQ]
 https://cast.egofm.de/egofmhk.aac?ar-distributor=ffa0
 #EXTINF:-1,egoFM Hall of Fame [LQ]
 https://cast.egofm.de/egofmhalloffame.aac?ar-distributor=ffa0
@@ -307,7 +303,7 @@ https://cast.egofm.de/egofmhalloffame.aac?ar-distributor=ffa0
 https://cast.egofm.de/egofmkavka.mp3?ar-distributor=ffa0
 #EXTINF:-1,egoFM Kavka [LQ]
 https://cast.egofm.de/egofmkavka.aac?ar-distributor=ffa0
-#EXTINF:-1,egoFM R&amp;B
+#EXTINF:-1,egoFM R&B
 https://cast.egofm.de/egofmrnb.mp3
 #EXTINF:-1,EgoFM SEEWALD
 https://cast.egofm.de/egofmseewald.mp3?ar-distributor=ffa0
@@ -341,10 +337,6 @@ https://fosterchild.stream.laut.fm/fosterchild?t302=2023-04-25_20-05-53&uuid=a07
 https://fraenkisch-spoken.stream.laut.fm/fraenkisch-spoken
 #EXTINF:-1,Freakshow
 https://freakshow.stream.laut.fm/freakshow
-#EXTINF:-1,Free FM 80s
-https://freefm80.radioca.st/stream?sid=1
-#EXTINF:-1,Free FM Gaita Venezuela
-https://gaita.radioca.st/stream
 #EXTINF:-1,Freizeit
 https://freizeit.stream.laut.fm/freizeit?pl=pls&t302=2023-05-09_22-15-30&uuid=11f1da9a-086e-45c6-9a4b-b47953b04584
 #EXTINF:-1,Friends-Music
@@ -421,8 +413,6 @@ https://houseschuh.stream.laut.fm/houseschuh
 https://irw.tunefm.de:8070/stream
 #EXTINF:-1,Illerkanal
 http://illerkanal.stream.laut.fm/illerkanal?t302=2023-04-25_19-45-36&uuid=6aa3aa1e-bf70-461f-960d-10c30674d0ba
-#EXTINF:-1,Illertal FM -  Kidsclub Illerfrösche
-https://kidsclub-illerfroesche.stream.laut.fm/kidsclub-illerfroesche
 #EXTINF:-1,Illertal FM - 6 Radio
 https://6radio.stream.laut.fm/6radio
 #EXTINF:-1,Illertal FM - AAC Radio FM
@@ -443,6 +433,8 @@ https://illerradios.stream.laut.fm/illerradios
 https://illerpowercharity.stream.laut.fm/illerpowercharity
 #EXTINF:-1,Illertal FM - Illerwelle
 https://illerwelle.stream.laut.fm/illerwelle
+#EXTINF:-1,Illertal FM - Kidsclub Illerfrösche
+https://kidsclub-illerfroesche.stream.laut.fm/kidsclub-illerfroesche
 #EXTINF:-1,Illertal FM - Newcomer Newrelease Radio
 https://newcomernewrelease.stream.laut.fm/newcomernewrelease
 #EXTINF:-1,Illertal FM Illerpower
@@ -581,7 +573,7 @@ https://edge66.streamonkey.net/fhn-pirateradio
 https://pixelfm.stream.laut.fm/pixelfm?t302=2023-04-25_20-08-52&uuid=3e754a29-4a97-4197-831a-b0d4ba0d10b5
 #EXTINF:-1,Plattenkeller Radio
 https://plattenkeller.stream.laut.fm/plattenkeller
-#EXTINF:-1,Pommes  Hund
+#EXTINF:-1,Pommes Hund
 https://pommesfm.stream.laut.fm/pommesfm
 #EXTINF:-1,Popschlager
 https://popschlager.stream.laut.fm/popschlager
@@ -663,7 +655,7 @@ https://tangoparabailar.stream.laut.fm/tangoparabailar
 https://steff.stream.laut.fm/steff
 #EXTINF:-1,Radiohashtag+
 https://edge09.streamonkey.net/schweinfurt-radiohashtagplus
-#EXTINF:-1,RBI - Cruisin&#039; Oldies
+#EXTINF:-1,RBI - Cruisin' Oldies
 https://cruisinoldies.stream.laut.fm/cruisinoldies
 #EXTINF:-1,RBI - Groove Classics
 https://grooveclassics.stream.laut.fm/groove_classics
@@ -767,13 +759,13 @@ http://studentenfunk.out.airtime.pro:8000/studentenfunk_a
 https://sungalaxy.stream.laut.fm/sungalaxy?t302=2023-04-25_20-04-57&uuid=6b469238-0719-4b5c-8320-c8cc951516f9
 #EXTINF:-1,sun galaxy soft
 https://sungalaxysoft.stream.laut.fm/sungalaxysoft?t302=2023-09-19_12-38-54&uuid=12dfcb43-9a3e-49ee-aae2-43b2ee11832c
-#EXTINF:-1,Sunflower Promotion Discofox &amp; Schlager
+#EXTINF:-1,Sunflower Promotion Discofox & Schlager
 https://discofoxundschlager.stream.laut.fm/discofoxundschlager
 #EXTINF:-1,Sunflower Promotion Main
 https://main.stream.laut.fm/main
-#EXTINF:-1,Sunflower Promotion Party &amp; Apresski
+#EXTINF:-1,Sunflower Promotion Party & Apresski
 https://partyundapresski.stream.laut.fm/partyundapresski
-#EXTINF:-1,Sunflower Promotion Volksmusik &amp; Austropop
+#EXTINF:-1,Sunflower Promotion Volksmusik & Austropop
 https://volksmusik.stream.laut.fm/volksmusik
 #EXTINF:-1,Sunrise Radio
 https://sunrise.stream.laut.fm/sunrise?t302=2023-04-25_20-07-22&uuid=c2e18929-f336-4dd7-bef6-4e77e41fda64
@@ -783,8 +775,6 @@ http://c5.hostingcentar.com:8072/;stream.nsv
 https://swii.stream.laut.fm/swii?t302=2023-04-25_20-08-17&uuid=083c97a3-73ed-4a0f-8783-1fe76004c348
 #EXTINF:-1,Swingtime
 https://swingtime.stream.laut.fm/swingtime?t302=2023-04-25_20-07-26&uuid=4351cf95-6d83-4060-959e-ae71c1d541a4
-#EXTINF:-1,Technolovers  ELECTRO
-https://0nlineradio.stream39.radiohost.de/technolovers-electro?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMDA2OTg0JmQ9MGY3NzQxZTEwZDU2ODBhMjJmMjg
 #EXTINF:-1,Technolovers DEEP HOUSE
 https://0nlineradio.stream13.radiohost.de/technolovers-deep-house?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMDA2OTgxJmQ9NmI2YTFkYTE1MjRhM2E1NjcyODQ
 #EXTINF:-1,Technolovers DIRTY HOUSE
@@ -793,6 +783,8 @@ https://0nlineradio.stream39.radiohost.de/technolovers-dirty-house?ref=radiobrow
 https://0nlineradio.stream13.radiohost.de/technolovers-drummnbass?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMDA2OTgzJmQ9YjZmMWUyMzA5ZjI5YTlkODA4YWE
 #EXTINF:-1,Technolovers EDM
 https://0nlineradio.stream13.radiohost.de/technolovers-edm?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMDA2OTgxJmQ9Zjc1NDRmZDllZjBkM2NiMzRiOWY
+#EXTINF:-1,Technolovers ELECTRO
+https://0nlineradio.stream39.radiohost.de/technolovers-electro?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMDA2OTg0JmQ9MGY3NzQxZTEwZDU2ODBhMjJmMjg
 #EXTINF:-1,Technolovers ELECTRO HOUSE
 https://0nlineradio.stream13.radiohost.de/technolovers-electro-house?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMDA2OTg3JmQ9ZWE2MGM2OWRiMjUwMTEyZjcyYjk
 #EXTINF:-1,Technolovers EURODANCE

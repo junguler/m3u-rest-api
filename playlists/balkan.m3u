@@ -17,11 +17,11 @@ http://audiotainment-sw.streamabc.net/atsw-bigbalkan-aac-128-7965865?sABC=64480r
 https://audiotainment-sw.streamabc.net/atsw-bigbalkan-mp3-128-8067682?sABC=6nqqpqs9%230%23p93p65o94pn950qsn42r6686665q4nqq%23enqvb-oebjfre&aw_0_1st.playerid=radio-browser&amsparams=playerid:radio-browser;skey:1792921081
 #EXTINF:-1,bigFM bigBalkan - 0 - Germany - balkan
 http://audiotainment-sw.streamabc.net/atsw-bigbalkan-aac-128-7965865?sABC=6nqqpqso%230%23536939p8so5np51315nn082722q367ro%23gjy&aw_0_1st.playerid=twl&amsparams=playerid:twl;skey:1792921083
-#EXTINF:-1,BN Radio
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1005372/logo_YB1xvTL4Wa.jpg?v=20260529-media-restore",BN Radio
 https://stream.radiobn.net/;stream.mp3
 #EXTINF:-1,Caliente 99
 http://51.68.155.17:8094/stream
-#EXTINF:-1,Extra FM 93.6
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1005338/logo_tXV2mrIPn3.jpg?v=20260529-media-restore",Extra FM 93.6
 http://streams.extrafm.hr:8110/;
 #EXTINF:-1,Kukuruz
 https://kukuruz.stream.laut.fm/kukuruz
@@ -33,13 +33,13 @@ http://server1.tnt.ba:9010/stream/
 http://eu10.fastcast4u.com:6110/
 #EXTINF:-1,Radio Antena Shqip
 http://s38.myradiostream.com:8598/
-#EXTINF:-1,Radio AS petrecere
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/VMHP8J.png",Radio AS petrecere
 http://radioas.radi0.im:8001/stream
 #EXTINF:-1,Radio Balkan EU - 128 - Austria - balkan
 https://radiobalkan.live/radio/live/narodna.mp3
 #EXTINF:-1,Radio Balkan Music
 https://media.radioexs.com/stream/radiobalkanmusic
-#EXTINF:-1,Radio Balkan Romania
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/38589/logo_k6q3kwuQCJ.png",Radio Balkan Romania
 https://live.radiobalkan.ro/8102/stream
 #EXTINF:-1,Radio Caprice - Balkan - 320 - The Russian Federation - balkan - radcap - radio caprice - radio caprice; radcap
 http://79.120.39.202:8000/balkan
@@ -71,11 +71,11 @@ http://asculta.radiopartybucuresti.ro:8050/stream
 http://radio-skala.stream.laut.fm/radio-skala?t302=2026-10-25_07-23-35&uuid=87e1ce28-b13b-00f6-fc4e-cadbc30bb63b
 #EXTINF:-1,Radio TNT Zenica
 http://server1.tnt.ba:9070/stream/
-#EXTINF:-1,Radio WOW
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1005032/logo_BpGMDnwDF0.jpg?v=20260529-media-restore",Radio WOW
 https://mpc2.mediacp.eu:8214/stream
 #EXTINF:-1,Radio.Fish
 https://listen7.myradio24.com/8317
-#EXTINF:-1,STIL BALKAN Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/35380/logo_QY6PKY6qnn.png",STIL BALKAN Radio
 https://a2.asurahosting.com/listen/stil_radio/stilcovers
 #EXTINF:-1,Stremaz
 http://s0.radioheart.ru:8000/RH20730
@@ -85,5 +85,5 @@ http://server1.tnt.ba:8004/stream/
 http://server1.tnt.ba:9000/stream/
 #EXTINF:-1,TNT Radio Tuzla
 http://server1.tnt.ba:9060/stream/
-#EXTINF:-1,Радио Кюфте
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1008281/logo_9DW4209yVI.jpg?v=20260529-media-restore",Радио Кюфте
 https://qft.monster/listen/radio_qfte/radio.mp3

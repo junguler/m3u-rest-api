@@ -19,7 +19,7 @@ https://live2.tensila.com/cool-v-1.arubara/hls/live/mystream.m3u8
 http://www.coolaruba.com:8000/
 #EXTINF:-1,DWG Radio Arabic
 http://streamplus52.leonex.de:26012/
-#EXTINF:-1,DWG Radio Arabic
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/dwg-radio-arabic-171556-logo.jpg",DWG Radio Arabic
 http://streamplus52.leonex.de:26012/;
 #EXTINF:-1,Explore Aruba Hits – Oranjestad – AW
 https://usa10.fastcast4u.com/explore
@@ -92,7 +92,7 @@ https://c13.radioboss.fm:8647/live?type=.mp3
 #EXTINF:-1,Massive 103.5 FM
 https://surilive.com:8350/stream.nsv
 #EXTINF:-1,Massive 103.5 FM – 103.5 FM – AW
-https://surilive.com:8350/
+https://surilive.com:8350
 #EXTINF:-1,Massive 103.5 FM Aruba
 https://surilive.com:8350/stream
 #EXTINF:-1,Massive Aruba - Aruba - San Nicolas
@@ -103,7 +103,7 @@ https://stream1.svrdedicado.org:7164/stream
 https://ice66.securenetsystems.net/WZEB
 #EXTINF:-1,Radio Blue FM radio
 https://s31.myradiostream.com/:7384/listen.mp3
-#EXTINF:-1,Radio Canal 90 FM
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/85886/logo_J8Eb3Ev31p.png",Radio Canal 90 FM
 https://c25.radioboss.fm:8187/live
 #EXTINF:-1,Radio Cool FM
 http://158.69.114.190:8072/;
@@ -111,9 +111,9 @@ http://158.69.114.190:8072/;
 https://live2.tensila.com/cool-v-1.arubara/hls/master.m3u8
 #EXTINF:-1,Radio Fresh FM
 http://www.fresharuba.com:8006/;
-#EXTINF:-1,Radio Victoria
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-victoria-585370-logo.jpg",Radio Victoria
 http://listen.streamon.fm/pja6
-#EXTINF:-1,Top FM Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/85884/logo_Pw76rbZSdi.png",Top FM Radio
 https://c11.radioboss.fm:8437/topfm
 #EXTINF:-1,VIP Radio
 http://s02.whooshserver.net:8054/

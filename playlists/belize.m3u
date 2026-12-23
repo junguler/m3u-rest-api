@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1,Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
-#EXTINF:-1,Antenna Web Belmopan
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/131975.v2.png",Antenna Web Belmopan
 https://halo.streamerr.co/listen/italiavera/stream.mp3
 #EXTINF:-1,Asia DREAM Radio - J-Pop Powerplay Listen live
 https://kathy.torontocast.com:3560/
@@ -11,7 +11,7 @@ http://edge-audio-03-gos2.sharp-stream.com/ssvcbfbs2.mp3?i=ssvcbfbs2.mp3.m3u
 http://edge-audio-03-gos2.sharp-stream.com/ssvcbfbs1.mp3
 #EXTINF:-1,Cruffy Cast Radio
 http://www.cruffycast.com/
-#EXTINF:-1,CvsRadio1 | Reggae
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/cvsradio1-or-reggae-613995-logo.jpg",CvsRadio1 | Reggae
 https://server1.intermediacolombia.com:8068/stream
 #EXTINF:-1,Exclusively Kenny Chesney Listen live
 https://streaming.exclusive.radio/er/kennychesney/icecast.audio
@@ -41,12 +41,10 @@ http://159.65.32.199:8016/stream
 http://159.65.32.199:8016/
 #EXTINF:-1,Krem Radio
 http://159.65.32.199:8016/?n=4ec23caa34e5848cb3a1
-#EXTINF:-1,Maximum radio 104.1
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/111113.v1.png",Maximum radio 104.1
 http://159.65.32.199:8026/stream
-#EXTINF:-1,MAXIMUM RADIO 104.1
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/CJG23.png",MAXIMUM RADIO 104.1
 http://159.65.32.199:8026/stream?type=http&nocache=86
-#EXTINF:-1,mood fm
-https://usa7-vn.mixstream.net/:8016/listen.mp3
 #EXTINF:-1,Radio Belize City
 https://stream1.svrdedicado.org:7184/stream
 #EXTINF:-1,Radio Jazz Medley

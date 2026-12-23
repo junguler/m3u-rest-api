@@ -3,29 +3,25 @@
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
 #EXTINF:-1,Alpha 93.1 FM Riscado
 http://kadushi.westream.cloud:8100/xstream
-#EXTINF:-1,BON F.M. 102.7
-http://162.244.80.21:6482/;stream.mp3
-#EXTINF:-1,BON F.M. 102.7 Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/87213/logo_XmjoP1Gt9U.png",BON F.M. 102.7 Radio
 http://162.244.80.21:6482/stream.mp3
-#EXTINF:-1,Bon FM 102.7  Riscado
+#EXTINF:-1,Bon FM 102.7 Riscado
 http://bonfm5.primcast.com:6482/
-#EXTINF:-1,Bon FM 102.7  Riscado
-http://bonfm5.primcast.com:6482/?n=e865ea218825396b751e
 #EXTINF:-1,Bon FM 102.7 Riscado
 http://bonfm5.primcast.com:6482/;
+#EXTINF:-1,Bon FM 102.7 Riscado
+http://bonfm5.primcast.com:6482/?n=e865ea218825396b751e
 #EXTINF:-1,Circuito Líder - Mérida 92.3 FM Listen live
 https://laradiossl.online:8024/
 #EXTINF:-1,Club De Daltons
 https://mediacp.audiostreamen.nl:8210/stream
-#EXTINF:-1,Cool FM 98.9 Bonaire
-https://live2.tensila.com/cool-v-1.arubara/hls/master.m3u8
 #EXTINF:-1,European Fun Radio Listen live
 https://european-fun-radio.stream.laut.fm/european-fun-radio?t302=2026-10-25_07-27-53&uuid=8edb6ea9-9005-5915-c9c2-d33d98739e00
 #EXTINF:-1,Exclusively Duran Duran Listen live
 https://streaming.exclusive.radio/er/duranduran/icecast.audio
 #EXTINF:-1,Exclusively Gregory Porter Listen live
 https://streaming.exclusive.radio/er/gregoryporter/icecast.audio
-#EXTINF:-1,Explore Bonaire Hits
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/87220/logo_qQ8L2Q8Bom.png",Explore Bonaire Hits Radio
 https://usa10.fastcast4u.com/explore
 #EXTINF:-1,Free FM 80s
 https://freefm80.radioca.st/stream?sid=1
@@ -41,10 +37,6 @@ https://rocafmadrid.radioca.st/stream
 https://stream.kissfm.nl/kissfm
 #EXTINF:-1,Kral Pop
 http://46.20.3.201/
-#EXTINF:-1,Live99 FM - Kralendijk
-http://162.244.80.220:8000/;stream.mp3
-#EXTINF:-1,Mega Hit FM
-http://megaspice.primcast.com:5216/;stream.mp3
 #EXTINF:-1,n2asoul Listen live
 https://n2asoul.stream.laut.fm/n2asoul?ref=radiode&uuid=46a86358-e72f-72b1-c734-e03eed605c2d&t302=2026-10-25_07-27-53
 #EXTINF:-1,Non Stop Hits Alex FM
@@ -53,8 +45,12 @@ https://radioalexfm.stream.laut.fm/radioalexfm?ref=web-app&start_time=1709718045
 https://radioalexfm.stream.laut.fm/radioalexfm?ref=web-appu0026start_time=1709718045653
 #EXTINF:-1,Rádio Achei Santa Cruz Listen live
 https://s18.maxcast.com.br:8224/live
-#EXTINF:-1,Radio Alpha FM
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/87215/logo_owkIGGkvVD.png",Radio Alpha FM
 https://kadushi.westream.cloud/listen/alfafm/xstream
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/bq-bon-fm-1027-logo.jpg",Radio BON F.M. 102.7
+http://162.244.80.21:6482/;stream.mp3
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/bq-cool-fm-989-bonaire-logo.jpg",Radio Cool FM 98.9 Bonaire
+https://live2.tensila.com/cool-v-1.arubara/hls/master.m3u8
 #EXTINF:-1,Radio Europa Schlager - Radio für Teneriffa Listen live
 https://server10.emitironline.com:11057/
 #EXTINF:-1,Radio Transmundial Bonaire 800 Khz
@@ -67,5 +63,5 @@ https://radium.stream.laut.fm/radium
 https://mars.streamerr.co/8238/studiodegroeneknuppel
 #EXTINF:-1,TROPICAL SPICE RADIO
 https://auds1.intacs.com/tropicalspiceradio
-#EXTINF:-1,Voz di Bonaire Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/87216/logo_TvNMvuyaM0.png",Voz di Bonaire Radio
 https://kadushi.westream.cloud/listen/vozdibonaire/xstream
