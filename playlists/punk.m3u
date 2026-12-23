@@ -1,14 +1,10 @@
 #EXTM3U
-#EXTINF:-1,[WebHitsRadio]
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/53345/logo_8EbXGRa8OE.png",[WebHitsRadio]
 https://cast1.torontocast.com:4450/stream
 #EXTINF:-1,#Musik Rock
 https://rautemusik.stream48.radiohost.de/rock?ref=radiode&upd-meta&upd-scheme=https&_art=dD0xNzkzMDUwNTgzJmQ9ODc3ZDgyMTZiNTIwYjRmYWFhM2M
 #EXTINF:-1,+Exclusively Green Day
 https://nl4.mystreaming.net/er-app/greenday/icecast.audio
-#EXTINF:-1,011.FM - The Bone (Hard Rock)
-https://listen.011fm.com/stream12
-#EXTINF:-1,011.FM - The Vault Classic Rock
-https://listen.011fm.com/stream08
 #EXTINF:-1,0nlineradio - Neue Deutsche Welle
 http://0nlineradio.stream13.radiohost.de/0r-neuedeutschewelle?upd-meta&upd-scheme=http&_art=dD0xNzkyOTQ2ODE2JmQ9MjM5MTAzN2Y5YzUwMjc5NGIyMmY
 #EXTINF:-1,0nlineradio CLASSIC ROCK
@@ -19,74 +15,48 @@ https://0nlineradio.stream13.radiohost.de/0r-rock?ref=radiobrowser&upd-meta&upd-
 https://0nlineradio.stream39.radiohost.de/0r-soft-rock?ref=radiofm&upd-meta&upd-scheme=https&_art=dD0xNzkzMDUwOTgzJmQ9ZGZiNzk4NzJiNjRkOGU3M2JhYzQ
 #EXTINF:-1,0R - SOFT ROCK || Rock, Pop Rock, Ballads, Classic Rock, Soft, Guitar, Melodic, 70s, 80s, 90s, Easy Listening, Romantic, Hits, Mellow, Nostalgic
 https://0nlineradio.stream39.radiohost.de/0r-soft-rock?ref=radio-browser26&upd-meta&upd-scheme=https&_art=dD0xNzkzMDUxNDAyJmQ9NDkxNDhlZDdhOTIxODFmMjNkNjE
-#EXTINF:-1,1 Pure Alternative Radio
-https://kathy.torontocast.com:2475/stream
 #EXTINF:-1,1.FM - High Voltage
 https://strm112.1.fm/highvoltage_mobile_aac
 #EXTINF:-1,1.FM - High Voltage
 https://strm112.1.fm/highvoltage_mobile_mp3
-#EXTINF:-1,1000 Rock Hits
-https://1000rockhits.stream.laut.fm/1000rockhits?t302=2026-10-26_13-12-54&uuid=b8c5df76-03ee-7403-04b5-e3e09a0712de
-#EXTINF:-1,1000 Rock Hits
-https://1000rockhits.stream.laut.fm/1000rockhits?t302=2026-10-26_16-48-59&uuid=084c7383-6f08-fb10-6c45-ac261e91c3f8
 #EXTINF:-1,100x100rock
 http://100x100rock.stream.laut.fm/100x100rock
 #EXTINF:-1,101.5 K-Rock
 https://das-edge93-live365-dal05.cdnstream.com/a23357
-#EXTINF:-1,101.7 Fairbanks Open Radio
+#EXTINF:-1 tvg-logo="http://cdn-profiles.tunein.com/s264972/images/logoq.png?t=151912",101.7 Fairbanks Open Radio
 http://edge.mixlr.com/channel/qgemi
 #EXTINF:-1,101.RU - Alternative
 http://pub0101.101.ru:8000/stream/pro/aac/64/176
-#EXTINF:-1,101.RU - Cats & Dogs
-http://pub0101.101.ru:8000/stream/pro/aac/64/281
 #EXTINF:-1,101.RU - Король и Шут
 http://pub0101.101.ru:8000/stream/pro/aac/64/191
-#EXTINF:-1,101.RU - Пикник
-http://pub0101.101.ru:8000/stream/pro/aac/64/157
 #EXTINF:-1,101fm
 http://101fm.stream.laut.fm/101fm
 #EXTINF:-1,101FM
 http://101fm.stream.laut.fm/101fm?t302=2026-10-26_22-37-46&uuid=f61a1661-3bdd-d0de-46a2-c7f4e0acfc5e
-#EXTINF:-1,103 RADIO, Katowice
-https://s2.ssl-stream.com/radio/8230/radio.mp3
 #EXTINF:-1,103.1 The Wave - KSQN
 https://ais-sa3.cdnstream1.com/2284_96.aac
-#EXTINF:-1,107.7 The RockIt
-https://das-edge11-live365-dal03.cdnstream.com/a86728
-#EXTINF:-1,107.7 The RockIt
-https://das-edge14-live365-dal02.cdnstream.com/a86728
-#EXTINF:-1,12punks.FM
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/L4W3.png",12punks.FM
 http://rautemusik.stream37.radiohost.de/12punks?upd-meta&upd-scheme=http&_art=dD0xNzkzMDUxMjk2JmQ9M2YzNjFjNmIxNzQ1Njk0NTMwNjU
 #EXTINF:-1,12Punks.FM
 https://rautemusik.stream38.radiohost.de/12punks_mp3-320?ref=radiotrucker&upd-meta&upd-scheme=https&_art=dD0xNzkzMDUwODY0JmQ9OTk2ZDgyODE2OGU5MTNmMTI0NDI
 #EXTINF:-1,12PUNKS.FM by rautemusik (rm.fm)
 https://rautemusik.stream25.radiohost.de/12punks?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkzMDUwNTQ2JmQ9YTRiZWZlOGU0ZTZkMjRmYzllZDM
-#EXTINF:-1,12Punks.FM by RauteMusik.FM
-http://rautemusik.stream37.radiohost.de/12punks?ref=radioguide&upd-meta&upd-scheme=http&_art=dD0xNzkzMDUwODA1JmQ9ODBjMjFlYjA4ZGE3NDg5MjFlMTI
 #EXTINF:-1,12punks.fm by rautemusik.fm
 https://rautemusik.stream37.radiohost.de/12punks?ref=radiode&upd-meta&upd-scheme=https&_art=dD0xNzkzMDUwNTk0JmQ9ODJmZjVkNjVhYzQ1MGJjMDZmOTk
-#EXTINF:-1,12PUNKS.FM RauteMusik
+#EXTINF:-1,12Punks.FM by RauteMusik.FM
+http://rautemusik.stream37.radiohost.de/12punks?ref=radioguide&upd-meta&upd-scheme=http&_art=dD0xNzkzMDUwODA1JmQ9ODBjMjFlYjA4ZGE3NDg5MjFlMTI
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/31597/logo_NJxrCTTT1C.jpg?v=20260529-media-restore",12PUNKS.FM RauteMusik
 https://rautemusik.stream25.radiohost.de/12punks?upd-meta&upd-scheme=https&_art=dD0xNzkzMDUxMzc1JmQ9NzMwZjQ3ZjQ2OTUzMTMxZjMwMTY
 #EXTINF:-1,12xu
 http://12xu.stream.laut.fm/12xu
 #EXTINF:-1,12xu
 http://12xu.stream.laut.fm/12xu?t302=2026-10-25_17-20-12&uuid=15d436f2-3ba4-0295-d136-2d46190f862b
-#EXTINF:-1,12xu
-http://12xu.stream.laut.fm/12xu?t302=2026-10-26_16-45-04&uuid=6cc2528d-44b6-ec0f-09c3-28c31d246622
 #EXTINF:-1,12XU
 http://12xu.stream.laut.fm/12xu?t302=2026-10-26_22-30-46&uuid=e741ce78-0bf0-f0fb-c72e-6d3dc7d93fac
-#EXTINF:-1,181.FM - 90's Alternative
-http://relay1.181.fm:8052/
 #EXTINF:-1,181.FM 90&amp#39s Alternative
 https://listen.181fm.com/181-90salt_128k.mp3
 #EXTINF:-1,2020 Vision Radio Listen live
 https://sknvision2020.radioca.st/server
-#EXTINF:-1,242 RADIO
-http://uk7.internet-radio.com:8168/
-#EXTINF:-1,247 Radio
-http://www.goedkoopstreamen.nl/luister/radio247/rm/
-#EXTINF:-1,24Dubstep.pl Main Channel
-https://stream.24dubstep.pl/radio/8000/mp3_best
 #EXTINF:-1,3 Chords
 https://3chords.stream.laut.fm/3chords?t302=2026-10-26_22-35-00&ref=radiode&uuid=59524800-7df3-bffc-c9aa-04cc93d645d5
 #EXTINF:-1,3chords
@@ -97,8 +67,6 @@ https://3chords.stream.laut.fm/3chords?t302=2026-10-26_22-39-47&uuid=6cafba4e-ce
 http://3chords.stream.laut.fm/3chords?t302=2026-10-26_22-45-19&uuid=32a29980-e81b-eed6-6722-28e26f6230fc
 #EXTINF:-1,4400 ironcity
 http://4400-ironcity.stream.laut.fm/4400-ironcity
-#EXTINF:-1,4400.ironcity
-http://4400-ironcity.stream.laut.fm/4400-ironcity?t302=2020-12-01_11-57-24&ampuuid=668e6b5a-3f9b-498a-8c8b-faca47fbeddf
 #EXTINF:-1,45 rpm
 http://45-rpm.stream.laut.fm/45-rpm
 #EXTINF:-1,45 Rpm Listen live
@@ -109,88 +77,54 @@ https://45-rpm.stream.laut.fm/45-rpm?t302=2026-10-26_22-31-43&ref=radiode&uuid=9
 https://sonic-us.arkeo.cl/8358/stream
 #EXTINF:-1,5 Star Deluxe Listen live
 https://5stardeluxe.stream.laut.fm/5stardeluxe?t302=2026-10-26_22-34-28&uuid=fd2f66ab-030c-c847-6576-711405390875
-#EXTINF:-1,5 Triple Z
+#EXTINF:-1 tvg-logo="",5 Triple Z
 http://usa7.fastcast4u.com:5868/;
 #EXTINF:-1,5stardeluxe
 http://5stardeluxe.stream.laut.fm/5stardeluxe
-#EXTINF:-1,70s 80s Mix Radio
-https://azuracast.streams.gr/listen/oldieswebradio/70s80smixradio
 #EXTINF:-1,80s Forever
 https://premium.shoutcastsolutions.com/radio/8050/256.mp3
 #EXTINF:-1,80s Forever - We Keep The 80s Alive
 http://azuracast.ssl-stream.com/radio/8050/256.mp3
 #EXTINF:-1,80s80s - NDW
 https://regiocast.streamabc.net/regc-80s80sndw1662997-mp3-192-5786089?sABC=6nqsp7n9%230%2395q64q64o5955spp88231s902311qo31%23fgerrzn&aw_0_1st.playerid=streema&amsparams=playerid:streema;skey:1793050537
-#EXTINF:-1,80s80s Alternative
+#EXTINF:-1 tvg-logo="https://images.80s80s.de/files/2024-10/80s80s_alternative_16x9_1.jpg?crop=1440%2C1080%2C239%2C0&amp;h=&amp;rect=239%2C0%2C1440%2C1080&amp;w=625&amp;width=625",80s80s Alternative
 https://regiocast.streamabc.net/regc_vvopejosnr_rv4r-mp3-192-6705874?sABC=6nqspn07%230%2395q64q64o5955spp88231s902311qo31%23ubzrcntr&mode=preroll&amp;aw_0_1st.skey=1738141122&amp;cb=331220736&amp;listenerid=05c43fd92c104ae397bc0079e47a7ea7&aw_0_1st.playerid=homepage&amsparams=playerid:homepage;skey:1793051143
-#EXTINF:-1,80s80s Dark Wave Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/30195/logo_qlUGv2R9aw.png",80s80s Dark Wave Radio
 https://regiocast.streamabc.net/regc-80s80sdarkwave3426539-mp3-192-3262123
 #EXTINF:-1,80s80s David Bowie
 https://streams.80s80s.de/bowie/mp3-192/radiode/play.m3u
 #EXTINF:-1,80s80s Rock
 https://regiocast.streamabc.net/regc-80s80srock2191507-mp3-192-4255750?sABC=6nqsp6ns%230%2395q64q64o5955spp88231s902311qo31%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793050287
-#EXTINF:-1,88.6 Classic Rock
-https://edge60.streamonkey.net/radio886-classicrock/stream/mp3
-#EXTINF:-1,88.6 Classic Rock
-https://edge68.streamonkey.net/radio886-classicrock/stream/mp3
-#EXTINF:-1,88.6 Hard Rock
-https://edge19.streamonkey.net/radio886-hardrock/stream/mp3
-#EXTINF:-1,88.6 Hard Rock
-https://edge60.streamonkey.net/radio886-hardrock/stream/mp3
-#EXTINF:-1,88.6 New Rock
-https://edge59.streamonkey.net/radio886-newrock/stream/mp3
-#EXTINF:-1,88.6 New Rock
-https://edge61.streamonkey.net/radio886-newrock/stream/mp3
-#EXTINF:-1,89.9 Classic Hits Rock Radio
-https://das-edge93-live365-dal05.cdnstream.com/a60121
 #EXTINF:-1,904rock
 http://904rock.stream.laut.fm/904rock
 #EXTINF:-1,90er radio freiburg
 http://90er-radio-freiburg.stream.laut.fm/90er-radio-freiburg
 #EXTINF:-1,91X - XTRA-FM
 https://14923.live.streamtheworld.com/XTRAFMAAC.aac
-#EXTINF:-1,92.3 FM The Depot
-https://das-edge13-live365-dal02.cdnstream.com/a35192
-#EXTINF:-1,92.3 FM The Depot
-https://das-edge63-live365-dal03.cdnstream.com/a35192
 #EXTINF:-1,92.3 The Fox
 https://18193.live.streamtheworld.com/KOFXFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,94fm
 http://94fm.stream.laut.fm/94fm
-#EXTINF:-1,96.5 KKIS FM - KKIS-FM
-http://ice7.securenetsystems.net:80/KKIS
-#EXTINF:-1,97.3 The ARC - Extreme Radio... Rocked &amp Loaded!
-http://das-edge12-live365-dal02.cdnstream.com/a65345
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/100068/logo_rVkO3U051N.png",95 The Edge Radio
+https://das-edge12-live365-dal02.cdnstream.com/a99781
 #EXTINF:-1,99.7 KQUA-LP - The River
 https://das-edge13-live365-dal02.cdnstream.com/a44781
-#EXTINF:-1,A-1 Audio Legacy FM
-http://das-edge93-live365-dal05.cdnstream.com/a60265
 #EXTINF:-1,Abyss
 http://abyss.stream.laut.fm/abyss?t302=2026-10-26_22-37-51&uuid=4199040a-a6d6-2774-77b1-18309749faff
-#EXTINF:-1,Academic Punk Radio
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/6C8VGX.png",Academic Punk Radio
 https://fast.citrus3.com:8494/stream
-#EXTINF:-1,AccuRadio Vintage Violence: Vintage Violence
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/accuradio-vintage-violence-vintage-violence-579000-logo.jpg",AccuRadio Vintage Violence: Vintage Violence
 https://www.accuradio.com/vintageviolence/858/
-#EXTINF:-1,AccuRadio Vintage Violence:Punk American Style
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/accuradio-vintage-violencepunk-american-style-583672-logo.jpg",AccuRadio Vintage Violence:Punk American Style
 https://www.accuradio.com/vintageviolence/859/
 #EXTINF:-1,Ace Cafe Radio
 https://listen.radioking.com/radio/69079/stream/106852
 #EXTINF:-1,achat
 http://achat.stream.laut.fm/achat
-#EXTINF:-1,Addict Rock My Choice My Music Www Addictradio Net
-http://stream8.addictradio.net:80/addictrock
-#EXTINF:-1,AK Laboratory
+#EXTINF:-1 tvg-logo="",AK Laboratory
 http://anklab.ru/stream/sc.ogg
-#EXTINF:-1,Album Radio SOUVENIRS
-http://albumradiosouvenirs.stream.laut.fm/albumradiosouvenirs?t302=2026-10-26_16-48-43&uuid=cdfb142d-af4d-2249-71b2-d0cc3238bc06
 #EXTINF:-1,alerta
 http://alerta.stream.laut.fm/alerta
-#EXTINF:-1,Alexfm Radiostation
-http://listen6.myradio24.com:9000/2411
-#EXTINF:-1,Alive 101 Fm Funk Rap Rock And Classic
-https://www.last.fm/
-#EXTINF:-1,All Time Best
-http://all-time-best.stream.laut.fm/all-time-best?pl=m3u&ampt302=2017-10-30_16-08-54&ampuuid=6e8d74c2-809b-47bd-8fb7-fc9ff7cd74d1
 #EXTINF:-1,all time independent classics
 http://all-time-independent-classics.stream.laut.fm/all-time-independent-classics
 #EXTINF:-1,All Time Independent Classics Listen live
@@ -211,17 +145,15 @@ http://alpha.stream.laut.fm/alpha
 https://das-edge12-live365-dal02.cdnstream.com/a87561
 #EXTINF:-1,ALT80
 http://jenny.torontocast.com:8050/stream/1/
-#EXTINF:-1,Alternativa Radiorock
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/ar-alternativa-radiorock-logo.jpg",Alternativa Radiorock
 https://sonic.host-live.com/8406/stream
-#EXTINF:-1,Alternativa Radiorock
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/54477/logo_qnQujkwvTT.png",Alternativa Radiorock
 https://streaming01.shockmedia.com.ar/8188/stream
-#EXTINF:-1,Alternative Radio
-https://listen.radioking.com/radio/182263/stream/224140
 #EXTINF:-1,Alternative Rock - HitsRadio
 https://15693.live.streamtheworld.com/977_ALTERN.mp3
 #EXTINF:-1,Alternative Rock | Best of Rock.FM
 https://radio21.streamabc.net/radio21-alternativerock-mp3-256-9941142?sABC=6nqsp6o9%230%2395q64q64o5955spp88231s902311qo31%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793050297
-#EXTINF:-1,Alternative Rock Radio BOB!
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1005188/logo_5BhvJVEak6.jpg?v=20260529-media-restore",Alternative Rock Radio BOB!
 https://regiocast.streamabc.net/regc-radiobobalternativerock9577444-mp3-192-2041777?sABC=6nqsp9oq%230%2395q64q64o5955spp88231s902311qo31%23zrqvncynlre&aw_0_1st.playerid=mediaplayer&amsparams=playerid:mediaplayer;skey:1793051069
 #EXTINF:-1,Alternative Rock X-Radio
 https://quincy.torontocast.com:2985/stream
@@ -235,18 +167,10 @@ http://alternativewelt.stream.laut.fm/alternativewelt
 http://alternativeworld.stream.laut.fm/alternativeworld?t302=2026-10-26_22-30-47&uuid=1a6e66e7-16c8-23c9-d74e-fafd397d5936
 #EXTINF:-1,altrockmetal radioband
 http://altrockmetal-radioband.stream.laut.fm/altrockmetal-radioband
-#EXTINF:-1,America's Greatest 70s Hits Channel
-http://hydra.cdnstream.com/1823_128
-#EXTINF:-1,Anarchy Factory
+#EXTINF:-1 tvg-logo="",Anarchy Factory
 https://cheetah.streemlion.com:2825/stream
 #EXTINF:-1,AntenaZero
 http://servidor26.brlogic.com:8006/live
-#EXTINF:-1,Antenna Web SLESIA
-https://halo.streamerr.co/listen/italiavera/stream.mp3
-#EXTINF:-1,Antenne Bayern Classic Rock Live
-http://s3-webradio.antenne.de/classic-rock-live
-#EXTINF:-1,Antenne Bayern Classic Rock Live
-http://s5-webradio.antenne.de/classic-rock-live
 #EXTINF:-1,antenne herford
 http://antenne-herford.stream.laut.fm/antenne-herford
 #EXTINF:-1,antenne-herford
@@ -255,21 +179,17 @@ http://antenne-herford.stream.laut.fm/antenne-herford?t302=2026-10-26_22-37-58&u
 http://antifa.stream.laut.fm/antifa
 #EXTINF:-1,Antifa
 https://antifa.stream.laut.fm/antifa?t302=2026-10-26_22-35-00&ref=radiode&uuid=d2536a5d-331f-9137-d844-c9abfc09e72a
-#EXTINF:-1,antifaFM
+#EXTINF:-1 tvg-logo="https://antifafm.com/wp-content/uploads/2026/02/cropped-Gemini_Generated_Image_f9n79af9n79af9n7-1-32x32.png",antifaFM
 https://a12.asurahosting.com/listen/antifafm/radio.mp3
 #EXTINF:-1,arc
 http://arc.stream.laut.fm/arc?t302=2026-10-26_22-38-02&uuid=5bebb382-ffe0-c5db-5034-efd4c67624a3
-#EXTINF:-1,Argebrat Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/26565/logo_6epinZb9oM.png",Argebrat Radio
 https://argebrat.stream.laut.fm/argebrat
-#EXTINF:-1,Arketekxr
-https://listen.adtonos.com/arketekxr-2
-#EXTINF:-1,Array 107
-https://das-edge93-live365-dal05.cdnstream.com/a32108
 #EXTINF:-1,artofmetal
 http://artofmetal.stream.laut.fm/artofmetal
-#EXTINF:-1,Asgard Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/95870/logo_nIbtnSDpuj.png",Asgard Radio
 http://cast6.my-control-panel.com:7882/index.htm
-#EXTINF:-1,Assiniboia&#x27;s Rock Station The Buzz! Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/88745/logo_vOCFwItlIw.png",Assiniboia's Rock Station The Buzz! Radio
 https://26343.live.streamtheworld.com/SAM04AAC135_SC
 #EXTINF:-1,Athens Noise Rocks
 https://radio.athensnoise.rocks/listen/athensnoise.rocks/radio.mp3
@@ -277,7 +197,7 @@ https://radio.athensnoise.rocks/listen/athensnoise.rocks/radio.mp3
 https://arc.stream.laut.fm/arc?t302=2026-10-26_22-34-13&uuid=4d2ad642-5f33-857c-7c56-7c7dc7c317fe
 #EXTINF:-1,Atlantic Radio, Weimar
 https://arc.stream.laut.fm/arc
-#EXTINF:-1,Atomicwave FM
+#EXTINF:-1 tvg-logo="https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png",Atomicwave FM
 https://atomicwavefm.stream.laut.fm/atomicwavefm?ref=web-app&amp;start_time=1739967212325&amp;aw_0_req.userConsentV2=CQNBgcAQNBgcAAKA1ADEBdFsAP_gAEPgAAYgK1tX_G__bWlr8X73aftkeY1P99h77sQxBhbJE-4FzLvW_JwXx2E5NAz6tqIKmRIAu3TBIQNlHJDURVCgaogVrSDMaEyUoTNKJ6BkiFMRI2dYCFxvm4tjeQCY5vr991dx2B-t7dr83dzyy4hHn3a5_2S1WJCdAYetDfv9bROb-9IOd_x8v4v4_F7pE2_eT1l_tWvp7D9-cts_9XW99_fbff9Pn_-uF_-_X_vf_H37v4K0gEmGhUQBlkSEhBoGEECAFQVhARQIAgAASBogIATBgU5AwAXWEiAEAKAAYIAQAAgyABAAAJAAhEAEABQIAAIBAoAAwAIBgIAGBgADABYCAQAAgOgYpgQQCBYAJGZFApgQgAJBAS2VCCQBAgrhCEWeAQAIiYKAAAEAApAAEBYLA4kkBKxIIAuIJoAACABAIIAChFJ2YAggDNlqrwZNoytMCwfMFzymAZAEQRk5JsQgAAAA.YAAAAAAAAAAA&amp;listenerid=5cf16a10306d888ab4ab8634c933fc9f&amp;awparams=companionAds%3Atrue
 #EXTINF:-1,Atomicwave FM
 https://atomicwavefm.stream.laut.fm/atomicwavefm?ref=web-appu0026start_time=1739967212325u0026aw_0_req.userConsentV2=CQNBgcAQNBgcAAKA1ADEBdFsAP_gAEPgAAYgK1tX_G__bWlr8X73aftkeY1P99h77sQxBhbJE-4FzLvW_JwXx2E5NAz6tqIKmRIAu3TBIQNlHJDURVCgaogVrSDMaEyUoTNKJ6BkiFMRI2dYCFxvm4tjeQCY5vr991dx2B-t7dr83dzyy4hHn3a5_2S1WJCdAYetDfv9bROb-9IOd_x8v4v4_F7pE2_eT1l_tWvp7D9-cts_9XW99_fbff9Pn_-uF_-_X_vf_H37v4K0gEmGhUQBlkSEhBoGEECAFQVhARQIAgAASBogIATBgU5AwAXWEiAEAKAAYIAQAAgyABAAAJAAhEAEABQIAAIBAoAAwAIBgIAGBgADABYCAQAAgOgYpgQQCBYAJGZFApgQgAJBAS2VCCQBAgrhCEWeAQAIiYKAAAEAApAAEBYLA4kkBKxIIAuIJoAACABAIIAChFJ2YAggDNlqrwZNoytMCwfMFzymAZAEQRk5JsQgAAAA.YAAAAAAAAAAAu0026listenerid=5cf16a10306d888ab4ab8634c933fc9fu0026awparams=companionAds%3Atrue
@@ -287,26 +207,18 @@ http://atomicwavefm.stream.laut.fm/atomicwavefm
 http://aufden-punk-t.stream.laut.fm/aufden-punk-t
 #EXTINF:-1,Aufden Punk T
 https://aufden-punk-t.stream.laut.fm/aufden-punk-t?t302=2026-10-26_22-35-01&ref=radiode&uuid=330c5a55-338f-32a5-1bfb-12f6721a3c35
-#EXTINF:-1,AZ Punk Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/az-punk-radio-636656-logo.jpg",AZ Punk Radio
 http://das-edge93-live365-dal05.cdnstream.com/a56295
 #EXTINF:-1,Azot Radio Listen live
 https://azotradio1.ice.infomaniak.ch/azotradio1-128.mp3
 #EXTINF:-1,Azul Tricolrock
 https://cast.tricolrock.com:8020/azul
-#EXTINF:-1,Azul Tricolrock Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/72212/logo_fxVBvYXQ81.png",Azul Tricolrock Radio
 https://cast.tricolrock.com/listen/azul_tricolrock/azul
-#EXTINF:-1,B-Don's Radio
-https://www.internet-radio.com:
-#EXTINF:-1,B4B VINTAGE LEGEND RADIO
-https://eu10.fastcast4u.com/b4bdiscofunk
-#EXTINF:-1,BAGeL Radio
+#EXTINF:-1 tvg-logo="http://static1.squarespace.com/static/616462d943ce4468804f598c/t/61a97f9934a2514ca7ac47e1/1638498202631/bagel_logo_sutro_175px.jpg?format=1500w",BAGeL Radio
 http://ais-sa3.cdnstream1.com/2606_128.mp3
 #EXTINF:-1,BAGeL Radio
 https://ais-sa3.cdnstream1.com/2606_128.aac
-#EXTINF:-1,Bama Roots Radio
-http://das-edge13-live365-dal02.cdnstream.com/a29900
-#EXTINF:-1,Bama Roots Radio
-http://das-edge63-live365-dal03.cdnstream.com/a29900
 #EXTINF:-1,Barely Brothers Radio
 http://das-edge93-live365-dal05.cdnstream.com/a58492
 #EXTINF:-1,batroom
@@ -323,9 +235,9 @@ http://beastiebeatz.stream.laut.fm/beastiebeatz
 http://beastybasti.stream.laut.fm/beastybasti
 #EXTINF:-1,Beastybasti
 http://beastybasti.stream.laut.fm/beastybasti?t302=2026-10-26_22-35-30&uuid=3865e506-7326-3c88-092d-755ec7f42e12
-#EXTINF:-1,BeastyBasti Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/26888/logo_vKXB2Cq6y7.png",BeastyBasti Radio
 https://beastybasti.stream.laut.fm/beastybasti?t302=2026-10-26_22-44-13&uuid=c72cf221-3786-cd41-196e-576734098ae2
-#EXTINF:-1,Beat City Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/27714/logo_Yegzq3eRHJ.png",Beat City Radio
 https://beatcityradio.stream.laut.fm/beatcityradio
 #EXTINF:-1,beatboutique
 http://beatboutique.stream.laut.fm/beatboutique
@@ -335,7 +247,7 @@ https://beatdownx.stream.laut.fm/beatdownx
 https://bigrradio.cdnstream1.com/5214_128
 #EXTINF:-1,BeGoodRadio - 80s Punk Rock
 https://bigrradio.cdnstream1.com/5218_128
-#EXTINF:-1,BeGoodRadio - 80s Punk Rock
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/99494/logo_TkGIYaVtvT.png",BeGoodRadio - 80s Punk Rock
 https://ors.cdnstream1.com/5218_128
 #EXTINF:-1,Berliner Rundfunk - Weihnachten mit Simone Listen live
 https://topradio.stream02.radiohost.de/brf-event_mp3-128?agend=true&upd-meta&upd-scheme=https&_art=dD0xNzkzMDUwNzcxJmQ9ZGQ4ZTVmODY3NjJjYTI2YmFkZTg
@@ -345,24 +257,18 @@ https://bigrradio.cdnstream1.com/5162_128
 https://radio21.streamabc.net/radio21-alternativerock-mp3-256-9941142
 #EXTINF:-1,Best Of Rock.FM Alternative Rock
 https://radio21.streamabc.net/radio21-alternativerock-mp3-256-9941142?sABC=6nqsp9qq%230%2395q64q64o5955spp88231s902311qo31%23orfgbsebpx.sz&aw_0_1st.playerid=bestofrock.fm&amsparams=playerid:bestofrock.fm;skey:1793051101
-#EXTINF:-1,Best Of Rock.FM Deutsch Rock
+#EXTINF:-1 tvg-logo="https://www.best-of-rock.fm/img/bor-og.jpg",Best Of Rock.FM Deutsch Rock
 https://radio21.streamabc.net/radio21-deutschrock-mp3-256-7466793?sABC=6nqspn05%230%2395q64q64o5955spp88231s902311qo31%23orfgbsebpx.sz&aw_0_1st.playerid=bestofrock.fm&amsparams=playerid:bestofrock.fm;skey:1793051141
 #EXTINF:-1,BestNetRadio - Alternative Rock
 https://bigrradio.cdnstream1.com/5149_128
 #EXTINF:-1,BFF.fm
 http://ais-sa2.cdnstream1.com/2053_128.mp3
-#EXTINF:-1,Big Barn Radio
-https://s2.radio.co/s04214ea9a/listen
 #EXTINF:-1,Big R Radio - 80s Punk Rock
 http://dj666geordieblackcore.stream.laut.fm/dj666geordieblackcore?t302=2026-01-15_08-22-24u0026uuid=12c9322a-ae28-437a-ada9-20afee93c976
-#EXTINF:-1,Big Sonic Heaven Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/100159/logo_gNDhtNctQQ.png",Big Sonic Heaven Radio
 https://radio.streemlion.com:2400/stream
-#EXTINF:-1,bigGPT
-https://audiotainment-sw.streamabc.net/atsw-biggpt-mp3-128-2526352?sabc=64q1s633%230%230np36r5819069o5qn12q9q7p60q0p746%23fgernzsvaqre&ampaw_0_1st.playerid=streamfinder&ampamsparams=playerid:streamfinderskey:1691481651
 #EXTINF:-1,BigR - Grunge FM
 https://bigrradio.cdnstream1.com/5200_128
-#EXTINF:-1,Birch Street Radio (US)
-https://das-edge93-live365-dal05.cdnstream.com/a97155
 #EXTINF:-1,bixx
 http://bixx.stream.laut.fm/bixx?t302=2026-10-26_22-37-54&uuid=218fdd87-7adb-f9e3-8593-285176e41b0d
 #EXTINF:-1,bizarre radio
@@ -383,13 +289,11 @@ https://black-tapes-on-air.stream.laut.fm/black-tapes-on-air
 https://black-tapes-on-air.stream.laut.fm/black-tapes-on-air?t302=2026-10-26_22-31-33&ref=radiode&uuid=c0f3bca2-d969-a592-6813-19136d3de23c
 #EXTINF:-1,BlackSpot
 https://blackspot.stream.laut.fm/blackspot?t302=2026-10-26_22-31-28&ref=radiode&uuid=7e1970c3-e44d-1742-1756-18fdd147de18
-#EXTINF:-1,Bladerunner Radio
-http://cheetah.streemlion.com:1250/stream
 #EXTINF:-1,Bleak Radio
 https://bleakradio.stream.laut.fm/bleakradio?t302=2026-10-25_17-42-06&uuid=a591ff92-3908-24b6-5e38-f7ece89bc5df
 #EXTINF:-1,bleakradio
 http://bleakradio.stream.laut.fm/bleakradio
-#EXTINF:-1,Blitz.fm
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/781989.jpg",Blitz.fm
 https://blitzfm.stream.laut.fm/blitzfm?t302=2022-10-03_11-46-12&uuid=8815344f-9600-42d1-a896-02840a2b7cfc
 #EXTINF:-1,Blitz.fm
 https://blitzfm.stream.laut.fm/blitzfm?t302=2026-10-26_22-33-50&uuid=b1bd33fc-7774-ddc0-5468-4825344c6b15
@@ -397,12 +301,8 @@ https://blitzfm.stream.laut.fm/blitzfm?t302=2026-10-26_22-33-50&uuid=b1bd33fc-77
 http://blitzfm.stream.laut.fm/blitzfm
 #EXTINF:-1,blossem
 http://blossem.stream.laut.fm/blossem
-#EXTINF:-1,Blown
-http://ais-sa2.cdnstream1.com/1370_128
 #EXTINF:-1,blue vinyl sounds
 http://blue-vinyl-sounds.stream.laut.fm/blue-vinyl-sounds
-#EXTINF:-1,Blues Radio
-http://i4.streams.ovh:8352/stream
 #EXTINF:-1,Bob's SKA Radio
 http://51.255.235.165:5528/stream
 #EXTINF:-1,Bobs Ska Radio
@@ -411,8 +311,6 @@ http://51.255.235.165:5528/stream/stream/1
 https://bodensatzradio.stream.laut.fm/bodensatzradio?uuid=2632f12a-97a1-215a-541c-a78982e33da6&ref=radiode&t302=2026-10-26_22-35-00
 #EXTINF:-1,bodensatzradio
 http://bodensatzradio.stream.laut.fm/bodensatzradio
-#EXTINF:-1,BOLLOCKS Rock &amp Metal Radio
-http://s44.myradiostream.com:6588
 #EXTINF:-1,Bomb Shelter Radio
 https://listen.radioking.com/radio/289705/stream/335896
 #EXTINF:-1,Bone Pool Radio
@@ -421,51 +319,37 @@ https://streamer.radio.co/s49a58b236/low
 http://streamer.radio.co/s49a58b236/listen
 #EXTINF:-1,Boogaloo Radio
 https://streams.radio.co/sb88c742f0/listen
-#EXTINF:-1,Boom Rock
-https://listen-boomradio.sharp-stream.com/65_boom_rock_128_mp3?platform=3pp_agg_04
 #EXTINF:-1,Boot Boy Radio
 http://149.255.60.193:8096/stream
-#EXTINF:-1,BordoFM
-https://listen.radioking.com/radio/18376/stream/238318
 #EXTINF:-1,Born 79 Listen live
 https://born79.stream.laut.fm/born79?t302=2026-10-26_22-34-19&uuid=2878c8d6-fcbf-289c-2c06-c1a310d3f469
-#EXTINF:-1,Born79
+#EXTINF:-1,born79
+https://born79.stream.laut.fm/born79?t302=2026-10-26_22-31-37&ref=radiode&uuid=020d4c88-98e8-6c77-9194-b64a4d12c969
+#EXTINF:-1 tvg-logo="https://assets.laut.fm/edc629c62d93864532f52bf927488acd?t=_640x640",Born79
 http://born79.stream.laut.fm/born79?t302=2026-10-26_22-46-00&uuid=15b0ae9d-a353-5ea4-9d0d-4fd451967728
 #EXTINF:-1,Born79
 https://born79.stream.laut.fm/born79
-#EXTINF:-1,born79
-https://born79.stream.laut.fm/born79?t302=2026-10-26_22-31-37&ref=radiode&uuid=020d4c88-98e8-6c77-9194-b64a4d12c969
-#EXTINF:-1,Boston Rock Radio
-https://das-edge93-live365-dal05.cdnstream.com/a44015
-#EXTINF:-1,Brooklyn College Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/us-brooklyn-college-radio-logo.jpg",Brooklyn College Radio
 http://www.ophanim.net:7010/stream/;
-#EXTINF:-1,Buena Vida
+#EXTINF:-1 tvg-logo="",Buena Vida
 https://s4.radio.co/s69b281ac0/listen
 #EXTINF:-1,BumbleBee Radio
 https://das-edge62-live365-dal03.cdnstream.com/a26354
 #EXTINF:-1,burnyourears
 http://burnyourears.stream.laut.fm/burnyourears?t302=2026-10-26_22-37-51&uuid=ed36475f-e4d3-1bf9-338c-8fb466ee9f2c
-#EXTINF:-1,Calder Valley Radio
+#EXTINF:-1 tvg-logo="https://mmo.aiircdn.com/378/5e6cb2f7a4e2a.png",Calder Valley Radio
 http://ais-sa2.cdnstream1.com/2293_192.mp3?_=276155
-#EXTINF:-1,Canal Sud 92.2
+#EXTINF:-1 tvg-logo="https://www.canalsud.net/squelettes-canalsud/favicon.ico",Canal Sud 92.2
 http://91.224.148.160:8000/canalsud-live
-#EXTINF:-1,Castle Party
-http://radio.alternation.pl:616/stream.mp3
 #EXTINF:-1,Cathedral 13
 http://149.56.157.81:5127/stream/stream/1
-#EXTINF:-1,Catorweb Radio
-https://securestreams.autopo.st:1041/stream
 #EXTINF:-1,celtic rock
 http://celtic-rock.stream.laut.fm/celtic-rock
 #EXTINF:-1,celtic-rock
 https://celtic-rock.stream.laut.fm/celtic-rock?t302=2026-10-26_22-35-13&uuid=ce1cf743-fb23-75fc-50f0-688d512cbac0
-#EXTINF:-1,CGCM Radio
-https://das-edge93-live365-dal05.cdnstream.com/a81635?aw_0_1st.playerid=esPlayer&ampaw_0_1st.skey=1586998993
 #EXTINF:-1,Champaign Urbana Pirate Radio
 http://cupirateradio.listen2myradio.com
-#EXTINF:-1,Cheese Radio
-https://das-edge13-live365-dal02.cdnstream.com/a01482?aw_0_1st.playerid=esPlayer&ampaw_0_1st.skey=1586998993
-#EXTINF:-1,Cherry Red Radio
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/130194.v2.png",Cherry Red Radio
 https://listen.radioking.com/radio/500452/stream/557725
 #EXTINF:-1,cia radio
 http://cia-radio.stream.laut.fm/cia-radio
@@ -479,22 +363,14 @@ http://cia-rock.stream.laut.fm/cia-rock
 https://cia-rock.stream.laut.fm/cia-rock?t302=2026-10-26_22-33-50&uuid=1fb5e52c-626e-9815-bb1b-9506428fc05c
 #EXTINF:-1,cia-radio
 http://papa-mike.stream.laut.fm/papa-mike?t302=2026-10-26_22-37-54&uuid=3e4719d3-0c48-3e47-933c-adaf9b595228
-#EXTINF:-1,Ciudad Rock
-https://lagged.com/en/g/word-solitaire577
 #EXTINF:-1,CJSW
 https://cjsw.leanstream.co/CJSWFM-MP3?args=web_03
-#EXTINF:-1,Classic Alternative.. VillageRadio.Net
+#EXTINF:-1 tvg-logo="https://www.villageradio.net/wp-content/uploads/2017/06/cropped-Logo-red-hi-res-32x32.png",Classic Alternative.. VillageRadio.Net
 https://das-edge93-live365-dal05.cdnstream.com/a73319_2
-#EXTINF:-1,Classic Long Island Radio
-https://das-edge93-live365-dal05.cdnstream.com/a02256
 #EXTINF:-1,Classic Rock Danmark - 192 - Denmark - classic rock - hard rock - progressive rock - punk rock - retro - rock fra dit liv!
 http://contrapunkt.stream.laut.fm/contrapunkt?t302=2026-10-26_22-42-10&uuid=82b633a3-fa03-e8fc-cb74-7da683c7d4dd
-#EXTINF:-1,Classic Rock Radio
-http://feryrock.listen2myradio.com/
-#EXTINF:-1,Classic Rock Radio 92.3
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/88692/logo_muYDZkcKgu.png",Classic Rock Radio 92.3
 https://kathy.torontocast.com:1425/stream
-#EXTINF:-1,Classic Rock Uturn Radio
-http://listen.uturnradio.com/classic_rock_64
 #EXTINF:-1,classicperls
 http://classicperls.stream.laut.fm/classicperls
 #EXTINF:-1,Click Your Radio Metal &ampamp Punk
@@ -503,7 +379,7 @@ https://kathy.torontocast.com:4245/stream
 http://club.stream.laut.fm/club
 #EXTINF:-1,COBrOx.RADiO
 http://cast1.asurahosting.com:8672/cobroxradio
-#EXTINF:-1,COBrOx.RADiO.fm
+#EXTINF:-1 tvg-logo="https://cobrox.radio.fm/apple-touch-icon.png",COBrOx.RADiO.fm
 http://65.108.105.26:8672/cobroxradio
 #EXTINF:-1,Collector RADIO
 http://stream.collectorradio.fr/collector-128.mp3
@@ -515,33 +391,21 @@ https://streams.greenhost.nl:8006/concertzenderlive
 http://core.stream.laut.fm/core
 #EXTINF:-1,coreschuppen
 http://coreschuppen.stream.laut.fm/coreschuppen
-#EXTINF:-1,Country Radio
-https://a5.asurahosting.com:6670/radio.mp3
-#EXTINF:-1,Country Road Radio
-http://hyades.shoutca.st:8960/http:/stream/1
 #EXTINF:-1,crazy-radio
 http://crazy-radio.stream.laut.fm/crazy-radio?t302=2026-10-26_22-37-55&uuid=0a755181-eeb1-6614-06c0-3314eb699b6f
-#EXTINF:-1,CRC Radio - XRN Australia
-https://us01.xrn.com.au/listen/crc/crcsd
-#EXTINF:-1,Crimson FM Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/27502/logo_IBz7kfwprU.png",Crimson FM Radio
 https://crimson-fm.stream.laut.fm/crimson-fm
 #EXTINF:-1,crimson-fm
 https://crimson-fm.stream.laut.fm/crimson-fm?t302=2026-10-26_22-31-49&ref=radiode&uuid=fe5875ba-e824-0d99-d02d-0b8adcca7f2a
 #EXTINF:-1,Crimson-fm
 https://crimson-fm.stream.laut.fm/crimson-fm?t302=2026-10-26_22-35-29&uuid=32d5fe37-dc14-12c1-ae6a-3579fcb8b788
-#EXTINF:-1,Crooner Radio Elvis Presley
-https://croonerradio_elvispresley.ice.infomaniak.ch/croonerradio-elvispresley-midfi.mp3
-#EXTINF:-1,Crucial Velocity Radio
-http://ais-sa2.cdnstream1.com/1369_128
 #EXTINF:-1,crunchy
 https://crunchy.stream.laut.fm/crunchy?t302=2026-10-26_22-31-25&ref=radiode&uuid=b93a8a39-863c-4464-ff22-7d4ebe8db68c
-#EXTINF:-1,Cuterdio 3
+#EXTINF:-1 tvg-logo="https://www.rockantenne.de/media/cache/3/version/15209/homepage-screenshot1992x1220-v1.jpg/59e3e064f7292252.jpg",Cuterdio 3
 https://s2-webradio.rockantenne.de/alternative/stream/mp3
 #EXTINF:-1,Cyberpunk - 320 - The Russian Federation -
 http://79.120.12.130:8000/cyberpunk
-#EXTINF:-1,D-ROCK RADIO
-https://das-edge93-live365-dal05.cdnstream.com/a07118
-#EXTINF:-1,D-Rockz Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/28884/logo_CNpexd24em.png",D-Rockz Radio
 https://server3.streamserver-unlimited.de:10289/stream
 #EXTINF:-1,Daffy Web Radio (DWR)
 http://daffywebradio.stream.laut.fm/daffywebradio?t302=2026-10-26_22-35-19&uuid=49a07eae-3f82-b2f5-687f-976b1100d076
@@ -557,7 +421,7 @@ https://das-edge62-live365-dal03.cdnstream.com/a90195
 https://darkrose-radio.stream.laut.fm/darkrose-radio?t302=2018-01-04_09-58-13&uuid=371e47c1-961a-4a23-865e-c0a6d8125b21
 #EXTINF:-1,Dark Star Radio
 https://s4.radio.co/s21ae5f2ee/listen
-#EXTINF:-1,Dark Wave Radio
+#EXTINF:-1 tvg-logo="http://cdn-profiles.tunein.com/s336064/images/logoq.png?t=1",Dark Wave Radio
 https://a9.asurahosting.com/listen/dark_wave_radio/radio.mp3
 #EXTINF:-1,Dark Wave Radomir
 https://dwrstream.eu/
@@ -579,24 +443,20 @@ http://darkzeroradio.stream.laut.fm/darkzeroradio?t302=2018-04-03_09-50-55&ampuu
 https://0nlineradio.stream39.radiohost.de/0r-trending-charts?ref=tiny&path=addrad.io%2F4WRLq2&upd-meta&upd-scheme=https&_art=dD0xNzkzMDUwNTkxJmQ9NzFmM2E0Yjg2YjUwZjYwZTc2N2Y
 #EXTINF:-1,DASDING Rap, sonst nichts
 https://f121.rndfnk.com/ard/swr/swr/raka11/aac/96/stream.aac?aggregator=radio-de&cid=01FCZAS5YAB3TD0SC6GNW8YB7V&sid=3LFXD13o3HGMX45SOo4BYFvWgtM&token=-TpHw6ckU3FZ93fA6B7rdD2WyBBRaDr5opQqZqpGvVU&tvf=8WyUzLlF4hhmMTIxLnJuZGZuay5jb20
-#EXTINF:-1,Deal Radio
-http://s2.radio.co/sa44aa697f/listen
 #EXTINF:-1,delta radio
 https://deltaradio.streamabc.net/regc-deltaliveshsued-mp3-128-7035018?sABC=6nqsp828%230%2395q64q64o5955spp88231s902311qo31%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793050664
 #EXTINF:-1,delta radio
 https://deltaradio.streamabc.net/regc-deltaliveshsued-mp3-192-5217032?sABC=6nqsp6np%230%2395q64q64o5955spp88231s902311qo31%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793050284
 #EXTINF:-1,delta radio ALTERNATIVE
 https://regiocast.streamabc.net/regc-deltaalternative-mp3-128-3218559?sABC=6nqsp6no%230%2395q64q64o5955spp88231s902311qo31%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793050283
-#EXTINF:-1,delta radio ALTERNATIVE
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/delta-radio-alternative-579700-logo.jpg",delta radio ALTERNATIVE
 https://regiocast.streamabc.net/regc-deltaalternative-mp3-128-3218559?sABC=6nqsp9pr%230%2395q64q64o5955spp88231s902311qo31%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793051086
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/31786/logo_h48k7F9LvR.png",delta radio Hard Rock & Heavy Metal
+https://deltaradio.streamabc.net/regc-deltahardheavy-mp3-128-4714362?sABC=6nqsp9nr%230%2395q64q64o5955spp88231s902311qo31%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793051054
 #EXTINF:-1,delta radio Hard Rock & Heavy Metal (Föhnfrisur)
 https://deltaradio.streamabc.net/regc-deltahardheavy-mp3-128-4714362?sABC=6nqsp6o0%230%2395q64q64o5955spp88231s902311qo31%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793050288
-#EXTINF:-1,delta radio Hard Rock &amp; Heavy Metal
-https://deltaradio.streamabc.net/regc-deltahardheavy-mp3-128-4714362?sABC=6nqsp9nr%230%2395q64q64o5955spp88231s902311qo31%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793051054
 #EXTINF:-1,delta radio Hard Rock &ampamp Heavy Metal
 https://deltaradio.streamabc.net/regc-deltahardheavy-mp3-128-4714362?sABC=6nqsp72n%230%2395q64q64o5955spp88231s902311qo31%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793050410
-#EXTINF:-1,detektor.fm MUSIK
-https://detektorfm.streamabc.net/detek-detektorfmmusik-mp3-256-8113080?sabc=63o8238r%230%230np36r5819069o5qn12q9q7p60q0p746%23fgernzsvaqre&ampaw_0_1st.playerid=streamfinder&ampamsparams=playerid:streamfinderskey:1673012110
 #EXTINF:-1,deutschpunk
 http://deutschpunk.stream.laut.fm/deutschpunk
 #EXTINF:-1,Deutschpunk
@@ -611,7 +471,7 @@ https://deutschrock-station.stream.laut.fm/deutschrock-station?t302=2026-10-26_2
 http://diabolicmetalbox.stream.laut.fm/diabolicmetalbox
 #EXTINF:-1,die frau in der musik
 http://die-frau-in-der-musik.stream.laut.fm/die-frau-in-der-musik
-#EXTINF:-1,Die Wilde Mischung Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/26579/logo_c0cVde8zjq.png",Die Wilde Mischung Radio
 https://diewildemischung.stream.laut.fm/diewildemischung?t302=2026-10-26_22-44-22&uuid=1bac20be-90a9-5fb3-20a7-94d3a5176a5e
 #EXTINF:-1,diewildemischung
 http://diewildemischung.stream.laut.fm/diewildemischung
@@ -629,8 +489,6 @@ https://radio.streemlion.com:4345/stream
 http://dj666geordieblackcore.stream.laut.fm/dj666geordieblackcore?t302=2026-10-26_22-30-48&uuid=87b2abe5-3075-3986-8a74-542939ac4240
 #EXTINF:-1,dj666geordieblackcore
 http://dj666geordieblackcore.stream.laut.fm/dj666geordieblackcore
-#EXTINF:-1,Dragon's Den Radio
-https://usa10.fastcast4u.com/dragons
 #EXTINF:-1,Dravens Radio from the Crypt
 https://dravenstales.stream.laut.fm/dravenstales
 #EXTINF:-1,DrGnu - 20th Century Rock
@@ -655,87 +513,75 @@ https://fluxfm.streamabc.net/flx-event04-mp3-320-5268754?sABC=6202r047%230%23sor
 http://drr.stream.laut.fm/drr
 #EXTINF:-1,Ear Candle Radio
 https://das-edge93-live365-dal05.cdnstream.com/a41919
-#EXTINF:-1,Ecbsend Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/26830/logo_uzOV25yN2a.png",Ecbsend Radio
 https://ecbsend.stream.laut.fm/ecbsend
-#EXTINF:-1,EchoBeat FM
+#EXTINF:-1 tvg-logo="",EchoBeat FM
 https://as100.globalhost1.com/8004/stream
 #EXTINF:-1,egoFM Riff [LQ]
 https://cast.egofm.de/egoriff.aac?ar-distributor=ffa0u0026aw_0_req.gdpr=true
-#EXTINF:-1,EHB Rock - A Rádio Rock
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/64649/logo_mzxfn7ghJU.png",EHB Rock - A Rádio Rock
 https://8245.brasilstream.com.br/stream
-#EXTINF:-1,EHB Rock - A Rádio Rock RJ
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/63410/logo_n7vbgstXCD.png",EHB Rock - A Rádio Rock RJ
 https://8249.brasilstream.com.br/stream
 #EXTINF:-1,eigengrau
 http://eigengrau.stream.laut.fm/eigengrau
 #EXTINF:-1,El Astronauta del Rock
 https://radios.solumedia.com/6556/stream
-#EXTINF:-1,El Dude Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/27838/logo_SHop1ghz5V.png",El Dude Radio
 https://elduderadio.stream.laut.fm/elduderadio
-#EXTINF:-1,El Fin del Silencio
+#EXTINF:-1 tvg-logo="https://public-rf-upload.minhawebradio.net/245892/fbplayer/4a37f80861ff2a8a9efe944c83a928db.png",El Fin del Silencio
 https://servidor24-1.brlogic.com:7302/live
 #EXTINF:-1,El Rocanrosaurio
 https://rocanrosaurio-mayeutica.radioca.st/stream.nsv
-#EXTINF:-1,El Rocanrosaurio Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/90416/logo_TGvJoMcWC0.png",El Rocanrosaurio Radio
 https://rocanrosaurio-mayeutica.radioca.st/stream
-#EXTINF:-1,elduderadio
+#EXTINF:-1 tvg-logo="https://assets.laut.fm/797098e9a8d9a6ae67249f1e68121290?t=_640x640",elduderadio
 http://elduderadio.stream.laut.fm/elduderadio?t302=2026-10-26_22-45-50&uuid=707cf655-7308-95d5-700a-b8046b12799e
-#EXTINF:-1,ElectroMagnetic Radio
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/98776/logo_C4FlisYiO4.jpg?v=20260529-media-restore",ElectroMagnetic Radio
 https://electromagnetic-radio.radiocult.fm/stream
 #EXTINF:-1,emergenza
 http://emergenza.stream.laut.fm/emergenza
-#EXTINF:-1,EMO - Радио Maximum
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/103183/logo_XXrk9v1t2b.png",EMO - Радио Maximum
 https://maximum-dark.hostingradio.ru/maxdark96.aacp
 #EXTINF:-1,Emo Radio
 https://n3fb-e2.revma.ihrhls.com/zc9380/63_zun0p3v3w43c02/playlist.m3u8?streamid=9380u0026zip=u0026clientType=webu0026host=webapp.USu0026modTime=1769985886674u0026profileid=11932796403u0026terminalid=159u0026territory=USu0026us_privacy=1-N-u0026callLetters=FEEL-FLu0026devicename=web-desktopu0026stationid=9380u0026dist=iheartu0026subscription_type=free
-#EXTINF:-1,Emocore
+#EXTINF:-1 tvg-logo="",Emocore
 https://emocore.stream.laut.fm/emocore?ref=radiode&amp;t302=2021-07-31_22-18-20&amp;uuid=9eeacdd0-1f90-4987-a064-69fca03ded3c
-#EXTINF:-1,Énergie
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/73351.v7.png",Énergie
 https://14843.live.streamtheworld.com/CKMFFMAAC.aac
 #EXTINF:-1,Énergie radio
 https://27053.live.streamtheworld.com/CKMFFMAAC.aac?dist=onlineradiobox
-#EXTINF:-1,Energy2000
-http://energy2000.radioparty.pl:8005/
-#EXTINF:-1,English Pound Radio
-https://a2.asurahosting.com:7310/radio.mp3
 #EXTINF:-1,Enter The Shadows Radio
 https://radio.stmsrv.com:8266/
-#EXTINF:-1,Epic Rock Radio
-https://securestreams6.autopo.st:2222/stream
-#EXTINF:-1,ESKA2 Polski Rock
-https://ic2.smcdn.pl/6090-1.aac
-#EXTINF:-1,ESKA2 Warszawa
-https://ic1.smcdn.pl/1380-2.aac
 #EXTINF:-1,Esoterica Radio S2
 https://esoterica.servemp3.com:444/listen/darkbasshouse_cyberpunk_hybridtrap/radio.mp3
 #EXTINF:-1,ESRadioPT
 http://r24.zibiz.net:8000/stream/4/
 #EXTINF:-1,ESRadioPT
 http://r24.zibiz.net:8000/stream4/
-#EXTINF:-1,ESRadioPT
-http://www.esradio.pt:8000/stream4/
 #EXTINF:-1,Ethereal Eighties
 https://s2.radio.co/sbce6607ba/listen
 #EXTINF:-1,evil rock
 http://evil-rock.stream.laut.fm/evil-rock
 #EXTINF:-1,exaktneutral
 https://exaktneutral.stream.laut.fm/exaktneutral?t302=2026-10-26_22-31-31&ref=radiode&uuid=c21fb8e0-f8b7-75b6-027e-3c07aa04060b
-#EXTINF:-1,Exclusively - Patti Smith
+#EXTINF:-1 tvg-logo="https://you.radio/favicon.ico",Exclusively - Patti Smith
 https://nl4.mystreaming.net/er/pattismith/icecast.audio
-#EXTINF:-1,Exclusively Big Country
+#EXTINF:-1 tvg-logo="https://you.radio/favicon.ico",Exclusively Big Country
 https://2.mystreaming.net/er/bigcountry/icecast.audio
-#EXTINF:-1,Exclusively Billy Idol
+#EXTINF:-1 tvg-logo="https://you.radio/favicon.ico",Exclusively Billy Idol
 http://2.mystreaming.net/er/billyidol/icecast.audio
 #EXTINF:-1,Exclusively Billy Idol
 https://streaming.exclusive.radio/er/billyidol/icecast.audio
 #EXTINF:-1,Exclusively Billy Idol - 0 - The United Arab Emirates - dance punk - glam rock - hard rock - punk rock
 https://www.surfmusik.de/fehlerseite.html
-#EXTINF:-1,Exclusively Blondie
+#EXTINF:-1 tvg-logo="https://you.radio/favicon.ico",Exclusively Blondie
 https://nl4.mystreaming.net/er/blondie/icecast.audio
-#EXTINF:-1,Exclusively Green Day
+#EXTINF:-1 tvg-logo="https://you.radio/favicon.ico",Exclusively Green Day
 https://nl4.mystreaming.net/er/greenday/icecast.audio
 #EXTINF:-1,Exclusively Green Day Listen live
 https://streaming.exclusive.radio/er/greenday/icecast.audio
-#EXTINF:-1,Exclusively Joan Jett
+#EXTINF:-1 tvg-logo="https://you.radio/favicon.ico",Exclusively Joan Jett
 https://2.mystreaming.net/er/joanjett/icecast.audio
 #EXTINF:-1,Exclusively Ramones
 https://streaming.exclusive.radio/er/ramones/icecast.audio
@@ -753,28 +599,26 @@ https://nl4.mystreaming.net/er/talkingheads/icecast.audio
 https://streaming.exclusive.radio/er/talkingheads/icecast.audio
 #EXTINF:-1,Exclusively The B-52's
 https://streaming.exclusive.radio/er/theb52s/icecast.audio
-#EXTINF:-1,Exclusively The Clash
+#EXTINF:-1 tvg-logo="https://you.radio/favicon.ico",Exclusively The Clash
 https://nl4.mystreaming.net/er/theclash/icecast.audio
 #EXTINF:-1,Exclusively The Cure
 https://nl4.mystreaming.net/er/thecure/icecast.audio
 #EXTINF:-1,Exclusively The Cure
 https://streaming.exclusive.radio/er/thecure/icecast.audio
-#EXTINF:-1,Exclusively The Stranglers
+#EXTINF:-1 tvg-logo="https://you.radio/favicon.ico",Exclusively The Stranglers
 https://2.mystreaming.net/er/thestranglers/icecast.audio
 #EXTINF:-1,Exclusively The Stranglers
 https://streaming.exclusive.radio/er/thestranglers/icecast.audio
 #EXTINF:-1,Express 106.6FM
 http://198.7.59.28:34235/stream
-#EXTINF:-1,Fallout
-http://fallout.stream.laut.fm/fallout?t302=2026-10-25_17-41-55&uuid=88281a5e-f61f-70e5-930e-63cdd84f3bb4
 #EXTINF:-1,fallout
 http://fallout.stream.laut.fm/fallout?t302=2026-10-26_22-37-47&uuid=172c49a4-d9a4-1e34-3766-86c6982667bc
+#EXTINF:-1,Fallout
+http://fallout.stream.laut.fm/fallout?t302=2026-10-25_17-41-55&uuid=88281a5e-f61f-70e5-930e-63cdd84f3bb4
 #EXTINF:-1,Fallout Radio
 https://fallout.stream.laut.fm/fallout?t302=2026-10-26_22-33-19&uuid=39da030c-b9a7-1ca9-c9e9-0c06f91c8136
 #EXTINF:-1,Familie-Bass-Radio Listen live
 https://familie-bass-radio.stream.laut.fm/familie-bass-radio?t302=2026-10-26_22-34-23&uuid=5f5f72ac-a61a-c243-fd59-7551be2637d1
-#EXTINF:-1,Fantay Radio Dance Techno Pop R B Rap Garage Dubstep Rock House
-http://fantasypromsradio.listen2myradio.com
 #EXTINF:-1,farsideradio
 http://farsideradio.stream.laut.fm/farsideradio
 #EXTINF:-1,father and son
@@ -789,12 +633,8 @@ https://audiotainment-sw.streamabc.net/atsw-festivalradio-mp3-128-3857135?sABC=6
 http://festivalisten.stream.laut.fm/festivalisten
 #EXTINF:-1,FFN rockt!
 https://ffn.stream41.radiohost.de/ffn-rockt_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzkzMDUwOTg1JmQ9YWNiZjAxNzRkMzkxNTA4NjZhOTI
-#EXTINF:-1,FINN Radio One
-http://finnradioone.stream.laut.fm/finnradioone?t302=2021-02-17_03-29-31&ampuuid=553b90fa-741a-41a5-9cde-f268dec1c8c6
 #EXTINF:-1,FirstRadio
 http://mirror.secondradio.de:7070/dab-sr?ref=emil.marche@rundfunkkombinat.de
-#EXTINF:-1,Flash FM, Kraków
-http://91.201.235.225:8017/stream/
 #EXTINF:-1,Flashback Alternatives radio
 https://puma.streemlion.com:1225/stream
 #EXTINF:-1,Flashmusic FM Listen live
@@ -807,17 +647,17 @@ http://flo210500-radio.stream.laut.fm/flo210500-radio
 http://floffimedia.stream.laut.fm/floffimedia
 #EXTINF:-1,Floffimedia
 https://floffimedia.stream.laut.fm/floffimedia?t302=2026-10-26_22-35-32&uuid=9525699f-ec61-8cf9-e934-a4e994e5ccf6
-#EXTINF:-1,Flux - 90s Channel
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",Flux - 90s Channel
 https://fluxfm.streamabc.net/flx-90er-mp3-320-4655036?sABC=6nqsp9sn%230%2395q64q64o5955spp88231s902311qo31%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1793051130
-#EXTINF:-1,Flux FM
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",Flux FM
 https://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-128-5859035?sABC=69n71170%230%23759014699s404754o2p8p1q4q62r578p%23nhqvb&amp;aw_0_1st.playerid=audio&amp;amsparams=playerid:audio;skey:1772556656
-#EXTINF:-1,Flux FM 90er
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",Flux FM 90er
 https://51-210-189-143-c12fb8.sfn.edge-ovh-gra5.streams.radiosphere.io/557b7263-9216-46b5-a813-a156ffbc9acb/channels/7ee29cf1-7561-4ba6-9c9b-cc4faebbaf28/stream.mp3?source=channels.fluxfm.de
-#EXTINF:-1,Flux Hard Rock FM
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",Flux Hard Rock FM
 https://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-320-3394445?sABC=6nqspn0q%230%2395q64q64o5955spp88231s902311qo31%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1793051149
-#EXTINF:-1,Flux Pop Radio
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",Flux Pop Radio
 https://fluxfm.streamabc.net/flx-fluxpopradio-mp3-320-7349515?sABC=6nqspn10%230%2395q64q64o5955spp88231s902311qo31%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1793051152
-#EXTINF:-1,Flux Radio Alternative
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",Flux Radio Alternative
 https://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-320-3394445?sABC=6nqsp9s8%231%23uggcf:%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1793051128
 #EXTINF:-1,FluxFM
 https://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-128-5859035
@@ -825,63 +665,63 @@ https://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-128-5859035
 http://fluxfm.streamabc.net/flx-80er-mp3-320-9596107?sABC=6nqsp79o%230%233rp43s75p1s490q958qn160sqrrr8p73%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1793050523
 #EXTINF:-1,FluxFM - 90s Radio
 http://fluxfm.streamabc.net/flx-90er-mp3-128-2144127?sABC=6nqsp79o%230%233rp43s75p1s490q958qn160sqrrr8p73%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1793050523
-#EXTINF:-1,FluxFM - Berlin Beach House Radio
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - Berlin Beach House Radio
 http://fluxfm.streamabc.net/flx-berlinbeachhouse-mp3-128-8501254?sABC=6968n3p1%230%23r30o443r1929r059s085628511796n57%23nhqvb&amp;aw_0_1st.playerid=audio&amp;amsparams=playerid:audio;skey:1768465345
-#EXTINF:-1,FluxFM - ChillHop
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - ChillHop
 http://fluxfm.streamabc.net/flx-chillhop-mp3-320-1595440?sABC=6nqspn33%230%233rp43s75p1s490q958qn160sqrrr8p73%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1793051187
-#EXTINF:-1,FluxFM - DubRadio
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - DubRadio
 http://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-320-3394445?sABC=6nqsp9sn%230%233rp43s75p1s490q958qn160sqrrr8p73%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1793051130
-#EXTINF:-1,FluxFM - Eclectic Electric
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - Eclectic Electric
 http://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-320-3394445?sABC=6nqspn0o%231%23cynl.z3%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1793051147
-#EXTINF:-1,FluxFM - ElektroFlux
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - ElektroFlux
 http://fluxfm.streamabc.net/flx-elektroflux-mp3-128-4689447?sABC=6968658q%230%23r30o443r1929r059s085628511796n57%23nhqvb&amp;aw_0_1st.playerid=audio&amp;amsparams=playerid:audio;skey:1768449421
-#EXTINF:-1,FluxFM - Ferienprogramm
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - Ferienprogramm
 http://fluxfm.streamabc.net/flx-event04-mp3-128-3812334?sABC=6nqspn14%231%23cynl.z3%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1793051156
-#EXTINF:-1,FluxFM - FluxForward
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - FluxForward
 http://fluxfm.streamabc.net/flx-fluxfmberlin-aacplus-64-6698635?sABC=6968866s%230%23r30o443r1929r059s085628511796n57%23nhqvb&amp;aw_0_1st.playerid=audio&amp;amsparams=playerid:audio;skey:1768457839
-#EXTINF:-1,FluxFM - FluxKompensator
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - FluxKompensator
 http://fluxfm.streamabc.net/flx-fluxkompensator-mp3-128-2993622?sABC=6968n3qr%230%23r30o443r1929r059s085628511796n57%23nhqvb&amp;aw_0_1st.playerid=audio&amp;amsparams=playerid:audio;skey:1768465374
-#EXTINF:-1,FluxFM - Hippie Trippy Garden Pretty
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - Hippie Trippy Garden Pretty
 http://fluxfm.streamabc.net/flx-event02-mp3-320-7134332?sABC=69688470%230%23r30o443r1929r059s085628511796n57%23enqvbqr&amp;aw_0_1st.playerid=radiode&amp;amsparams=playerid:radiode;skey:1768457328
-#EXTINF:-1,FluxFM - JägerMusic Radio
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - JägerMusic Radio
 http://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-128-5859035?sABC=6nqspn0o%230%233rp43s75p1s490q958qn160sqrrr8p73%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1793051147
-#EXTINF:-1,FluxFM - John Reed Radio
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - John Reed Radio
 http://fluxfm.streamabc.net/flx-johnreedradio-aacplus-64-5245546?sABC=696856pr%230%23r30o443r1929r059s085628511796n57%23nhqvb&amp;aw_0_1st.playerid=audio&amp;amsparams=playerid:audio;skey:1768445646
-#EXTINF:-1,FluxFM - Kool Kids
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - Kool Kids
 http://fluxfm.streamabc.net/flx-fluxfmberlin-aacplus-64-6698635?sABC=6968720s%230%23r30o443r1929r059s085628511796n57%23fgernzf.syhksz.qr&amp;aw_0_1st.playerid=streams.fluxfm.de&amp;amsparams=playerid:streams.fluxfm.de;skey:1768452623
-#EXTINF:-1,FluxFM - Moby’s Vegan Radio
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - Moby’s Vegan Radio
 http://fluxfm.streamabc.net/flx-event01-mp3-320-4988078?sABC=69688831%230%23r30o443r1929r059s085628511796n57%23nhqvb&amp;aw_0_1st.playerid=audio&amp;amsparams=playerid:audio;skey:1768458289
-#EXTINF:-1,FluxFM - neoFM
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - neoFM
 http://fluxfm.streamabc.net/flx-neofm-mp3-128-5182467?sABC=696861n6%230%23r30o443r1929r059s085628511796n57%23enqvbqr&amp;aw_0_1st.playerid=radiode&amp;amsparams=playerid:radiode;skey:1768448422
-#EXTINF:-1,FluxFM - New Yorker Instore Radio Germany
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - New Yorker Instore Radio Germany
 http://dressfm.streamabc.net/flx-dressfmgermany-aacplus-64-5717489?sABC=6nqspn07%230%233rp43s75p1s490q958qn160sqrrr8p73%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1793051143
-#EXTINF:-1,FluxFM - New Yorker Instore Radio Global
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - New Yorker Instore Radio Global
 http://dressfm.streamabc.net/flx-dressfmglobal-mp3-320-7031713?sABC=6nqspn0p%230%233rp43s75p1s490q958qn160sqrrr8p73%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1793051148
-#EXTINF:-1,FluxFM - Ohrspiel
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - Ohrspiel
 http://fluxfm.streamabc.net/flx-fluxfmberlin-aacplus-64-6698635?sABC=6nqspn07%230%233rp43s75p1s490q958qn160sqrrr8p73%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1793051143
-#EXTINF:-1,FluxFM - Passport Approved
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - Passport Approved
 http://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-320-3394445?sABC=6nqspn0p%230%233rp43s75p1s490q958qn160sqrrr8p73%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1793051148
-#EXTINF:-1,FluxFM - Pop Radio
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - Pop Radio
 http://fluxfm.streamabc.net/flx-fluxpopradio-aacplus-64-5390151?sABC=6nqspn0q%230%233rp43s75p1s490q958qn160sqrrr8p73%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1793051149
-#EXTINF:-1,FluxFM - SantaFlux
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - SantaFlux
 https://fluxfm.streamabc.net/flx-event04-mp3-128-3812334?sABC=6nqsp9sn%230%2395q64q64o5955spp88231s902311qo31%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1793051130
-#EXTINF:-1,FluxFM - Sound Of Berlin
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - Sound Of Berlin
 http://fluxfm.streamabc.net/flx-soundofberlin-aacplus-64-9264376?sABC=6nqsp9ss%230%233rp43s75p1s490q958qn160sqrrr8p73%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793051135
-#EXTINF:-1,FluxFM - Studio 56
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - Studio 56
 http://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-320-3394445?sABC=69689550%230%23r30o443r1929r059s085628511796n57%23nhqvb&amp;aw_0_1st.playerid=audio&amp;amsparams=playerid:audio;skey:1768461648
 #EXTINF:-1,FluxFM - Top of the 70s
 http://fluxfm.streamabc.net/flx-70er-mp3-320-4383769?sABC=6nqsp79o%230%233rp43s75p1s490q958qn160sqrrr8p73%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1793050523
-#EXTINF:-1,FluxFM - XJAZZ
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM - XJAZZ
 http://fluxfm.streamabc.net/flx-xjazz-mp3-128-9269412?sABC=6968826s%230%23r30o443r1929r059s085628511796n57%23nhqvb&amp;aw_0_1st.playerid=audio&amp;amsparams=playerid:audio;skey:1768456815
 #EXTINF:-1,FluxFM – Metal FM
 https://fluxfm.streamabc.net/flx-metalfm-mp3-128-3137496
-#EXTINF:-1,FluxFm B-Funk
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFm B-Funk
 https://fluxfm.streamabc.net/flx-event01-mp3-128-7821535?sABC=6nqspn0o%230%2395q64q64o5955spp88231s902311qo31%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1793051147
-#EXTINF:-1,FluxFM Finest
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxFM Finest
 https://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-320-3394445?sABC=6nqspn12%230%2395q64q64o5955spp88231s902311qo31%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1793051154
 #EXTINF:-1,FluxFM Kompensator
 https://fluxfm.streamabc.net/flx-fluxkompensator-mp3-128-2993622
-#EXTINF:-1,FluxKompensator
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",FluxKompensator
 http://fluxfm.streamabc.net/flx-fluxkompensator-mp3-128-2993622?sABC=6nqspn08%230%233rp43s75p1s490q958qn160sqrrr8p73%23syhksz.qr_jrocynlre&aw_0_1st.playerid=fluxfm.de_webplayer&amsparams=playerid:fluxfm.de_webplayer;skey:1793051144
 #EXTINF:-1,FluxKompensator
 https://fluxfm.streamabc.net/flx-fluxkompensator-mp3-128-2993622?sABC=6nqsp6nq%230%2395q64q64o5955spp88231s902311qo31%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793050285
@@ -897,21 +737,15 @@ https://fortschritt.stream.laut.fm/fortschritt?t302=2026-10-26_22-36-05&uuid=b9d
 https://fuenfsterne.stream.laut.fm/fuenf_sterne
 #EXTINF:-1,folk on 45
 http://folk-on-45.stream.laut.fm/folk-on-45
-#EXTINF:-1,Fort Dodge Radio
-http://das-edge93-live365-dal05.cdnstream.com/a25613
-#EXTINF:-1,Fortschritt
-https://fortschritt.stream.laut.fm/fortschritt
 #EXTINF:-1,fortschritt
 https://fortschritt.stream.laut.fm/fortschritt?t302=2026-10-26_22-31-45&ref=radiode&uuid=39b12da0-0aa2-4c40-cb12-83864bf11bbe
+#EXTINF:-1,Fortschritt
+https://fortschritt.stream.laut.fm/fortschritt
 #EXTINF:-1,fosterchild
 http://fosterchild.stream.laut.fm/fosterchild?t302=2026-10-26_22-38-02&uuid=e16d9e68-efd1-99d9-c685-a29e884fcd3b
 #EXTINF:-1,Fosterchild
 https://fosterchild.stream.laut.fm/fosterchild
-#EXTINF:-1,FRC Fofinho Rock Club Web Radio
-https://foreverinrock.radioca.st/stream
-#EXTINF:-1,Freakquency
-http://freakquency.stream.laut.fm/freakquency?t302=2018-07-21_19-57-21&ampuuid=39053ffb-c802-465c-86d9-7bc4f1c45f95
-#EXTINF:-1,Frecuencia City
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/55055/logo_9Zw0hxKaIB.jpg?v=20260529-media-restore",Frecuencia City
 https://server4.hostradios.com/8796/stream
 #EXTINF:-1,Free FM 80s
 https://freefm80.radioca.st/stream?sid=1
@@ -919,23 +753,17 @@ https://freefm80.radioca.st/stream?sid=1
 https://xxdelgado.radioca.st/stream
 #EXTINF:-1,Free FM Gaita Venezuela
 https://gaita.radioca.st/stream
-#EXTINF:-1,Free Fm rock
-http://tachyon.shoutca.st:8298/http:
 #EXTINF:-1,Free FM Rock
 https://freefmrock.radioca.st/stream
 #EXTINF:-1,Free FM World
 https://rocafmadrid.radioca.st/stream
-#EXTINF:-1,Freedom Rock Radio
-http://173.208.177.90:9322
 #EXTINF:-1,freetapes
 http://freetapes.stream.laut.fm/freetapes
 #EXTINF:-1,Friends Forever Internet Radio
 https://s5.radio.co/s6140c7241/listen.m3u
 #EXTINF:-1,Friends of 'CSB (Tuner feed of 89.3 FM)
 https://s20.myradiostream.com:18792/listen.mp3
-#EXTINF:-1,Friesenradio
-http://friesenradio.stream.laut.fm/friesenradio?t302=2020-07-08_12-03-21&ampuuid=f71d6bb2-ec48-4974-8ee6-54d1847d88f8
-#EXTINF:-1,Fritten Frequenz Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/27553/logo_1aQI10qIAG.png",Fritten Frequenz Radio
 https://frittenfrequenz.stream.laut.fm/frittenfrequenz
 #EXTINF:-1,FrogRadio Radio Station
 https://frogradio.net/listen.pls
@@ -949,19 +777,17 @@ http://froq.stream.laut.fm/froq
 https://froq.stream.laut.fm/froq?t302=2026-10-26_22-34-13&uuid=898e229e-df95-84d0-2c73-15c7f4c19cc1
 #EXTINF:-1,Fruehling Radio
 https://fruehling.stream.laut.fm/fruehling
-#EXTINF:-1,Fuego Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/27635/logo_KRaTvD9rJ8.png",Fuego Radio
 https://fuego.stream.laut.fm/fuego
 #EXTINF:-1,fuenf_sterne
 https://fuenfsterne.stream.laut.fm/fuenf_sterne?t302=2026-10-26_22-31-38&ref=radiode&uuid=ba610ddb-9d90-00c4-b953-1a821dfc1c7a
 #EXTINF:-1,Full Crossover
 https://fullcrossover.stream.laut.fm/full_crossover
-#EXTINF:-1,Further Rock Radio
-https://das-edge93-live365-dal05.cdnstream.com/a81821
 #EXTINF:-1,future fm
 http://future-fm.stream.laut.fm/future-fm
 #EXTINF:-1,Future-fm
 https://future-fm.stream.laut.fm/future-fm?t302=2026-10-26_22-36-06&uuid=271fc954-e3ae-f96b-7aaf-f0b732331854
-#EXTINF:-1,FWR.radio
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/131846.v3.png",FWR.radio
 https://servidor21-3.brlogic.com:9690/live
 #EXTINF:-1,Galaxie NewWave
 https://eu1.rkb.live/ouhgmeapu6pb
@@ -969,9 +795,7 @@ https://eu1.rkb.live/ouhgmeapu6pb
 https://eu1.rkb.live/ou6jp7xp336f
 #EXTINF:-1,Galaxypunk
 http://galaxypunk.stream.laut.fm/galaxypunk?t302=2026-10-26_22-35-58&uuid=7f2aa736-425f-98ab-4f2e-1456f1b6586b
-#EXTINF:-1,Gdynia Radio
-http://51.255.8.139:8064/
-#EXTINF:-1,Gem New Wave Radio
+#EXTINF:-1 tvg-logo="https://primary.jwwb.nl/public/j/k/s/temp-mthhdfwekdnuypcaudmo/2865-high.png",Gem New Wave Radio
 https://gemradionw.radioca.st/;stream.nsv
 #EXTINF:-1,Gen X Mix
 https://das-edge12-live365-dal02.cdnstream.com/a37693
@@ -981,117 +805,71 @@ https://gnadenlos-deutsch.stream.laut.fm/gnadenlos-deutsch?t302=2026-10-26_22-31
 https://gnadenlos-deutsch.stream.laut.fm/gnadenlos-deutsch?t302=2026-10-26_22-34-22&uuid=6de34269-decb-605a-2f2e-7c5938449cb1
 #EXTINF:-1,gong fm Workout Listen live
 https://0nlineradio.stream13.radiohost.de/0r-trending-charts?ref=tiny&path=addrad.io%2F4459cq2&upd-meta&upd-scheme=https&_art=dD0xNzkzMDUwNzY0JmQ9NGQyN2QyMDM3ZmI2YzdjYWFiMjg
-#EXTINF:-1,Good Rock Radio
-https://stream.goodrockradio.com:8000/
-#EXTINF:-1,GothVille Radio
+#EXTINF:-1 tvg-logo="https://gothville.radio/static/uploads/gothville/album_art.1709762064.png",GothVille Radio
 http://streams.radio.co/s62583474c/listen
 #EXTINF:-1,Gothwriters Home
 https://gothwritershome.stream.laut.fm/gothwritershome?t302=2026-10-26_22-33-01&uuid=f69c793b-2dd6-8591-3b9b-efe39c3009cd
-#EXTINF:-1,GR 931 FM
-http://88.198.10.229:8000/stream
-#EXTINF:-1,GTC-DNB
-https://s37.radiolize.com/radio/8030/radio.mp3
 #EXTINF:-1,Guerrilla Radio
 http://s2.stationplaylist.com:9460/guerrilla
-#EXTINF:-1,Guitar World
-https://sleepingcity.stream.laut.fm/sleepingcity
 #EXTINF:-1,Guitar World Listen live
 https://guitarworld.stream.laut.fm/guitarworld
 #EXTINF:-1,Guitarworld
 https://guitarworld.stream.laut.fm/guitarworld?t302=2026-10-26_22-31-29&ref=radiode&uuid=f8914bd8-ed43-7850-123c-1cfd7e32e497
 #EXTINF:-1,GuitarWorld
 https://guitarworld.stream.laut.fm/guitarworld?t302=2026-10-26_22-33-57&uuid=c293c129-c27b-49e3-ef9f-18ba2f0f5b0a
-#EXTINF:-1,GUSS.FM-Classic Hit Combo
-http://s1.reliastream.com:9600/stream/stream/1
-#EXTINF:-1,h_1330,al_c/cecdb6_28a7cd64ed53497dbfb3514415585ab5%7Emv2.png",The Cutting Edge of Christmas
+#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/cecdb6_28a7cd64ed53497dbfb3514415585ab5%7Emv2.png/v1/fit/w_2500,h_1330,al_c/cecdb6_28a7cd64ed53497dbfb3514415585ab5%7Emv2.png",The Cutting Edge of Christmas
 http://s5.radio.co/sb3c8084dd/listen
-#EXTINF:-1,Hall Of Fame - Радио Maximum
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/103134/logo_5c6515lV8I.png",Hall Of Fame - Радио Maximum
 https://depechemode.hostingradio.ru/maxhall96.aacp
-#EXTINF:-1,Halloween Hit Radio
-http://halloween-hit-radio.stream.laut.fm/halloween-hit-radio?t302=2023-02-24_00-07-50&ampuuid=e08af386-e623-4040-862b-de2581c40a68
 #EXTINF:-1,handicap
 http://handicap.stream.laut.fm/handicap
 #EXTINF:-1,Handsup
 https://handsup.stream.laut.fm/handsup?t302=2026-10-26_22-41-54&uuid=87fc696d-007b-774a-aca9-21fc1582b152
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/32527/logo_vB7gTcSRqd.png",Handsup Radio
+https://handsup.stream.laut.fm/handsup
 #EXTINF:-1,HandsUp Radio
 http://handsup.stream.laut.fm/handsup?t302=2026-10-26_22-35-30&uuid=0f7eb9bb-9ab2-4ac3-b965-14eb24600e4f
-#EXTINF:-1,Handsup Radio
-https://handsup.stream.laut.fm/handsup
 #EXTINF:-1,Hanks Alternative Radio
 https://das-edge63-live365-dal03.cdnstream.com/a88283
-#EXTINF:-1,Hard Rock Heaven
-http://hydra.cdnstream.com:80/1521_128
-#EXTINF:-1,Hard Rock Nation
-http://s3.radio.co/s1f74e2763/listen
 #EXTINF:-1,hardcore
 https://hardcore.stream.laut.fm/hardcore?t302=2026-10-26_22-31-34&ref=radiode&uuid=b8fbb4f3-b062-4f01-2f23-55043d74752d
-#EXTINF:-1,Haribaradio
-http://haribavradio.listen2myradio.com/
-#EXTINF:-1,Harte Saite Radio BOB!
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1005187/logo_K3karZqucI.jpg?v=20260529-media-restore",Harte Saite Radio BOB!
 https://regiocast.streamabc.net/regc-radiobobhartesaite4742158-mp3-192-1633493?sABC=6nqsp9op%230%2395q64q64o5955spp88231s902311qo31%23zrqvncynlre&aw_0_1st.playerid=mediaplayer&amsparams=playerid:mediaplayer;skey:1793051068
-#EXTINF:-1,Hawkwynd Radio
-http://hawkwynd.com:8000/?type=http&ampnocache=235
-#EXTINF:-1,Haydos Radio A Pop Rock Station
-http://myradiostream.com/haydosradio
 #EXTINF:-1,Heavy Radio - METAL OLD STUFF
 https://rautemusik.stream37.radiohost.de/metal-old-stuff_mp3-192?ref=radiode&upd-meta&upd-scheme=https&_art=dD0xNzkzMDUwODAxJmQ9MDI1ZjU1ZjU0OGM3YWY2OWIyN2M
 #EXTINF:-1,Heavy Radio - MITTELALTER ROCK
 https://rautemusik.stream37.radiohost.de/mittelalter_mp3-192?ref=radiode&upd-meta&upd-scheme=https&_art=dD0xNzkzMDUwODAxJmQ9MjNmZjRjNzg2NGNiOTk5YmIzODk
-#EXTINF:-1,Heimat Radio
-http://s1.slotex.pl:7430/type=mp3
 #EXTINF:-1,Hella Radio 87.7
 https://streamdb3web.securenetsystems.net/v5/KNNN
 #EXTINF:-1,help4you
 http://help4you.stream.laut.fm/help4you?t302=2026-10-26_22-38-07&uuid=3edf685b-4175-66f7-b019-077c96d93f1e
-#EXTINF:-1,higherpowerradio
-https://server-27.stream-server.nl:18388
 #EXTINF:-1,HighFi Dream
 https://cdn06-us-east.radio.cloud/80ba63862a97bd69c593cc7a2ccaab1c_hq
 #EXTINF:-1,highupradio Listen live
 https://highupradio.stream.laut.fm/highupradio?t302=2026-10-26_22-34-17&ref=radiode&uuid=a829ad1c-9cbc-a75b-49f4-7c0c85304102
-#EXTINF:-1,Highwire Daze Radio
-https://das-edge93-live365-dal05.cdnstream.com/a00224
 #EXTINF:-1,hillbilly-cat Listen live
 https://hillbilly-cat.stream.laut.fm/hillbilly-cat?t302=2026-10-26_22-34-28&ref=radiode&uuid=fde9ee4e-07e0-5478-8aa0-fd3f37d7dd16
-#EXTINF:-1,Hitradio
-http://51.255.8.139:9090/stream
-#EXTINF:-1,Hits 94
-http://audiovision.cdnstream1.com/b14981_128mp3
 #EXTINF:-1,hoer
 http://hoer.stream.laut.fm/hoer?t302=2026-10-26_22-38-02&uuid=870570c2-928f-0625-f662-00733727942a
 #EXTINF:-1,hogfm Listen live
 https://hogfm.stream.laut.fm/hogfm?t302=2026-10-26_22-34-33&ref=radiode&uuid=fcb25f8d-6a4c-385e-77e4-11eecb7d94dd
-#EXTINF:-1,Holy Ghost and Fire Bros Radio
-https://das-edge62-live365-dal03.cdnstream.com/a01854
 #EXTINF:-1,Hoodoo Radio
 https://s4.radio.co/s76f8b99fc/listen
-#EXTINF:-1,HotNGold Radio
-https://ic2649.c1287.fastserv.com/stream96
-#EXTINF:-1,Howling Rock Radio
-http://65.21.202.84:8018/stream
-#EXTINF:-1,http://stream.laut.fm/fallout.pls
+#EXTINF:-1 tvg-logo="https://assets.laut.fm/79e891325d0a2a464274a755fc120113?t=_640x640",http://stream.laut.fm/fallout.pls
 http://fallout.stream.laut.fm/fallout?pl=pls&amp;t302=2026-01-15_01-56-50&amp;uuid=7468350d-421b-46d8-a9f8-0ccc75db958f
-#EXTINF:-1,Hudson Valley Rock Radio
-https://das-edge13-live365-dal02.cdnstream.com/a74990
-#EXTINF:-1,Hudson Valley Rock Radio
-https://das-edge63-live365-dal03.cdnstream.com/a74990
 #EXTINF:-1,Hunter FM - ROCK
 https://live.hunter.fm/rock_high
-#EXTINF:-1,Hype Fm Top 40 Dance And Rock
-http://hypefm.listen2myradio.com/
-#EXTINF:-1,Hypno Station
-https://stream12.hosterion.pl/stream/hypnosradio/stream
 #EXTINF:-1,I Love Anime Manga Radio
 http://iloveanimemanga.stream.laut.fm/iloveanimemanga?t302=2026-10-26_22-35-32&uuid=4b9d7ca5-eadc-8919-4874-2c6cf8c18083
-#EXTINF:-1,I love Anime/Manga Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/26779/logo_sY4lulaKHU.png",I love Anime/Manga Radio
 https://iloveanimemanga.stream.laut.fm/iloveanimemanga
 #EXTINF:-1,I Love Music - I Love WORKOUT
 http://ilm.stream18.radiohost.de/ilm_iloveworkout_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkzMDUwODU4JmQ9OTRlMWFhOTYyNTkzYzJjMmI4Zjg
 #EXTINF:-1,Ictus FM radio
 https://mars.streamerr.co/8234/stream
-#EXTINF:-1,idobi Anthm
+#EXTINF:-1 tvg-logo="https://idobi.com/wp-content/themes/idobi-2022/assets/img/idobi logo medium transparent.png",idobi Anthm
 https://idobi-live-a.cdnstream1.com/10725_128.mp3?/
-#EXTINF:-1,idobi Radio
+#EXTINF:-1 tvg-logo="https://idobi.com/wp-content/themes/idobi-2022/assets/img/idobi logo medium transparent.png",idobi Radio
 http://idobi-live-a.cdnstream1.com/10723_128.mp3?/;stream.mp3
 #EXTINF:-1,idobi Radio
 http://idobi-live-a.cdnstream1.com/10723_128.mp3?/stream.mp3
@@ -1103,53 +881,29 @@ http://stream.revma.ihrhls.com/zc6954/hls.m3u8
 http://ikm-radio.stream.laut.fm/ikm-radio
 #EXTINF:-1,illerpowercharity
 http://illerpowercharity.stream.laut.fm/illerpowercharity
-#EXTINF:-1,Imagine Radio
-http://imagineradio.ice.infomaniak.ch/imagineradio-192.mp3
 #EXTINF:-1,In Motion Radio
 https://inmotionradio.stream.laut.fm/inmotionradio
-#EXTINF:-1,In The City Radio
-http://213.136.84.68:8090
-#EXTINF:-1,Indiana Dunes Radio
-http://das-edge11-live365-dal03.cdnstream.com/a78203
 #EXTINF:-1,Indie 97.9
 https://26233.live.streamtheworld.com/WIYYFMAAC.aac
-#EXTINF:-1,Indie rock radio
-https://streaming.radio.co/sdf2a51a1c/listen
 #EXTINF:-1,INDIE X FM
 https://kathy.torontocast.com:2695/stream
 #EXTINF:-1,indiego
 http://indiego.stream.laut.fm/indiego
-#EXTINF:-1,IndieRadioFM.net COUNTRY RADIO FM
-https://strw3.openstream.co/1101?aw_0_1st.collectionid%3D3932%26stationId%3D3932%26publisherId%3D1125%26k%3D1793029854
 #EXTINF:-1,Infeedeya Radio One
 http://www.listeniro.listen2myradio.com
-#EXTINF:-1,Inhailer Radio
-http://streaming.radio.co/seac6e5991/listen
 #EXTINF:-1,inmotionradio
 https://inmotionradio.stream.laut.fm/inmotionradio?t302=2026-10-26_22-31-49&ref=radiode&uuid=d9f6c55d-c57c-c8ad-ebd9-a5b607437dc1
 #EXTINF:-1,Insane Realm Radio
 https://radio.streemlion.com:3670/stream
-#EXTINF:-1,IRN Alternative
-https://live.indieradionetwork.net/irnalternative1
-#EXTINF:-1,IRN Heartland
-https://live.indieradionetwork.net/irnheartland1
-#EXTINF:-1,IRN Rocks
-https://live.indieradionetwork.net/irnrocks1
 #EXTINF:-1,IRN Rocks
 https://live.indieradionetwork.net/irnrocks2
-#EXTINF:-1,Irock109 Classic Rock More Requests 247 On Air Live
-http://streaming.streamonomy.com/iROCK109
 #EXTINF:-1,IRock247
 https://streamer.radio.co/s493283a7e/listen
 #EXTINF:-1,ISKC Hardrock Channel
 https://443-1.autopo.st/79/HardRockChannel
-#EXTINF:-1,J Rock Powerplay
-https://kathy.torontocast.com:3340/.mp3
-#EXTINF:-1,J-Rock
+#EXTINF:-1 tvg-logo="http://radcap.ru/favicon.ico",J-Rock
 http://79.111.119.111:8000/jrock
-#EXTINF:-1,Jazz Kultura
-https://stream.radio.co/s1136b59f3/listen
-#EXTINF:-1,Jazz Voices
+#EXTINF:-1 tvg-logo="https://fluxmusic.cdn.radiosphere.io/images/66d010d5-b687-4c0b-9b58-06049e040eaa_1642495000?type=large",Jazz Voices
 http://fluxfm.streamabc.net/flx-vocaljazz-mp3-320-8988692?sABC=6nqspn0p%230%233rp43s75p1s490q958qn160sqrrr8p73%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1793051148
 #EXTINF:-1,jazzers
 http://jazzers.stream.laut.fm/jazzers
@@ -1161,12 +915,6 @@ https://jesus-alternative-plattenkiste.stream.laut.fm/jesus-alternative-plattenk
 https://studio20.radiolize.com/radio/8100/radio.mp3
 #EXTINF:-1,jrisefm Listen live
 https://jrisefm.stream.laut.fm/jrisefm?t302=2026-10-26_22-34-20&ref=radiode&uuid=1edcb6b2-a8f1-e668-b6ee-d4855bc0dd22
-#EXTINF:-1,JT Radio
-https://das-edge13-live365-dal02.cdnstream.com/a47781
-#EXTINF:-1,JT Radio
-https://das-edge63-live365-dal03.cdnstream.com/a47781
-#EXTINF:-1,julianoduerme
-http://s2.free-shoutcast.com:18076
 #EXTINF:-1,k town radio
 http://k-town-radio.stream.laut.fm/k-town-radio
 #EXTINF:-1,K-Rock Europe
@@ -1175,12 +923,6 @@ https://tv.radiohosting.online:8982/stream
 https://cloudstream.oppublicidad.com/8006/stream
 #EXTINF:-1,Kakerlaken-Radio
 https://kakerlakenradio.stream.laut.fm/kakerlakenradio?t302=2026-10-26_22-41-55&uuid=7ced5251-f749-2fc3-557d-699004ff32bd
-#EXTINF:-1,Kaos Radio Austin
-https://townsville-casino-online.com/
-#EXTINF:-1,Katolickie Radio Podlasie
-http://s1.slotex.pl:7038/
-#EXTINF:-1,Katolickie Radio Zamosc
-https://stream.rcs.revma.com/0n8y7mxcay8uv
 #EXTINF:-1,katzui radio
 http://katzui-radio.stream.laut.fm/katzui-radio
 #EXTINF:-1,katzui-radio
@@ -1189,49 +931,37 @@ http://katzui-radio.stream.laut.fm/katzui-radio?t302=2026-10-26_22-37-51&uuid=ec
 https://kbrock.stream.laut.fm/kbrock?pl=pls\u0026t302=2020-08-07_21-11-15\u0026uuid=bdc97b0d-5aef-4607-b0f2-e8fa10984eaa
 #EXTINF:-1,kbrock
 http://kbrock.stream.laut.fm/kbrock
-#EXTINF:-1,KDX Rock Radio
-https://das-edge93-live365-dal05.cdnstream.com/a34813
-#EXTINF:-1,KekFM Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/26738/logo_4ZzwBFquPS.png",KekFM Radio
 https://kekfm.stream.laut.fm/kekfm
 #EXTINF:-1,KEXP
 https://kexp.streamguys1.com/kexp160.aac?listenerid=f4bcb5c771d830fbdd4195088a946ea6u0026awparams=companionAds%3Atrue
-#EXTINF:-1,KFlash Radio
-http://das-edge93-live365-dal05.cdnstream.com/a11112
 #EXTINF:-1,KICB
 http://peridot.streamguys.com:7260/live
 #EXTINF:-1,Klang Ruinen
 https://klangruinen.stream.laut.fm/klangruinen
-#EXTINF:-1,Klang Ruinen
+#EXTINF:-1 tvg-logo="https://assets.laut.fm/c9d34f68910f68e0e088fe7995495163?t=_120x120",Klang Ruinen
 https://klangruinen.stream.laut.fm/klangruinen?t302=2026-10-26_22-45-49&uuid=8ecda9e5-65be-b2e2-d6a0-7f671b194845
-#EXTINF:-1,Kmi Rock
-http://station.voscast.com/4dd01e791c72a/
-#EXTINF:-1,Kolektiv Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/41407/logo_TqppsiIX54.png",Kolektiv Radio
 https://kolektivstudio.com/listen/kolektiv_radio/radio.mp3
 #EXTINF:-1,kracksatt
 http://kracksatt.stream.laut.fm/kracksatt
-#EXTINF:-1,KracRadio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/88934/logo_MIHV4pf2zP.png",KracRadio
 https://stream.kracradio.com:8010/radio.mp3
 #EXTINF:-1,KrashboyZ BordeL Klub
 https://stream.krashboyz.org:8000/krash.ogg
 #EXTINF:-1,krautundchips
 http://krautundchips.stream.laut.fm/krautundchips
-#EXTINF:-1,Krawallradio
+#EXTINF:-1 tvg-logo="https://krawallradio.com/wp-content/uploads/2025/01/cropped-krlogo_klein1-transformed-32x32.png",Krawallradio
 https://radio.krawallradio.com/listen/krawallradio/radio.mp3
-#EXTINF:-1,KRAZY Queue
-https://das-edge93-live365-dal05.cdnstream.com/a35765
-#EXTINF:-1,KRDP FM - Katolickie Radio
-http://s1.slotex.pl:7762/
 #EXTINF:-1,kriola
 https://kriola.stream.laut.fm/kriola?t302=2026-10-26_22-36-07&uuid=0709c2e2-46a1-d2b7-fc8e-95351771b3f7
-#EXTINF:-1,KRNU
-https://s8.yesstreaming.net:17004/krnu
 #EXTINF:-1,kruemelradio
 http://kruemelradio.stream.laut.fm/kruemelradio
 #EXTINF:-1,KSDJ 90.7
 https://ksdj.stream.creek.fm/stream
-#EXTINF:-1,KSPC
+#EXTINF:-1 tvg-logo="https://kspc.org/wp-content/uploads/2023/05/1.png",KSPC
 https://kspc.radioca.st/stream?type=http&amp;nocache=41177
-#EXTINF:-1,KSUA 91.5FM
+#EXTINF:-1 tvg-logo="http://static1.squarespace.com/static/5a015738e45a7c278ef5f070/t/63d307f48ecdb352c01b42f3/1674774516313/asset_2.png?format=1500w",KSUA 91.5FM
 https://stream.radio.co/se776fab22/listen
 #EXTINF:-1,kult
 http://kult.stream.laut.fm/kult?t302=2026-10-26_22-37-54&uuid=6ffa3097-bc07-8041-a342-e5afc1b95089
@@ -1239,25 +969,19 @@ http://kult.stream.laut.fm/kult?t302=2026-10-26_22-37-54&uuid=6ffa3097-bc07-8041
 http://usa7.fastcast4u.com:5230/stream
 #EXTINF:-1,KXSF
 http://stream.kxsf.fm:8000/kxsf
-#EXTINF:-1,L'Oreille Qui Gratte
-https://listen.radioking.com/radio/122716/stream/162334
-#EXTINF:-1,La Barra Rock Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/73271/logo_euHMVCwiGu.png",La Barra Rock Radio
 https://streaming01.shockmedia.com.ar/8530/stream
 #EXTINF:-1,La Bestia Radio
 http://streams.radio.co/s4aaec47cd/listen
-#EXTINF:-1,La Conquista del Pan
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1008042/logo_Vfe2yHsMDO.jpg?v=20260529-media-restore",La Conquista del Pan
 https://radios.yanapak.org/laconquistadelpan
 #EXTINF:-1,La Mansión Radio
 https://streaming2.mundoradio.com.ar/8348/stream/
-#EXTINF:-1,Lafayette Afro Rock Radio
-https://www.last.fm/about/whatsnew#player
-#EXTINF:-1,LagoonFm
-http://s1.slotex.pl:7828/006749188061804
-#EXTINF:-1,Lahmacun Radio
+#EXTINF:-1 tvg-logo="https://www.lahmacun.hu/lahmacun-logo-share.jpg",Lahmacun Radio
 https://streaming.lahmacun.hu/radio/8000/radio.mp3
 #EXTINF:-1,Lauri Radio
 https://das-edge13-live365-dal02.cdnstream.com/a17876
-#EXTINF:-1,LAUT &amp; HART Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/32380/logo_3GBMDJxYwC.png",LAUT & HART Radio
 https://lautundhart.stream.laut.fm/lautundhart
 #EXTINF:-1,LAUT &ampamp HART Radio
 https://lautundhart.stream.laut.fm/lautundhart?
@@ -1265,54 +989,38 @@ https://lautundhart.stream.laut.fm/lautundhart?
 http://lautundhart.stream.laut.fm/lautundhart?t302=2026-10-26_22-35-29&uuid=1a664393-70f8-2bd9-5ac0-c8ac1362d2f1
 #EXTINF:-1,Laut.FM - Punk and Disorderly The 80s - 128 - Germany - 80's - punk rock
 https://punkanddisorderly-the80s.stream.laut.fm/punkanddisorderly-the80s?t302=2026-10-26_22-42-12&uuid=d3e1b078-a8a1-5915-4bfd-0f52cadb34fe
-#EXTINF:-1,Laut.fm Best_of_80s
-http://bestof80s.stream.laut.fm/best_of_80s?t302=2022-08-26_05-17-36&ampuuid=65be85c1-efe7-45b0-8cba-61c9669789ad
 #EXTINF:-1,Laut.fm Hardcore
 https://hardcore.stream.laut.fm/hardcore
 #EXTINF:-1,laut.fm Kakerlakenradio
 http://kakerlakenradio.stream.laut.fm/kakerlakenradio?t302=2026-10-26_22-30-50&uuid=f40ead5c-5463-fbe1-d1cb-43d054e08601
-#EXTINF:-1,Laut.fm Popklub
+#EXTINF:-1 tvg-logo="https://assets.laut.fm/d58df6d376e4b5527f9353694ebf9811?t=_640x640",Laut.fm Popklub
 http://popklub.stream.laut.fm/popklub?pl=m3u&amp;t302=2026-01-15_04-13-29&amp;uuid=43636ae6-66b9-42a7-9782-23fb1e024555
-#EXTINF:-1,Laut.fm Post-Rock - 128 - Germany - instrumental rock - post-rock
-https://stream.laut.fm/post-rock.m3u
 #EXTINF:-1,Laut.FM Raus
 http://raus.stream.laut.fm/raus?t302=2026-10-26_22-30-50&uuid=a6b53a7a-d688-16a5-5ca6-05c549745cfc
 #EXTINF:-1,Laut.FM Skafari
 http://skafari.stream.laut.fm/skafari?t302=2026-10-26_22-30-50&uuid=d19ca2cd-fc48-4989-a855-2256718b34fc
-#EXTINF:-1,Laut.fm/radioparty
-http://radioparty.stream.laut.fm/radioparty?t302=2026-10-26_13-14-25&uuid=860f8156-b166-30f9-0bdc-717e5f1a0e04
-#EXTINF:-1,Laut.fm/radioparty
-http://radioparty.stream.laut.fm/radioparty?t302=2026-10-26_16-50-52&uuid=ec31976a-1f04-f750-f7d0-4960983966eb
 #EXTINF:-1,Lauter Bautzner
 http://lauterbautzner.stream.laut.fm/lauterbautzner?t302=2026-10-26_22-35-32&uuid=3cde8916-e686-5364-5b91-6f4b97febf62
 #EXTINF:-1,lauterbautzner
 http://lauterbautzner.stream.laut.fm/lauterbautzner
 #EXTINF:-1,lautundhart
 https://lautundhart.stream.laut.fm/lautundhart?t302=2026-10-26_22-31-49&ref=radiode&uuid=d16ade16-147b-e3a3-d858-16fb57a82421
-#EXTINF:-1,Le Bon Mix
-https://stream9.xdevel.com/audio0s976748-1514/stream/icecast.audio
-#EXTINF:-1,Le passage du chat blanc
+#EXTINF:-1 tvg-logo="https://www.chatblanc.re/images/spec-chatblanc/ogimage.jpg",Le passage du chat blanc
 https://listen.radioking.com/radio/214300/stream/257431
 #EXTINF:-1,Ledaly Rap Listen live
 https://ledaly-rap.stream.laut.fm/ledaly-rap?t302=2026-10-26_22-34-32&ref=radiode&uuid=d3e311a9-3682-889f-761e-5b83373868ea
 #EXTINF:-1,lemonhead
 https://lemonhead.stream.laut.fm/lemonhead?t302=2026-10-26_22-31-34&ref=radiode&uuid=df7b4d72-ad6b-fc87-6919-3731a82eb095
-#EXTINF:-1,LFM La Radio
-https://lausannefm.ice.infomaniak.ch/lausannefm-high.mp3
-#EXTINF:-1,LimbiMusic
-http://limbimusic.stream.laut.fm/limbimusic?t302=2018-04-17_17-37-19&ampuuid=10047030-be98-444a-b4ca-e81c2c71fc75
 #EXTINF:-1,linientreu
 http://linientreu.stream.laut.fm/linientreu
 #EXTINF:-1,Linientreu FM
 https://linientreu.stream.laut.fm/linientreu?t302=2026-10-26_22-42-01&uuid=148e4478-78c4-e434-89b3-6f37aae6c6c4
-#EXTINF:-1,Live From The Lounge Radio
-https://das-edge93-live365-dal05.cdnstream.com/a46518
 #EXTINF:-1,llexii
 http://llexii.stream.laut.fm/llexii
 #EXTINF:-1,lord und schlumpfi
 http://lord-und-schlumpfi.stream.laut.fm/lord-und-schlumpfi
-#EXTINF:-1,Louder Than War Radio
-http://s2.radio.co/sab795a38d/listen
+#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240419_130258334.jpg?alt=media&amp;token=cf93496d-5540-4f0f-84aa-c588dcf055bc",Louder Than War
+https://s2.radio.co/sab795a38d/listen
 #EXTINF:-1,LRMA Rock Radio
 https://c22.radioboss.fm:18318/stream
 #EXTINF:-1,ltonair
@@ -1339,63 +1047,45 @@ https://mainradio.stream.laut.fm/mainradio?t302=2026-10-26_22-42-01&uuid=6717180
 http://makrele-stpauli.stream.laut.fm/makrele-stpauli?t302=2026-10-26_22-35-30&uuid=a6f9675d-9be4-4c1e-4b60-d8dc6852f06a
 #EXTINF:-1,Makrele-Stpauli
 https://makrele-stpauli.stream.laut.fm/makrele-stpauli?t302=2026-10-26_22-42-01&uuid=19b22683-1ef5-980e-de43-c0535289d4cd
-#EXTINF:-1,Makrele-Stpauli Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/26663/logo_5tdN6OMIpp.png",Makrele-Stpauli Radio
 https://makrele-stpauli.stream.laut.fm/makrele-stpauli
-#EXTINF:-1,MALKI RETRO - Radio Pop, Rock &amp Latino
-https://radio.andaina.net/8054/stream
 #EXTINF:-1,Mark Skull Pirate Radio
 https://das-edge93-live365-dal05.cdnstream.com/a28984
 #EXTINF:-1,marktkalendarium Listen live
 https://marktkalendarium.stream.laut.fm/marktkalendarium?t302=2026-10-26_22-34-35&ref=radiode&uuid=c2098a89-bf34-dec4-56da-7b5d848cf291
 #EXTINF:-1,Marseille Rockstation radio
 https://ecmanager5.pro-fhi.net:1350/stream
-#EXTINF:-1,Maxi Stacja
-https://s3.slotex.pl:7386/stream/1/
-#EXTINF:-1,Maximum 90 е
+#EXTINF:-1 tvg-logo="https://maximum.ru/favicon.ico?60bb89f8ad0d0a04",Maximum 90 е
 https://maximum90.hostingradio.ru/maximum9096.aacp
 #EXTINF:-1,maximum radio
 http://maximum-radio.stream.laut.fm/maximum-radio
-#EXTINF:-1,MaximusrockFM
-http://maximusrockfm.stream.laut.fm/maximusrockfm?t302=2023-12-07_09-13-15&ampuuid=023c5142-3357-48d7-8cff-130fd243beb9
-#EXTINF:-1,MaximusRockFM Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/73551/logo_ZOtlKvYipl.png",MaximusRockFM Radio
 https://maximusrockfm.stream.laut.fm/maximusrockfm?t302=2026-10-26_22-43-32&uuid=6e10396f-9d2b-5ab9-a973-345e18ec6112
-#EXTINF:-1,MAXX FM
-http://trappist.shoutca.st:8015/
-#EXTINF:-1,MC Hommer Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/27976/logo_xgv36x07AE.png",MC Hommer Radio
 https://mchommer.stream.laut.fm/mchommer?t302=2026-10-26_22-43-34&uuid=7994aae8-8300-1bca-8177-39be7e320521
 #EXTINF:-1,mchommer
 http://mchommer.stream.laut.fm/mchommer
-#EXTINF:-1,Mega 104.3 - KAJM
-http://ice5.securenetsystems.net/KAJM
 #EXTINF:-1,MegaNight RADIO Listen live
 https://listen8.myradio24.com/meganight
-#EXTINF:-1,Megarock - All Request Rock
-http://stream2.megarockradio.net:8240
 #EXTINF:-1,meggpool
 http://meggpool.stream.laut.fm/meggpool
-#EXTINF:-1,Meggpool Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/27195/logo_IBQWUmlrG8.png",Meggpool Radio
 https://meggpool.stream.laut.fm/meggpool?t302=2026-10-26_22-43-38&uuid=6d12a318-f07b-830e-d6e0-887de3143a95
-#EXTINF:-1,Mehr Davon Radio
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/43316.v4.png",Mehr Davon Radio
 https://s10.streamingcloud.online/stream/mehrdavo/stream
 #EXTINF:-1,Mehr Davon Radio
 https://server7.streamserver24.com:61444/stream.mp3
-#EXTINF:-1,Melville's Rock Station The Buzz
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/84004.v18.png",Melville's Rock Station The Buzz
 https://24293.live.streamtheworld.com/SAM01AAC275.mp3
 #EXTINF:-1,Melville&amp#39s Rock Station The Buzz
 https://15113.live.streamtheworld.com/SAM01AAC275.mp3?dist=onlineradiobox
 #EXTINF:-1,metal and wine
 http://metal-and-wine.stream.laut.fm/metal-and-wine
-#EXTINF:-1,Metal Devastation Radio
-https://c13.radioboss.fm/stream/99
-#EXTINF:-1,Metal Invasion Radio
-https://radio.metal-invasion.fr/radio/8000/stream.mp3
-#EXTINF:-1,Metal Live Radio
-http://51.255.8.139:8738/stream
 #EXTINF:-1,Metal World Radio
 https://das-edge93-live365-dal05.cdnstream.com/a18249
 #EXTINF:-1,metal xmas
 http://metal-xmas.stream.laut.fm/metal-xmas
-#EXTINF:-1,METAL XMAS
+#EXTINF:-1 tvg-logo="https://dlprizi2qtumd.cloudfront.net/images/stations/metal-x-mas-share.png",METAL XMAS
 https://metal-xmas.stream.laut.fm/metal-xmas?aw_0_req.userConsentV2=
 #EXTINF:-1,metalrockpunkking
 http://metalrockpunkking.stream.laut.fm/metalrockpunkking
@@ -1403,11 +1093,7 @@ http://metalrockpunkking.stream.laut.fm/metalrockpunkking
 http://mfis.stream.laut.fm/mfis
 #EXTINF:-1,MiddTown Music Radio
 https://das-edge12-live365-dal02.cdnstream.com/a32486
-#EXTINF:-1,midnightbluze
-https://das-edge12-live365-dal02.cdnstream.com/a49975
-#EXTINF:-1,MIDNIGHTBLUZE
-https://das-edge62-live365-dal03.cdnstream.com/a49975
-#EXTINF:-1,Midnite Radio - Private Stream
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/101724/logo_oH6L8dI1F5.png",Midnite Radio - Private Stream
 https://a7.asurahosting.com:7510/radio.mp3
 #EXTINF:-1,Midnite Radio - The Original!
 https://dunkelhost.com:7800/isdn
@@ -1417,20 +1103,16 @@ http://mindestensdas.stream.laut.fm/mindestensdas
 https://mindestensdas.stream.laut.fm/mindestensdas?t302=2026-10-26_22-42-04&uuid=e6ee3e0c-c980-a33b-7117-3882aa25feca
 #EXTINF:-1,mindestverzehr radio
 http://mindestverzehr-radio.stream.laut.fm/mindestverzehr-radio
-#EXTINF:-1,mirameradio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/co-mirameradio-logo.jpg",mirameradio
 http://62.210.38.137:8615/;
-#EXTINF:-1,mirameradio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/73233/logo_qqeznmCz4l.png",mirameradio
 https://radio25.virtualtronics.com:20074/
 #EXTINF:-1,Mirzet 1
 https://mirzet1.stream.laut.fm/mirzet1?t302=2026-10-26_22-42-04&uuid=720a110d-3130-0323-1f81-db6a309e6042
-#EXTINF:-1,Mix - Mix en Vivo
-http://18543.live.streamtheworld.com/ACIR09_S01.mp3
-#EXTINF:-1,Mix80Radio
-https://stream.tunerplay.com/radio/8040/radio.mp3
-#EXTINF:-1,Mixabilly Radio
+#EXTINF:-1 tvg-logo="https://www.mixabilly.com/wp-content/uploads/2025/02/new-layout-MIXA.png",Mixabilly Radio
 http://mars.streamerr.co:8142/stream
-#EXTINF:-1,mma radio
-http://mma-radio.stream.laut.fm/mma-radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/27590/logo_os0vUStomS.png",MMA Radio
+https://mma-radio.stream.laut.fm/mma-radio
 #EXTINF:-1,mma-radio
 http://mma-radio.stream.laut.fm/mma-radio?t302=2026-10-26_22-37-46&uuid=634b4e6a-390b-4990-4f69-2297ad97a906
 #EXTINF:-1,monstermusik
@@ -1439,69 +1121,49 @@ http://monstermusik.stream.laut.fm/monstermusik?t302=2026-10-26_22-37-56&uuid=23
 http://stream.radio.co/sb8d0595e0/listen
 #EXTINF:-1,moon
 http://moon.stream.laut.fm/moon
-#EXTINF:-1,Moose Jaw&#x27;s Rock Station The Buzz! Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/88724/logo_SZycaTfUQV.png",Moose Jaw's Rock Station The Buzz! Radio
 https://15113.live.streamtheworld.com/SAM04AAC135.mp3
-#EXTINF:-1,Morena FM /Rio
-https://centova5.transmissaodigital.com:20005
-#EXTINF:-1,Morena FM 98
-http://192.99.14.210:8008/stream/stream/1
 #EXTINF:-1,moshhead
 http://moshhead.stream.laut.fm/moshhead?t302=2026-10-26_22-37-47&uuid=17a9a0e6-a83e-f770-cb18-9bbb1afe0f62
 #EXTINF:-1,moshhead lovesongs
 http://moshhead-lovesongs.stream.laut.fm/moshhead-lovesongs
 #EXTINF:-1,moshhead-lovesongs
 http://moshhead-lovesongs.stream.laut.fm/moshhead-lovesongs?t302=2026-10-26_22-37-51&uuid=cb71e6fa-ffae-a49b-19d6-d92ef2b5a0a2
-#EXTINF:-1,Mother Classic Rock
-http://motherclassicrock.listen2myradio.com
-#EXTINF:-1,Mouse Brand Radio Classic Hard And Modern Rock
-http://myradiostream.com/4/58652
 #EXTINF:-1,muke by ink
 http://muke-by-ink.stream.laut.fm/muke-by-ink
 #EXTINF:-1,muke-by-ink Listen live
 https://muke-by-ink.stream.laut.fm/muke-by-ink?t302=2026-10-26_22-34-26&ref=radiode&uuid=673584d6-3c23-cdc8-ff2a-781bd3e4988f
-#EXTINF:-1,Muke-by-Ink Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/27913/logo_CddHOhbSxF.png",Muke-by-Ink Radio
 https://muke-by-ink.stream.laut.fm/muke-by-ink?t302=2026-10-26_22-44-12&uuid=4ac1e348-7b46-0127-8d4f-24bd84c5a168
 #EXTINF:-1,mukkefukk
 http://mukkefukk.stream.laut.fm/mukkefukk
-#EXTINF:-1,Multicolore Radio
-https://listen.radioking.com/radio/29717/stream/65708
 #EXTINF:-1,munichlive
 https://munichlive.stream.laut.fm/munichlive?t302=2026-10-26_22-31-49&ref=radiode&uuid=f917e6f2-a533-6dda-b507-88d015468bae
 #EXTINF:-1,MUNICHLIVE
 https://munichlive.stream.laut.fm/munichlive?t302=2026-10-26_22-42-06&uuid=9044cedb-b973-56b5-6268-a99d379da627
 #EXTINF:-1,MUNICHLIVE radio
 https://munichlive.stream.laut.fm/munichlive
-#EXTINF:-1,Music City Roadhouse
-https://das-edge93-live365-dal05.cdnstream.com/a73754
 #EXTINF:-1,Music from the 412 Radio
 https://das-edge12-live365-dal02.cdnstream.com/a61858
-#EXTINF:-1,Music Places Rock Radio
-http://www.musicplaces.com/playlist.php?id=65&ampshow=1&amptemplate=podcast_player.tpl&ampskin=ProJam_Light
 #EXTINF:-1,musicman
 http://musicman.stream.laut.fm/musicman
-#EXTINF:-1,Musik to daMax Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/27238/logo_IIYh5AN3kq.png",Musik to daMax Radio
 https://todamax.stream.laut.fm/todamax?t302=2026-10-26_22-44-16&uuid=e0ffc8dd-c603-9c72-745d-960f8377eb47
 #EXTINF:-1,musikzirkus
 http://musikzirkus.stream.laut.fm/musikzirkus?t302=2026-10-26_22-37-47&uuid=8d98e3c7-0535-00fc-0900-73b287a4fd31
-#EXTINF:-1,Muzyczne Radio Polska
-https://stream.rcs.revma.com/gzwc1xcq042vv
 #EXTINF:-1,mycore
 http://mycore.stream.laut.fm/mycore?t302=2026-10-26_22-37-47&uuid=699cd790-efcf-b157-1af5-3d30c015668e
-#EXTINF:-1,MyRock Classic Radio
-https://das-edge63-live365-dal03.cdnstream.com/a65226
 #EXTINF:-1,N.A.R.
 https://na-radio.stream.laut.fm/na-radio?t302=2026-10-26_22-33-47&uuid=6d89916f-21a8-7f43-d4d7-c564c3490193
-#EXTINF:-1,n5MD Radio
-https://ice2.somafm.com/n5md-64-aac
 #EXTINF:-1,na radio
 http://na-radio.stream.laut.fm/na-radio
 #EXTINF:-1,na-radio
 http://na-radio.stream.laut.fm/na-radio?t302=2026-10-26_22-36-09&uuid=2c196d4b-688d-0e00-e363-43e886b01055
 #EXTINF:-1,nandomania
 https://nandomania.stream.laut.fm/nandomania?uuid=5f8bb6d3-6baa-4d95-c778-995ccb3aba14&ref=radiode&t302=2026-10-26_22-31-41
-#EXTINF:-1,Naptown Oreo Radio (WNOR Indianapolis)
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/6248.png",Naptown Oreo Radio (WNOR Indianapolis)
 https://streaming.brol.tech/rtfmlounge
-#EXTINF:-1,NARR Radio
+#EXTINF:-1 tvg-logo="https://narr.co.uk/wp-content/uploads/2026/01/cropped-Narr_Logo_Mobile-32x32.jpg",NARR Radio
 https://narr-f63a1220.radiocult.fm/stream
 #EXTINF:-1,Nashe Punks
 http://jfm1.hostingradio.ru:14536/nashepunks.mp3
@@ -1519,7 +1181,7 @@ http://neon.stream.laut.fm/neon
 https://nr9.newradio.it/proxy/ebaruffa?mp=/stream
 #EXTINF:-1,neue burg radio
 http://neue-burg-radio.stream.laut.fm/neue-burg-radio
-#EXTINF:-1,Neue Burg Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/27428/logo_bAPBB9feNo.png",Neue Burg Radio
 https://neue-burg-radio.stream.laut.fm/neue-burg-radio?t302=2026-10-26_22-43-31&uuid=482d7464-4e3a-8dad-3e06-8b8adb0881d5
 #EXTINF:-1,neue-burg-radio
 http://neue-burg-radio.stream.laut.fm/neue-burg-radio?t302=2026-10-26_22-37-56&uuid=47c98d05-f4db-1c24-4323-5f536ad25584
@@ -1537,7 +1199,7 @@ http://streaming.radio.co/s0d090ee43/listen
 https://radio.bitriver.tv/nightgrid
 #EXTINF:-1,Nightride FM - Darksynth
 https://stream.nightride.fm/darksynth.mp3
-#EXTINF:-1,Nightride FM - Horrorsynth
+#EXTINF:-1 tvg-logo="https://nightride.fm/static/img/logo.png",Nightride FM - Horrorsynth
 https://stream.nightride.fm/horrorsynth.mp3
 #EXTINF:-1,NITRO.LAUT Radio
 https://rtlberlin.streamabc.net/rtlb-nitrolaut-mp3-192-6216162?sABC=6nqspn37%230%2395q64q64o5955spp88231s902311qo31%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793051191
@@ -1547,8 +1209,6 @@ http://radio.shoutcheap.com:8172/stream
 http://noizebazooka.stream.laut.fm/noizebazooka
 #EXTINF:-1,nopop
 http://nopop.stream.laut.fm/nopop
-#EXTINF:-1,Norda FM
-https://ls.tkchopin.pl/norda/nordafm_aac_128/playlist.m3u8
 #EXTINF:-1,North Texas Radio
 https://das-edge93-live365-dal05.cdnstream.com/a99827
 #EXTINF:-1,nrw rockt
@@ -1561,16 +1221,14 @@ http://nrwhc.stream.laut.fm/nrwhc
 https://nrwhc.stream.laut.fm/nrwhc?t302=2026-10-26_22-35-32&uuid=5edfb227-1645-514d-8455-6ccdc393d51f
 #EXTINF:-1,Nt00 Radio
 https://nt00.xyz/listen/escape_the_algorithm/radio.mp3
-#EXTINF:-1,Nu Rock Radio
-http://65.21.139.147:8930/stream
 #EXTINF:-1,nu-rock-show
 http://beatcityradio.stream.laut.fm/beatcityradio?t302=2026-10-26_22-38-02&uuid=6dc083a2-5310-a424-0601-231106818eda
 #EXTINF:-1,numanme
 http://numanme.stream.laut.fm/numanme
 #EXTINF:-1,O3L Radio
 https://das-edge62-live365-dal03.cdnstream.com/a83054
-#EXTINF:-1,oh subs tapes
-http://oh-subs-tapes.stream.laut.fm/oh-subs-tapes
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/38158.png",Oh Subs Tapes
+https://oh-subs-tapes.stream.laut.fm/oh-subs-tapes
 #EXTINF:-1,Oh Subs Tapes
 https://oh-subs-tapes.stream.laut.fm/oh-subs-tapes?t302=2026-10-26_22-33-50&uuid=69ee497c-32a0-e993-c5d6-8472842d2550
 #EXTINF:-1,oh-subs-tapes
@@ -1583,15 +1241,13 @@ http://oi-radio.stream.laut.fm/oi-radio
 https://oi-radio.stream.laut.fm/oi-radio?uuid=60127708-150f-4398-d6b5-f77134e5d1eb&ref=radiode&t302=2026-10-26_22-35-03
 #EXTINF:-1,olirocks
 http://olirocks.stream.laut.fm/olirocks
-#EXTINF:-1,Onda Radikal  (ESP) radio
+#EXTINF:-1,Onda Radikal (ESP) radio
 http://176.9.43.216:8346/stream
 #EXTINF:-1,ondaradikal
 http://ondaradikal.stream.laut.fm/ondaradikal
 #EXTINF:-1,Ondaradikal
 https://ondaradikal.stream.laut.fm/ondaradikal?t302=2026-10-26_22-35-03&ref=radiode&uuid=ca06ed6f-5e7e-5b6f-2d94-3396f8d85309
-#EXTINF:-1,One Eyed Cat FM
-https://s26.myradiostream.com:19698/listen.mp3?nocache=1793029873
-#EXTINF:-1,Onkelz Rock Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/onkelz-rock-radio-157103-logo.jpg",Onkelz Rock Radio
 https://www.domeinwebshop.nl/zum-verkauf/onkelzradio.de/tool
 #EXTINF:-1,Open Flair Radio
 http://openflair.stream.laut.fm/open_flair?t302=2026-10-26_22-37-54&uuid=b64e5150-b8a2-63c7-3c41-353ed94977a9
@@ -1599,29 +1255,27 @@ http://openflair.stream.laut.fm/open_flair?t302=2026-10-26_22-37-54&uuid=b64e515
 http://ostwelle.stream.laut.fm/ostwelle?t302=2026-10-26_22-37-51&uuid=509a646e-7d96-464f-8c15-1b6bc370c00f
 #EXTINF:-1,OTAT247
 https://das-edge16-live365-dal02.cdnstream.com/a49483
-#EXTINF:-1,OTAT247 Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/101491/logo_cnYVqy9c6F.png",OTAT247 Radio
 https://das-edge15-live365-dal02.cdnstream.com/a49483_2
 #EXTINF:-1,otticfm
 http://otticfm.stream.laut.fm/otticfm
 #EXTINF:-1,OÜI FM Alternatif
 http://alternatif.stream.ouifm.fr/ouifm2.mp3
-#EXTINF:-1,OÜI FM Alternatif Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/46615/logo_7P1SsoIR4j.png",OÜI FM Alternatif Radio
 https://ouifm2.ice.infomaniak.ch/ouifm2.mp3
 #EXTINF:-1,papa mike
 http://papa-mike.stream.laut.fm/papa-mike
 #EXTINF:-1,Path through the Forest
 http://paththroughtheforest.stream.laut.fm/path_through_the_forest?t302=2026-10-26_22-30-52&uuid=a97f6a4b-93ba-86f9-ca41-84680909c265
+#EXTINF:-1,Path through the Forest
+https://paththroughtheforest.stream.laut.fm/path_through_the_forest?t302=2023-04-25_19-31-44&uuid=425515d4-2089-4125-9a35-df47161adb4a
 #EXTINF:-1,path_through_the_forest
 http://jazzers.stream.laut.fm/jazzers?t302=2026-10-26_22-38-02&uuid=32b492ac-ab77-0b85-b77d-2622602db6e7
-#EXTINF:-1,Patriot Radio
-http://das-edge63-live365-dal03.cdnstream.com/a74974
 #EXTINF:-1,Patrisamato Radio
 https://patrisamato.com/listen/live/radio.mp3
 #EXTINF:-1,Pawarota
 https://pawarota-radio-c82a7d2e.radiocult.fm/stream
-#EXTINF:-1,Peek Radio
-http://185.105.4.100:8000/stream/stream/1
-#EXTINF:-1,Phatooine Radio III
+#EXTINF:-1 tvg-logo="",Phatooine Radio III
 http://cheetah.streemlion.com:2820/stream
 #EXTINF:-1,Philip's '66 Garage
 http://das-edge63-live365-dal03.cdnstream.com/a17530
@@ -1631,62 +1285,38 @@ https://prettyinnoise.stream.laut.fm/prettyinnoise?t302=2026-10-26_22-31-30&ref=
 https://prettyinnoise.stream.laut.fm/prettyinnoise?t302=2026-10-26_22-33-49&uuid=a64dad2f-8e31-f267-769f-7d7b11635551
 #EXTINF:-1,pineapplejuice
 http://pineapplejuice.stream.laut.fm/pineapplejuice?t302=2026-10-26_22-37-52&uuid=9098c3c7-37b1-1fb6-8b94-268004670191
-#EXTINF:-1,Pink Unicorn Radio
-http://listen6.myradio24.com/unicorn
 #EXTINF:-1,Piraterock 95.4 FM
 https://stream.piraterock.se:8100/webradio
-#EXTINF:-1,Pisti Radio
-https://listen7.myradio24.com/bsj
 #EXTINF:-1,pit mosh
 http://pit-mosh.stream.laut.fm/pit-mosh
-#EXTINF:-1,Pit Mosh Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/27808/logo_B7VexIDSBk.png",Pit Mosh Radio
 https://pit-mosh.stream.laut.fm/pit-mosh?t302=2026-10-26_22-43-37&uuid=ab748cfa-43cc-7d5d-851b-f61170c44a59
-#EXTINF:-1,Pit-Mosh
-http://pit-mosh.stream.laut.fm/pit-mosh?t302=2026-10-26_22-35-30&uuid=61f6b79d-3d79-fe28-2226-abaf8a0781e1
 #EXTINF:-1,pit-mosh
 http://qosmos.stream.laut.fm/qosmos?t302=2026-10-26_22-38-01&uuid=ad0f161e-eb3a-8e34-1a29-7a5f2cfe5a97
+#EXTINF:-1,Pit-Mosh
+http://pit-mosh.stream.laut.fm/pit-mosh?t302=2026-10-26_22-35-30&uuid=61f6b79d-3d79-fe28-2226-abaf8a0781e1
 #EXTINF:-1,Pizza FM
 http://s2.radio.co/s80b4371af/listen
 #EXTINF:-1,pjsmusicentertainment
 http://pjsmusicentertainment.stream.laut.fm/pjsmusicentertainment?t302=2026-10-26_22-37-57&uuid=3a0b58d7-304a-0e43-5321-707559ff7b7d
 #EXTINF:-1,play4today
 http://play4today.stream.laut.fm/play4today?t302=2026-10-26_22-37-47&uuid=3e801fbd-cdd9-4811-841b-0a779e267e7a
-#EXTINF:-1,Playgroud Radio
+#EXTINF:-1 tvg-logo="https://assets.laut.fm/fd839fc8850c8398bdc685fdbfab27b4?t=_640x640",Playgroud Radio
 http://playground.stream.laut.fm/playground
 #EXTINF:-1,Playground
 https://playground.stream.laut.fm/playground?t302=2026-10-26_22-33-57&uuid=eae6ba4e-73c7-53ed-a352-f043ed7e025a
-#EXTINF:-1,PMBRock Radio
-https://das-edge93-live365-dal05.cdnstream.com/a63016
 #EXTINF:-1,pointradio
 http://listen.streamonomy.com/pointradio
 #EXTINF:-1,polarlicht
 http://polarlicht.stream.laut.fm/polarlicht?t302=2026-10-26_22-38-19&uuid=9afe0639-674b-a46d-e05a-7c474d41a9ec
-#EXTINF:-1,Polskie Radio
-https://secure1.reliastream.com/polskieradio/
-#EXTINF:-1,Polskie Radio - Chopin
-https://stream85.polskieradio.pl/live/rytm.sdp/playlist.m3u8
-#EXTINF:-1,Polskie Radio - Dwójka
-https://stream12.polskieradio.pl/pr2/pr2.sdp/playlist.m3u8
-#EXTINF:-1,Polskie Radio - Jedynka
-https://stream11.polskieradio.pl/pr1/pr1.sdp/playlist.m3u8
-#EXTINF:-1,Polskie Radio 24 (NEW STREAM) - 194 - Poland - information - news - polskie radio - public radio
-https://stream15.polskieradio.pl/pr24/pr24.sdp/playlist.m3u8
-#EXTINF:-1,Polskie Radio RDC - Radio Dla Ciebie - 256 - Poland - polskieradio - public radio
-https://stream85.polskieradio.pl/omniaaxe/k70.stream/chunklist .m3u8
-#EXTINF:-1,POP RADIO MONTPELLIER
-http://sirius.shoutca.st:9184/http:/stream/1
 #EXTINF:-1,popadelica
 http://popadelica.stream.laut.fm/popadelica?t302=2026-10-26_22-38-01&uuid=e7dea904-bc91-71ba-b921-814769f13dfb
 #EXTINF:-1,PopCanRocks.ca radio
 https://carina.streamerr.co/stream/8218
-#EXTINF:-1,POPFM Рок
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/103904/logo_5nzEufIiY4.jpg?v=20260529-media-restore",POPFM Рок
 https://stream.popfm-bir.ru:1115/stream
 #EXTINF:-1,Positively Calming Listen live
 https://streaming.positivity.radio/pr/calming/icecast.audio
-#EXTINF:-1,post rock
-http://post-rock.stream.laut.fm/post-rock
-#EXTINF:-1,Post Rock
-https://post-rock.stream.laut.fm/post-rock?uuid=c70567e6-af27-dcde-d355-05da652aa432&ref=radiode&t302=2026-10-26_13-07-29
 #EXTINF:-1,postpunk
 https://postpunk.stream.laut.fm/postpunk?uuid=7adc9997-dec0-1f68-1a9e-249527b9b510&ref=radiode&t302=2026-10-26_22-31-33
 #EXTINF:-1,postpunk - 128 - Germany -
@@ -1695,59 +1325,43 @@ http://postpunk.stream.laut.fm/postpunk?t302=2026-10-25_09-24-04&uuid=c0e193cf-7
 http://postpunk.stream.laut.fm/postpunk?t302=2026-10-26_22-42-15&uuid=3e8c4679-be3b-88a5-d95c-4eb967314dff
 #EXTINF:-1,Power100 radio
 https://das-edge62-live365-dal03.cdnstream.com/a99781
-#EXTINF:-1,Powerhitz Com Pure Classic Rock
-http://jbmedia-edge1.cdnstream.com:80/pureclassicrock
-#EXTINF:-1,Powerhitz Com The Officemix The Best Soft Rock And Pop
-http://jbmedia-edge1.cdnstream.com:80/officemix
-#EXTINF:-1,Powerhitz Com The Planet The New Rock Alternative
-http://jbmedia-edge1.cdnstream.com:80/planet
-#EXTINF:-1,Powerline FM
-https://carina.streamerr.co:8064
-#EXTINF:-1,poww radio
+#EXTINF:-1 tvg-logo="http://static1.squarespace.com/static/59264bb4bf629abedee7263a/t/654e4066eb4423319309891f/1699627110168/SLCPUNKCAST.jpg?format=1500w",poww radio
 http://global.citrus3.com:8132/stream
 #EXTINF:-1,poww radio
 http://punkratz.stream.laut.fm/punkratz?pl=m3u&t302=2026-09-11_04-15-27&uuid=0f30a5b3-5261-4036-96dd-036e443fb357
-#EXTINF:-1,Pretty Good Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/100241/logo_wn0DgrJXnd.png",Pretty Good Radio
 https://www.streamvortex.com:8444/s/11800
-#EXTINF:-1,prog fm
-http://prog_fm.stream.laut.fm/prog_fm
-#EXTINF:-1,Prog Frog
-http://eagle.streemlion.com:4040/stream
-#EXTINF:-1,prog_fm
-https://progfm.stream.laut.fm/prog_fm?t302=2026-10-26_13-07-29&uuid=b6b5972b-6d45-7c6d-26a1-609ab9e6ab48
-#EXTINF:-1,ProNoize Radio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/38011.png",ProNoize Radio
 https://pronoize-radio.stream.laut.fm/pronoize-radio
 #EXTINF:-1,ProNoize Radio
 https://pronoize-radio.stream.laut.fm/pronoize-radio?t302=2026-10-26_22-33-33&uuid=04ce855f-089c-ff01-c276-7aaf929996ad
-#EXTINF:-1,Psychedelic Rock
-https://listen.adtonos.com/psystation-psychedelic-rock
-#EXTINF:-1,Psychobilly Brasil Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/61191/logo_B82UPH5vNt.png",Psychobilly Brasil Radio
 https://stm4.conectastreaming.com:6830/stream
-#EXTINF:-1,Psychobilly Radio Caprice
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1005263/logo_CAlIPhu7XP.jpg?v=20260529-media-restore",Psychobilly Radio Caprice
 http://79.111.119.111:8002/psychobilly
 #EXTINF:-1,Psychographics
 https://psychographics.stream.laut.fm/psychographics?t302=2026-10-26_22-35-15&uuid=8245a5a5-cae3-4fc1-eb7b-a9afb076d6fa
-#EXTINF:-1,Psychographics Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/27247/logo_jXo5stQM6R.png",Psychographics Radio
 https://psychographics.stream.laut.fm/psychographics
 #EXTINF:-1,punk
 http://punk.stream.laut.fm/punk
 #EXTINF:-1,Punk FM Brasil radio
 https://radio.punkfm.com.br/listen/punkfmbrasil/punkfmbrasil.mp3
-#EXTINF:-1,PUNK Irratia
-https://regiocast.streamabc.net/regc-radiobobhardrock4572019-mp3-192-8919919?sABC=6nqsp824%230%2395q64q64o5955spp88231s902311qo31%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793050660
 #EXTINF:-1,punk irratia
 https://regiocast.streamabc.net/regc-radiobobpunk9297074-mp3-192-5301995?sABC=6nqspn33%230%2395q64q64o5955spp88231s902311qo31%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1793051187
+#EXTINF:-1,PUNK Irratia
+https://regiocast.streamabc.net/regc-radiobobhardrock4572019-mp3-192-8919919?sABC=6nqsp824%230%2395q64q64o5955spp88231s902311qo31%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793050660
 #EXTINF:-1,Punk Radio
 https://punk.stream.laut.fm/punk?t302=2026-10-26_22-35-14&uuid=2938e787-36a6-74c6-d6fc-57426c60be36
-#EXTINF:-1,Punk Radio Underground
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/36560/logo_jmoBOpQaQV.png",Punk Radio Underground
 https://s1.slotex.pl:7604/stream/1/
-#EXTINF:-1,Punk Rock
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/103571/logo_wK6wEgK5tj.jpg?v=20260529-media-restore",Punk Rock
 https://app.stargazer.fm/listen/punk/punk.mp3
 #EXTINF:-1,Punk Rock Demonstration
 http://199.87.239.197:8000/
-#EXTINF:-1,Punk Rock Demonstration
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/91924/logo_C9fRfHl70Q.jpg?v=20260529-media-restore",Punk Rock Demonstration
 https://radio.punkrockdemo.com/;&type=mp3
-#EXTINF:-1,Punk Rock Demonstration
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/02/15113.v1.png",Punk Rock Demonstration
 https://radio.punkrockdemo.com/&ampamptype=mp3
 #EXTINF:-1,Punk Rock Demonstration
 https://www.punkrockdemo.com/wplayer/
@@ -1755,7 +1369,7 @@ https://www.punkrockdemo.com/wplayer/
 https://radio.punkrockdemo.com/listen.pls
 #EXTINF:-1,Punk Rock Demonstration radio
 https://radio.punkrockdemo.com/\u0026type=mp3
-#EXTINF:-1,Punk Rock Demonstration Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/91924/logo_Ujvgy3fW1y.png",Punk Rock Demonstration Radio
 https://radio.punkrockdemo.com/&amptype=mp3
 #EXTINF:-1,Punk Rock Demonstration Radio Station
 http://radio.punkrockdemo.com:8000/
@@ -1763,15 +1377,15 @@ http://radio.punkrockdemo.com:8000/
 http://punk-rock-radio-cuxhaven.stream.laut.fm/punk-rock-radio-cuxhaven
 #EXTINF:-1,Punk Rock Radio Cuxhaven
 https://punk-rock-radio-cuxhaven.stream.laut.fm/punk-rock-radio-cuxhaven?t302=2026-10-26_22-35-01&ref=radiode&uuid=a290da1a-05f0-c3a7-3423-e1f23b3578fe
-#EXTINF:-1,Punk4all
+#EXTINF:-1,punk4all
+https://punk4all.stream.laut.fm/punk4all?t302=2026-10-26_22-31-37&ref=radiode&uuid=259cb154-6dde-51d7-91ec-0ac3de96f57e
+#EXTINF:-1 tvg-logo="https://assets.laut.fm/e797015256e9f3ab389620ca256101ec?t=_640x640",Punk4all
 http://punk4all.stream.laut.fm/punk4all?pl=m3u&amp;t302=2026-01-14_23-31-38&amp;uuid=f48a4cfb-e564-4195-a56c-7de0ab32a1b7
 #EXTINF:-1,Punk4all
 http://stream.laut.fm/punk4all.m3u
-#EXTINF:-1,punk4all
-https://punk4all.stream.laut.fm/punk4all?t302=2026-10-26_22-31-37&ref=radiode&uuid=259cb154-6dde-51d7-91ec-0ac3de96f57e
 #EXTINF:-1,Punk4all radio
 https://punk4all.stream.laut.fm/punk4all
-#EXTINF:-1,Punk4Punks Radio
+#EXTINF:-1 tvg-logo="http://nebula.wsimg.com/obj/RjQ5MzBCN0YxNDU2OEQwMjdDREY6ODhlOWRlYTBhNmMyNjdlMjc1ZmI4NzhhN2FjOGYzZjQ=",Punk4Punks Radio
 http://209.133.221.250:8288/stream
 #EXTINF:-1,punkanddisorderly the80s
 http://punkanddisorderly-the80s.stream.laut.fm/punkanddisorderly-the80s
@@ -1781,19 +1395,17 @@ https://punkanddisorderly-the80s.stream.laut.fm/punkanddisorderly-the80s?t302=20
 http://punkcommunity.stream.laut.fm/punkcommunity
 #EXTINF:-1,Punkowe Radio Underground
 http://s1.slotex.pl:7604/
-#EXTINF:-1,Punkowe Radio Underground
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/V4VO0X.png",Punkowe Radio Underground
 https://s1.slotex.pl:7604/stream/1/?sid=1
-#EXTINF:-1,PUNKRATZ
-http://stream.laut.fm/punkratz.m3u
-#EXTINF:-1,PUNKRATZ
-https://punkratz.stream.laut.fm/punkratz?pl=m3u&t302=2023-05-10_13-23-17&uuid=2228554f-ca2c-4e19-a439-4c24017d6049
 #EXTINF:-1,punkratz
 https://punkratz.stream.laut.fm/punkratz?t302=2026-10-26_22-31-49&ref=radiode&uuid=46570c5c-69de-7b1f-cf56-6f2eecc91f94
+#EXTINF:-1,PUNKRATZ
+http://stream.laut.fm/punkratz.m3u
 #EXTINF:-1,punkrockers-radio
 https://www.punkrockers-radio.de/playlists/punkrockers.pls
 #EXTINF:-1,PunkRockRadio.ca
 https://stream.radio.co/s904013bb1/listen
-#EXTINF:-1,PUNKTum HD - Regionalfernsehen Mansfeld-Südharz
+#EXTINF:-1 tvg-logo="https://punktum-fernsehen.de/wp-content/uploads/2026/04/cropped-Logo_Final-scaled-2-32x32.webp",PUNKTum HD - Regionalfernsehen Mansfeld-Südharz
 https://h056.video-stream-hosting.de/medienasa-live/_definst_/mp4:punktum_high/playlist.m3u8
 #EXTINF:-1,punxxunited
 http://punxxunited.stream.laut.fm/punxxunited
@@ -1801,78 +1413,46 @@ http://punxxunited.stream.laut.fm/punxxunited
 https://punxxunited.stream.laut.fm/punxxunited?t302=2026-10-26_22-34-58&ref=radiode&uuid=42e8be68-526e-ae47-7e31-2e20100b257c
 #EXTINF:-1,qosmos
 http://qosmos.stream.laut.fm/qosmos
-#EXTINF:-1,Queen City Rock Energeticmuzik
-http://energeticmuzik.listen2myradio.com/
-#EXTINF:-1,R.SA Live
-http://rsa.streamabc.net/regc-rsalive-mp3-128-4032278?sABC=6nqs775s%230%23p2pn4s136q9osoos1770po7spqs6q13p%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793029983
 #EXTINF:-1,R.SA LIVE Dresden
 http://rsa.streamabc.net/regc-rsalivesnddn-mp3-192-4941659?sABC=69687037%230%23r30o443r1929r059s085628511796n57%23fgernzf.efn-fnpufra.qru0026aw_0_1st.playerid=streams.rsa-sachsen.deu0026amsparams=playerid:streams.rsa-sachsen.de;skey:1768452151
 #EXTINF:-1,R.SH 80er
 https://regiocast.streamabc.net/regc-rsh80er1596559-mp3-128-9101117?sABC=6nqsp770%230%2395q64q64o5955spp88231s902311qo31%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793050480
 #EXTINF:-1,R101 Depeche Mode
 https://icy.unitedradio.it/101SpecialArtist.aac
-#EXTINF:-1,r3 fm
-http://r3-fm.stream.laut.fm/r3-fm
 #EXTINF:-1,RadCap - Dance Punk
 https://funkturm.radio-endstation.de/listen/radio-endstation/radio.mp3
 #EXTINF:-1,RadCap - Horror Punk - 48 - The Russian Federation - horror punk - punk - radio caprice
 http://79.120.77.11:8002/horrorpunk
 #EXTINF:-1,RadCap - Oi Punk Rock
 http://paththroughtheforest.stream.laut.fm/path_through_the_forest?t302=2026-09-11_13-48-08&uuid=89a10d4d-ba62-4710-87f7-270a778e6399
-#EXTINF:-1,Radio - Tube Drum and Bass
-http://91.232.4.33:7022/Radio-Tube Drum and Bass
-#EXTINF:-1,Radio 1 Rock
-http://stream.radioreklama.bg:80/radio1rock64
 #EXTINF:-1,Rádio 105 fm Listen live
 https://str1.castradios.com.br/8008/server
-#EXTINF:-1,Radio 12punks.FM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/12punksfm-593432-logo.jpg",Radio 12punks.FM
 http://rautemusik.stream38.radiohost.de/12punks?ref=tunein&upd-meta&upd-scheme=http&_art=dD0xNzkzMDUxMzk4JmQ9NTU2MWZlYjRiYjkxNTBkNDRiNTI
-#EXTINF:-1,Radio 17bis
-https://listen.radioking.com/radio/444/stream/1754
-#EXTINF:-1,Radio 357
-https://stream.rcs.revma.com/ye5kghkgcm0uv
-#EXTINF:-1,Radio 4youfm
-https://s3.slotex.pl:7078/stream/1/?sid=1
-#EXTINF:-1,Radio 50F
-https://listen4.myradio24.com/paradise
-#EXTINF:-1,Radio 567 - XRN Australia
-https://us01.xrn.com.au/listen/r567/r567sd
-#EXTINF:-1,Radio 7, Toronto
-https://s4.radio.co/s1b687cf20/listen
-#EXTINF:-1,Radio 88 Ga Ga
+#EXTINF:-1 tvg-logo="http://radio88gaga.ru/img_files/header-photo.jpg",Radio 88 Ga Ga
 https://listen7.myradio24.com/98107
-#EXTINF:-1,Radio 90
-https://srv0.streamradiowy.eu/radio90
-#EXTINF:-1,Radio 94 FM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/de-94-fm-logo.jpg",Radio 94 FM
 https://94fm.stream.laut.fm/94fm?t302=2026-10-26_22-44-48&uuid=a08eb81a-1f56-41ea-5387-b1b4419c5f8b
-#EXTINF:-1,Radio Alex 105.2 FM
-https://srv0.streamradiowy.eu/radioalex
 #EXTINF:-1,Radio Alligator
 http://listen.radioking.com/radio/39962/stream/76445
 #EXTINF:-1,Radio AlternativeMusic.com
 https://das-edge93-live365-dal05.cdnstream.com/a36402
-#EXTINF:-1,Radio Anime 24
-http://91.232.4.33:7028/stream/
 #EXTINF:-1,Radio Antenna 1
 http://sr11.inmystream.it:8232/stream
 #EXTINF:-1,Radio Aphilia
 https://aphilia.stream.laut.fm/aphilia?t302=2026-10-26_22-33-53&uuid=5ddbb0e2-5d2b-bc29-985b-6257ff315d7f
-#EXTINF:-1,Radio Arcane
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/101402/logo_CzAqaO9A9W.png",Radio Arcane
 https://quincy.torontocast.com:1100/stream
-#EXTINF:-1,Radio Argebrat
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/de-argebrat-logo.jpg",Radio Argebrat
 https://argebrat.stream.laut.fm/argebrat?
-#EXTINF:-1,Radio Assiniboia's Rock Station The Buzz!
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/assiniboias-rock-station-the-buzz-634490-logo.jpg",Radio Assiniboia's Rock Station The Buzz!
 https://26343.live.streamtheworld.com/SAM04AAC135_SC?dist=onlineradiobox
-#EXTINF:-1,Radio Ateos de Barcelona
+#EXTINF:-1 tvg-logo="https://public-rf-upload.minhawebradio.net/249840/fbplayer/d5e453679d047c8c00351bbaa8fb9fa4.png",Radio Ateos de Barcelona
 https://servidor25.brlogic.com:7054/live
-#EXTINF:-1,Radio Babylona
-https://caster05.streampakket.com/proxy/8219/stream
 #EXTINF:-1,Radio Bandito
 https://s2.radio.co/s8add5b3eb/listen
-#EXTINF:-1,Radio Bergwerk
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/32911/logo_5YXokajj82.png",Radio Bergwerk
 https://bergwerk.stream.laut.fm/bergwerk
-#EXTINF:-1,Radio BEST
-https://s3.slotex.pl:7136/stream/1/
 #EXTINF:-1,RADIO BOB - 70er Rock [aac | 64 kbps]
 https://regiocast.streamabc.net/regc-radiobob70srock4856061-aacplus-64-1160531?sABC=6nqsp9r5%230%2395q64q64o5955spp88231s902311qo31%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1793051109
 #EXTINF:-1,RADIO BOB - 70er Rock [mp3 | 192 kbps]
@@ -1891,27 +1471,27 @@ https://regiocast.streamabc.net/regc-radiobobpunk9297074-mp3-192-5301995?sABC=6n
 http://regiocast.streamabc.net/regc-radiobobpunk9297074-mp3-192-5301995?sABC=6nqsp7pp%230%233rp43s75p1s490q958qn160sqrrr8p73%23fgerrzn&aw_0_1st.playerid=streema&amsparams=playerid:streema;skey:1793050572
 #EXTINF:-1,Radio Bob! BOBs Alternative Rock
 https://regiocast.streamabc.net/regc-radiobobalternativerock9577444-aacplus-64-6016774?sABC=6nqsp718%230%2395q64q64o5955spp88231s902311qo31%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793050392
-#EXTINF:-1,Radio Bob! BOBs Alternative Rock
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/31944/logo_BbmIoviFBD.png",Radio Bob! BOBs Alternative Rock
 https://regiocast.streamabc.net/regc-radiobobalternativerock9577444-aacplus-64-6016774?sABC=6nqsp98o%230%2395q64q64o5955spp88231s902311qo31%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793051019
 #EXTINF:-1,RADIO BOB! BOBs Alternative Rock
 https://regiocast.streamabc.net/regc-radiobobalternativerock9577444-mp3-128-6672446?sABC=6nqsp6np%230%2395q64q64o5955spp88231s902311qo31%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793050284
 #EXTINF:-1,RADIO BOB! BOBs Hardrock
 https://regiocast.streamabc.net/regc-radiobobhardrock4572019-mp3-128-8234140?sABC=6nqsp6o0%230%2395q64q64o5955spp88231s902311qo31%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793050288
-#EXTINF:-1,RADIO BOB! BOBs Harte Saite
-https://regiocast.streamabc.net/regc-radiobobhartesaite4742158-aacplus-64-9954861?sABC=6nqsp6o0%230%2395q64q64o5955spp88231s902311qo31%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793050288
 #EXTINF:-1,Radio Bob! BOBs Harte Saite
 https://regiocast.streamabc.net/regc-radiobobhartesaite4742158-aacplus-64-9954861?sABC=6nqsp71r%230%2395q64q64o5955spp88231s902311qo31%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793050398
+#EXTINF:-1,RADIO BOB! BOBs Harte Saite
+https://regiocast.streamabc.net/regc-radiobobhartesaite4742158-aacplus-64-9954861?sABC=6nqsp6o0%230%2395q64q64o5955spp88231s902311qo31%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793050288
 #EXTINF:-1,Radio Bob! BOBs Punk
 https://regiocast.streamabc.net/regc-radiobobpunk9297074-aacplus-64-5583636?sABC=6nqsp720%230%2395q64q64o5955spp88231s902311qo31%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1793050400
-#EXTINF:-1,Radio Bob! BOBs Punk
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/32358/logo_HcMrmqjYB5.png",Radio Bob! BOBs Punk
 https://regiocast.streamabc.net/regc-radiobobpunk9297074-aacplus-64-5583636?sABC=6nqsp9nr%230%2395q64q64o5955spp88231s902311qo31%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793051054
-#EXTINF:-1,Radio Bob! M. Sammet
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/4e0fa665-6c43-413d-b797-fa261e34e78d/bob_2000er-rock_600x600.png",Radio Bob! M. Sammet
 http://regiocast.streamabc.net/regc-radiobobsammet6211857-mp3-192-6620161?sABC=6nqspn16%230%233rp43s75p1s490q958qn160sqrrr8p73%23zrqvncynlre&aw_0_1st.playerid=mediaplayer&amsparams=playerid:mediaplayer;skey:1793051158
-#EXTINF:-1,RADIO BOB! Mittelalter Rock
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/BOSP5Y.png",RADIO BOB! Mittelalter Rock
 http://regiocast.streamabc.net/regc-radiobobmittelalter7445036-mp3-192-8025500?sABC=6nqsp978%230%233rp43s75p1s490q958qn160sqrrr8p73%23gharva&aw_0_1st.playerid=tunein&amsparams=playerid:tunein;skey:1793051000
-#EXTINF:-1,Radio Bob! unplugged
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/4e0fa665-6c43-413d-b797-fa261e34e78d/bob_2000er-rock_600x600.png",Radio Bob! unplugged
 http://regiocast.streamabc.net/regc-radiobobchillout8068831-mp3-192-5567718?sABC=6nqsp9s7%230%233rp43s75p1s490q958qn160sqrrr8p73%23zrqvncynlre&aw_0_1st.playerid=mediaplayer&amsparams=playerid:mediaplayer;skey:1793051127
-#EXTINF:-1,Radio Bob! Woodstock
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/4e0fa665-6c43-413d-b797-fa261e34e78d/bob_2000er-rock_600x600.png",Radio Bob! Woodstock
 https://regiocast.streamabc.net/regc-bobwoodstock-mp3-192-6911541?sABC=6nqspn12%230%2395q64q64o5955spp88231s902311qo31%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1793051154
 #EXTINF:-1,Radio Buenísima Listen live
 https://sonic01mnz-us.mihost.stream/8004/stream
@@ -1939,9 +1519,9 @@ http://79.111.14.76:8000/poppunk
 http://79.111.14.76:8002/poppunk
 #EXTINF:-1,Radio Caprice - Post Punk
 http://79.120.39.202:8000/postpunk
-#EXTINF:-1,Radio Caprice - Punk Post-Hardcore
+#EXTINF:-1 tvg-logo="http://radcap.ru/favicon.ico",Radio Caprice - Punk Post-Hardcore
 http://79.111.119.111:8000/posthardcore
-#EXTINF:-1,Radio Caprice - Punk Post-Hardcore Emo/Screamo
+#EXTINF:-1 tvg-logo="http://radcap.ru/favicon.ico",Radio Caprice - Punk Post-Hardcore Emo/Screamo
 http://79.111.119.111:8000/screamoemo
 #EXTINF:-1,Radio Caprice - Punk Rock
 http://79.120.77.11:8000/punk
@@ -1951,67 +1531,31 @@ http://79.120.77.11:8002/punk
 http://79.120.77.11:8000/punkru
 #EXTINF:-1,Radio Caprice - Ska Punk Core
 http://79.111.119.111:8000/skapunk
-#EXTINF:-1,Radio Centrum
-https://stream12.hosterion.pl/stream/akademickieradiocentrum
-#EXTINF:-1,Radio Chrzescijanin
-http://s1.slotex.pl:7002/mountpoint
-#EXTINF:-1,Radio Classica Brasil Itapema
-https://streaming.livebroadcast.biz/radio/8010/classica
-#EXTINF:-1,Radio Clubbers
-http://s3.slotex.pl:7300/
-#EXTINF:-1,RADIO COLLECTION
-http://listen.radioking.com/radio/251653/stream/296545
-#EXTINF:-1,radio darkstar
-http://radio-darkstar.stream.laut.fm/radio-darkstar
-#EXTINF:-1,Radio dBs
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/18944.png",Radio dBs
 https://stream.dbcradio.net:8005/live
 #EXTINF:-1,Radio Decibelle
 https://manager8.streamradio.fr:1080/stream
-#EXTINF:-1,Radio Diabolus
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/26534/logo_0RLgofhY1l.png",Radio Diabolus
 https://dunkelhost.com:7800/mobil
 #EXTINF:-1,Radio Diabolus
 https://dunkelhost.com:7800/stream
-#EXTINF:-1,Radio Dimash pl
-http://14833.live.streamtheworld.com/SAM02AAC364_SC
-#EXTINF:-1,Radio Disco Polo Non Stop FM
-https://s3.slotex.pl:7496/stream/1/?sid=1
-#EXTINF:-1,Radio Divertimento
-http://s7.radiohost.pl:11518/
-#EXTINF:-1,Radio dla Dorosłych
-http://s3.slotex.pl:7586/
-#EXTINF:-1,Radio Dzieciom
-https://stream85.polskieradio.pl/live/radio_dzieciom.sdp/playlist.m3u8
 #EXTINF:-1,Radio Emergency
 https://azure.radio-emergency.de/listen/radio-emergency/radio.mp3
-#EXTINF:-1,RADIO ENDSTATION
-https://funkturm.radio-endstation.de/listen/radio-endstation/radio.mp3?606343196
 #EXTINF:-1,Radio Endstation
 https://funkturm.radio-endstation.de/public/radio-endstation/playlist.pls
+#EXTINF:-1 tvg-logo="https://radio-endstation.de/images/preview.png",RADIO ENDSTATION
+https://funkturm.radio-endstation.de/listen/radio-endstation/radio.mp3?606343196
 #EXTINF:-1,Radio Endstation - Deine Skinhead Nr. 1 in Oi! Punk und Ska
 http://funkturm.radio-endstation.de:8000/radio.mp3
 #EXTINF:-1,Radio Espérance - Louange Listen live
 https://esperance.streamakaci.com/louange.mp3
-#EXTINF:-1,Radio Fama, Kielce
-http://stream2.nadaje.com:8076/stream
-#EXTINF:-1,Radio Fara
-http://62.133.128.22:8000/
 #EXTINF:-1,radio ffn - ffn rockt!
 https://ffn.stream36.radiohost.de/ffn-rockt_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzkzMDUwODUzJmQ9MWM3M2Q3Yzg1YjQxOTNlZWQ4ZjE
-#EXTINF:-1,Radio Flora TM
-https://usa10.fastcast4u.com:9520/?type=http&ampnocache=1705149913
-#EXTINF:-1,Radio FORTE
-http://s1.slotex.pl:7856/
 #EXTINF:-1,Radio Free Americana [64kbps AAC+]
 http://janus.cdnstream.com:5140/live
 #EXTINF:-1,Radio Free Fargo KRFF 95.5
 https://mtl9.hnux.com/144.217.233.87:8166
-#EXTINF:-1,Radio FTB Disco Polo
-http://play.radioftb.net:8022/
-#EXTINF:-1,Radio Głos Nadziei
-https://ssl-1.radiohost.pl:9548/
-#EXTINF:-1,Radio Gorzów 95.6 FM
-http://stream01.zachod.pl:10105/
-#EXTINF:-1,Radio Grmljavina
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/38164/logo_nqJ2MelBLw.png",Radio Grmljavina
 https://stream.grmljavina.net/listen/radio_grmljavina/radio
 #EXTINF:-1,Radio Gugelhopf
 http://uk3.internet-radio.com:8113/stream
@@ -2019,98 +1563,52 @@ http://uk3.internet-radio.com:8113/stream
 http://uk3.internet-radio.com:8113/stream?
 #EXTINF:-1,Radio Heavy Haulage
 http://s2.stationplaylist.com:7046/listen.aac
-#EXTINF:-1,Radio Horyzont
-http://s1.slotex.pl:7328/
-#EXTINF:-1,Radio Huemul radio
-http://01.solumedia.com.ar:8488/stream?icy=http
-#EXTINF:-1,Radio Index
-https://stream.wzielonej.pl/radio/8000/1
-#EXTINF:-1,Radio Jura
-https://srv0.streamradiowy.eu/radiojura
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/54601/logo_LV5enuhVQs.png",Radio Huemul
+https://01.solumedia.com.ar:8488/stream?icy=http
 #EXTINF:-1,Radio Kolor
 https://stream20.usastreams.com/8122/stream
-#EXTINF:-1,Radio Krautundchips
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/de-krautundchips-logo.jpg",Radio Krautundchips
 https://krautundchips.stream.laut.fm/krautundchips?t302=2026-10-26_22-44-47&uuid=d82751f1-7dfd-f801-a7ae-5c623004930f
-#EXTINF:-1,Radio Kultura
-https://ssl-1.radiohost.pl:9772/stream
 #EXTINF:-1,RADIO LA GRANJA 102.1 FM (Zaragoza)
 https://radiobot.radioslibres.info/radio/8040/rlg.mp3
-#EXTINF:-1,Radio La Ñ • más rock en español
-https://www.radiojar.com/g/404/
 #EXTINF:-1,Radio Lantau
 https://radio.dripfeed.net/listen/radiolantau/radio.mp3
-#EXTINF:-1,Rádio Livre 95
-http://aovivo.radiolivre95.com:8000/radio95
-#EXTINF:-1,Radio M's
-http://listen.radioking.com/radio/126061/stream/165805
-#EXTINF:-1,Radio Manhattan
-http://s1.slotex.pl:7780/stream
-#EXTINF:-1,Radio Máxima Digital — Revista Sin Recreo
-https://mjwsdmsa.radioca.st/
-#EXTINF:-1,Radio Maximum - Beats &amp; Riffs
+#EXTINF:-1 tvg-logo="https://maximum.ru/favicon.ico?60bb89f8ad0d0a04",Radio Maximum - Beats & Riffs
 https://maximum-erock.hostingradio.ru/maxerock96.aacp
-#EXTINF:-1,Radio Maximum - Grunge
+#EXTINF:-1 tvg-logo="https://maximum.ru/favicon.ico?60bb89f8ad0d0a04",Radio Maximum - Grunge
 https://maximum-grunge.hostingradio.ru/grunge96.aacp
-#EXTINF:-1,Radio Maximum - Millennium
+#EXTINF:-1 tvg-logo="https://maximum.ru/favicon.ico?60bb89f8ad0d0a04",Radio Maximum - Millennium
 https://millenium.hostingradio.ru/millenium96.aacp
-#EXTINF:-1,Radio Maximum - New Russians
+#EXTINF:-1 tvg-logo="https://maximum.ru/favicon.ico?60bb89f8ad0d0a04",Radio Maximum - New Russians
 https://maximum-newrussians.hostingradio.ru/maxnewrussians96.aacp
-#EXTINF:-1,Radio Maximum - RHCP
+#EXTINF:-1 tvg-logo="https://maximum.ru/favicon.ico?60bb89f8ad0d0a04",Radio Maximum - RHCP
 https://rusradio.hostingradio.ru/maxrhcp96.aacp
-#EXTINF:-1,Radio Maximum - Rock Hits
+#EXTINF:-1 tvg-logo="https://maximum.ru/favicon.ico?60bb89f8ad0d0a04",Radio Maximum - Rock Hits
 https://rockhits.hostingradio.ru/rockhits96.aacp
-#EXTINF:-1,Radio Maximum - Supernova
+#EXTINF:-1 tvg-logo="https://maximum.ru/favicon.ico?60bb89f8ad0d0a04",Radio Maximum - Supernova
 https://maximum-unplugged.hostingradio.ru/maxunplugged96.aacp
 #EXTINF:-1,Radio Maximum 103.7 FM
 https://maximum.hostingradio.ru/maximum128.mp3
-#EXTINF:-1,Radio Mbox - Rock
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/36568/logo_ilsAi0SjJr.png",Radio Mbox - Rock
 https://panel.radiombox.pl/radio/8000/RadioMbox320
-#EXTINF:-1,Radio Mirage - Stars Channel
-https://radio.castpol.pl:8020/radio.mp3
-#EXTINF:-1,Radio Mittendrin
-http://s1.slotex.pl:7592/stream
-#EXTINF:-1,Radio Monte Carlo - Music Star Coldplay
-http://icy.unitedradio.it/ColdPlay.mp3
-#EXTINF:-1,Radio Moose Jaw's Rock Station The Buzz!
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/ca-moose-jaws-rock-station-the-buzz-logo.jpg",Radio Moose Jaw's Rock Station The Buzz!
 https://26343.live.streamtheworld.com/SAM04AAC135.mp3?dist=onlineradiobox
-#EXTINF:-1,Radio MRS
-https://s1.slotex.pl:7494/stream/1/
-#EXTINF:-1,RADIO MUSIC 24
-http://nr9.newradio.it:9565/stream
-#EXTINF:-1,Radio Muzo FM
-https://stream.rcs.revma.com/1nnezw8qz7zuv
-#EXTINF:-1,Radio MVMN
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/us-mvmn-logo.jpg",Radio MVMN
 https://das-edge13-live365-dal02.cdnstream.com/a24386
-#EXTINF:-1,Radio Naklo
-http://sluchaj.107i5.fm/
-#EXTINF:-1,Radio Nasty
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/27676/logo_sDvOye5hP6.png",Radio Nasty
 https://nasty.stream.laut.fm/nasty?t302=2026-10-26_22-44-20&uuid=bf0fbb0f-0d19-c430-c579-5bb648f8b901
-#EXTINF:-1,Radio NEVERMIND
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1005414/logo_0F3GlnbLKu.jpg?v=20260529-media-restore",Radio NEVERMIND
 https://listen7.myradio24.com/nevermind
 #EXTINF:-1,Radio Newmarket
 http://remotedm.dexaudio.com.au:8000/;
-#EXTINF:-1,Radio Newmarket
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/au-radio-newmarket-logo.jpg",Radio Newmarket
 http://remotedm.dexaudio.com.au:8000/;stream.nsv
-#EXTINF:-1,Radio Newmarket
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/84942/logo_2bK5EdpxJN.png",Radio Newmarket
 http://remotedm.dexaudio.com.au:8000/stream
 #EXTINF:-1,Radio No Rest
 http://server7.streamserver24.com:31504/stream/1/
-#EXTINF:-1,Radio Nowy Świat
-https://stream.rcs.revma.com/ypqt40u0x1zuv
-#EXTINF:-1,Radio Nuta
-https://stream.rcs.revma.com/0004tehdxzzuv
-#EXTINF:-1,RADIO OIOM
-https://s3.slotex.pl:7240/stream/1/
 #EXTINF:-1,Radio Onda Libera
 https://stream10.xdevel.com/audio2s977483-2055/stream/icecast.audio
-#EXTINF:-1,Radio One Live
-http://91.232.4.33:8198/
-#EXTINF:-1,Radio Ony Nysa 93.1 FM
-http://stream.rcs.revma.com/yxv344rra2zuv
-#EXTINF:-1,Radio Orbit
-http://s1.slotex.pl:7390/
-#EXTINF:-1,Radio Ostrowiec
-http://s1.slotex.pl:7050/stream/1/
 #EXTINF:-1,radio ozwald
 http://radio-ozwald.stream.laut.fm/radio-ozwald
 #EXTINF:-1,Radio Ozwald Listen live
@@ -2119,60 +1617,36 @@ https://radio-ozwald.stream.laut.fm/radio-ozwald?t302=2026-10-26_22-34-28&uuid=f
 https://audiotainment-sw.streamabc.net/atsw-heavymetal-mp3-128-1256837?sABC=6nqsp84n%230%2395q64q64o5955spp88231s902311qo31%23gjy&aw_0_1st.playerid=twl&amsparams=playerid:twl;skey:1793050698
 #EXTINF:-1,Radio Paulina Listen live
 https://sp1.streamingssl.com/8058/stream/1/
-#EXTINF:-1,Radio Podlasie
-http://s1.slotex.pl:7038/stream.mp3
-#EXTINF:-1,Radio Popadelica
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/38116.png",Radio Popadelica
 https://popadelica.stream.laut.fm/popadelica?ref=radiode&t302=2022-09-22_11-32-52&uuid=f963964f-fe41-4a49-8503-3629fc2a99e2
 #EXTINF:-1,Radio Popadelica
 https://popadelica.stream.laut.fm/popadelica?t302=2026-10-26_22-33-28&uuid=3d4d6a3f-b461-7e80-57f0-36f2966b00ff
-#EXTINF:-1,Radio Prestige
-https://s3.slotex.pl:7524/stream/1/
-#EXTINF:-1,Radio Preston Air
-http://listen.radioking.com/radio/370729/stream/420760
 #EXTINF:-1,Radio Prévert
 https://prevert.ice.infomaniak.ch/prevert-128.mp3
-#EXTINF:-1,Radio Pryzmat
-http://51.255.8.139:8822/stream
 #EXTINF:-1,RADIO PSR 80er
 https://regiocast.streamabc.net/regc-psr80er2173775-mp3-128-9018313?sABC=6nqsp6ns%230%2395q64q64o5955spp88231s902311qo31%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793050287
-#EXTINF:-1,Radio Punk Rock Demonstration
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/us-punk-rock-demonstration-logo.jpg",Radio Punk Rock Demonstration
 https://radio.punkrockdemo.com/;u0026type=mp3
-#EXTINF:-1,Radio Pure Rock
-http://s2.stationplaylist.com:7052/listen.aac
-#EXTINF:-1,Radio Qosmos
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/28089/logo_n5esS6vcxl.png",Radio Qosmos
 https://qosmos.stream.laut.fm/qosmos?t302=2026-10-26_22-44-18&uuid=42e06348-5f7c-2b2b-d1e6-1666b7096144
 #EXTINF:-1,radio quarantaene
 http://radio_quarantaene.stream.laut.fm/radio_quarantaene
-#EXTINF:-1,Radio Rádio Slave Rock
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/br-radio-slave-rock-logo.jpg",Radio Rádio Slave Rock
 https://centova.euroti.com.br:20030/;
 #EXTINF:-1,Radio RapTz Listen live
 https://listen.radioking.com/radio/41620/stream/78175
-#EXTINF:-1,Radio Regenbogen Classic Rock
-https://audiotainment-sw.streamabc.net/atsw-classicrockrr-mp3-128-7421179?sabc=643q423q%230%230np36r5819069o5qn12q9q7p60q0p746%23fgernzsvaqre&ampaw_0_1st.playerid=streamfinder&ampamsparams=playerid:streamfinderskey:1681736253
-#EXTINF:-1,Radio Regenbogen Kuschelrock
-https://audiotainment-sw.streamabc.net/atsw-kuschelrock-mp3-128-4611291?sabc=63nrr4on%230%230np36r5819069o5qn12q9q7p60q0p746%23fgernzsvaqre&ampaw_0_1st.playerid=streamfinder&ampamsparams=playerid:streamfinderskey:1672406202
-#EXTINF:-1,Radio Regenbogen Soft &amp Lazy
-https://audiotainment-sw.streamabc.net/atsw-softlazy-mp3-128-3089323?sabc=620663q0%230%230np36r5819069o5qn12q9q7p60q0p746%23fgernzsvaqre&ampamsparams=playerid:streamfinderskey:1644585936
-#EXTINF:-1,Radio Reload
-http://onair15.xdevel.com:7012/1
-#EXTINF:-1,Radio RMF FM
-https://rs6-krk2.rmfstream.pl/RMFFM48
-#EXTINF:-1,Radio Rock
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55645/logo_T5xdNdSKgB.png",Radio Rock
 http://mediastreamm.com:8134/stream
-#EXTINF:-1,Radio Rock Nacional Paraguayo
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/py-rock-nacional-paraguayo-logo.jpg",Radio Rock Nacional Paraguayo
 https://s114.radiolize.com:8000/radio.mp3
-#EXTINF:-1,Radio Rock Sb
-http://radiorocksb.6te.net/
 #EXTINF:-1,Rádio Rock SV
 http://s2.myradiostream.com:4870/
-#EXTINF:-1,Radio ROKS Classic Rock
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/49086/logo_Hu281VIsP3.jpg?v=20260529-media-restore",Radio ROKS Classic Rock
 https://768260.radio.tvstitch.com/radio.mp3?station=RadioROCKS_Classic&source=aHR0cDovL29ubGluZS5yYWRpb3Jva3MudWEvUmFkaW9ST0tTX0NsYXNzaWNSb2Nr
 #EXTINF:-1,Radio ROKS Classic Rock
 https://tavr.tvstitch.com/RadioROKS_ClassicRock
-#EXTINF:-1,Radio ROKS New Rock
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/49158/logo_Zdg65EbGmc.jpg?v=20260529-media-restore",Radio ROKS New Rock
 https://768260.radio.tvstitch.com/radio.mp3?station=RadioROCKS_NewRock&source=aHR0cDovL29ubGluZS5yYWRpb3Jva3MudWEvUmFkaW9ST0tTX05ld1JvY2s%3D
-#EXTINF:-1,Radio Różaniec
-http://51.255.235.165:5696/stream
 #EXTINF:-1,radio SAW Rock Alternative
 https://vmg.streamabc.net/117-rockalternative-mp3-192-5584852?listenerid=f91a034fd0e982c2ff68447c67718243&ref=radiode
 #EXTINF:-1,Radio Schattenwelt
@@ -2189,106 +1663,62 @@ https://volcano.out.airtime.pro/volcano_a
 https://komodo.out.airtime.pro:8000/komodo_a
 #EXTINF:-1,Radio Seribatu – Volcano
 http://volcano.out.airtime.pro:8000/volcano_a
-#EXTINF:-1,Radio Shok
+#EXTINF:-1 tvg-logo="http://radioshock.ru/main/img/logo/logo_2017.png",Radio Shok
 https://spb.radioshock.ru/radioshock64
 #EXTINF:-1,Radio Silberhaar
 https://radio-silberhaar.stream.laut.fm/radio-silberhaar?t302=2026-10-25_17-42-07&uuid=de8cd81c-d2ab-5d3a-8fc5-107559de1499
 #EXTINF:-1,Radio Skive Listen live
 https://radioserver.dk/skive
-#EXTINF:-1,Radio Slask Świecie
-http://s1.slotex.pl:7022/
-#EXTINF:-1,Rádio Slave Rock
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/63794/logo_Xoap516J64.png",Rádio Slave Rock
 https://centova.euroti.com.br:20030/
-#EXTINF:-1,Radio Spioch
-http://s1.slotex.pl:7138/
 #EXTINF:-1,Radio Sverso
 http://nr7.newradio.it:9394/stream/
-#EXTINF:-1,Radio Sygnaly
-http://radiosygnaly2.uni.opole.pl:8000/stream
 #EXTINF:-1,Radio Sylvia
 https://rasyl77.radioca.st/
-#EXTINF:-1,Radio Sylvia
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/de-radio-sylvia-logo.jpg",Radio Sylvia
 https://rasyl77.radioca.st/;
-#EXTINF:-1,Radio Tequila Dance Romania
-http://dance.radiotequila.ro:7000/
-#EXTINF:-1,Radio Tequila Hip-Hop Romania
-http://necenzurat.radiotequila.ro:7000/
-#EXTINF:-1,Radio Tequila Manele Romania
-http://asculta.radiotequila.ro:7000/
-#EXTINF:-1,Radio Tequila Petrecere Romania
-http://petrecere.radiotequila.ro:7000/
 #EXTINF:-1,Radio todamax
 http://todamax.stream.laut.fm/todamax?t302=2026-10-26_22-31-09&uuid=bf0f1366-c591-95d8-69d4-952b3e28009a
-#EXTINF:-1,Radio Top of the 70s
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/top-of-the-70s-647233-logo.jpg",Radio Top of the 70s
 http://fluxfm.streamabc.net/flx-70er-mp3-128-3928273?sABC=6nqsp9q9%230%233rp43s75p1s490q958qn160sqrrr8p73%23gharva&aw_0_1st.playerid=tunein&amsparams=playerid:tunein;skey:1793051097
-#EXTINF:-1,Radio TOP80
-https://top80.pl:8000/listen.mp3
-#EXTINF:-1,Radio TOP80s
-http://stream12.hosterion.pl:4240/
 #EXTINF:-1,radio tralala
 http://radio-tralala.stream.laut.fm/radio-tralala
 #EXTINF:-1,Radio Transforma
 http://176.9.43.216:8560/stream/1/
-#EXTINF:-1,Radio Tricolrock
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/111659.v8.png",Radio Tricolrock
 https://cast.tricolrock.com:8000/radio-tricolrock
 #EXTINF:-1,Radio Tricolrock
 https://cast.tricolrock.com:8000/radio-tricolrock-sc
 #EXTINF:-1,Rádio Tucana e Expedição CoMMúsica radio
 https://servidor15-1.brlogic.com:7130/live?source=12451
-#EXTINF:-1,Radio Vanessa
-http://s1.slotex.pl:7358/
-#EXTINF:-1,Radio Via
-http://62.133.128.18:8040/
-#EXTINF:-1,Radio Victoria, Łowicz
-http://stream.v4.radiovictoria.pl:8176/
-#EXTINF:-1,Radio Vida Y Rock And Roll
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/mx-vida-y-rock-and-roll-0-logo.jpg",Radio Vida Y Rock And Roll
 https://radio11.servidorderadio.net/8084/stream/;
-#EXTINF:-1,Radio Wesole Slonzoki
-https://ssl-1.radiohost.pl:8380/
-#EXTINF:-1,Radio WFNGR696 The FINGER
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/us-wfngr696-the-finger-logo.jpg",Radio WFNGR696 The FINGER
 http://149.56.155.73:8016/;stream.nsv
-#EXTINF:-1,Radio WoM
-http://gra.radiowom.pl:9120/
-#EXTINF:-1,Radio Września
-http://s1.slotex.pl:7446/listen.mp3
-#EXTINF:-1,Radio Wyżyny
-https://radiowyzyny.stream.laut.fm/radiowyzyny?t302=2026-10-25_20-34-07&uuid=71c8819a-e52e-33e1-0b4c-c61b459086eb
-#EXTINF:-1,Radio Yanosik
-https://stream.rcs.revma.com/24yk9b7ebhuvv
-#EXTINF:-1,Radio Zachód
-http://stream02.zachod.pl:10113/
-#EXTINF:-1,Radio Żnin FM
-http://stream4.nadaje.com:8052/stream
 #EXTINF:-1,radio_bagwahn
 http://radiobagwahn.stream.laut.fm/radio_bagwahn?t302=2026-10-26_22-35-30&uuid=980523f2-4490-ef9d-2e59-4f8cdcbddd18
 #EXTINF:-1,radio-darkstar
 http://radio-darkstar.stream.laut.fm/radio-darkstar?t302=2026-10-26_22-37-55&uuid=67dac29a-64da-9796-64ad-7a7a5b694dd8
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/31648/logo_UpbEu2zLmz.png",Radio-Darkstar
+https://radio-darkstar.stream.laut.fm/radio-darkstar
 #EXTINF:-1,radio-ffw Listen live
 https://radio-ffw.stream.laut.fm/radio-ffw?t302=2026-10-26_22-34-27&ref=radiode&uuid=33b0b3fa-a54d-8c58-d957-d3c94146c4d4
 #EXTINF:-1,Radio-Lux
 https://radio-lux.stream.laut.fm/radio-lux
 #EXTINF:-1,radio-ozwald
 https://radio-ozwald.stream.laut.fm/radio-ozwald?t302=2026-10-26_22-31-38&ref=radiode&uuid=5ca0c7eb-769d-8e2f-c6b3-b8ce4f0e4aa1
-#EXTINF:-1,Radio-provinzgelebe
-http://radio-provinzgelebe.stream.laut.fm/radio-provinzgelebe?t302=2026-10-26_13-07-32&uuid=e1145a2b-c130-f280-3ba3-9ca4380439d4
 #EXTINF:-1,radio-shadowplay
 http://radio-shadowplay.stream.laut.fm/radio-shadowplay?t302=2026-10-26_22-37-51&uuid=94c05d19-7f6d-65b0-c3dc-a402ff65cef6
-#EXTINF:-1,Radio-Stacja.pl
-https://s3.slotex.pl:7684/stream/1/
 #EXTINF:-1,radio-station-w-e-f-u-n-k Listen live
 https://radio-station-w-e-f-u-n-k.stream.laut.fm/radio-station-w-e-f-u-n-k?t302=2026-10-26_22-34-21&ref=radiode&uuid=c6aa5e90-1a73-936a-7014-ffbb3fa3d848
-#EXTINF:-1,Radio-Viva
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/101973.v13.png",Radio-Viva
 https://phoebe.streamerr.co:1530/
-#EXTINF:-1,Radio-Viva
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/nl-radio-viva-logo.jpg",Radio-Viva
 https://phoebe.streamerr.co:1530/;stream.nsv
-#EXTINF:-1,Radio-Viva
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/53436/logo_Lw0rMc9Vbi.png",Radio-Viva
 https://phoebe.streamerr.co:1530/stream
-#EXTINF:-1,Radio.Fish
-https://listen1.myradio24.com/8317
 #EXTINF:-1,Radioactive International
 https://donalgreene.com/radact8000/
-#EXTINF:-1,Radioactive Rock
-https://pdservices.uxi.co.za/login/index.php
 #EXTINF:-1,radioalbblick
 http://radioalbblick.stream.laut.fm/radioalbblick
 #EXTINF:-1,radiobembelffm
@@ -2311,14 +1741,8 @@ http://radiolive4you.stream.laut.fm/radiolive4you?t302=2026-10-26_22-38-01&uuid=
 http://radiolobster.stream.laut.fm/radiolobster
 #EXTINF:-1,radiometal
 http://radiometal.stream.laut.fm/radiometal
-#EXTINF:-1,RadioMixx
-http://91.232.4.33:10600/stream?1547315321259.aac
 #EXTINF:-1,radiosidi
 http://radiosidi.stream.laut.fm/radiosidi
-#EXTINF:-1,RadioSpin
-http://s02.radiospin.pl:8080/listen.pls/
-#EXTINF:-1,Radiozzzombie
-https://dn711002.ca.archive.org/0/items/RadioZombie/RadioZombiead1.wav
 #EXTINF:-1,Radyo Eksen
 https://dygedge.radyotvonline.net/radyoeksen/playlist.m3u8
 #EXTINF:-1,randalefunk
@@ -2347,55 +1771,29 @@ http://rautemusik.stream17.radiohost.de/12punks?upd-meta&upd-scheme=http&_art=dD
 http://rautemusik.stream48.radiohost.de/rock?upd-meta&upd-scheme=http&_art=dD0xNzkzMDUwODc1JmQ9ZjdkZmI1YWYzNTcxZmZhOTIzNDY
 #EXTINF:-1,RauteMusik ROCK
 https://rautemusik.stream17.radiohost.de/rock?ref=onlineradiobox&upd-meta&upd-scheme=https&_art=dD0xNzkzMDUwNzE4JmQ9ZTdlNDNjMDFmMDMwMGU1ZjMyOTg
-#EXTINF:-1,RauteMusik ROCK Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/30391/logo_kKtCtP5oaj.png",RauteMusik ROCK Radio
 https://rautemusik.stream43.radiohost.de/rock?upd-meta&upd-scheme=https&_art=dD0xNzkzMDUxMzU5JmQ9MWY1MjBhNjU3OTQ3Njc1NTJkNzM
 #EXTINF:-1,RCV 99 fm
 https://listen.radioking.com/radio/3086/stream/9476
-#EXTINF:-1,RDMIX CLASSIC ROCK
-https://cast1.torontocast.com:4610/stream
 #EXTINF:-1,Real Hardstyle Listen live
 https://stream.realhardstyle.nl/
-#EXTINF:-1,Real Punk Radio
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/RM7Z2X.png",Real Punk Radio
 http://149.56.155.73:8080/
-#EXTINF:-1,Real Rebel Radio
-https://halo.streamerr.co/listen/real_rebel_radio/radio.mp3
 #EXTINF:-1,realmusic
 http://realmusic.stream.laut.fm/realmusic
 #EXTINF:-1,realrockradio
 http://realrockradio.stream.laut.fm/realrockradio?t302=2026-10-26_22-37-50&uuid=cdc96d0e-d8b1-7559-4989-d570a5afcd4e
-#EXTINF:-1,Reckless Radio Xyz
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/88784/logo_Ld6kTByyle.png",Reckless Radio Xyz
 https://14223.live.streamtheworld.com/SP_R5079749_SC?dist=onlineradiobox
-#EXTINF:-1,Red Moskito Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55186/logo_RE99GWkuJn.png",Red Moskito Radio
 https://radiolinksmedia.store:8030/radio.mp3
-#EXTINF:-1,REGENBOGEN 2 - 70S ROCK
-https://audiotainment-sw.streamabc.net/atsw-70errock-mp3-128-6349953?sabc=6206657s%230%230np36r5819069o5qn12q9q7p60q0p746%23fgernzsvaqre&ampamsparams=playerid:streamfinderskey:1644586367
-#EXTINF:-1,REGENBOGEN 2 - CHRISTMAS ROCK
-https://audiotainment-sw.streamabc.net/atsw-chrsitmasrock-mp3-128-1868570?sabc=634q449p%230%230np36r5819069o5qn12q9q7p60q0p746%23fgernzsvaqre&ampaw_0_1st.playerid=streamfinder&ampamsparams=playerid:streamfinderskey:1666008220
-#EXTINF:-1,REGENBOGEN 2 - CLASSIC ROCK
-https://audiotainment-sw.streamabc.net/atsw-classicrock-mp3-128-2538548?sabc=620665o4%230%230np36r5819069o5qn12q9q7p60q0p746%23fgernzsvaqre&ampamsparams=playerid:streamfinderskey:1644586420
-#EXTINF:-1,REGENBOGEN 2 - INDIE ROCK
-https://audiotainment-sw.streamabc.net/atsw-indierock-mp3-128-9829047?sabc=62066503%230%230np36r5819069o5qn12q9q7p60q0p746%23fgernzsvaqre&ampamsparams=playerid:streamfinderskey:1644586243
-#EXTINF:-1,REGENBOGEN 2 - MODERN ROCK
-https://audiotainment-sw.streamabc.net/atsw-rollingstones-mp3-128-3797364?sabc=620665po%230%230np36r5819069o5qn12q9q7p60q0p746%23fgernzsvaqre&ampamsparams=playerid:streamfinderskey:1644586443
-#EXTINF:-1,REGENBOGEN 2 - ROLLING STONES
-https://audiotainment-sw.streamabc.net/atsw-rollingstones-mp3-128-3797364?sabc=6206656n%230%230np36r5819069o5qn12q9q7p60q0p746%23fgernzsvaqre&ampamsparams=playerid:streamfinderskey:1644586346
-#EXTINF:-1,REGENBOGEN 2 – 90ER ROCK
-https://audiotainment-sw.streamabc.net/atsw-90errock-mp3-128-6134933?sabc=63nrr58n%230%230np36r5819069o5qn12q9q7p60q0p746%23fgernzsvaqre&ampaw_0_1st.playerid=streamfinder&ampamsparams=playerid:streamfinderskey:1672406410
 #EXTINF:-1,REGENBOGEN 2 – DEUTSCHROCK
 https://audiotainment-sw.streamabc.net/atsw-deutschrock-mp3-128-1153662?sabc=63nrr5s2%230%230np36r5819069o5qn12q9q7p60q0p746%23fgernzsvaqre&ampaw_0_1st.playerid=streamfinder&ampamsparams=playerid:streamfinderskey:1672406514
-#EXTINF:-1,Replay Radio
-http://replayrd.listen2myradio.com/
-#EXTINF:-1,Retro 80's &amp 90's™ Flashback Music Radio - The Pulse
-https://das-edge13-live365-dal02.cdnstream.com/a16621
-#EXTINF:-1,Retro 80's &amp 90's™ Flashback Music Radio - The Pulse
-https://das-edge63-live365-dal03.cdnstream.com/a16621
-#EXTINF:-1,RetroSonic Alternative
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/106959.v13.png",RetroSonic Alternative
 https://retrosonic.online:8030/alternative.mp3
 #EXTINF:-1,RI Free Radio
-http://149.56.155.73:8020
-#EXTINF:-1,RI Free Radio
 http://149.56.155.73:8020/stream
-#EXTINF:-1,Rift Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/101415/logo_kTnI1yP8Yx.png",Rift Radio
 https://das-edge13-live365-dal02.cdnstream.com/a60388
 #EXTINF:-1,Rift Radio
 https://das-edge63-live365-dal03.cdnstream.com/a60388
@@ -2403,32 +1801,20 @@ https://das-edge63-live365-dal03.cdnstream.com/a60388
 http://163.172.77.142:8657/live
 #EXTINF:-1,Riot Radio
 https://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-128-5859035?sABC=6nqsp6ns%230%2395q64q64o5955spp88231s902311qo31%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793050287
-#EXTINF:-1,Riot Radio
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/4S7RM.png",Riot Radio
 https://riotradio.stream.laut.fm/riotradio?t302=2026-10-26_22-43-21&uuid=74209d8e-10fa-c678-81a5-4497c06728a7
-#EXTINF:-1,riotradio
+#EXTINF:-1 tvg-logo="",riotradio
 http://riotradio.stream.laut.fm/riotradio?uuid=923ac5a6-2a07-69ce-d6af-67fa4cd5723f&t302=2026-10-26_22-45-49
-#EXTINF:-1,Riotradio
-https://riotradio.stream.laut.fm/riotradio
 #EXTINF:-1,riotradio
 https://riotradio.stream.laut.fm/riotradio?t302=2026-10-26_22-31-49&ref=radiode&uuid=3cfd0ddc-575a-74ff-b097-82e32cff92bf
-#EXTINF:-1,River Valley Radio
-https://s4.radio.co/s21e58bbd7/listen
-#EXTINF:-1,RM80
-http://91.232.4.33:9011/stream
-#EXTINF:-1,RMF Polski Rock - 128 - Poland - polish rock - polski rock - rock
-http://195.150.20.9/rmf_polski_rock
+#EXTINF:-1,Riotradio
+https://riotradio.stream.laut.fm/riotradio
 #EXTINF:-1,rocafm
 http://rocafm.stream.laut.fm/rocafm
-#EXTINF:-1,Rock 'N Roll Oldies Radio
-https://das-edge15-live365-dal02.cdnstream.com/a63650
-#EXTINF:-1,Rock 'N Roll Oldies Radio
-https://das-edge16-live365-dal02.cdnstream.com/a63650
-#EXTINF:-1,Rock &#x27;n Rolle Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/27671/logo_53sHUecaPs.png",Rock 'n Rolle Radio
 https://rocknrolle.stream.laut.fm/rocknrolle
-#EXTINF:-1,ROCK &amp; METAL Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/54646/logo_dTAirb4HUU.png",ROCK & METAL Radio
 https://cesarradio.realserver.es/listen/rock_y_metal/radio.mp3
-#EXTINF:-1,Rock 103
-https://das-edge12-live365-dal02.cdnstream.com/a41309
 #EXTINF:-1,Rock a La 2
 https://streaming.radio.co/s0ebd65fd5/listen
 #EXTINF:-1,rock a z
@@ -2443,89 +1829,45 @@ https://s3-webradio.rockantenne.de/gothic
 http://s10-webradio.rockantenne.de/punkrock
 #EXTINF:-1,Rock Antenne – Punkrock
 http://s4-webradio.rockantenne.de/punkrock
-#EXTINF:-1,ROCK ANTENNE Alternative
+#EXTINF:-1 tvg-logo="https://www.rockantenne.de/media/cache/3/version/15209/homepage-screenshot1992x1220-v1.jpg/59e3e064f7292252.jpg",ROCK ANTENNE Alternative
 http://s1-webradio.rockantenne.de/alternative
-#EXTINF:-1,Rock Antenne Alternative
-http://s2-webradio.antenne.de/alternative
-#EXTINF:-1,Rock Antenne Alternative
-http://s7-webradio.antenne.de/alternative
-#EXTINF:-1,Rock Antenne Classic Perlen
-http://s2-webradio.antenne.de/classic-perlen
-#EXTINF:-1,Rock Antenne Deutschland
-http://s3-webradio.antenne.de/rockantenne
-#EXTINF:-1,Rock Antenne Deutschland
-http://s7-webradio.antenne.de/rockantenne
-#EXTINF:-1,Rock Antenne Deutschrock
-http://s2-webradio.antenne.de/deutschrock
-#EXTINF:-1,Rock Antenne Deutschrock
-http://s7-webradio.antenne.de/deutschrock
 #EXTINF:-1,Rock Antenne Punk Rock
 https://s2-webradio.webradio.de/punkrock
 #EXTINF:-1,Rock Antenne Punk Rock
 https://s5-webradio.webradio.de/punkrock
 #EXTINF:-1,Rock Antenne Punkrock - 128 - Germany - hardcore - punkrock
 https://s3-webradio.rockantenne.de/punkrock/stream/mp3
-#EXTINF:-1,Rock Antenne Soft Rock
-http://s2-webradio.antenne.de/soft-rock
-#EXTINF:-1,Rock Antenne Soft Rock
-http://s7-webradio.antenne.de/soft-rock
-#EXTINF:-1,Rock Antenne Young Stars
-http://s1-webradio.antenne.de/young-stars
-#EXTINF:-1,Rock Antenne Young Stars
-http://s8-webradio.antenne.de/young-stars
 #EXTINF:-1,Rock by rautemusik
 https://rautemusik.stream48.radiohost.de/rock?ref=radiode&upd-meta&upd-scheme=https&_art=dD0xNzkzMDUwNzgwJmQ9ZWIzYTFkMzczYjFjYWNiNDZiNmE
-#EXTINF:-1,rock circle radio
-http://rock-circle-radio.stream.laut.fm/rock-circle-radio
-#EXTINF:-1,Rock Connection 77
-http://s43.myradiostream.com:22226/
 #EXTINF:-1,rock dragon
 http://rock-dragon.stream.laut.fm/rock-dragon
-#EXTINF:-1,Rock energy channel
-http://s9.myradiostream.com:5824/
 #EXTINF:-1,Rock Feuer
 https://rockfeuer.stream.laut.fm/rockfeuer?uuid=acce61be-7aef-1a83-6768-50a94316f11a&ref=radiode&t302=2026-10-26_22-31-25
 #EXTINF:-1,Rock Feuer radio
 https://rockfeuer.stream.laut.fm/rockfeuer?t302=2026-10-26_22-39-17&uuid=70b14069-8ea2-4a8b-eed3-61e0b976e450
 #EXTINF:-1,rock fm
 http://rock-fm.stream.laut.fm/rock-fm
-#EXTINF:-1,Rock Global Alternative And Pop Rock Radio
-http://1221.listen2myradio.com/
-#EXTINF:-1,Rock History Book Classic Rock And More
-http://streamdb2web.securenetsystems.net/v4/index.cfm?stationCallSign=ROCK1&amprelocateURL=true
-#EXTINF:-1,Rock House
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/38240.png",Rock House
 https://rockhouse.stream.laut.fm/rockhouse?t302=2023-03-09_10-23-36&uuid=9a2223c6-603c-4948-adf2-05363377b1cb
 #EXTINF:-1,Rock House
 https://rockhouse.stream.laut.fm/rockhouse?t302=2026-10-26_22-33-52&uuid=acef748f-1d23-d990-c882-cafbc85e276c
-#EXTINF:-1,Rock Melodic Radio - AOR MELODIC ROCK HARD ROCK
-http://live.rockmelodic-radio.com:8124/stream
 #EXTINF:-1,rock n pott
 http://rock-n-pott.stream.laut.fm/rock-n-pott
-#EXTINF:-1,Rock n Roll FM
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1005180/logo_7OoZ1n4CuF.jpg?v=20260529-media-restore",Rock n Roll FM
 https://a6.radioheart.ru:9046/RH1972
-#EXTINF:-1,Rock n' Roll Radio
-http://radio.streemlion.com:1760/?type=http&ampnocache=1649780906
 #EXTINF:-1,Rock Nacional Paraguay
 http://s32.radiolize.com:8010/radio.mp3
 #EXTINF:-1,Rock Nacional Paraguayo
 https://s32.radiolize.com/radio/8010/radio.mp3
-#EXTINF:-1,Rock on Bavaria
-http://rock-on-bavaria.stream.laut.fm/rock-on-bavaria?t302=2026-10-26_13-13-32&uuid=773dc20b-779b-75d9-0b80-7ce384bea5e9
-#EXTINF:-1,Rock on Bavaria
-http://rock-on-bavaria.stream.laut.fm/rock-on-bavaria?t302=2026-10-26_16-49-47&uuid=44178018-d3bf-9e06-2cb0-a6e2f0fe9872
 #EXTINF:-1,Rock Radio
 https://live.rockradio.ro/rock-u.aac
 #EXTINF:-1,Rock Rage Radio - Brews Radio
 http://usa14.fastcast4u.com:5088/stream
-#EXTINF:-1,Rock Revenge
-http://rockrevenge.listen2myradio.com/
-#EXTINF:-1,ROCK STATION
-http://ecmanager2.pro-fhi.net:1420/?type=http&ampnocache=1622566595
 #EXTINF:-1,Rock The World - Punk Rock
 https://nl4.mystreaming.net/uber/rtwpunk/icecast.audio
 #EXTINF:-1,Rock The World - Punk Rock - 0 - The United Arab Emirates - punk rock - rock
 https://drive.uber.radio/uber/rtwpunk/icecast.audio
-#EXTINF:-1,Rock-Anhalt
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/24126586.jpg",Rock-Anhalt
 https://rock-anhalt.stream.laut.fm/rock-anhalt?t302=2022-09-28_10-30-28&uuid=2676bab5-b3a2-43cd-89c6-67ae1a5d1dd2
 #EXTINF:-1,Rock-Anhalt
 https://rock-anhalt.stream.laut.fm/rock-anhalt?t302=2026-10-26_22-33-58&uuid=e1a75dc9-b7f8-2ba1-11c6-273e5681e8f2
@@ -2541,16 +1883,12 @@ http://rockamringblogradio.stream.laut.fm/rockamringblogradio?t302=2026-10-26_22
 http://rockamringblogradio.stream.laut.fm/rockamringblogradio
 #EXTINF:-1,rocker hannover
 http://rocker-hannover.stream.laut.fm/rocker-hannover
-#EXTINF:-1,Rocker Rádió
-http://fast.citrus3.com:8796/stream
 #EXTINF:-1,rockhouse
 http://rockhouse.stream.laut.fm/rockhouse
 #EXTINF:-1,rockhuhn
 http://rockhuhn.stream.laut.fm/rockhuhn
-#EXTINF:-1,Rockhuhn
+#EXTINF:-1 tvg-logo="https://assets.laut.fm/4a14090df7d0f20183a5a09a1529acc8?t=_640x640",Rockhuhn
 http://rockhuhn.stream.laut.fm/rockhuhn?t302=2026-10-26_22-45-25&uuid=59031a0b-cc8e-f192-b4cb-cfa62d6b2508
-#EXTINF:-1,Rockin50s Radio
-https://eu10.fastcast4u.com/rockin50s
 #EXTINF:-1,Rocking Fox Radio
 http://s4.radio.co/s6fe8dd881/listen
 #EXTINF:-1,Rockklassiker Hårdrock
@@ -2563,85 +1901,63 @@ https://server7.streamserver24.com:61454/stream
 https://server7.streamserver24.com:61454/stream/1/
 #EXTINF:-1,Rocknrolle
 http://rocknrolle.stream.laut.fm/rocknrolle?t302=2026-10-26_22-35-30&uuid=5ba40420-965d-dd8b-a5bc-9d356878354b
-#EXTINF:-1,rockradio
-http://rockradio.stream.laut.fm/rockradio
-#EXTINF:-1,Rockradio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/32468/logo_9SeDS9SBIB.png",Rockradio
+https://rockradio.stream.laut.fm/rockradio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/de-rockradio-logo.jpg",Rockradio
 https://rockradio.stream.laut.fm/rockradio?
-#EXTINF:-1,RockRadio UA
+#EXTINF:-1 tvg-logo="https://rockradioua.online/wp-content/themes/rock-radio/favicon/apple-touch-icon.png",RockRadio UA
 https://rockradioua.online:8433/rock_256
-#EXTINF:-1,rockradio24
-http://rockradio24.stream.laut.fm/rockradio24
-#EXTINF:-1,rockSatelite-MadridONE
-https://stream.tunerplay.com/radio/8050/rocksateliteradio.mp3
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/30703/logo_zkwt6e6vyh.png",Rockradio24
+https://rockradio24.stream.laut.fm/rockradio24
 #EXTINF:-1,Rockstorm FM
 http://my2.radiolize.com/radio/8070/radio.mp3?1586238821/stream/1
 #EXTINF:-1,rockzstation
 http://rockzstation.stream.laut.fm/rockzstation
-#EXTINF:-1,Rojo Tricolrock Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/72259/logo_YJmDq0NbO0.png",Rojo Tricolrock Radio
 https://cast.tricolrock.com:8030/rojo
-#EXTINF:-1,Rokka
-https://rokka.stream.laut.fm/rokka
 #EXTINF:-1,rokka
 https://rokka.stream.laut.fm/rokka?uuid=ce5d5cfd-9762-05be-dee1-7e7169ca3f02&ref=radiode&t302=2026-10-26_22-31-48
-#EXTINF:-1,Rose Club
+#EXTINF:-1,Rokka
+https://rokka.stream.laut.fm/rokka
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/38283.png",Rose Club
 https://roseclubcologne.stream.laut.fm/roseclubcologne?t302=2023-02-28_10-51-37&uuid=33dc8e14-fc47-4063-b10c-e8fcb0f31963
 #EXTINF:-1,Rose Club
 https://roseclubcologne.stream.laut.fm/roseclubcologne?t302=2026-10-26_22-33-32&uuid=5fa67b5e-8b8f-2e92-8095-b9ea726ee66e
-#EXTINF:-1,Roundandsound radio
-http://stream.roundandsound.nl/http://?sid=1/stream/1
 #EXTINF:-1,royalfm
 http://royalfm.stream.laut.fm/royalfm?t302=2026-10-26_22-37-51&uuid=e84b76c9-a84c-c4e1-3d18-5103f9ff71ed
 #EXTINF:-1,RPR1. - 90er Rock
 http://audiotainment-sw.streamabc.net/atsw-90erpop-mp3-128-4512525?sABC=6nqsp7o9%230%233rp43s75p1s490q958qn160sqrrr8p73%23gjy25&aw_0_1st.playerid=twl25&amsparams=playerid:twl25;skey:1793050553
-#EXTINF:-1,RPR1. 70er Rock
-http://audiotainment-sw.streamabc.net/atsw-70errock-mp3-128-5035476?sabc=62065802%230%23n4p919r044oppqo955754o39rnr0srs2%23fgernzsvaqre&ampamsparams=playerid:streamfinderskey:1644582914
 #EXTINF:-1,RPR1. 90er Dance
 https://audiotainment-sw.streamabc.net/atsw-90erdance-mp3-128-6704216?sABC=6nqsp82o%230%2395q64q64o5955spp88231s902311qo31%23barfgbcenqvb&aw_0_1st.playerid=onestopradio&amsparams=playerid:onestopradio;skey:1793050667
 #EXTINF:-1,RPR1. 90er Rock
 http://audiotainment-sw.streamabc.net/atsw-90errock-mp3-128-4436224?sabc=62065919%230%23n4p919r044oppqo955754o39rnr0srs2%23fgernzsvaqre&ampamsparams=playerid:streamfinderskey:1644583193
-#EXTINF:-1,RPR1. Classic Rock
-https://audiotainment-sw.streamabc.net/atsw-rock-mp3-128-7747965?sabc=62064r71%230%230np36r5819069o5qn12q9q7p60q0p746%23fgernzsvaqre&ampamsparams=playerid:streamfinderskey:1644580465
-#EXTINF:-1,RPR1. Kuschelrock
-https://audiotainment-sw.streamabc.net/atsw-kuschelrock-mp3-128-4261584?sabc=63nrr3r4%230%230np36r5819069o5qn12q9q7p60q0p746%23fgernzsvaqre&ampaw_0_1st.playerid=streamfinder&ampamsparams=playerid:streamfinderskey:1672405988
 #EXTINF:-1,RPR1.Neue Deutsche Welle
 https://audiotainment-sw.streamabc.net/atsw-ndw-mp3-128-6267576?sABC=6nqsp6o6%230%2395q64q64o5955spp88231s902311qo31%23gjy06&aw_0_1st.playerid=twl06&amsparams=playerid:twl06;skey:1793050294
-#EXTINF:-1,RThunder Radio
-https://usa19.fastcast4u.com:3460/?type=http&ampnocache=1706963348
 #EXTINF:-1,Rule of Three
 https://ruleofthree.stream.laut.fm/ruleofthree
 #EXTINF:-1,ruleofthree
 https://ruleofthree.stream.laut.fm/ruleofthree?t302=2026-10-26_22-31-49&ref=radiode&uuid=5aae3f52-36e7-399b-3df1-124f787a6c92
-#EXTINF:-1,Runaway Radio - Rock 101 KLOL
-https://streamer.radio.co/sb91c21177/listen
 #EXTINF:-1,Rundfunkautist
 https://rundfunkautist.stream.laut.fm/rundfunkautist?t302=2026-01-30_00-58-09u0026uuid=f01d031f-bac7-40fd-8688-579aa0ab9b63
-#EXTINF:-1,Russian Punk Rock Radio Caprice
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1004745/logo_CVMraSK6LM.jpg?v=20260529-media-restore",Russian Punk Rock Radio Caprice
 http://79.120.77.11:8002/punkru
-#EXTINF:-1,SA ROCK RADIO
-https://sarock.radioca.st/stream
-#EXTINF:-1,Sampotaz
+#EXTINF:-1 tvg-logo="https://radiosampotaz.blogspot.com/favicon.ico",Sampotaz
 https://eu10.fastcast4u.com/sampotaz
 #EXTINF:-1,sasa novak show
 http://sasa-novak-show.stream.laut.fm/sasa-novak-show
-#EXTINF:-1,Satire Rock City
-https://das-edge93-live365-dal05.cdnstream.com/a14450
-#EXTINF:-1,sauerlandradio
-http://sauerlandradio.stream.laut.fm/sauerlandradio
-#EXTINF:-1,Savage Radio KSVG
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/27871/logo_m7zPNda6ES.png",Sauerlandradio
+https://sauerlandradio.stream.laut.fm/sauerlandradio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/101453/logo_jCBonwUFj8.png",Savage Radio KSVG
 https://ksvg.streamguys1.com/live
-#EXTINF:-1,Savage Radio The Rock N Roll Animal
-https://das-edge93-live365-dal05.cdnstream.com/a68405
-#EXTINF:-1,schallgrenzen
-http://schallgrenzen.stream.laut.fm/schallgrenzen
-#EXTINF:-1,Schallgrenzen
-http://schallgrenzen.stream.laut.fm/schallgrenzen?t302=2023-04-25_19-37-01&uuid=20958f54-41c7-4637-9171-6d1c112796a7
 #EXTINF:-1,schallgrenzen
 http://schallgrenzen.stream.laut.fm/schallgrenzen?t302=2026-10-26_22-38-01&uuid=aebb42d3-cb19-566d-8e28-585c3114646d
+#EXTINF:-1,Schallgrenzen
+http://schallgrenzen.stream.laut.fm/schallgrenzen?t302=2023-04-25_19-37-01&uuid=20958f54-41c7-4637-9171-6d1c112796a7
 #EXTINF:-1,schmusehaeschen records
 http://schmusehaeschen-records.stream.laut.fm/schmusehaeschen-records
 #EXTINF:-1,Schmusehaeschen Records
 https://schmusehaeschen-records.stream.laut.fm/schmusehaeschen-records?t302=2026-10-26_22-35-01&ref=radiode&uuid=3fdc9555-40c4-4889-4c69-96c8079f3f77
-#EXTINF:-1,Schwarze Welten Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/31358/logo_khy1iXLHEB.png",Schwarze Welten Radio
 https://schwarzewelten.stream.laut.fm/schwarzewelten?t302=2026-10-26_22-43-32&uuid=bfdaed6d-afed-2022-9fe2-78e4c8851004
 #EXTINF:-1,schwarzlauscher
 http://schwarzlauscher.stream.laut.fm/schwarzlauscher
@@ -2655,23 +1971,19 @@ http://mirror.secondradio.de:7070/test?aggregator=FreieRadiosSachsen
 http://secu-radio.stream.laut.fm/secu-radio
 #EXTINF:-1,septemberwind
 http://septemberwind.stream.laut.fm/septemberwind
-#EXTINF:-1,SFTD Radio
-http://hyades.shoutca.st:8270/stream
 #EXTINF:-1,Shoegaze
 https://shoegaze.stream.laut.fm/shoegaze
-#EXTINF:-1,Shout-FM
-https://shoutfm.stream.laut.fm/shout_fm?t302=2023-01-05_15-16-58&ampuuid=824b52c4-bf58-42fb-b4b4-9eb576bebf00
 #EXTINF:-1,simurocknpop
 http://simurocknpop.stream.laut.fm/simurocknpop
-#EXTINF:-1,Ska World
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/NYF45R.png",Ska World
 https://skaworld.stream.laut.fm/skaworld?t302=2026-10-26_22-43-21&uuid=64de3c4c-dcd7-d54a-5c23-372e39dda962
-#EXTINF:-1,Ska-Punk - Core Radio Caprice
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1004926/logo_gHhkfoTdyY.jpg?v=20260529-media-restore",Ska-Punk - Core Radio Caprice
 http://79.111.119.111:8002/skapunk
 #EXTINF:-1,Ska, Reggae, Punk, Oi!
 https://cia-radio.stream.laut.fm/cia-radio?t302=2020-04-23_10-43-28&uuid=47fd08a9-13f0-48b8-ba8d-116c9bd6490a
 #EXTINF:-1,Skafari
 https://skafari.stream.laut.fm/skafari?t302=2026-10-26_22-31-33&ref=radiode&uuid=87e14e6a-0dca-d3b2-332a-27ed9794033b
-#EXTINF:-1,Skafari Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/31474/logo_NqfX0yv9g5.png",Skafari Radio
 https://skafari.stream.laut.fm/skafari
 #EXTINF:-1,Skafari Ska Radio
 http://stream.laut.fm/skafari.m3u
@@ -2683,36 +1995,26 @@ https://skullyz-rfr.stream.laut.fm/skullyz-rfr?t302=2026-10-26_22-34-50&ref=radi
 http://skullyz-rfr.stream.laut.fm/skullyz-rfr
 #EXTINF:-1,skyfm
 http://skyfm.stream.laut.fm/skyfm
-#EXTINF:-1,SKYLEGEND
-http://webradiostream.eu:8170/stream
-#EXTINF:-1,SKYRADIOFM
-http://skyradiofm.stream.laut.fm/skyradiofm
-#EXTINF:-1,Slonskie Radio Hitmix
-http://s1.slotex.pl:7294/
+#EXTINF:-1,sleepingcity
+http://sleepingcity.stream.laut.fm/sleepingcity
 #EXTINF:-1,smorgasbord
 http://smorgasbord.stream.laut.fm/smorgasbord?t302=2026-10-26_22-37-56&uuid=08af4418-6723-8068-8ef1-dab5cd803d2f
 #EXTINF:-1,SoCal Radio
 https://das-edge14-live365-dal02.cdnstream.com/a17701
-#EXTINF:-1,SOL FM
+#EXTINF:-1 tvg-logo="https://s0.wp.com/i/blank.jpg",SOL FM
 http://stric6.streamakaci.com/solfm64.mp3
-#EXTINF:-1,SOL Y RABIA Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/43333/logo_9QIchtcEbz.png",SOL Y RABIA Radio
 https://radio.solyrabia.com.es/listen/solyrabia/radio.mp3
-#EXTINF:-1,SomaFM Metal Detector
+#EXTINF:-1 tvg-logo="https://somafm.com/logos/400/metal400.png",SomaFM Metal Detector
 https://ice5.somafm.com/metal-128-mp3
+#EXTINF:-1,SomaFM Metal Detector (128k AAC)
+https://ice2.somafm.com/metal-128-aac
 #EXTINF:-1,SomaFM Metal Detector (128k AAC)
 https://ice4.somafm.com/metal-128-aac
 #EXTINF:-1,SomaFM Metal Detector (32k AAC)
 https://ice4.somafm.com/metal-32-aac
-#EXTINF:-1,SomaFM n5MD 128k AAC
-https://ice2.somafm.com/n5md-128-aac
-#EXTINF:-1,SomaFM n5MD 32k AAC
-https://ice2.somafm.com/n5md-32-aac
-#EXTINF:-1,SOMAFM n5MD Radio
-http://ice6.somafm.com/n5md-128-aac
 #EXTINF:-1,sonderfunk
 http://sonderfunk.stream.laut.fm/sonderfunk
-#EXTINF:-1,Sound of Pluto I
-http://cast.magicstreams.gr:9037/LIVE
 #EXTINF:-1,soundbar nordheide
 http://soundbar-nordheide.stream.laut.fm/soundbar-nordheide
 #EXTINF:-1,soundchecker-fm
@@ -2721,17 +2023,15 @@ http://soundchecker-fm.stream.laut.fm/soundchecker-fm?t302=2026-10-26_22-38-02&u
 http://soundking.stream.laut.fm/soundking
 #EXTINF:-1,soundrocket
 http://soundrocket.stream.laut.fm/soundrocket
-#EXTINF:-1,Spice FM
-http://spicefm-atunwadigital.streamguys1.com/spicefm
-#EXTINF:-1,SSCR Tampa Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/101430/logo_PaXBakQQ63.png",SSCR Tampa Radio
 https://radioactive.sscrtampa.com/listen/sscr_tampa/radio.mp3
 #EXTINF:-1,Stahl Radio
 https://gartenheimradio.spcast.eu/?time=1793050523
-#EXTINF:-1,Stahlradio
+#EXTINF:-1 tvg-logo="https://www.stahlradio.com/wp2/wp-content/uploads/2020/07/cropped-stahlradio-logo-2018-32x32.png",Stahlradio
 https://stahlradio.spcast.eu/stream
 #EXTINF:-1,Star FM - 80er Rock
 https://starfm.streamabc.net/30-80srock-mp3-128-3793295?sABC=6nqsp723%230%2395q64q64o5955spp88231s902311qo31%23jrofrvgr&aw_0_1st.playerid=webseite&amsparams=playerid:webseite;skey:1793050403
-#EXTINF:-1,Star FM - 90er Rock Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/28150/logo_AWUohtAZ9F.png",Star FM - 90er Rock Radio
 https://starfm.streamabc.net/30-90srock-mp3-128-5066875
 #EXTINF:-1,Star FM - Alternative
 https://starfm.streamabc.net/30-alternativerock-mp3-128-7570129?sABC=6nqsp71s%230%2395q64q64o5955spp88231s902311qo31%23jrofrvgr&aw_0_1st.playerid=webseite&amsparams=playerid:webseite;skey:1793050399
@@ -2739,46 +2039,28 @@ https://starfm.streamabc.net/30-alternativerock-mp3-128-7570129?sABC=6nqsp71s%23
 https://starfm.streamabc.net/30-simulcastberlin-mp3-128-1745806
 #EXTINF:-1,Star FM - Christmas Rock
 https://starfm.streamabc.net/30-christmasrock-mp3-128-1649166?sABC=6nqsp752%230%2395q64q64o5955spp88231s902311qo31%23jrofrvgr&aw_0_1st.playerid=webseite&amsparams=playerid:webseite;skey:1793050450
-#EXTINF:-1,Star FM - Hot Top of Rock
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/28135/logo_8QzJMM1sh6.jpg?v=20260529-media-restore",Star FM - Hot Top of Rock
 https://starfm.streamabc.net/30-simulcastberlin-mp3-192-1167662?
-#EXTINF:-1,Star FM - National Live
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/30825/logo_RRfdb8Vb04.jpg?v=20260529-media-restore",Star FM - National Live
 https://starfm.streamabc.net/30-maximumrocknational-mp3-192-2247730?
-#EXTINF:-1,Star FM - NRW Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/30446/logo_AWVTbX7Kwo.png",Star FM - NRW Radio
 https://starfm.streamabc.net/30-starfmnrw-mp3-192-8280972
 #EXTINF:-1,STAR FM Alternative Rock
 https://starfm.streamabc.net/30-alternativerock-mp3-192-8349543?sABC=6nqsp771%230%2395q64q64o5955spp88231s902311qo31%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1793050481
-#EXTINF:-1,Star104 The Classic Rock Channel
-https://radiostorm.com/
-#EXTINF:-1,Stench Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/stench-radio-589869-logo.jpg",Stench Radio
 http://184.154.145.114:8032/;
 #EXTINF:-1,StEnChRaDiO.com
-http://184.154.145.114:8032/
-#EXTINF:-1,stone prog
-http://stone-prog.stream.laut.fm/stone-prog
-#EXTINF:-1,Stone Prog
-http://stone-prog.stream.laut.fm/stone-prog?t302=2023-04-25_19-39-35&uuid=8e0bb55e-f432-466b-906e-6852cd119354
-#EXTINF:-1,Stone Rock Radio
-http://hyades.shoutca.st:8251/stream
+http://184.154.145.114:8032
 #EXTINF:-1,Stone Rock Radio
 http://hyades.shoutca.st:8251/stream2
-#EXTINF:-1,Stone Rock Radio
+#EXTINF:-1 tvg-logo="https://www.wix.com/favicon.ico",Stone Rock Radio
 https://stonerockradio.radioca.st/stream
-#EXTINF:-1,stonedsunflower
-http://stonedsunflower.stream.laut.fm/stonedsunflower
-#EXTINF:-1,Strawberry Tongue Radio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/1462.png",Strawberry Tongue Radio
 https://p.scdn.co/mp3-preview/ff4e52041b6ff37bc2dc2f2d31a99cc70a9baa34
 #EXTINF:-1,streamd
 http://streamd.stream.laut.fm/streamd
-#EXTINF:-1,StrefaDobrejMuzy
-http://4stream.pl:18226/
 #EXTINF:-1,strohs rock station
 http://strohs-rock-station.stream.laut.fm/strohs-rock-station
-#EXTINF:-1,Studio NL - Rock und Pop aus Holland
-http://studionl.stream.laut.fm/studionl?t302=2017-11-05_00-34-29&ampuuid=4995a825-15bf-4afb-b3a4-13527d9f7d29
-#EXTINF:-1,Studio Rock
-http://c17.radioboss.fm:8492/stream
-#EXTINF:-1,Stumble In The Dark Radio
-https://a2.asurahosting.com:6920/radio.mp3
 #EXTINF:-1,Subculture 69 Radio
 https://azuracast.subculture69radio.com/radio/8000/sbc69r
 #EXTINF:-1,Subculture 69 Radio (new)
@@ -2791,17 +2073,15 @@ https://summerfm.stream.laut.fm/summerfm?t302=2026-10-26_22-34-26&ref=radiode&uu
 https://sunday-rockradio.stream.laut.fm/sunday-rockradio?t302=2026-10-26_22-33-47&uuid=278cdee5-9d79-cd47-4fb4-f4a034f69fd4
 #EXTINF:-1,Sunday Rockradio
 http://sunday-rockradio.stream.laut.fm/sunday-rockradio
-#EXTINF:-1,SunriseFm London
-https://broadcast.shoutstream.co.uk:8006/stream
 #EXTINF:-1,superhonks
 http://superhonks.stream.laut.fm/superhonks
 #EXTINF:-1,Surf Rock Radio
 https://radio.dripfeed.net/radio/8020/radio.mp3
-#EXTINF:-1,Surf Rock Radio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/43089.png",Surf Rock Radio
 https://surf.stream.laut.fm/surf
 #EXTINF:-1,Svemocni Jez Rock And Roll Radio
 http://www.listen2myradio.com/
-#EXTINF:-1,Sven.FM Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/27486/logo_vSNyFuV9QQ.png",Sven.FM Radio
 https://svenfm.stream.laut.fm/svenfm?t302=2026-10-26_22-44-22&uuid=04f8589f-fe8f-ebca-7176-59929b02884a
 #EXTINF:-1,svenfm
 http://svenfm.stream.laut.fm/svenfm
@@ -2809,7 +2089,7 @@ http://svenfm.stream.laut.fm/svenfm
 https://synthpop.stream.laut.fm/synthpop?t302=2026-10-26_22-31-38&ref=radiode&uuid=ee716727-af1e-c941-f4bd-70501a43296e
 #EXTINF:-1,szeneputzen
 http://szeneputzen.stream.laut.fm/szeneputzen
-#EXTINF:-1,T and J&#039;s Radio
+#EXTINF:-1 tvg-logo="https://radio.tandj-homelab.dev/api/nowplaying/t_and_js_radio/art/1783105238.jpg",T and J's Radio
 https://radio.tandj-homelab.dev/listen/t_and_js_radio/HQradio.mp3
 #EXTINF:-1,tax free radio
 http://tax_free_radio.stream.laut.fm/tax_free_radio
@@ -2819,7 +2099,7 @@ http://taxfreeradio.stream.laut.fm/tax_free_radio?t302=2026-10-26_22-35-30&uuid=
 http://s3.citrus3.com:8242/stream
 #EXTINF:-1,technofmsound
 https://technofmsound.stream.laut.fm/technofmsound?t302=2026-10-26_22-31-34&ref=radiode&uuid=90293ae2-138c-a71c-e4f1-eec852345a15
-#EXTINF:-1,Teenage Kicks Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/48097/logo_bSuDQzOXth.png",Teenage Kicks Radio
 https://evcast.mediacp.eu:1165/stream
 #EXTINF:-1,teenifm
 http://teenifm.stream.laut.fm/teenifm
@@ -2829,40 +2109,20 @@ http://terahertzwellen.stream.laut.fm/terahertzwellen?t302=2026-10-26_22-37-47&u
 http://ny2.radiocast.us:8033/;
 #EXTINF:-1,Ternura 89.1 FM radio
 http://ny2.radiocast.us:8033/
-#EXTINF:-1,TGN Radio Broadcasting
-https://das-edge63-live365-dal03.cdnstream.com/a28902
-#EXTINF:-1,THE BEST MUSIC MIX - HD76 - Hot Springs, Arkansas
-https://das-edge93-live365-dal05.cdnstream.com/a86908?aw_0_1st.playerid=esPlayer&ampaw_0_1st.skey=1586998993
-#EXTINF:-1,The Edge
-https://das-edge12-live365-dal02.cdnstream.com/a99781
-#EXTINF:-1,The House Of Mayhem Radio
+#EXTINF:-1 tvg-logo="http://cdn-profiles.tunein.com/s345565/images/logoq.png?t=9",The House Of Mayhem Radio
 https://s11.citrus3.com:2020/stream/thehouseofmayhemradio
 #EXTINF:-1,The Independent FM
 https://listen.radioking.com/radio/293701/stream/340084
 #EXTINF:-1,The Mountains Rim Radio
 https://das-edge12-live365-dal02.cdnstream.com/a88754
-#EXTINF:-1,The Musical Box Radio
-https://tmbradio.radioca.st/stream
-#EXTINF:-1,The North, 103.3 FM
-https://thenorth1033.streamguys1.com/live
-#EXTINF:-1,The Offspring
+#EXTINF:-1 tvg-logo="https://pcradio.app/favicon.svg",The Offspring
 https://stream06.pcradio.app/the_offspring-hi
 #EXTINF:-1,THE ONLY MUSIC THAT MATTERED!
 http://108.59.9.147:8186/http:/stream/1
-#EXTINF:-1,The Other Side, alternate name: OtherSide.live
-https://das-edge12-live365-dal02.cdnstream.com/a27458
-#EXTINF:-1,The Other Side, alternate name: OtherSide.live
-https://das-edge62-live365-dal03.cdnstream.com/a27458
 #EXTINF:-1,The People United
 https://thepeopleunited.stream.laut.fm/thepeopleunited
-#EXTINF:-1,The Shark
-https://das-edge11-live365-dal03.cdnstream.com/a41066
-#EXTINF:-1,The Shark
-https://das-edge14-live365-dal02.cdnstream.com/a41066
 #EXTINF:-1,The Squeaky Wheel
 https://das-edge16-live365-dal02.cdnstream.com/a52645
-#EXTINF:-1,The Thin Line Rock Station
-https://das-edge93-live365-dal05.cdnstream.com/a48322
 #EXTINF:-1,The Tube | NTS
 https://audio-edge-qse4n.yyz.g.radiomast.io/4983780e-6e6d-4a8b-9b68-8c4d6bdb86dc
 #EXTINF:-1,The Tube | NTS
@@ -2871,8 +2131,6 @@ https://audio-edge-sb7rk.ams.i.radiomast.io/4983780e-6e6d-4a8b-9b68-8c4d6bdb86dc
 https://the-world-wont-listen.stream.laut.fm/the-world-wont-listen?
 #EXTINF:-1,the-world-wont-listen
 http://the-world-wont-listen.stream.laut.fm/the-world-wont-listen
-#EXTINF:-1,TheEL.US
-https://das-edge93-live365-dal05.cdnstream.com/a71722
 #EXTINF:-1,thenewradio
 http://thenewradio.stream.laut.fm/thenewradio
 #EXTINF:-1,thepeopleunited
@@ -2887,80 +2145,62 @@ http://thrashking.stream.laut.fm/thrashking?t302=2026-10-26_22-37-46&uuid=190fc8
 https://thrashking.stream.laut.fm/thrashking
 #EXTINF:-1,Tjenamors Radio!
 https://radio.tjenamors.se/listen/tjenamors_radio/radio.mp3
-#EXTINF:-1,TMM 1
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/36304.v11.png",TMM 1
 https://listen-msmn.sharp-stream.com/nme1.mp3
-#EXTINF:-1,Tnt Rock Radio
-http://myradiostream.com/4/54272
 #EXTINF:-1,todamax
 http://todamax.stream.laut.fm/todamax
-#EXTINF:-1,Toksyna FM
-http://s01.toksyna.fm:8000/0986735918559134
 #EXTINF:-1,Toksyna FM - Punk Rock
 http://s01.toksyna.fm:8070/
-#EXTINF:-1,Tom Sounds Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/27901/logo_NoBfpzP39E.png",Tom Sounds Radio
 https://tomsounds.stream.laut.fm/tomsounds?t302=2026-10-26_22-44-14&uuid=8c81ca94-a33d-a6b7-bc33-9113a9eabb98
 #EXTINF:-1,tomsounds
 http://tomsounds.stream.laut.fm/tomsounds
 #EXTINF:-1,Tomsounds
 http://tomsounds.stream.laut.fm/tomsounds?t302=2026-10-26_22-35-32&uuid=481b4bda-91dd-9231-242a-e519987ac3eb
-#EXTINF:-1,Tonaktiv
+#EXTINF:-1,tonaktiv
+https://tonaktiv.stream.laut.fm/tonaktiv?t302=2026-10-26_22-31-41&ref=radiode&uuid=65808247-5619-555f-3e8e-f36ad7681817
+#EXTINF:-1 tvg-logo="",Tonaktiv
 http://tonaktiv.stream.laut.fm/tonaktiv?t302=2026-10-26_22-45-38&uuid=b6e05ca3-c692-346c-cbc0-60be1c0325f9
 #EXTINF:-1,Tonaktiv
 https://tonaktiv.stream.laut.fm/tonaktiv
-#EXTINF:-1,tonaktiv
-https://tonaktiv.stream.laut.fm/tonaktiv?t302=2026-10-26_22-31-41&ref=radiode&uuid=65808247-5619-555f-3e8e-f36ad7681817
-#EXTINF:-1,Tonic Ska Radio
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/86049.v18.png",Tonic Ska Radio
 https://eu10.fastcast4u.com/tonicska
-#EXTINF:-1,Too Much Too Soon Radio
-http://das-edge93-live365-dal05.cdnstream.com/a15209
-#EXTINF:-1,Top Rock
-http://cast1.my-control-panel.com:8826/index.html?sid=1
-#EXTINF:-1,Tossy Fm Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/27940/logo_J0TRLA2mBh.png",Tossy Fm Radio
 https://tossy-fm.stream.laut.fm/tossy-fm
 #EXTINF:-1,tossy-fm
 http://tossy-fm.stream.laut.fm/tossy-fm?t302=2026-10-26_22-38-02&uuid=478aaf3c-7494-a0ec-1d07-5523e95281a4
-#EXTINF:-1,Total Rock Radio 96.3 WJAA
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/02/4108.v4.png",Total Rock Radio 96.3 WJAA
 https://radio.securenetsystems.net/v5/index.cfm?CFID=725b2a18-8bd3-4447-b972-06fbd416fe0a&CFTOKEN=0&stationCallSign=WJAA
 #EXTINF:-1,Totally Radio - Rock (AAC)
 http://28853.live.streamtheworld.com/T_RAD_ROCK_S01AAC.aac
 #EXTINF:-1,Totally Radio - Rock (MP3)
 http://14533.live.streamtheworld.com/T_RAD_ROCK_S01.mp3
-#EXTINF:-1,TotalRock Radio
+#EXTINF:-1 tvg-logo="https://totalrock.com/wp-content/uploads/2018/04/cropped-New-TR-Icon-32x32.jpg",TotalRock Radio
 https://s3.citrus3.com:8056/stream
-#EXTINF:-1,Trasegando Radio
-http://radiotrasegandoblog.listen2myradio.com
 #EXTINF:-1,traveller
 http://traveller.stream.laut.fm/traveller?t302=2026-10-26_22-37-47&uuid=4e92b1b3-2ab8-327d-03b5-13a519cc166e
 #EXTINF:-1,Traveller
 https://traveller.stream.laut.fm/traveller?t302=2026-10-26_22-33-48&uuid=d48a1cd5-4d59-efb6-d499-ae3e89138537
-#EXTINF:-1,Treffpunkt Evergreen - 128 -  -
+#EXTINF:-1,Treffpunkt Evergreen - 128 - -
 http://treffpunkt-evergreen.stream.laut.fm/treffpunkt-evergreen?t302=2026-10-26_22-42-26&uuid=9145ddae-0c6f-4898-fc56-499ac694f8a0
-#EXTINF:-1,TrenTMix Radio
-https://listen.radioking.com/radio/154750/stream/195373
 #EXTINF:-1,trockendock
 http://trockendock.stream.laut.fm/trockendock
-#EXTINF:-1,Trockendock Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/27373/logo_TcN2ajdsqk.png",Trockendock Radio
 https://trockendock.stream.laut.fm/trockendock?t302=2026-10-26_22-44-11&uuid=03ae4bbc-232d-0da3-67c8-b54c348583f4
 #EXTINF:-1,trubrmce
 http://trubrmce.stream.laut.fm/trubrmce
 #EXTINF:-1,ueberfall
 http://ueberfall.stream.laut.fm/ueberfall
-#EXTINF:-1,United Rock Radio
-http://loudcaster.com/channels/599-united-rock-radio
 #EXTINF:-1,Unsung 80's Radio
 http://unsung80s.out.airtime.pro:8000/unsung80s_a
 #EXTINF:-1,UrCity Radio
 https://14223.live.streamtheworld.com/SAM04AAC17.mp3
-#EXTINF:-1,Usa Dance Mix
-http://das-edge93-live365-dal05.cdnstream.com/a70692
 #EXTINF:-1,utune
 http://utune.stream.laut.fm/utune
 #EXTINF:-1,Utune
 https://utune.stream.laut.fm/utune?t302=2026-10-26_22-34-13&uuid=9358522b-fd12-4a28-0e90-b0cf02805471
 #EXTINF:-1,Utune FM
 http://utune.stream.laut.fm/utune?t302=2026-10-26_22-38-03&uuid=48aebb1f-e0f6-0bf6-b406-6a483290cf14
-#EXTINF:-1,UWM
-http://213.184.18.156:8000/
 #EXTINF:-1,Vagalume.FM - O melhor de Green Day
 https://stream.vagalume.fm/hls/1498156439621697/aac.m3u8
 #EXTINF:-1,Vagalume.FM - Punk Pop
@@ -2969,20 +2209,20 @@ https://stream.vagalume.fm/hls/14660052232033106219/aac.m3u8
 https://stream.vagalume.fm/hls/1470155080752829/aac.m3u8
 #EXTINF:-1,Viajeros Radio
 https://radio13.servidorderadio.net/8238/stream/
-#EXTINF:-1,Vida Y Rock And Roll
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/130054.v2.png",Vida Y Rock And Roll
 https://radio19.servidorderadio.net/8016/stream
-#EXTINF:-1,Vida Y Rock And Roll Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/91080/logo_CUXGDgc1im.png",Vida Y Rock And Roll Radio
 https://radio11.servidorderadio.net/8084/stream/
-#EXTINF:-1,vida y rock and roll rockstalgia
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/126332.v2.png",vida y rock and roll rockstalgia
 https://radio11.servidorderadio.net/8084/radio
 #EXTINF:-1,viking
 http://viking.stream.laut.fm/viking?t302=2026-10-26_22-37-46&uuid=2cee0bba-be75-70cd-db55-5a4b7f8b3d60
-#EXTINF:-1,Village Radio.net Hilton, NY
+#EXTINF:-1,Viking
+https://viking.stream.laut.fm/viking?t302=2023-04-25_20-07-40&uuid=59a64dfc-6915-4d7c-bea3-b459555ce695
+#EXTINF:-1 tvg-logo="https://www.villageradio.net/wp-content/uploads/2017/06/cropped-Logo-red-hi-res-32x32.png",Village Radio.net Hilton, NY
 http://das-edge93-live365-dal05.cdnstream.com/a73319
 #EXTINF:-1,Vinyl Maxi FM Listen live
 https://vinyl-maxi-fm.stream.laut.fm/vinyl-maxi-fm?t302=2026-10-26_22-34-30&ref=radiode&uuid=1578576c-fbc4-fc15-266a-4c50874faef6
-#EXTINF:-1,Vinylestimes
-https://listen.radioking.com/radio/7551/stream/385141
 #EXTINF:-1,Violence Radio
 https://violencevacance.stream.laut.fm/violence_vacance
 #EXTINF:-1,violence_vacance
@@ -2993,56 +2233,44 @@ https://icy.unitedradio.it/VirginRockParty.mp3
 https://icy.unitedradio.it/Virgin.mp3
 #EXTINF:-1,Virgin Radio Rock Hits
 https://icy.unitedradio.it/VirginRockHits.mp3
-#EXTINF:-1,Virgin Radio Rock Party
+#EXTINF:-1 tvg-logo="https://virginradio.fr/favicon.ico",Virgin Radio Rock Party
 https://virginradio.ice.infomaniak.ch/virgin-radio.mp3
-#EXTINF:-1,VitaalFM
-https://vitaalfm.radiohost24.nl:8000/vitaalfm.aac
-#EXTINF:-1,vortex surfer
-http://vortex-surfer.stream.laut.fm/vortex-surfer
 #EXTINF:-1,w.O.R.T. - Ort Internet Radio www.AthensGeorgiaLive.com ***"We Love You, Ort!"***
 https://das-edge14-live365-dal02.cdnstream.com/a58348
-#EXTINF:-1,W3Z Hotline
-https://das-edge14-live365-dal02.cdnstream.com/a50513
-#EXTINF:-1,Waka Classic Rock Dance
-http://waka.listen2myradio.com/
-#EXTINF:-1,Waste Water Music
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/37857.png",Waste Water Music
 https://wastewatermusic.stream.laut.fm/wastewatermusic?t302=2023-03-09_10-45-51&uuid=8a17b034-0642-4e82-b303-ced30d04b09c
 #EXTINF:-1,Waste Water Music
 https://wastewatermusic.stream.laut.fm/wastewatermusic?t302=2026-10-26_22-34-13&uuid=e7c0d532-0d86-7b11-17db-2a0d0f9e7be6
 #EXTINF:-1,wastewatermusic
 https://wastewatermusic.stream.laut.fm/wastewatermusic?t302=2026-10-26_22-31-48&ref=radiode&uuid=770f950f-0c39-541a-121a-25290732dd43
-#EXTINF:-1,Wave Radio
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1007922/logo_KuiQ37vrqt.jpg?v=20260529-media-restore",Wave Radio
 https://streaming.radio.co/s4d9003791/listen
-#EXTINF:-1,Wavebreaker
+#EXTINF:-1 tvg-logo="https://assets.laut.fm/6edd939ee450e22e1c622f4bd662842b?t=_640x640",Wavebreaker
 http://wavebreaker.stream.laut.fm/wavebreaker?t302=2026-10-26_22-45-48&uuid=2554fcb2-a881-388e-b20d-60943edac6c1
-#EXTINF:-1,WaveRadio Boston
-http://das-edge93-live365-dal05.cdnstream.com/a06194
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/44318542.jpg",WavRadio Boston
+https://das-edge93-live365-dal05.cdnstream.com/a06194
 #EXTINF:-1,WAWL @ Chattanooga State
 https://s32.myradiostream.com:9204/listen.mp3?nocache=1793051188
 #EXTINF:-1,wb community
 http://wb-community.stream.laut.fm/wb-community
-#EXTINF:-1,Wb Community Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/27344/logo_1XjGoWhf4C.png",Wb Community Radio
 https://wb-community.stream.laut.fm/wb-community?t302=2026-10-26_22-44-22&uuid=a6a0f4a9-4862-2665-0a2a-99dd6e2ece5a
 #EXTINF:-1,WCYY
 https://wcyy.com/listen-live/
 #EXTINF:-1,Web Tubes Radio
 http://manager4.streamradio.fr:1260/stream
-#EXTINF:-1,WEBR Radio 1440 AM
-https://s3.radio.co/s99c3ad220/listen
 #EXTINF:-1,webradio-phoenixfeuer
 http://webradio-phoenixfeuer.stream.laut.fm/webradio-phoenixfeuer?t302=2026-10-26_22-37-54&uuid=447b2de9-bfa8-3c51-2ae0-0651f4569d5b
 #EXTINF:-1,Weser Radio
 https://weser.stream.laut.fm/weser
 #EXTINF:-1,WFNGR696 The FINGER
-http://149.56.155.73:8016/
-#EXTINF:-1,WFNGR696 The FINGER
 http://149.56.155.73:8016/;
-#EXTINF:-1,WFNGR696 The FINGER Radio
-http://149.56.155.73:8016/stream
 #EXTINF:-1,WFNGR696 The FINGER radio
 http://149.56.155.73:8016/stream.nsv
-#EXTINF:-1,WFPN RADIO NORWICH CT
-http://s25.myradiostream.com:9672/
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/97840/logo_vGJYXnbr6E.png",WFNGR696 The FINGER Radio
+http://149.56.155.73:8016/stream
+#EXTINF:-1,WFNGR696.com The FINGER
+http://149.56.155.73:8016/
 #EXTINF:-1,Whatever68 Radio
 http://149.56.185.82:8010//stream
 #EXTINF:-1,Whatever68 Radio
@@ -3053,63 +2281,45 @@ http://stream.whrwfm.org/new
 https://azuracast03.futureservers.net/listen/wicked_spins_radio/radio.mp3
 #EXTINF:-1,Wijaya FM
 https://c1.siar.us:9880/stream/1/
-#EXTINF:-1,Wijaya FM Radio
-http://wijayafm.onlivestreaming.net:9880/stream
 #EXTINF:-1,Wijaya FM radio
 http://wijayafm.onlivestreaming.net:9880/stream?
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/82761/logo_MzBSNV3UW0.png",Wijaya FM Radio
+http://wijayafm.onlivestreaming.net:9880/stream
 #EXTINF:-1,Wired 99.9FM
 https://s2.radio.co/sf0986595a/listen
-#EXTINF:-1,WKool Radio
-https://das-edge11-live365-dal03.cdnstream.com/a77764
-#EXTINF:-1,WKool Radio
-https://das-edge14-live365-dal02.cdnstream.com/a77764
-#EXTINF:-1,WLHA
-https://das-edge93-live365-dal05.cdnstream.com/a04907
 #EXTINF:-1,wota
 http://wota.stream.laut.fm/wota
 #EXTINF:-1,WPJW - Walk FM 91.5 FM Listen live
 https://positivealtradio.streamguys1.com/wkaomp3
-#EXTINF:-1,WPNA 1490 AM
-https://usa19.fastcast4u.com:3870/?
-#EXTINF:-1,Wrok Radio Online Rock
-http://wrokrockradio.listen2myradio.com
 #EXTINF:-1,WRPS 88.3 FM
 http://www.ophanim.net:9690/stream/1/
 #EXTINF:-1,WRPS Rockland
 https://www.ophanim.net:8444/s/9690
-#EXTINF:-1,WRUU Savannah Soundings
+#EXTINF:-1 tvg-logo="https://www.wruu.org/wp-content/uploads/2015/07/cropped-black-logo-32x32.png",WRUU Savannah Soundings
 https://listen.wruu.org/stream
-#EXTINF:-1,WVBL Radio
-http://finnradioone.stream.laut.fm/finnradioone?t302=2023-12-30_03-44-16&ampuuid=428f2edc-7d40-4bf4-99a2-4e5ebab0e606
 #EXTINF:-1,WXAV 88.3FM
 https://das-edge12-live365-dal02.cdnstream.com/a10277
 #EXTINF:-1,WYML 99.9
 http://seahorse.juststreamwith.us:8000/stream
-#EXTINF:-1,X360 FM
-https://streamer.radio.co/s3001cdde2/listen
 #EXTINF:-1,Xdre Modern Rock
 http://loudcaster.com/channels/1022-xdre
 #EXTINF:-1,xeveliafm
 http://xeveliafm.stream.laut.fm/xeveliafm
-#EXTINF:-1,XRadio
-http://xradio.zone:9420
 #EXTINF:-1,XWave Radio
 http://vps-260b74e9.vps.ovh.net:8000/
 #EXTINF:-1,Yammat FM
 https://stream.yammat.fm/radio/8000/yammat.mp3
-#EXTINF:-1,Yimago Lite Rock
-https://strw3.openstream.co/874?aw_0_1st.collectionid%3D3668%26stationId%3D3668%26publisherId%3D898%26k%3D1793017014
 #EXTINF:-1,yourock de
 http://yourock_de.stream.laut.fm/yourock_de
 #EXTINF:-1,yugotopia beat club
 http://yugotopia-beat-club.stream.laut.fm/yugotopia-beat-club
-#EXTINF:-1,Zamek Nadaje
+#EXTINF:-1 tvg-logo="https://radio.zameknadaje.pl/wp-content/uploads/2021/11/cropped-logo-zameknadaje-e1638024671975.png",Zamek Nadaje
 http://uksoutha.streaming.broadcast.radio:15190/zameknadaje
 #EXTINF:-1,zeitsprung
 http://zeitsprung.stream.laut.fm/zeitsprung
 #EXTINF:-1,Zeromix Radio Listen live
 https://1000oldies.stream.laut.fm/1000oldies
-#EXTINF:-1,Zombie Dog Radio
+#EXTINF:-1 tvg-logo="https://img1.wsimg.com/isteam/ip/3756ebc7-116a-4b5d-a92a-8e54bf5b2836/Webpage%20banner-57187cb.png",Zombie Dog Radio
 http://fast.citrus3.com:8556/stream
 #EXTINF:-1,zoo
 http://zoo.stream.laut.fm/zoo?t302=2026-10-26_22-38-00&uuid=10daf258-7725-d5c0-5454-a1bc0471d4a5
@@ -3117,31 +2327,31 @@ http://zoo.stream.laut.fm/zoo?t302=2026-10-26_22-38-00&uuid=10daf258-7725-d5c0-5
 http://zoo-radio.stream.laut.fm/zoo-radio?t302=2026-10-26_22-37-54&uuid=1e304125-e6fa-0f77-5d8c-cc9facca9beb
 #EXTINF:-1,Zweites Radio Markkleeberg
 http://streamer.secondradio.de:7070/dab-sr?ref=emil.marche@radio-zett.org
+#EXTINF:-1,Гражданская Оборона - радио онлайн
+https://pub0102.101.ru:8443/stream/personal/aacp/64/615022
 #EXTINF:-1,ГУСЬ.Рок
 https://stream3.radiogoose.ru/listen/rock/play
 #EXTINF:-1,Дигравиль ФМ
 https://jecarchive.ru/radio.mp3
 #EXTINF:-1,Король и Шут - 101.ru Listen live
 https://pub0102.101.ru:8443/stream/pro/aac/64/191
-#EXTINF:-1,Король и шут радио
+#EXTINF:-1 tvg-logo="https://pcradio.app/favicon.svg",Король и шут радио
 https://stream02.pcradio.biz/Korol_i_Shut-hi
 #EXTINF:-1,Наше Радио Панки-ХОЙ! - 128 - The Russian Federation - punk - russian punk
 http://nashe1.hostingradio.ru/nashepunks.mp3
-#EXTINF:-1,Неслучайное Радио
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/13631.png",Неслучайное Радио
 https://pub0102.101.ru:8443/stream/personal/aacp/64/499389
 #EXTINF:-1,Неслучайное Радио - Nesluchaynoye Radio
 https://aska.ru-hoster.com:8006/stream
-#EXTINF:-1,Радио Go Light
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/103675/logo_b6zisMGRpf.jpg?v=20260529-media-restore",Радио Go Light
 https://misato.ru-hoster.com:8026/stream
 #EXTINF:-1,Радио Maximum - Depeche Mode
 https://depechemode.hostingradio.ru/depechemode96.aacp
-#EXTINF:-1,Радио Maximum - Nirvana
-https://maximum-nirvana.hostingradio.ru/nirvana96.aacp
 #EXTINF:-1,Радио MAXIMUM - Punk
 https://maximum-punk.hostingradio.ru/maxpunk96.aacp
-#EXTINF:-1,Радио ГУСЬ.Рус
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/103724/logo_ofPKfuW9Ui.jpg?v=20260529-media-restore",Радио ГУСЬ.Рус
 https://stream1.radiogoose.ru/listen/rus/play
-#EXTINF:-1,Радио Панельных Домов
+#EXTINF:-1 tvg-logo="https://radiopanelka.ru/images/радио-панельных-домов-слушать-онлайн--прямой-эфир-favicon.ico",Радио Панельных Домов
 https://listen4.myradio24.com/panelka
 #EXTINF:-1,Радио ШОК
 http://spb.radioshock.ru/radioshock
@@ -3149,7 +2359,7 @@ http://spb.radioshock.ru/radioshock
 https://online.pihota.fm/listen/radio/aac64
 #EXTINF:-1,РОК Радио
 http://rock.streamr.ru/rock-64.mp3
-#EXTINF:-1,РУХ Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/49188/logo_UTZplEDExs.png",РУХ Radio
 https://a1.asurahosting.com/listen/rukh/radio.mp3
-#EXTINF:-1,Тёмная сторона Луны
+#EXTINF:-1 tvg-logo="https://dmoon.ru/img/og-dmoon.jpg",Тёмная сторона Луны
 http://a5.radioheart.ru:8049/nonstop

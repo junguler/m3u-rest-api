@@ -13,15 +13,17 @@ https://sp1.streamingssl.com/8018/stream
 https://conectperu.com/8146/stream
 #EXTINF:-1,Aeroestereo 94.3 FM radio
 https://sonic.globalstream.pro/8054/stream
-#EXTINF:-1,AEROSTEREO Radio
-https://panel.aerostereo.com:8000/radio.mp3
+#EXTINF:-1,AeroOnline
+https://conectperu.com:7025/stream
 #EXTINF:-1,AEROSTEREO radio
 https://panel.aerostereo.com/listen/aerostereo/radio.mp3
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55347/logo_Lfbqsmd32o.png",AEROSTEREO Radio
+https://panel.aerostereo.com:8000/radio.mp3
 #EXTINF:-1,Agua Marina Radio – Sechura – PE-PIU
 https://miradioperu.com:7007/
 #EXTINF:-1,Aguaytia Server
 https://cloudstream2034.conectarhosting.com/8254/stream
-#EXTINF:-1,Alegria Radio
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/55817/logo_d4U57Vwv6Z.jpg?v=20260529-media-restore",Alegria Radio
 https://radio.sistemasandinos.org:10974/;stream
 #EXTINF:-1,Alpha plus radio
 https://conectperu.com/8362/stream
@@ -39,15 +41,15 @@ https://conectperu.com/8198/stream
 https://radioanime.radioca.st/server
 #EXTINF:-1,Antena Sur Chincheros – Andahuaylas – PE-APU
 https://radio.perustream.com/8028/stream
-#EXTINF:-1,Antenna Web Arequipa Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55643/logo_oHBrmg18WE.png",Antenna Web Arequipa Radio
 https://italiavera.radioca.st/stream
 #EXTINF:-1,Arbusa Radio – Trujillo – PE-LAL
 https://rr5100.globalhost1.com/8570/stream
-#EXTINF:-1,Armonía 10 Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55667/logo_9I4XwikHc5.png",Armonía 10 Radio
 https://antenapiura.stream.laut.fm/antenapiura?t302=2026-10-28_08-57-09&uuid=1ecf1783-ffd8-fb4b-b263-db882d4beb06
 #EXTINF:-1,Armonía 10 Radio
 https://sp2.servidorrprivado.com:10982/sid=1
-#EXTINF:-1,Bahia FM Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55558/logo_WWkPQPOUih.png",Bahia FM Radio
 https://panelautodj.innovatestream.pe:10959/
 #EXTINF:-1,BBN
 https://audio-edge-qse4n.yyz.g.radiomast.io/475ebed1-595e-4717-b888-64fe8fc6b09f
@@ -55,7 +57,7 @@ https://audio-edge-qse4n.yyz.g.radiomast.io/475ebed1-595e-4717-b888-64fe8fc6b09f
 https://audio-edge-5bkfj.fra.h.radiomast.io/475ebed1-595e-4717-b888-64fe8fc6b09f
 #EXTINF:-1,Bella Radio 88.5
 https://server01.heplayer.com/8150/stream
-#EXTINF:-1,Bethel Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-bethel-radio-logo.jpg",Bethel Radio
 https://alfa.betheltv.tv/radiobethel/1/icecast.audio
 #EXTINF:-1,Boleros Inolvidables (FMLima)
 https://pe-p1-p-e-xm2-audio.cdn.mdstrm.com/live-audio-aw/6839e28eb3fdc597ac2e2e43?aid=68386a6e44ba64f6064b25c9u0026amp;pid=feTbRIuYIYCrMwO4fNUTwX6cqyUl3MUou0026amp;sid=JkMZvIkbbH8f017OQm8BN32kAZ8TPYUIu0026amp;uid=HGunCsyBd0aMB34Mc7RhEkRXBlaSib3uu0026amp;es=pe-p1-p-e-xm2-audio.cdn.mdstrm.comu0026amp;ote=1767062598351u0026amp;ot=f8MpWy_qc1rzl0h33cbq6gu0026amp;proto=httpsu0026amp;pz=usu0026amp;cP=128000u0026amp;awCollectionId=68386a6e44ba64f6064b25c9u0026amp;liveId=6839e28eb3fdc597ac2e2e43u0026amp;listenerId=HGunCsyBd0aMB34Mc7RhEkRXBlaSib3u
@@ -67,11 +69,11 @@ https://mediastreamm.com/8114/stream
 https://live.tecnohost.ec/8006/stream
 #EXTINF:-1,Buenos Momentos Radio
 https://conectperu.com:7077/
-#EXTINF:-1,Buenos Momentos Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-buenos-momentos-radio-logo.jpg",Buenos Momentos Radio
 https://conectperu.com:7077/;
 #EXTINF:-1,Buenos Momentos Radio - Peru - Lima
 https://conectperu.com/8156/stream
-#EXTINF:-1,CADENA CRISTIANA DEL PERU Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55381/logo_18djChjOYe.png",CADENA CRISTIANA DEL PERU Radio
 https://maximacenterdata.com/8104/stream
 #EXTINF:-1,Cadena Dance Perú
 https://sonic.streamingchilenos.com:8138
@@ -87,7 +89,7 @@ https://mediastreamm.com/8124/stream
 https://conectperu.com:7041/stream?icy=http
 #EXTINF:-1,Chicha Radio
 http://stream.radioshd.info:9376/
-#EXTINF:-1,Cita Romántica
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/88111.v18.png",Cita Romántica
 https://ec5.yesstreaming.net:1490/stream
 #EXTINF:-1,CJ rad - 0 - Peru - classical
 https://conectperu.com/8012/stream
@@ -109,16 +111,16 @@ https://mpc1.mediacp.eu:8112/stream
 https://dpfmadmin.radioca.st/stream
 #EXTINF:-1,Doble Nueve
 https://conectperu.com:7000/stream
-#EXTINF:-1,Doble Nueve  -  Heritage
-https://conectperu.com:7002/stream
-#EXTINF:-1,Doble Nueve  -  HERITAGE
-https://conectperu.com/8006/stream
-#EXTINF:-1,Doble Nueve  -  Millennial
-https://conectperu.com:7001/stream
 #EXTINF:-1,Doble Nueve - Classic - Peru - Lima
 https://conectperu.com:7003/stream
+#EXTINF:-1,Doble Nueve - Heritage
+https://conectperu.com:7002/stream
+#EXTINF:-1,Doble Nueve - HERITAGE
+https://conectperu.com/8006/stream
 #EXTINF:-1,Doble Nueve - LIVE
 https://conectperu.com:7000/stream?icy=http
+#EXTINF:-1,Doble Nueve - Millennial
+https://conectperu.com:7001/stream
 #EXTINF:-1,Doble Nueve - Millennial
 https://conectperu.com:7001/stream?icy=http
 #EXTINF:-1,Doble Nueve - MILLENNIAL
@@ -129,7 +131,7 @@ https://listen.radioking.com/radio/1743/stream/125
 https://panel.innovatestream.pe:10995/stream
 #EXTINF:-1,El Refugio Del Puma
 https://radio.perustreaming.net/8006/stream
-#EXTINF:-1,El Refugio del Puma Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55690/logo_yx9oZ9HXeX.png",El Refugio del Puma Radio
 https://radio.perustreaming.net:8006/stream/
 #EXTINF:-1,El Sembrador 590 AM
 https://panel.streamenviron.com:8158/stream.mp3
@@ -139,12 +141,12 @@ http://ramcusco.stream.laut.fm/ramcusco?t302=2026-09-11_09-59-12&uuid=2bf1134e-7
 https://panel.foxradios.com:8020/live
 #EXTINF:-1,ElOchentero.com
 https://sp.onliveperu.com/8186/stream
-#EXTINF:-1,ElOchentero.com Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55680/logo_vP3RI4sNw3.png",ElOchentero.com Radio
 https://stream.cajamarcahost.com/8154/stream
 #EXTINF:-1,Enmanuel
 https://conectperu.com/8220/stream
-#EXTINF:-1,Espléndida Radio
-https://radiostreamingonline.com/listen/esplendida/live#
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55705/logo_ntPaiAnc6D.png",Esplendida Radio
+https://radiostreamingonline.com/listen/esplendida/live
 #EXTINF:-1,Estacion 90’s radio – Ilo – PE-MOQ
 https://radio.livestreamingmundial.com:7004/live
 #EXTINF:-1,Estación Libre - Tambo radio
@@ -155,7 +157,7 @@ https://dattavolt.com/8132/stream
 https://hd.streamingfullhd.net:7032/
 #EXTINF:-1,EUFORIA PERUANA
 https://sp.oyotunstream.com:10969/
-#EXTINF:-1,Evangelio Eterno Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55422/logo_xvHm00RrE5.png",Evangelio Eterno Radio
 https://sp.onliveperu.com/8172/stream
 #EXTINF:-1,Exa FM
 https://27063.live.streamtheworld.com/XHPSFMAAC.aac
@@ -175,12 +177,14 @@ https://sp.oyotunstream.com/9326/stream?n=efef2873ab3b4343dd47
 https://reactorstation.stream/listen/rock/radio.mp3
 #EXTINF:-1,Felicidad (AM)
 https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/5fad731fcf097a068af3c8f7?aid=5faaeb72f92d7b07dfe10181&pid=ITzFnwcsUOw0AZ3Pu8ZKud0nv0qeF3Aq&sid=a5yZ4N8D5OyliaPFrJnxELJHQvpgAGID&uid=F6M4lPzlRmcEPV1tFFUtETO9WBds0zDi&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1793257806722&ot=GduFuNzTi1di2sDu4GOtyw&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fad731fcf097a068af3c8f7&listenerId=F6M4lPzlRmcEPV1tFFUtETO9WBds0zDi
+#EXTINF:-1,Feliz
+https://cloudstream2036.conectarhosting.com/8152/stream
 #EXTINF:-1,Fidelidad FM
 https://cast.fmhits80s.net.pe/radio/8000/stream128
 #EXTINF:-1,Fidelisima
 https://st3.inkaniserver.net:8008/stream
 #EXTINF:-1,Fidelísima Radio – 107.7 FM – Chachapoyas – PE-AMA
-http://st3.inkaniserver.net:8008
+http://st3.inkaniserver.net:8008/
 #EXTINF:-1,Filarmonía
 https://c22.radioboss.fm:8100/stream?n=2bdc7c52ee6fc564b84d
 #EXTINF:-1,Filarmonia 102.7
@@ -211,24 +215,22 @@ https://rocafmadrid.radioca.st/stream
 https://streamlive2.hearthis.at:8000/9417449.ogg
 #EXTINF:-1,Fuego - Usquil radio
 https://server01.heplayer.com/8112/stream
-#EXTINF:-1,Fuego Cristiano
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/89877.v19.png",Fuego Cristiano
 https://mediastreamm.com:7035/
-#EXTINF:-1,Fuego Cristiano
-https://server.streamingradios.net/8140/stream
 #EXTINF:-1,Fuego Cristiano radio
 https://mediastreamm.com/8072/stream
 #EXTINF:-1,Fuego Mix
 http://radio.sistemasandinos.org:7166/
 #EXTINF:-1,Full Adventistas Radio
 https://server2.ejeserver.com:8457/autodj
-#EXTINF:-1,Galasy Radio Online
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55740/logo_PyjqVbI4ti.png",Galasy Radio Online
 https://fdsfdsfdsf.radio12345.com/intro.mp3
-#EXTINF:-1,Generación KPop
-http://stream9.mexiserver.com:8242/stream/
 #EXTINF:-1,Generacion KPOP
 https://stream9.mexiserver.com:7122/stream
 #EXTINF:-1,Generación Kpop
 https://stream9.mexiserver.com:7122/stream?icy=http
+#EXTINF:-1,Generación KPop
+http://stream9.mexiserver.com:8242/stream/
 #EXTINF:-1,Generacion Kpop - Peru - Lima
 https://stream9.mexiserver.com/8242/stream
 #EXTINF:-1,Generación Kpop – PE
@@ -241,7 +243,7 @@ http://radio.gisslive.com:9000/
 https://sonic.streamseguro.com/8020/stream
 #EXTINF:-1,Hit Variado
 https://eu57-sonic.instainternet.com/8146/stream
-#EXTINF:-1,Hits radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55710/logo_mjbqNy4r4e.png",Hits radio
 https://radios.medialive.stream:7013/stream
 #EXTINF:-1,Holy Spirit Of God Radio - ALABANZAS
 https://ec2.yesstreaming.net:2695/stream
@@ -249,9 +251,9 @@ https://ec2.yesstreaming.net:2695/stream
 https://hoth.alonhosting.com:3265/stream
 #EXTINF:-1,house-infection Listen live
 https://house-infection.stream.laut.fm/house-infection?t302=2026-10-28_08-09-31&ref=radiode&uuid=c588d079-3048-3f0f-9336-47fa91cd4066
-#EXTINF:-1,Huacoson Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-huacoson-radio-logo.jpg",Huacoson Radio
 http://conectperu.com:8230/;stream/1
-#EXTINF:-1,huallagaonline.com Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55794/logo_H1EBj38m32.png",huallagaonline.com Radio
 https://conectperu.com/8472/stream
 #EXTINF:-1,Imperio K Pop
 https://zeus.miradio.pro/radio/8140/stream?n=f2dbddfb7255baedbaa1
@@ -259,12 +261,12 @@ https://zeus.miradio.pro/radio/8140/stream?n=f2dbddfb7255baedbaa1
 https://rr5100.globalhost1.com/8578/stream
 #EXTINF:-1,Jesús Vive Radio Peru
 http://sh1.radioonlinehd.com:8060/stream
+#EXTINF:-1,Jov
+https://panelautodj.innovatestream.pe:10993/stream?icy=http
 #EXTINF:-1,JR
 https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/5fada553978fe1080e3ac5ea/playlist.m3u8?aid=5faaeb72f92d7b07dfe10181&pid=jaWPmByuEG7TUIG57izvTRShf5D3e0zM&sid=1PJEioGf30lNIAL9G5szBMFF9sqqqvBN&uid=LBbrsItV5C8CKIQ5K1x6SRUnI9CDyQsq&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1793257811173&ot=pT3SbT9I5MkYcyp3iyEJsA&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fada553978fe1080e3ac5ea&listenerId=LBbrsItV5C8CKIQ5K1x6SRUnI9CDyQsq
 #EXTINF:-1,JVM la Estación
 http://jvmlaestacion.stream.laut.fm/jvmlaestacion?t302=2026-10-28_08-55-00&uuid=88a0560f-79b0-ad5a-2379-b092ac10d931
-#EXTINF:-1,JVM la Estación
-https://jvmlaestacion.stream.laut.fm/jvmlaestacion?t302=2024-05-14_10-45-34&uuid=0d859682-65c0-4b4a-8dc3-f57bf2fb795a
 #EXTINF:-1,JVM la Estación
 https://jvmlaestacion.stream.laut.fm/jvmlaestacion?t302=2026-01-15_03-26-34&uuid=969fb784-b6c6-46dd-8ea6-991eca7166aa
 #EXTINF:-1,JVM la Estación
@@ -285,9 +287,9 @@ https://zeus.miradio.pro/radio/8140/stream
 https://laradiossl.online:10644/stream.nsv
 #EXTINF:-1,KISS FM
 https://panelautodj.innovatestream.pe:10829/;stream.nsv
-#EXTINF:-1,Kiss Fm Arequipa Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55731/logo_TywhUXcQSh.png",Kiss Fm Arequipa Radio
 https://panelautodj.innovatestream.pe:10829/stream/1/
-#EXTINF:-1,KISS FM, Cajamarca
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/95190.v11.png",KISS FM, Cajamarca
 https://panelautodj.innovatestream.pe:10829/
 #EXTINF:-1,Kodama Station
 http://cast.kodamastation.com:8000/radio.mp3
@@ -307,12 +309,12 @@ http://puroradio.net:8002/stream.mp3
 https://sonic.globalstream.pro:10962/
 #EXTINF:-1,La Inolvidable
 https://26573.live.streamtheworld.com/DISNEY_PER_LM_SC
-#EXTINF:-1,La Inolvidable
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1002711/logo_9S0CrPoMHb.jpg?v=20260529-media-restore",La Inolvidable
 https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/6839e24cf4eacd81ada4e6b4?aid=68386a6e44ba64f6064b25c9&pid=NqEHTZpUgHfcNfbgX2RR2DIy0mt3EdAp&sid=qGBQForu4WIrslWCTBUtR6XtK142zOCS&uid=4F4o300GlR7ORFche6u7BEN6WhP7FonF&es=us-b4-p-e-qg12-audio.cdn.mdstrm.com&ote=1793260781320&ot=_tsdef4T3eRODijgSxoQTw&proto=https&pz=us&cP=128000&awCollectionId=68386a6e44ba64f6064b25c9&liveId=6839e24cf4eacd81ada4e6b4&listenerId=4F4o300GlR7ORFche6u7BEN6WhP7FonF
-#EXTINF:-1,La Juerga Radio
-https://conectperu.com/8134/stream
 #EXTINF:-1,La Juerga radio
 https://conectperu.com/8276/stream
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55449/logo_wuO4yfxKbQ.png",La Juerga Radio
+https://conectperu.com/8134/stream
 #EXTINF:-1,La Kalle 96.1 Lima
 https://lakalle.egostreaming.pe/radio/a7b9c3e4567f8d0123456789/
 #EXTINF:-1,La Kaprichoza ke buena radio
@@ -331,20 +333,16 @@ http://stm.gmpro.top:7052/
 https://sp.oyotunstream.com/9404/stream
 #EXTINF:-1,La Rica FM – Trujillo – PE-LAL
 https://radio.livestreamingmundial.com:7027/live
-#EXTINF:-1,LA ROCK N POP
-https://panelautodj.innovatestream.pe/7614/stream?ver=805002
 #EXTINF:-1,La Rock N Pop – PE-LIM
 https://panelautodj.innovatestream.pe:10951
 #EXTINF:-1,LA ROCK N POP radio
 https://panelautodj.innovatestream.pe:10951/stream
-#EXTINF:-1,La Rueda Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55674/logo_LrZlCOFmag.png",La Rueda Radio
 https://conectperu.com/8508/stream
 #EXTINF:-1,La Super 99.3 FM – 99.3 FM – PE-CAJ
 http://sh1.radioonlinehd.com:8066/
 #EXTINF:-1,La Super 99.3 FM – 99.3 FM – PE-TAC
 https://sh1.radioonlinehd.com:8068/
-#EXTINF:-1,La Sweet
-https://streaming.radio.co/sdf4651481/listen
 #EXTINF:-1,La tuna radio – PE-LIM
 https://cast.latunaradio.com/radio/8000/stream
 #EXTINF:-1,La Vero Radio "Romantica"
@@ -357,12 +355,8 @@ https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/5fada54116646e098d97e6
 https://conectperu.com:7002/stream?icy=http
 #EXTINF:-1,LAS NOCHES CON ARNOLD RADIO
 https://as100.globalhost1.com/8042/stream
-#EXTINF:-1,Las Vegas Juliaca
-https://sp.oyotunstream.com:10888/stream
 #EXTINF:-1,Laser 100.7 FM
 https://conectperu.com/8078/stream
-#EXTINF:-1,Latarima Radio
-https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/5fada54116646e098d97e6a5?aid=5faaeb72f92d7b07dfe10181&pid=SzJP9OycZFUWdTmyMVAk8dcVcWA2QwZ8&sid=6PsfiNRxyd7kihqEh4XbQeMbTy9rNL5d&uid=XohTVAjBgPjIrBFpYFcpXAoby5yerNFd&es=us-b4-p-e-zs14-audio.cdn.mdstrm.com&ote=1676455446133&ot=652YyTTruXZiX0upoGpkrQ&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fada54116646e098d97e6a5
 #EXTINF:-1,Latarima Radio - Peru - Lima
 https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/5fada54116646e098d97e6a5
 #EXTINF:-1,Latidos 94.7 FM
@@ -381,17 +375,15 @@ https://sonicpanel.tmcreativos.com/8056/stream
 https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/66a01759c5aa2b85d66b5933/playlist.m3u8?aid=6673187c6f5d5e97c952d9c6&pid=ays8c6EHzqjWOAqn3zKREDNkAhG0nXbJ&sid=vSFRxG001vXx5cpQZ5sUdmnJ4MkIrPpj&uid=11uvC1TV9w7LJhgk6Jk4EtdQMRn21szU&es=us-b4-p-e-qg12-audio.cdn.mdstrm.com&ote=1793261109695&ot=ewZkI-FramGXRrK5uNeu8Q&proto=https&pz=us&cP=128000&awCollectionId=6673187c6f5d5e97c952d9c6&liveId=66a01759c5aa2b85d66b5933&listenerId=11uvC1TV9w7LJhgk6Jk4EtdQMRn21szU
 #EXTINF:-1,Luz Divina - Peru - Lima
 https://servidor32-2.brlogic.com:7412/live
-#EXTINF:-1,Magica Radio
-https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/6839e28eb3fdc597ac2e2e43?aid=68386a6e44ba64f6064b25c9&property=aiir&pid=jG2TkQDYIFWKQY16snTMHGoIwK4nJ0HG&sid=F6j66MHa6dGUkcEWK0v0fXwDEP4uHXx3&uid=hDWeaufFaBNBOdexDVftp03bSvtw8u3f&es=us-b4-p-e-jn18-audio.cdn.mdstrm.com&ote=1793092812811&ot=i03jKMktOjp4qS2ligCBLQ&proto=https&pz=us&cP=128000&awCollectionId=68386a6e44ba64f6064b25c9&aw_0_1st.playerId=aiir&liveId=6839e28eb3fdc597ac2e2e43&propertyName=aiir&propertyType=rss-app&listenerId=hDWeaufFaBNBOdexDVftp03bSvtw8u3f
-#EXTINF:-1,Malki Radio World Music
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-malki-radio-world-music-logo.jpg",Malki Radio World Music
 https://radio.andaina.net/8070/stream
-#EXTINF:-1,Malki Radio World Music
-https://radio.andaina.net/malkiradio/stream
-#EXTINF:-1,MALKI RETRO - Radio Pop, Rock & Latino
+#EXTINF:-1,MALKI RETRO - Pop, Rock & Latino
+https://radio.andaina.net/8072/stream
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/Z73DF.png",MALKI RETRO - Radio Pop, Rock & Latino
 https://radio.andaina.net/8054/stream
 #EXTINF:-1,Mambo Inn Radio
 http://centova.perustream.com:9992/
-#EXTINF:-1,Mambo Inn Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/mambo-inn-radio-626282-logo.jpg",Mambo Inn Radio
 http://centova.perustream.com:9992/;
 #EXTINF:-1,Mambo INN Radio
 https://radio.perustream.com:7000/stream
@@ -399,7 +391,7 @@ https://radio.perustream.com:7000/stream
 https://radio.perustream.com:7000/stream?n=4b058b9bd907ce35a1c3
 #EXTINF:-1,Mas Radio
 http://centova.questreaming.com:4250/stream
-#EXTINF:-1,Mas RocknPop Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55795/logo_Qms1Q0LvuC.png",Mas RocknPop Radio
 https://streaming.masrocknpop.com:7093/
 #EXTINF:-1,MÁXIMA FM – Barranca – Lima region – PE
 https://conectperu.com/8132/stream
@@ -407,30 +399,26 @@ https://conectperu.com/8132/stream
 https://conectperu.com/8312/stream
 #EXTINF:-1,Mega Mix
 https://us-b4-p-e-ml19-audio.cdn.mdstrm.com/live-audio-aw/5fada56fe4e09508207a7951/playlist.m3u8?aid=5faaeb72f92d7b07dfe10181&pid=TPRo3nHQzZTOagFZzkU1lzk2okDFnEoh&sid=yvaOkgHQiS7RtWa3u030Ctjxk2LBmJNn&uid=oemC2W81ofHFTEj7iAFEHJlWoKKLAgmx&es=us-b4-p-e-ml19-audio.cdn.mdstrm.com&ote=1793257802540&ot=iZoZGkPGgtpN3m2FVAVC8w&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fada56fe4e09508207a7951&listenerId=oemC2W81ofHFTEj7iAFEHJlWoKKLAgmx
-#EXTINF:-1,Megasat Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55665/logo_hD8sGDEng7.png",Megasat Radio
 https://panelautodj.innovatestream.pe/8254/stream
-#EXTINF:-1,MEGATRON MIX FM
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/55852/logo_SPhDvzu6UY.jpg?v=20260529-media-restore",MEGATRON MIX FM
 https://maxradio.azuracast.com.es:8040/MEGATRONMIX.mp3
 #EXTINF:-1,Melodia Arequipa
 http://stream.radiomelodia.com.pe:8000/radio.mp3
 #EXTINF:-1,Melomana Radio – PE-ARE
 http://melomana.stream.laut.fm/melomana?t302=2026-10-28_08-48-39&uuid=cd6f9345-e0f3-f282-1ce4-344ded46943f
-#EXTINF:-1,Metallerium radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55389/logo_FtXjMKFIp5.png",Metallerium radio
 https://nd02.ehostingperu.net:8010/stream
 #EXTINF:-1,Metroploitanara Radio Peruna
 http://99.198.110.162:8130/
-#EXTINF:-1,Metroploitanara Radio Peruna
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-metroploitanara-radio-peruna-logo.jpg",Metroploitanara Radio Peruna
 http://99.198.110.162:8130/;
 #EXTINF:-1,Metropolitana Radio Peruana (Lima)
 http://99.198.110.162:8130/stream/1/
 #EXTINF:-1,Metropolitana Radio Peruna
 http://99.198.110.162:8130/stream/
 #EXTINF:-1,Mi Radio Peruana
-https://conectperu.com/8020/stream
-#EXTINF:-1,Mi Radio Peruana
 https://servidor14-2.brlogic.com:7436/live
-#EXTINF:-1,Mi Radio Peruana
-https://servidor14-2.brlogic.com:7436/live?source=website
 #EXTINF:-1,Mi Radio Peruana – PE
 https://servidor14.brlogic.com:7436/live
 #EXTINF:-1,Millenium Radio Lamas
@@ -449,7 +437,7 @@ https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/6839e2376607bdf6b2fcde
 https://sonica.cloudstreaming.eu:10969/stream?icy=http
 #EXTINF:-1,Música Urbana Nacional
 https://a11.asurahosting.com:8760/radio.mp3
-#EXTINF:-1,n2 Perú Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55732/logo_73vBty8Rjl.png",n2 Perú Radio
 https://server01.heplayer.com/8116/stream
 #EXTINF:-1,New Age Notes
 https://das-edge14-live365-dal02.cdnstream.com/a55861
@@ -457,16 +445,12 @@ https://das-edge14-live365-dal02.cdnstream.com/a55861
 https://rr5100.globalhost1.com/8264/stream
 #EXTINF:-1,Nora Noryta – PE-LIM
 https://radioenlinea.click:8110/radio.mp3
-#EXTINF:-1,Ok Radio Retro
-https://sonicpanel.zonaradio.net/8050/stream
-#EXTINF:-1,okey Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55809/logo_qlEdCCMgqy.png",okey Radio
 https://fpsnew1.listen2myradio.com:2199/listen.php?ip=82.145.63.6&ampport=4784&amptype=s1
 #EXTINF:-1,Onda 7 Radio
 https://play14.tikast.com:20026/
-#EXTINF:-1,Onda 7 Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55441/logo_qy9ZCOK3QL.png",Onda 7 Radio
 https://sp1.streamingssl.com/8074/stream
-#EXTINF:-1,Onda Cero
-https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/6598b65ab398c90871aff8cc?aid=658ddcc0b2c7835d48fee06d&pid=otFTmup2VHktrk2nJ2oGtLn3ImrwB8Bb&sid=3veDOWO80jW3LlJ9aMPODV14l5K5kSP8&uid=fUOYquoTvOhLRRx65ymUsUgwOQkYllum&es=us-b4-p-e-cg11-audio.cdn.mdstrm.com&ote=1710567167131&ot=Dp4XUF5J-yIBDGUwPQ9VIA&proto=https&pz=us&cP=128000&awCollectionId=658ddcc0b2c7835d48fee06d&liveId=6598b65ab398c90871aff8cc&listenerId=fUOYquoTvOhLRRx65ymUsUgwOQkYllum
 #EXTINF:-1,Onda Cero FM 98.1 - Peru - Lima
 https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/6598b65ab398c90871aff8cc?aid=658ddcc0b2c7835d48fee06d&pid=5EJ8OovcK14ZN1X2e4azls5dz48cbjBF&sid=ziS97dSknmlqYlgWS3XHEzuTeBW0adeP&uid=pMn8zUecn2gEM5tTL0zP3agIZysjPryd&es=us-b4-p-e-pb13-audio.cdn.mdst
 #EXTINF:-1,Onda Cero Leyendas - Peru - Lima
@@ -491,11 +475,9 @@ https://dattavolt.com/8278/stream?1634322652441?n=9b2535ffbfffe3d8faab
 https://cloud9.ldwebstudios.net:7005/;
 #EXTINF:-1,Open Radio Tacna
 https://stream2.eistreaming.com:7003/
-#EXTINF:-1,Open Radio Tacna
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-open-radio-tacna-logo.jpg",Open Radio Tacna
 https://stream2.eistreaming.com:7003/;
-#EXTINF:-1,Orbita Radio
-https://radiostreamingonline.com/listen/orbitaradio//live
-#EXTINF:-1,Orbita Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55511/logo_7c0yiinUrT.png",Orbita Radio
 https://radiostreamingonline.com/listen/orbitaradio/live
 #EXTINF:-1,Ovacion
 http://stream9.mexiserver.com:8242/
@@ -523,21 +505,17 @@ https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/6598b751261d9e088a6dea
 https://cloudstream.oppublicidad.com/8024/stream
 #EXTINF:-1,Patmos Radio Perú
 https://app.sonicpanelradio.com:8092/stream
-#EXTINF:-1,Patmos Radio Perú
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-patmos-radio-peru-logo.jpg",Patmos Radio Perú
 https://server.streamingradios.net:8048/stream
-#EXTINF:-1,Pentagrama Latinoamericano Radio Folk
-https://radio.andaina.net/8072/stream
-#EXTINF:-1,PENTAGRAMA LATINOAMERICANO Radio Folk
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/OPMVN4.png",PENTAGRAMA LATINOAMERICANO Radio Folk
 https://radio.andaina.net/pentagramalatino/stream
-#EXTINF:-1,Pentagrama Latinoamericano Radio Folk
-https://radio.andaina.net/pentagramalatino/stream?listening-from-radio-garden=1685603813
 #EXTINF:-1,Peru folk radio
 https://raymistream.net/listen/perufolkradio/live?n=9f3e17c5adf81ce35b3a
 #EXTINF:-1,Peru folk radio - 128 - Peru -
 https://raymistream.net/listen/perufolkradio/live
-#EXTINF:-1,Peruana Radio
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/67176.v16.png",Peruana Radio
 https://cloudstream2036.conectarhosting.com:7176/
-#EXTINF:-1,Peruana Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/peruana-radio-642074-logo.jpg",Peruana Radio
 https://cloudstream2036.conectarhosting.com:7176/;stream.nsv
 #EXTINF:-1,Peruana Radio
 https://cloudstream2036.conectarhosting.com/8352/stream
@@ -548,7 +526,7 @@ https://sonicpanel.us:8064/stream
 #EXTINF:-1,Platinium radio
 https://cloudstream2032.conectarhosting.com/8116/stream
 #EXTINF:-1,POP ONLINE RADIO | FANS RADIO
-https://sp.onliveperu.com/8148/stream
+https://sp.onliveperu.com/8148/stream/
 #EXTINF:-1,Poprock Classic radio
 https://music.poprockenlinea.com/listen/poprock/radio.mp3
 #EXTINF:-1,PopRock En Línea Directa
@@ -561,7 +539,7 @@ https://streaming.positivity.radio/pr/1950/icecast.audio
 https://dattavolt.com/8142/stream
 #EXTINF:-1,Punta Radio – Acos – Lima region – PE
 https://dattavolt.com/8328/stream
-#EXTINF:-1,Qhaphiya Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55743/logo_wujMgeEgV1.png",Qhaphiya Radio
 https://server.streamingradios.net/8004/stream.mp3
 #EXTINF:-1,Radio - Congreso del Perú
 https://vivo.miradio.in/8048/stream
@@ -573,7 +551,7 @@ https://007.stream.laut.fm/007?t302=2026-10-28_08-09-43&uuid=142ad997-e2b3-98e6-
 https://22533.live.streamtheworld.com/TLPSTR15.mp3
 #EXTINF:-1,Radio 100 Listen live
 https://live-bauerdk.sharp-stream.com/radio100_dk_mp3
-#EXTINF:-1,Radio 1160
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-1160-logo.jpg",Radio 1160
 https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/6598b6e1261d9e088a6de859?aid=658ddcc0b2c7835d48fee06d&property=onlineradiobox.com&pid=6wAQj3KlRnI6zDUxpEjzGwCy4pTAaWj7&sid=Jdpz0hmbC99OkJuvC238g5RaPnXYhwgQ&uid=5puBcc8XNVq8ozjXBBUAb373c5FdTe6Z&es=us-b4-p-e-jn18-audio.cdn.mdstrm.com&ote=1793260954895&ot=9v-tbW3d6lnDxH0p2YPh4Q&proto=https&pz=us&cP=128000&awCollectionId=658ddcc0b2c7835d48fee06d&aw_0_1st.playerId=onlineradiobox.com&liveId=6598b6e1261d9e088a6de859&propertyName=onlineradiobox.com&propertyType=rss-app&listenerId=5puBcc8XNVq8ozjXBBUAb373c5FdTe6Z
 #EXTINF:-1,Radio 1160 - Peru - Lima
 https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/6598b6e1261d9e088a6de859?aid=658ddcc0b2c7835d48fee06d&property=radio.garden&pid=ifGsBNE8aITD0UE9gmbQjr45AXA07phj&sid=vDTbRor9GG3mFq5y0UJxk54coDv6ML4q&uid=SydgL0Xzpjo7tLIessYrQ6omZeLVOnno&es=us-b4-p
@@ -583,8 +561,6 @@ https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/6598b6e1261d9e088a6de8
 https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/6598b6e1261d9e088a6de859?aid=658ddcc0b2c7835d48fee06du0026pid=G3FnIvg2s2uxHg1lIbLUlWa3cFT5KPBgu0026sid=XAAefdCCMC9B9MvNg9TwqdstYTKnk3liu0026uid=Nkdb2uczAeFQEIGw1fojci2BEYfd4Tyeu0026es=us-b4-p-e-pb13-audio.cdn.mdstrm.comu0026ote=1711464716330u0026ot=YgiDR9HDtOJKN3UCFo0-xgu0026proto=httpsu0026pz=usu0026cP=128000u0026awCollectionId=658ddcc0b2c7835d48fee06du0026liveId=6598b6e1261d9e088a6de859u0026listenerId=Nkdb2uczAeFQEIGw1fojci2BEYfd4Tye
 #EXTINF:-1,Radio 1160 radio
 https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/6598b6e1261d9e088a6de859?aid=658ddcc0b2c7835d48fee06d&pid=pAgvRd8kjYi4AmrPC4w6jebZS7aUSKM2&sid=GAlflHE80dJzTKmZ2RiQNdZWduF4zBz1&uid=jhFxG6NgNlH0cgrVMfmMMbvwOFFRLbHu&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1793260189060&ot=LYVJ07KlvaaLZQ1NkHQlBA&proto=https&pz=us&cP=128000&awCollectionId=658ddcc0b2c7835d48fee06d&liveId=6598b6e1261d9e088a6de859&listenerId=jhFxG6NgNlH0cgrVMfmMMbvwOFFRLbHu
-#EXTINF:-1,RADIO 15-50
-https://cloud9.ldwebstudios.net:7001/stream/1/
 #EXTINF:-1,RADIO 15-50 – PE-PUN
 https://cloud9.ldwebstudios.net:7001/
 #EXTINF:-1,Radio 1550 La Radio Joven - Peru - Huancayo
@@ -595,10 +571,8 @@ https://streaming.virtugo.digital:8002/stream
 https://miradio.ondacelestial.com/8214/stream
 #EXTINF:-1,Radio Activa 93.7 FM Jaen
 https://sp.onliveperu.com/8108/stream
-#EXTINF:-1,Radio Adventista Jumbilla
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55668/logo_ROF3DPstj7.png",Radio Adventista Jumbilla
 https://server2.ejeserver.com:8086/live
-#EXTINF:-1,Radio Aeroestereo Online
-https://conectperu.com:7025/stream
 #EXTINF:-1,Radio Aeroestereo Online radio
 https://conectperu.com:7025/stream?icy=http
 #EXTINF:-1,Radio Agricultura Cajamarca
@@ -615,9 +589,7 @@ https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/5faee885eb830d06cf22ed
 https://radio.sistemasandinos.org:10974/stream
 #EXTINF:-1,Radio Alerta General
 https://soniceuropa.globalstream.pro/8042/stream
-#EXTINF:-1,Radio Alfa
-https://stream.rcs.revma.com/amrbkhqtkm0uv
-#EXTINF:-1,Radio Altamar
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/55816/logo_ACmYX522xo.jpg?v=20260529-media-restore",Radio Altamar
 https://mediastreamm.com/8098/stream;/stream?icy=http
 #EXTINF:-1,Radio Alto Huallaga FM 103.1 - Peru - Tocache
 https://sonicpanel.tmcreativos.com/8044/stream
@@ -629,12 +601,10 @@ https://stream.mediatexcomunicaciones.com:7030/?n=5146820c55a59c34ed47
 https://stream.mediatexcomunicaciones.com/8062/stream
 #EXTINF:-1,Radio Amazonia FM 100.1 - Peru - Yurimaguas
 https://conectperu.com/8482/stream
-#EXTINF:-1,Radio Amazónica
-http://cloudstream2034.conectarhosting.com:8172/stream/
 #EXTINF:-1,RADIO AMAZONICA
 https://cloudstream2034.conectarhosting.com/8172/stream
-#EXTINF:-1,Radio América
-https://27443.live.streamtheworld.com/AMERICAAAC.aac?dist=onlineradiobox
+#EXTINF:-1,Radio Amazónica
+http://cloudstream2034.conectarhosting.com:8172/stream/
 #EXTINF:-1,Radio Americana 95.7 FM - Peru - Moquegua
 https://st3.inkaniserver.net:8010/stream
 #EXTINF:-1,Radio Amor por Cable
@@ -647,17 +617,13 @@ https://conectperu.com:7111/
 http://sonic01.instainternet.com:8102/stream/
 #EXTINF:-1,Radio AnimeX
 https://dj91.hostingnuclear.com/8014/stream
-#EXTINF:-1,Radio Antena 10
-https://stm2.matutos.com.br:11228/stream?1684919364655
 #EXTINF:-1,Radio Antena 10 Sullana - Peru - Sullana
 https://miradioperu.com:7002/live/;
-#EXTINF:-1,Radio Antenna Web Lima
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-antenna-web-lima-logo.jpg",Radio Antenna Web Lima
 https://halo.streamerr.co/listen/italiavera/stream.mp3
-#EXTINF:-1,Radio Apolo
-https://conectperu.com:7022/
 #EXTINF:-1,Radio apurimeña la unica
 https://radio.perustream.com/8014/stream
-#EXTINF:-1,Radio Armonia
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-armonia-622325-logo.jpg",Radio Armonia
 http://radio.sistemasandinos.org:7146/;
 #EXTINF:-1,Radio Armonia
 http://radio.sistemasandinos.org:7146/stream/
@@ -673,9 +639,9 @@ http://eu6.fastcast4u.com:5264/
 http://eu6.fastcast4u.com:5264/;
 #EXTINF:-1,Radio Aroma Del Cielo
 https://whmsonic.playerfullhd.com/8048/stream
-#EXTINF:-1,Radio Arumarka Rock 80s.
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55319/logo_CthmuNXMcV.png",Radio Arumarka Rock 80s.
 https://conectperu.com/8520/stream
-#EXTINF:-1,Radio Arusureños
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55436/logo_VBKs5BHtyw.png",Radio Arusureños
 https://conectperu.com/8522/stream
 #EXTINF:-1,Radio Astoria Iquitos 94.9 FM
 https://conectperu.com:7112/
@@ -691,13 +657,13 @@ https://conectperu.com:7086/stream?icy=http
 https://envivo.top:8443/lider
 #EXTINF:-1,Radio Barranquita
 https://radio.juanjuiserver.com:8140/stream
-#EXTINF:-1,Radio Bazooko Gaming Company
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-bazooko-gaming-company-logo.jpg",Radio Bazooko Gaming Company
 https://radios.blumhost.es/8014/stream
 #EXTINF:-1,Radio Bendicion Digital – Peru – PE-LIM
 https://server.streamingradios.net:8026
 #EXTINF:-1,Radio Brava, Ayacucho
 https://conectperu.com:7177/;
-#EXTINF:-1,Radio Brava, Ayacucho
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/55492/logo_ajrzsODtX2.jpg?v=20260529-media-restore",Radio Brava, Ayacucho
 https://radiostreaming.pro/8146/stream
 #EXTINF:-1,Radio Brava, Ayacucho radio
 https://conectperu.com:7177/
@@ -707,25 +673,21 @@ https://sp.dattavolt.com:7033/
 https://conectperu.com/8028/stream
 #EXTINF:-1,Radio Caliente – 100.5 FM – Trujillo – PE-LAL
 https://rr5100.globalhost1.com/8564/stream
-#EXTINF:-1,Radio Calor
-http://corporacionlatina.com:8000/
 #EXTINF:-1,Radio Calor 107.1 FM - Peru - Casma
 https://sechin.grupocentroserver.com/listen/radio_calor_2022/radio.mp3
 #EXTINF:-1,Radio Camaná
 https://das-edge15-live365-dal02.cdnstream.com/a68417
-#EXTINF:-1,Radio Cantea 989 FM  Te Encanta
+#EXTINF:-1,Radio Cantea 989 FM Te Encanta
 https://sonic.globalstream.pro/8010/stream
 #EXTINF:-1,Radio Cantemos – PE-LIM
 https://cloudstream2034.conectarhosting.com/8160/stream
-#EXTINF:-1,Radio Capital
-https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/5fab3416b5f9ef165cfab6e9/playlist.m3u8?aid=5faaeb72f92d7b07dfe10181&pid=1SIkbQOT5ZnYGCocG3zc9gxgLnJ5QO31&sid=2akm67SISiQpKODCThi3vei0alIxpnoH&uid=O91Z6Kbq9jJb84SnnAig6fimuR4EBRvD&es=us-b4-p-e-jn18-audio.cdn.mdstrm.com&ote=1793092649499&ot=jGAl5XafEDd95qJStZAdQw&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fab3416b5f9ef165cfab6e9&listenerId=O91Z6Kbq9jJb84SnnAig6fimuR4EBRvD
 #EXTINF:-1,Radio Capullana 95.7 radio
 https://radio.livestreamingmundial.com:7032/
 #EXTINF:-1,Radio Caramelo
 https://panelautodj.innovatestream.pe:10857/stream
-#EXTINF:-1,Radio Carlos Guido
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55684/logo_zHVqP3EcV3.png",Radio Carlos Guido
 https://server.streamingradios.net:8196/stream
-#EXTINF:-1,Radio Carolinafm
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-carolinafm-logo.jpg",Radio Carolinafm
 https://mediastreamm.com:8124/;
 #EXTINF:-1,Radio Celestial Peru
 https://panelautodj.innovatestream.pe:10892/stream
@@ -733,21 +695,21 @@ https://panelautodj.innovatestream.pe:10892/stream
 https://sp.oyotunstream.com/60004/stream
 #EXTINF:-1,Radio Central Mix Del Perù
 http://oyotunstream.com:60004/
-#EXTINF:-1,Radio Central Mix Del Perù
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-central-mix-del-peru-604517-logo.jpg",Radio Central Mix Del Perù
 http://oyotunstream.com:60004/;
 #EXTINF:-1,Radio Chalaca radio
 https://sonicpanel.tmcreativos.com/8030/stream
 #EXTINF:-1,Radio Chalhuanca 97.7 fm
 https://radio.perustream.com/8030/stream
+#EXTINF:-1,Radio Chevere
+http://radio.sistemasandinos.org:7084/
 #EXTINF:-1,Radio Chevere – Huaraz – PE-ANC
 https://radio.sistemasandinos.org:10992/stream?icy=http
 #EXTINF:-1,Radio Chevere (Caraz)
 http://radio.sistemasandinos.org:7084/stream/1/
 #EXTINF:-1,Radio Chevere 96.7 FM
 https://radio.sistemasandinos.org:10992/stream
-#EXTINF:-1,Radio Chevere Caraz
-http://radio.sistemasandinos.org:7084/
-#EXTINF:-1,Radio Chevere Caraz
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-chevere-caraz-logo.jpg",Radio Chevere Caraz
 http://radio.sistemasandinos.org:7084/;
 #EXTINF:-1,Radio Chevere FM 96.7 - Peru - Huaraz
 https://radio.sistemasandinos.org:10992/;
@@ -757,21 +719,19 @@ https://conectperu.com:7064/
 https://radio.blueditor.com/8252/stream
 #EXTINF:-1,Radio CIPBAN ENM
 https://conectperu.com:7110/
-#EXTINF:-1,RADIO CLASICA ROCK&POP
-https://cloudstream2036.conectarhosting.com/8130/stream%20%20https://radioclasicarockandpop.com
 #EXTINF:-1,Radio Clasica Rock&Pop
 https://sonicpanel.globalstream.pro/8042/stream
 #EXTINF:-1,Radio Clasica Rock&Pop
 https://sonicpanel.globalstream.pro/8042/stream?n=47d7511938b8bb8966f5
-#EXTINF:-1,Radio Clásicas Actuales
-https://eu57-sonic.instainternet.com:7095/stream.nsv
-#EXTINF:-1,Radio Coishco mi Radiomix
+#EXTINF:-1,RADIO CLASICA ROCK&POP
+https://cloudstream2036.conectarhosting.com/8130/stream%20%20https://radioclasicarockandpop.com
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-coishco-mi-radiomix-logo.jpg",Radio Coishco mi Radiomix
 https://sp.oyotunstream.com:10964/;stream.nsv
 #EXTINF:-1,Radio Coishco mi Radiomix
 https://sp.oyotunstream.com:10964/stream.nsv
 #EXTINF:-1,Radio Coishco Miradio Mix – PE
 https://sp.oyotunstream.com:10964
-#EXTINF:-1,Radio Comas 101.7 FM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-comas-1017-fm-logo.jpg",Radio Comas 101.7 FM
 https://tupanel.info:7390/;stream.nsv
 #EXTINF:-1,Radio Comas 101.7 FM radio
 https://tupanel.info:7390/stream.nsv
@@ -783,12 +743,10 @@ https://conectperu.com/8012/stream?n=23eb0d507c3161eed0d2
 https://mediastreamm.com/radiocora/stream
 #EXTINF:-1,Radio Cora radio
 https://mediastreamm.com/8010/stream
-#EXTINF:-1,Radio Coral 97.5 Fm
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55577/logo_xAslOFoeXj.png",Radio Coral 97.5 Fm
 https://maximacenterdata.com/8052/stream
 #EXTINF:-1,Radio Corazón
 http://us-b4-p-e-ml19-audio.cdn.mdstrm.com/live-audio-aw/5fada514fc16c006bd63370f?aid=5faaeb72f92d7b07dfe10181&pid=MxnB11fBz3b3GcKNrNzWYaAzO2RwPxbX&sid=WiJxkZcnLI1v9GddtITg67B8Pd3JUxZh&uid=owfGDQuAVhRYoJ5sceNWp8cEADPhcoZx&es=us-b4-p-e-ml19-audio.cdn.mdstrm.com&ote=1793257915811&ot=l01AFyQXJkpWUP8t0hY9tg&proto=http&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fada514fc16c006bd63370f&listenerId=owfGDQuAVhRYoJ5sceNWp8cEADPhcoZx
-#EXTINF:-1,Radio Corazón
-https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/5fada514fc16c006bd63370f/playlist.m3u8?aid=5faaeb72f92d7b07dfe10181&pid=ptwb7SNJDmq92E2DoVr9axanQJWLAFjG&sid=5GW3CE96h52SRuP6D9qQP2TEe6VDFARv&uid=G9uxeG6WZAe3FjDDhu5iAuTCbeEqtiG6&es=us-b4-p-e-zs14-audio.cdn.mdstrm.com&ote=1793092619746&ot=63VvvWJXEd-5RYg0hbNyWA&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fada514fc16c006bd63370f&listenerId=G9uxeG6WZAe3FjDDhu5iAuTCbeEqtiG6
 #EXTINF:-1,Radio Corazón (94.3 FM Lima)
 https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/5fada514fc16c006bd63370f?aid=5faaeb72f92d7b07dfe10181&pid=VbXaQkSvGexqpHUus1xEbXDTTKhjO60T&sid=1Ck1n6LtWxeVMnIEoIn0YVY2byMN85IY&uid=eQHlaqRaEDUgJA0u8FCaLhFrID97iPrB&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1793257424425&ot=BQfKEE-ASIPbcvFNkIs3vA&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fada514fc16c006bd63370f&listenerId=eQHlaqRaEDUgJA0u8FCaLhFrID97iPrB
 #EXTINF:-1,Radio Corazón (Peru)
@@ -797,7 +755,7 @@ https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/5fada514fc16c006bd6337
 https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/5fada514fc16c006bd63370f?aid=5faaeb72f92d7b07dfe10181&n=868cc86abc408f309103&pid=s5TGlXPYZAtWZf1TRT3zbFqlZJSxI7OT&sid=BAQN6GR9yfySYhM9M9OmPPuWOEFCRYrp&uid=S3xi8cMsDpucgbXCtsIdbhbgzFkqPaiP&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1793088578067&ot=XcG6aBVv8bK1G4iqhKuaPg&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fada514fc16c006bd63370f&listenerId=S3xi8cMsDpucgbXCtsIdbhbgzFkqPaiP
 #EXTINF:-1,Radio Corazon FM 94.3 - Peru - Lima
 https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/5fada514fc16c006bd63370f?aid=5faaeb72f92d7b07dfe10181&property=garden&pid=OsNHFn2dRTC7Iyzkg7h1F1dEtuqemPPI&sid=a79glj3HEq4lseqXY8gP7TMUEIpxNEOz&uid=YEzKrHx9zRrOuKWftmJFivigBCz2Jple&es=us-b4-p-e-pb1
-#EXTINF:-1,Radio Corbán Perú
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55805/logo_mbdvRUjixq.png",Radio Corbán Perú
 https://mediastreamm.com/8222/stream
 #EXTINF:-1,Radio Cordillera 102.9 FM
 https://sonic.dattassd.com/2002/stream
@@ -813,8 +771,6 @@ https://conectperu.com/8170/stream
 https://server.streamingradios.net/8022/stream
 #EXTINF:-1,Radio Cristo Viene Pronto
 https://whmsonic.playerfullhd.com/9440/stream
-#EXTINF:-1,Radio Cumbia Mix
-https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/6598b6ab95a235085823b24f?aid=658ddcc0b2c7835d48fee06d&pid=cNU7nSpLdL6eAuVgiynjhV8kgvrAAN6m&sid=EZ0e4NR6vXTc8JG2dSC0Z9rQoXEZGapE&uid=9FZrmFjJmvs4VMBb7pgDcCV6LsKAWnuO&es=us-b4-p-e-qg12-audio.cdn.mdstrm.com&ote=1793092821473&ot=ElC0-cVJr7oL7KxdcvbeqA&proto=https&pz=us&cP=128000&awCollectionId=658ddcc0b2c7835d48fee06d&liveId=6598b6ab95a235085823b24f&listenerId=9FZrmFjJmvs4VMBb7pgDcCV6LsKAWnuO
 #EXTINF:-1,Radio Cumbia Mix - Peru - Lima
 https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/6598b6ab95a235085823b24f?aid=658ddcc0b2c7835d48fee06d&property=radio.garden&pid=jD7wsA6Z5LaXy6Ni9xHmgyNSFCYIoPYU&sid=wFqPqn1AKNVoGoNzJn5Lp3eo7FRArU1j&uid=nPYakp6JUpgG1kRTFtt2Zdzz06jdViTe&es=us-b4-p
 #EXTINF:-1,Radio Cumbia Mix radio
@@ -824,11 +780,7 @@ https://panelautodj.innovatestream.pe:10938/stream
 #EXTINF:-1,Radio Danitza Producciones – PE
 https://miradioperu.com:7016/stream
 #EXTINF:-1,Radio Deep Music
-https://sbc-radio.stream.laut.fm/sbc-radio?t302=2022-10-20_12-07-08&uuid=33fa46f9-13a6-40f6-a0b4-ac43456aab8e
-#EXTINF:-1,Radio Deep Music
 https://sbc-radio.stream.laut.fm/sbc-radio?t302=2023-04-25_20-33-27&uuid=dc5bb021-c024-4110-8492-523b69bcd16a
-#EXTINF:-1,Radio Deep Music
-https://sbc-radio.stream.laut.fm/sbc-radio?t302=2026-10-26_10-17-19&uuid=2c62ded2-b8d7-c6d7-72bb-5c674e2ae416
 #EXTINF:-1,Radio Deep Music – PE
 https://sbc-radio.stream.laut.fm/sbc-radio?t302=2026-10-28_08-46-47&uuid=ecfa99dc-fa84-0004-aee3-ea62d86d9399
 #EXTINF:-1,Radio Del Callao
@@ -843,27 +795,25 @@ https://mediastreamm.com/8078/stream
 https://sonica.cloudstreaming.eu:10968/stream.nsv
 #EXTINF:-1,Radio Disco Plus 103.3 FM
 https://streaming.servernorte.com/8146/stream
-#EXTINF:-1,Rádio Disney
-https://26683.live.streamtheworld.com/DISNEY_BRA_SP.mp3
-#EXTINF:-1,Radio Disney Perú
-http://27423.live.streamtheworld.com/DISNEY_PER_LM.mp3
 #EXTINF:-1,radio Disney Perú
 https://24283.live.streamtheworld.com/DISNEY_PER_LMAAC/HLS/playlist.m3u8
+#EXTINF:-1,Radio Disney Perú
+http://27423.live.streamtheworld.com/DISNEY_PER_LM.mp3
 #EXTINF:-1,Radio Disney Peru – PE-LIM
 https://27423.live.streamtheworld.com/DISNEY_PER_LM_SC?dist=web-radiodisney-disneylatino
 #EXTINF:-1,Radio Doble R 89.3 Fm Amazonas
 https://sp.onliveperu.com:7105/stream
-#EXTINF:-1,Radio Eco
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-eco-logo.jpg",Radio Eco
 https://server.streamingradios.net:8110/radio.mp3
 #EXTINF:-1,Radio Eco – 91.1 FM – PE-AYA
 https://server.streamingradios.net:7097
-#EXTINF:-1,Radio Ecuajey live
+#EXTINF:-1,Radio Ecuajey
 https://radio.plhradio.com:7000/
 #EXTINF:-1,Radio El Patrón
 http://sp.onliveperu.com:8046/stream/
 #EXTINF:-1,Radio El Pueblo 93.3 FM
 http://conectperu.com/8240/stream
-#EXTINF:-1,Radio Elite
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-elite-163292-logo.jpg",Radio Elite
 https://radio.livestreamingmundial.com/9242/;
 #EXTINF:-1,Radio Elite FM 104.1 - Peru - Huaral
 https://conectperu.com/8456/;
@@ -879,9 +829,9 @@ https://player.lcinternet.es/v9/cc694_id1022/?pl=winamp&c=Radio%20Es-Per%C3%BA
 http://sp.onliveperu.com:8010/stream/
 #EXTINF:-1,Radio Escarabajo 106.9 Fm
 https://sp.onliveperu.com/8010/stream
-#EXTINF:-1,Radio Esfera
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-esfera-logo.jpg",Radio Esfera
 https://mediastreamm.com/8058/stream
-#EXTINF:-1,Radio Esfera
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55343/logo_hujR0MGBnF.png",Radio Esfera
 https://mediastreamm.com/8202/stream
 #EXTINF:-1,Radio Esfera – Uchiza – Uchiza – PE-SAM
 https://dattavolt.com/8008/stream
@@ -897,7 +847,7 @@ https://radio.livestreamingmundial.com:7004/stream/1/?n=6171a95dc180165369ee
 http://sonic01.instainternet.com:8032/stream/
 #EXTINF:-1,Radio Estacion Superior 96.3 FM
 https://sonic.globalstream.pro/8030/stream
-#EXTINF:-1,Radio Estación Universal
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-estacion-universal-logo.jpg",Radio Estación Universal
 https://panel.innovatestream.pe:10853/stream
 #EXTINF:-1,Radio Estación X 102.1 FM
 https://whmsonic.playerfullhd.com/8342/stream
@@ -918,12 +868,12 @@ https://sonic.globalstream.pro/8078/stream
 #EXTINF:-1,Radio estudio 5
 https://sonic.dattassd.com/8258/stream?n=2eac84bd7a53f1399287
 #EXTINF:-1,Radio Eten FM – Eten – PE-LAM
-https://sp.onliveperu.com:7080/
+https://sp.onliveperu.com:7080
 #EXTINF:-1,Radio Exclusiva 103.7 FM - Peru - La Oroya
 https://sp.oyotunstream.com/8042/;
 #EXTINF:-1,Radio Exclusiva del Peru
 https://sp.oyotunstream.com/8042/
-#EXTINF:-1,Radio Exito
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-exito-154721-logo.jpg",Radio Exito
 http://67.212.179.138:7200/;stream/1;
 #EXTINF:-1,Radio Exito
 https://radio.blueditor.com/8248/stream
@@ -935,11 +885,11 @@ https://rr5100.globalhost1.com/8352/stream
 http://67.212.179.138:7200/stream/
 #EXTINF:-1,Radio Exitosa 95.5 FM - Peru - Chorrillos
 https://neptuno-2-audio.mediaserver.digital/79525baf-b0f5-4013-a8bd-3c5c293c6561
-#EXTINF:-1,Radio Expresion FM
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/55826/logo_Jb5nnD5RLD.jpg?v=20260529-media-restore",Radio Expresion FM
 https://sonic.dattassd.com:8088/stream
-#EXTINF:-1,Radio Extramix
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55639/logo_FKQ6Xo2a8z.png",Radio Extramix
 https://virtual4.emisorasvirtuales.com:8180/live
-#EXTINF:-1,Radio Extramix Rock and Hits
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1008072/logo_Ms1TiEdwUG.jpg?v=20260529-media-restore",Radio Extramix Rock and Hits
 https://virtual4.emisorasvirtuales.com:8040/live
 #EXTINF:-1,Radio Fans Picota
 http://eu1.serviaudio.com:8066/stream/
@@ -951,8 +901,6 @@ https://sp.oyotunstream.com:10943/stream?icy=http
 https://sp.oyotunstream.com:10943/stream?icy=http?n=4fec78f07bfef9785a3b
 #EXTINF:-1,Radio Fascinación – PE
 https://sonicpanel.totalstreaming.net/8046/stream/
-#EXTINF:-1,Radio Felicidad
-https://us-b4-p-e-ml19-audio.cdn.mdstrm.com/live-audio-aw/5fad731fcf097a068af3c8f7/playlist.m3u8?aid=5faaeb72f92d7b07dfe10181&pid=MjOYjQ4JppvNU20wfD9CucOcXGx6poxU&sid=OY19ohPoX1Wn0OYjgkIn1wODrgvO53L5&uid=bxaYKSktjcHmDuchmW9mZRCCpNCpJklx&es=us-b4-p-e-ml19-audio.cdn.mdstrm.com&ote=1793092625150&ot=tsGHxcp3DALlYM3ofc1Aow&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fad731fcf097a068af3c8f7&listenerId=bxaYKSktjcHmDuchmW9mZRCCpNCpJklx
 #EXTINF:-1,Radio Felicidad 88.9
 https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/5fad731fcf097a068af3c8f7?aid=5faaeb72f92d7b07dfe10181&n=4b08f19ded34ea57085e&pid=dOR2BR32cKIbgboFdnaicS8KmXEnlvHt&sid=jYOa8YhHwmD31cXHPsRL6tnC9dRhItjI&uid=9dTxCejZ4tbWknClRPhJHbyAKuj70rso&es=us-b4-p-e-jn18-audio.cdn.mdstrm.com&ote=1793088581906&ot=G8l0OuPUoFFN1ZEIV9r_FQ&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fad731fcf097a068af3c8f7&listenerId=9dTxCejZ4tbWknClRPhJHbyAKuj70rso
 #EXTINF:-1,Radio Felicidad 88.9 FM radio
@@ -961,8 +909,6 @@ https://5cefcbf58ba2e.streamlock.net:543/latino/latino.stream/playlist.m3u8
 https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/5fad731fcf097a068af3c8f7/playlist.m3u8?aid=5faaeb72f92d7b07dfe10181&pid=TILrsioMFOVWRq64XNw3cztcpT0RiRj8&sid=8qtCKUB7SXFzu0C7Kke9fWESEDXFObSW&uid=AS69njnDTsdfhDWi1tg0zGzUwgtgYCaq&es=us-b4-p-e-qg12-audio.cdn.mdstrm.com&ote=1793260012887&ot=U3HJMG5w8u6CnPXEpU6Z2Q&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fad731fcf097a068af3c8f7&listenerId=AS69njnDTsdfhDWi1tg0zGzUwgtgYCaq
 #EXTINF:-1,Radio Felicidad FM 88.9 - Peru - Lima
 https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/5fad731fcf097a068af3c8f7?aid=5faaeb72f92d7b07dfe10181&property=garden&pid=0C7zM6guvC4LbOoRkraG3yDN6GZX3XRQ&sid=DniCX2R4cqZTGBpZ0addwa3yV2OqQgqH&uid=CWUaHxcrQQgWOcP0jvimAZFthYYxqx7L&es=us-b4-p-e-zs1
-#EXTINF:-1,Radio Feliz 1110 AM
-https://cloudstream2036.conectarhosting.com/8152/stream
 #EXTINF:-1,Radio Fenix FM 91.5 - Peru - Chachapoyas
 https://sp.oyotunstream.com:10956/;
 #EXTINF:-1,Radio Fidelísima - Chachapoyas
@@ -971,9 +917,9 @@ https://st3.inkaniserver.net:8008/stream?n=d74a8c81c7800a26ba81
 https://dattavolt.com:7128/stream
 #EXTINF:-1,Radio Filarmonía
 http://c22.radioboss.fm:8100/stream
-#EXTINF:-1,Radio Fm suprema
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55793/logo_MKhmYAUWzK.png",Radio Fm suprema
 https://radio.juanjuistream.uk/listen/radiosuprema/stream
-#EXTINF:-1,Radio Frecuencia 100
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-frecuencia-100-logo.jpg",Radio Frecuencia 100
 http://oyotunstream.com:7066/;
 #EXTINF:-1,Radio Frecuencia 100
 http://sp.oyotunstream.com:7066/stream/
@@ -983,17 +929,15 @@ http://oyotunstream.com:7066/
 http://oyotunstream.com:7066/?n=2160c0a12985a0040623
 #EXTINF:-1,Radio Frecuencia 100 – 100 FM – Trujillo – PE-LAL
 http://oyotunstream.com:7066/.aac
-#EXTINF:-1,Radio Frecuencia Del Espíritu Santo
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55568/logo_sgEPdPZGyj.png",Radio Frecuencia Del Espíritu Santo
 https://streaming.serviclictecnologia.com:8060/
-#EXTINF:-1,Radio Frecuencia Popular
-https://sp.oyotunstream.com:7001/
 #EXTINF:-1,Radio Frecuencia Popular (Chala)
 https://radio.sistemasandinos.org/7412/stream
 #EXTINF:-1,Radio Frecuencia Primera
 http://ur58.lorini.net:10999/exitosccs.mp3
 #EXTINF:-1,Radio Fuego - Chiclayo, Lambayeque
 https://sp.onliveperu.com/8128/stream
-#EXTINF:-1,Radio Fuego Mix
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/fuego-mix-634296-logo.jpg",Radio Fuego Mix
 http://radio.sistemasandinos.org:7166/;
 #EXTINF:-1,Radio Funky Hits
 https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/6839e261d2efddf5bfbc2d3d/playlist.m3u8?aid=68386a6e44ba64f6064b25c9&pid=kUKXY6cxPImye8nEKbZnLoQpAxXzTQgb&sid=J9h35wbYFp7RCFmJwuGB1FZw98axTnRY&uid=qMbZMJ7cPTfNw1Tu4Cvb1RHT6I6pk2gp&es=us-b4-p-e-zs14-audio.cdn.mdstrm.com&ote=1793261114230&ot=QC7987m118-26-9zAJWzDQ&proto=https&pz=us&cP=128000&awCollectionId=68386a6e44ba64f6064b25c9&liveId=6839e261d2efddf5bfbc2d3d&listenerId=qMbZMJ7cPTfNw1Tu4Cvb1RHT6I6pk2gp
@@ -1011,7 +955,7 @@ https://miradioperu.com:7010/
 https://radio.perustream.com:7005/index
 #EXTINF:-1,RADIO GO
 http://equinox.shoutca.st:8741/stream
-#EXTINF:-1,Radio Go latino
+#EXTINF:-1,Radio Go Latino
 https://antonyokumura.radioca.st/stream
 #EXTINF:-1,Radio Gozo Alabanza radio
 https://sp.dattavolt.com/8170/stream
@@ -1033,18 +977,16 @@ https://cloud9.ldwebstudios.net:7000/stream
 https://cloud9.ldwebstudios.net/8002/stream
 #EXTINF:-1,Radio Huancayo 104.3 FM - Peru - Huancayo
 https://cloud9.ldwebstudios.net:7000/;
-#EXTINF:-1,Radio Huanuco
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/55412/logo_qNRYJVyStZ.jpg?v=20260529-media-restore",Radio Huanuco
 https://sonic.globalstream.pro/8072/stream;stream.nsv
 #EXTINF:-1,Radio Huanuco 94.7 FM
 https://sonic.globalstream.pro/8072/stream
 #EXTINF:-1,Radio Huanuco radio
 https://sonic.globalstream.pro/8072/streamstream.nsv
-#EXTINF:-1,Radio Huascaran 104.5 FM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-huascaran-1045-fm-logo.jpg",Radio Huascaran 104.5 FM
 https://stream.mediatexcomunicaciones.com/8060/;
-#EXTINF:-1,Radio Hurakan
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-hurakan-logo.jpg",Radio Hurakan
 https://conectperu.com/8406/;/
-#EXTINF:-1,Radio Hurakan
-https://sp.onliveperu.com:7018/stream
 #EXTINF:-1,Radio Hurakan
 https://sp.onliveperu.com/8038/stream/
 #EXTINF:-1,Radio Hurakan radio
@@ -1053,15 +995,13 @@ https://conectperu.com/8406/stream
 http://genexservicios.com:8284/stream?icy=https&type=.flv
 #EXTINF:-1,Radio IEMPSA – PE-LIM
 https://conectperu.com/8112/stream
-#EXTINF:-1,Radio Imperial TV
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55767/logo_xfvqZtMZd1.png",Radio Imperial TV
 https://sechin.grupocentroserver.com/listen/imperial_acobamba/radio.mp3
-#EXTINF:-1,Radio Imperial TV
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55772/logo_DezH9kQ4jK.png",Radio Imperial TV
 https://sechin.grupocentroserver.com/listen/imperial_angaraes/radio.mp3
-#EXTINF:-1,Radio Inca
-https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/6839e2a7496a0f818c55b3aa
 #EXTINF:-1,Radio Inka Tropical 91.3 FM
 http://radio.perustream.com/8004/stream
-#EXTINF:-1,Radio inkafuego 104.3 FM en vivo
+#EXTINF:-1,Radio Inkafuego
 https://radiohd.us/8022/stream
 #EXTINF:-1,Radio Inkafuego 104.3FMseñal en vivo
 https://radiohd.us/8022/stream?n=1d09b5783ca3d0216695
@@ -1081,7 +1021,7 @@ https://conectperu.com/8426/stream
 https://streamhotsperu.purosurfm.com:8150/intiraymi
 #EXTINF:-1,Radio Izarra Digital 91.5 FM - Peru - Acobamba
 https://dattavolt.com/8030/stream
-#EXTINF:-1,Radio J Mix Juanjui
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55660/logo_DQ5o5MVYoB.png",Radio J Mix Juanjui
 https://radio.juanjuiserver.com:8110/radio.mp3
 #EXTINF:-1,Radio JHC 107.7 FM
 https://sp.oyotunstream.com:10979/
@@ -1099,7 +1039,7 @@ https://tupanel.info:2000/stream/radiojr/stream?n=807ebb79544c5968e807
 https://jvmlaestacion.stream.laut.fm/jvmlaestacion?t302=2026-10-28_08-44-56&uuid=cd761cf7-8820-2988-2fd8-0713c42b5c6b
 #EXTINF:-1,Radio K’arisia – Lluchubamba – PE-CAJ
 https://radio.livestreamingmundial.com:7044/
-#EXTINF:-1,Radio Kalor
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55775/logo_ksvFGodIF6.png",Radio Kalor
 https://conectperu.com/8076/stream
 #EXTINF:-1,Radio Kalor FM 103.1 - Peru - Puerto Bermúdez
 https://conectperu.com/8076/stream/;
@@ -1107,7 +1047,7 @@ https://conectperu.com/8076/stream/;
 https://reproductor.tmcreativos.com/radiokar/index.php?pl=winamp&c=Kargen%20Enk%20Radio
 #EXTINF:-1,Radio Khaos radio
 https://khaos.stream.laut.fm/khaos
-#EXTINF:-1,Radio Kilowatt
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55681/logo_rvCZNK60YN.png",Radio Kilowatt
 https://mediastreamm.com/8036/stream
 #EXTINF:-1,Radio KISS FM
 https://panelautodj.innovatestream.pe/8156/stream
@@ -1115,19 +1055,19 @@ https://panelautodj.innovatestream.pe/8156/stream
 https://panelautodj.innovatestream.pe:10829/;
 #EXTINF:-1,Radio KISS FM Cajamarca
 https://panelautodj.innovatestream.pe:10829/stream.nsv
-#EXTINF:-1,Radio La 10 FM Está Buenaza
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-la-10-fm-esta-buenaza-logo.jpg",Radio La 10 FM Está Buenaza
 https://server.streamingradios.net/8074/stream
 #EXTINF:-1,Radio la capullana FM 95.7 - Peru - Sullana
 https://radio.livestreamingmundial.com:7032/stream
-#EXTINF:-1,Radio La Cheverísima
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-la-cheverisima-logo.jpg",Radio La Cheverísima
 https://sp.onliveperu.com/8114/stream/;type=mp3
 #EXTINF:-1,Radio La Cheverísima - Utcubamba
 https://sp.onliveperu.com/8114/stream/
 #EXTINF:-1,Radio La Cheverísima - Utcubamba
 https://sp.onliveperu.com/8114/stream/?n=d82c6705431ee32a16e5
-#EXTINF:-1,Radio La Cheverísima - Utcubamba  - 192 - Peru -
+#EXTINF:-1,Radio La Cheverísima - Utcubamba - 192 - Peru -
 https://sp.onliveperu.com/8114/stream/;
-#EXTINF:-1,Radio La Estacion.fm
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55629/logo_8u26eR3jJB.png",Radio La Estacion.fm
 https://emisorasdigitales2.com:7023/stream
 #EXTINF:-1,RADIO LA ESTACION.FM
 https://tustreaming.co/AUDIO/LAESTACION/
@@ -1137,17 +1077,15 @@ https://sonic.globalstream.pro/8088/;
 https://radio101.mjwebexperts.com/8006/stream
 #EXTINF:-1,Radio La Hermosa Perú
 https://vivo.miradio.in/8080/stream
-#EXTINF:-1,Radio La Inolvidable
-https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/6839e24cf4eacd81ada4e6b4?aid=68386a6e44ba64f6064b25c9&pid=EdTXvUtZvvXO0C7Wdkq7TqqlxzK6nG39&sid=20JYLKaOZVTHDTZXEh50Dkh1f52gHFHK&uid=7NapinpoynSj96cu2xefPYSqsN6RZ72f&es=us-b4-p-e-cg11-audio.cdn.mdstrm.com&ote=1793092819958&ot=VTtF1l-pMxRM91Hv6Jn4Nw&proto=https&pz=us&cP=128000&awCollectionId=68386a6e44ba64f6064b25c9&liveId=6839e24cf4eacd81ada4e6b4&listenerId=7NapinpoynSj96cu2xefPYSqsN6RZ72f
 #EXTINF:-1,Radio La Inolvidable (OBT-4C, 93.7 MHz FM, Lima)
 https://provisioning.streamtheworld.com/pls/CRP_LI.pls
 #EXTINF:-1,Radio La Inolvidable OBT-4C, 93.7 MHz FM, Lima
 https://provisioning.streamtheworld.com/pls/CRP_LI.pls?n=67e84b300c61f3a5a6f5
 #EXTINF:-1,Radio la J te pone radio
 https://radio.publikarte.com.pe/listen/radio_la_j/jstream
-#EXTINF:-1,Radio la Jefa
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55476/logo_RjBGGggBrH.png",Radio la Jefa
 https://panelautodj.innovatestream.pe:10987/stream
-#EXTINF:-1,Radio La Kaprichoza ke buena
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-la-kaprichoza-ke-buena-logo.jpg",Radio La Kaprichoza ke buena
 https://sp.oyotunstream.com/9398/stream;stream.nsv
 #EXTINF:-1,Radio La Karibea
 http://radio.transmite.pe:9310/stream
@@ -1155,8 +1093,6 @@ http://radio.transmite.pe:9310/stream
 https://cdn.instant.audio/images/countries/peru.ico
 #EXTINF:-1,Radio La Luz (Lima)
 http://radio.transmite.pe:9310/stream/1/
-#EXTINF:-1,Radio La Más kaliente
-https://audio1stream.com/8002/stream
 #EXTINF:-1,Radio La Mega
 https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/5fada56fe4e09508207a7951?aid=5faaeb72f92d7b07dfe10181&n=2b1f23e8780455d345da&pid=1uFybClQnjTmM6QMjQCv4rMacPGIyjdB&sid=md0I6zTtF2f6bgMQzvYYiLKT6JyUDBu1&uid=rKykonTTCxBZ3l3EeiynQzd7bhvlxfPE&es=us-b4-p-e-zs14-audio.cdn.mdstrm.com&ote=1793088588661&ot=TW5H-hrsQgixiPeAbbnvSA&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fada56fe4e09508207a7951&listenerId=rKykonTTCxBZ3l3EeiynQzd7bhvlxfPE
 #EXTINF:-1,Radio La Mega
@@ -1165,10 +1101,8 @@ https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/5fada56fe4e09508207a79
 https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/5fada56fe4e09508207a7951?
 #EXTINF:-1,Radio La Mejor 91.7 FM - Peru - Tambo Grande
 https://sonic.globalstreaming.net/8084/stream
-#EXTINF:-1,Radio La Nube
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-la-nube-logo.jpg",Radio La Nube
 https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/6598b70f86344b02b58ce836?aid=658ddcc0b2c7835d48fee06d&property=onlineradiobox.com&pid=ednwrqL9taGEu8SB4e4jBETHzHWWFxUw&sid=XWMDV35xTBNXrK9DWSLXfAMJWBQLch8f&uid=hn9T4xlqupXJKKRLvvfavwiKXSkYdmtx&es=us-b4-p-e-jn18-audio.cdn.mdstrm.com&ote=1793260991523&ot=awQ0artIXYgCDF--BaxoZw&proto=https&pz=us&cP=128000&awCollectionId=658ddcc0b2c7835d48fee06d&aw_0_1st.playerId=onlineradiobox.com&liveId=6598b70f86344b02b58ce836&propertyName=onlineradiobox.com&propertyType=rss-app&listenerId=hn9T4xlqupXJKKRLvvfavwiKXSkYdmtx
-#EXTINF:-1,Radio La Nube
-https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/6598b70f86344b02b58ce836?aid=658ddcc0b2c7835d48fee06d&pid=k6ST1t3cp9v6OiPzafOM79sAlopQW47P&sid=fMWEGdknmr4GTaP9ZhiNczR67axl6zI8&uid=U3eCTcATriwfsq3JZB0k4xHwBbVkNxo8&es=us-b4-p-e-qg12-audio.cdn.mdstrm.com&ote=1793092823278&ot=4xgvzFiya03JlM6iUvkYiw&proto=https&pz=us&cP=128000&awCollectionId=658ddcc0b2c7835d48fee06d&liveId=6598b70f86344b02b58ce836&listenerId=U3eCTcATriwfsq3JZB0k4xHwBbVkNxo8
 #EXTINF:-1,Radio La Nube radio
 https://us-b4-p-e-ml19-audio.cdn.mdstrm.com/live-audio-aw/6598b70f86344b02b58ce836?aid=658ddcc0b2c7835d48fee06d&pid=2HWS21vGlM6DtjINVIY3vOVPIAUphg6u&sid=PLrIysMWPOPpSU5gvM7AB2irfVydZiOe&uid=PX93sbI37AiAZo5Gfa9rBzWwkIQIWZXF&es=us-b4-p-e-ml19-audio.cdn.mdstrm.com&ote=1793260191957&ot=NOECkOVWvrsEyioH5pih8A&proto=https&pz=us&cP=128000&awCollectionId=658ddcc0b2c7835d48fee06d&liveId=6598b70f86344b02b58ce836&listenerId=PX93sbI37AiAZo5Gfa9rBzWwkIQIWZXF
 #EXTINF:-1,Radio la Positiva - carabamba radio
@@ -1177,29 +1111,27 @@ https://mediastreamm.com/8110/stream
 https://dattavolt.com/8144/stream
 #EXTINF:-1,Radio La Red'C 104.7 - Peru - Cusco
 https://streamhotsperu.purosurfm.com:8100/tupacamaru
-#EXTINF:-1,Radio La Ribereña - Camaná
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55634/logo_pfQKdEZoje.png",Radio La Ribereña - Camaná
 https://streaming.serviclictecnologia.com:8058
-#EXTINF:-1,Radio La Rumba Pa'gozar
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-la-rumba-pagozar-logo.jpg",Radio La Rumba Pa'gozar
 https://rr5100.globalhost1.com/8336/;
 #EXTINF:-1,Radio La Rumba Pa'gozar
 https://server.streamingradios.net/8116/stream
 #EXTINF:-1,Radio La Rumba Pa'gozar radio
 https://rr5100.globalhost1.com/8336/
-#EXTINF:-1,Radio La Típica de Cusco
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55676/logo_JpOdBYqQRu.png",Radio La Típica de Cusco
 https://server.streamingradios.net:8002/stream
 #EXTINF:-1,Radio La Típica de Cusco
 https://sp.dattavolt.com/8150/stream
 #EXTINF:-1,Radio La Tonera 90.1 FM - Peru - Picota
 https://sonicpanel.tmcreativos.com/8046/stream
-#EXTINF:-1,Radio La Tremenda
-https://cloudstream2036.conectarhosting.com/8268/stream
 #EXTINF:-1,Radio La tremenda
 https://radio.latremenda.pe/X7K9F2M4P8Q1W3R5T6Y
 #EXTINF:-1,Radio La Tremenda radio
 https://sp2.servidorrprivado.com/8004/stream.mp3
 #EXTINF:-1,Radio La Uncion
 https://jml-stream.com/radio/8010/radio.mp3
-#EXTINF:-1,Radio La Única
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55751/logo_wcHMLGl0iD.png",Radio La Única
 https://eu57-sonic.instainternet.com/8158/stream
 #EXTINF:-1,Radio La Unika
 https://cloud9.ldwebstudios.net:7011/
@@ -1213,7 +1145,7 @@ https://sp.onliveperu.com:7038/
 https://sp.onliveperu.com:7038/?n=0eecd564b6aafa7b6f09
 #EXTINF:-1,Radio La Voz del Nor Oriente - Utcubamba - 128 - Peru -
 https://sp.onliveperu.com:7038/;
-#EXTINF:-1,Radio la VOZ del SUR Moquegua
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55641/logo_GugEwquF7V.png",Radio la VOZ del SUR Moquegua
 https://sonicpanel.us:8102/stream
 #EXTINF:-1,Radio La Voz Unicachi – PE-LIM
 https://technoplayerserver.net:8096
@@ -1223,11 +1155,11 @@ https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/5fada54116646e098d97e6
 http://us-b4-p-e-ml19-audio.cdn.mdstrm.com/live-audio-aw/5fada54116646e098d97e6a5?aid=5faaeb72f92d7b07dfe10181&pid=tW483OyMP7AId4LnO9AIQ9WUIuequSm0&sid=J9YS0GQ6RUFUWY91fFuTBEKY01UowjO7&uid=kUqJE29x7C2UYv2Vq42wHPVMzik1uPtT&es=us-b4-p-e-ml19-audio.cdn.mdstrm.com&ote=1793257897829&ot=UrLX1f2baGftpdmXsQxOnQ&proto=http&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fada54116646e098d97e6a5&listenerId=kUqJE29x7C2UYv2Vq42wHPVMzik1uPtT
 #EXTINF:-1,Radio La Zona 90.5 FM, Lima
 https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/5fada54116646e098d97e6a5?aid=5faaeb72f92d7b07dfe10181&n=72bf2854329df522fa68&pid=yHDP3nHPj7yq5ZUiz6KCyg9ZPVyEZv8k&sid=TR9S4ipeETkBQy2H1Lk7b5kcaeHcBZMn&uid=EIgW8TrKUO3r9R7WwXXwJFOcRzGoc7cE&es=us-b4-p-e-cg11-audio.cdn.mdstrm.com&ote=1793088590300&ot=PboCYDDjt2C3b3E687_R4A&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fada54116646e098d97e6a5&listenerId=EIgW8TrKUO3r9R7WwXXwJFOcRzGoc7cE
-#EXTINF:-1,Radio LaMega Fiesta
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55528/logo_AWCC4yJkFF.png",Radio LaMega Fiesta
 https://conectperu.com/8250/stream
 #EXTINF:-1,Radio Lamud
 https://cloudstream2036.conectarhosting.com/8130/stream
-#EXTINF:-1,Radio Las Vegas - Te Activa
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55542/logo_oUxixGolCR.png",Radio Las Vegas - Te Activa
 https://panel.innovatestream.pe/7286/stream
 #EXTINF:-1,Radio Las Vegas radio
 https://radio.perustreaming.net/8014/stream
@@ -1241,6 +1173,8 @@ https://radio.pjcks.com/9944/stream?n=568cbfff766059bb3f3f
 http://ip.peruhits.com:7230/
 #EXTINF:-1,Radio Latidos.pe
 http://ip.peruhits.com:7230/stream
+#EXTINF:-1,Radio Latina (Huancavelica)
+http://corporacionlatina.com:7004/
 #EXTINF:-1,Radio Latina 90.9 FM - Peru - Moquegua
 https://sonicpanel.us:8100/live
 #EXTINF:-1,Radio Latina 990 AM radio
@@ -1255,25 +1189,25 @@ http://ip.peruhits.com:7234/stream.mp3
 https://radio.pjcks.com/7234/stream
 #EXTINF:-1,Radio Liberación Cajamarca
 https://eu1.serviaudio.com/8146/stream
-#EXTINF:-1,Radio Liberación Divina
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55315/logo_aPs8rDzHdb.png",Radio Liberación Divina
 https://streamingp.shoutcast.com/JamendoLounge?
 #EXTINF:-1,Radio Libertad
 https://radio.pjcks.com/9972/stream
 #EXTINF:-1,Radio Libertad – Casma – PE-ANC
 https://conectperu.com:7152/
-#EXTINF:-1,RADIO LIBERTAD DE JUNIN
-http://radio.transmite.pe:9342/
-#EXTINF:-1,Radio Libertad de Junin
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-libertad-de-junin-157129-logo.jpg",Radio Libertad de Junin
 http://radio.transmite.pe:9342/;
 #EXTINF:-1,Radio Libertad de Junin
 http://radio.transmite.pe:9342/stream
+#EXTINF:-1,RADIO LIBERTAD DE JUNIN
+http://radio.transmite.pe:9342/
 #EXTINF:-1,Radio Libertad de Junín
 http://radio.transmite.pe:9342/stream/1/
 #EXTINF:-1,Radio Lider TV – PE-LIM
 https://conectperu.com:7145/
 #EXTINF:-1,Radio Lider Yauyos
 https://dattavolt.com/8210/stream
-#EXTINF:-1,Radio Loretana
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/92035.v7.png",Radio Loretana
 https://radios.cosit.pe/8005/
 #EXTINF:-1,Radio Loretana
 https://radios.cosit.pe/8005/stream.nsv
@@ -1293,7 +1227,7 @@ http://94.23.159.187:9950/stream/1/
 http://94.23.159.187:9950/stream/
 #EXTINF:-1,Radio Los Angeles Chepén – Chepén – PE-LAL
 http://94.23.159.187:9950/live
-#EXTINF:-1,Radio Luz de Tarma
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55313/logo_vQfM4bMt0Y.png",Radio Luz de Tarma
 https://radio.publikarte.com.pe/listen/radioluz/stream
 #EXTINF:-1,Radio Mágica 88.3 FM
 https://pe-p1-p-e-xm2-audio.cdn.mdstrm.com/live-audio-aw/6839e28eb3fdc597ac2e2e43?aid=68386a6e44ba64f6064b25c9&pid=feTbRIuYIYCrMwO4fNUTwX6cqyUl3MUo&sid=JkMZvIkbbH8f017OQm8BN32kAZ8TPYUI&uid=HGunCsyBd0aMB34Mc7RhEkRXBlaSib3u&es=pe-p1-p-e-xm2-audio.cdn.mdstrm.com&ote=1767062598351&ot=f8MpWy_qc1rzl0h33cbq6g&proto=https&pz=us&cP=128000&awCollectionId=68386a6e44ba64f6064b25c9&liveId=6839e28eb3fdc597ac2e2e43&listenerId=HGunCsyBd0aMB34Mc7RhEkRXBlaSib3u
@@ -1303,7 +1237,7 @@ http://playerservices.streamtheworld.com/pls/MAG_AAC.pls
 http://playerservices.streamtheworld.com/pls/MAG_AAC.pls?n=1a7c0e33afa0bc2090b4
 #EXTINF:-1,Radio MALKI Latino
 https://radio.andaina.net/radiomalkilatino/stream
-#EXTINF:-1,Radio Malki Retro - Pop, Rock & Latino
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-malki-retro-pop-rock-and-latino-logo.jpg",Radio Malki Retro - Pop, Rock & Latino
 https://radio.andaina.net/malkiretro/stream
 #EXTINF:-1,Radio Manantial de Vida
 https://server.streamingradios.net/8036/stream
@@ -1311,7 +1245,7 @@ https://server.streamingradios.net/8036/stream
 https://streaming.servicioswebmx.com/8144/stream
 #EXTINF:-1,Radio María
 http://dreamsiteradiocp4.com:8020/stream/1/
-#EXTINF:-1,Radio Maria Peru
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/F7FKM6.png",Radio Maria Peru
 http://dreamsiteradiocp.com:8074/
 #EXTINF:-1,Radio Maria Perú
 http://dreamsiteradiocp4.com:8020/stream.mp3
@@ -1319,7 +1253,7 @@ http://dreamsiteradiocp4.com:8020/stream.mp3
 http://dreamsiteradiocp4.com:8020/
 #EXTINF:-1,Radio Maria Peru OAX-4M, 580 kHz AM / OBT-4Z 97.7 MHz FM, Lima
 http://dreamsiteradiocp4.com:8020/?n=bd3c1419acb7da3ec331
-#EXTINF:-1,Radio Market
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55397/logo_gIN3q7OZHU.png",Radio Market
 https://raymistream.net/listen/radiomarket/live
 #EXTINF:-1,Radio Masrawy - مصراوي Listen live
 https://9090streaming.mobtada.com/9090FMEGYPT?type=.mp3/stream.mp3
@@ -1327,13 +1261,13 @@ https://9090streaming.mobtada.com/9090FMEGYPT?type=.mp3/stream.mp3
 https://maxradio.azuracast.com.es/listen/radio_maxima/AQP.mp3
 #EXTINF:-1,Radio Maxima FM
 http://whmsonic.playerfullhd.com/9518/stream
-#EXTINF:-1,Radio Maxima FM
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55659/logo_STTXTL8wXt.png",Radio Maxima FM
 https://maxradio.azuracast.com.es:8020/AQP.mp3
-#EXTINF:-1,RADIO MAXIMA FM
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55339/logo_YRrC89Lphs.png",RADIO MAXIMA FM
 https://maxradio.azuracast.com.es:8020/HUARAZ.mp3
-#EXTINF:-1,Radio Mega Hits - Huayllay
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-mega-hits-huayllay-logo.jpg",Radio Mega Hits - Huayllay
 http://radio.transmite.pe:9304/;stream.nsv
-#EXTINF:-1,Radio Mega Hits - Huayllay
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55358/logo_i6euwr12ul.png",Radio Mega Hits - Huayllay
 http://radio.transmite.pe:9304/stream
 #EXTINF:-1,Radio Mega Hits - Huayllay
 http://radio.transmite.pe:9304/stream.nsv
@@ -1349,21 +1283,19 @@ https://sp.onliveperu.com/8120/stream
 https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/5fada56fe4e09508207a7951
 #EXTINF:-1,Radio Megamix Lima
 https://radio.blueditor.com/8250/stream;
-#EXTINF:-1,Radio Megamix Peru
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-megamix-peru-logo.jpg",Radio Megamix Peru
 https://conectperu.com/8284/stream
 #EXTINF:-1,Radio MegamixFM94
 https://radio.perustream.com/8002/stream?1601983992033
+#EXTINF:-1,Radio Melodia AM – PE-ARE
+https://stream.radiomelodia.com.pe:8010/radio.mp3
 #EXTINF:-1,Radio Melodia Arequipa AM
 http://online.radiodifusion.net:8020/stream.nsv
-#EXTINF:-1,Radio Melodia Arequipa AM
-https://stream.radiomelodia.com.pe:8010/radio.mp3
-#EXTINF:-1,Radio Metal Warriors
-https://nd02.ehostingperu.net:8005/stream
-#EXTINF:-1,Radio Metrópolis  (Puno - Perú )
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55759/logo_gfA1jbPIKN.png",Radio Metrópolis (Puno - Perú )
 https://virtual5.emisorasvirtuales.com:8260/live
-#EXTINF:-1,Radio Metropolitana
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-metropolitana-591273-logo.jpg",Radio Metropolitana
 https://Fps3.listen2myradio.com:2199/listen.php?ip=109.169.23.124u0026port=8404u0026type=iceu0026mount=stream
-#EXTINF:-1,RADIO METROPOLITANA  AREQUIPA
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55580/logo_3baN0KK3AI.png",RADIO METROPOLITANA AREQUIPA
 https://maximacenterdata.com/8120/stream
 #EXTINF:-1,Radio Metropolitana radio
 https://Fps3.listen2myradio.com:2199/listen.php?ip=109.169.23.124\u0026port=8404\u0026type=ice\u0026mount=stream
@@ -1389,21 +1321,19 @@ https://radio.blueditor.com/8244/stream
 https://dattavolt.com/8050/stream
 #EXTINF:-1,Radio Mix Andina - Peru - Huamachuco
 https://mediastreamm.com/8086/stream
-#EXTINF:-1,Radio Moda
-https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/6839e1c82cc4c480fcd318dd?aid=68386a6e44ba64f6064b25c9&pid=92K1QAqqTyrgUQmTAIz8I8lo8y1edJUz&sid=r1sxQ4Fs3LgRRtYnxOrUqWVgSs7v4WWs&uid=ni1pjmX0gKlObvHODIzsDYpM1QTXuySp&es=us-b4-p-e-jn18-audio.cdn.mdstrm.com&ote=1793092821474&ot=Q0avuINI63Gsg3w1uHA26w&proto=https&pz=us&cP=128000&awCollectionId=68386a6e44ba64f6064b25c9&liveId=6839e1c82cc4c480fcd318dd&listenerId=ni1pjmX0gKlObvHODIzsDYpM1QTXuySp
-#EXTINF:-1,Radio Moda FM 97.3
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1002704/logo_3DDvFCCc13.jpg?v=20260529-media-restore",Radio Moda FM 97.3
 https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/6839e1c82cc4c480fcd318dd?aid=68386a6e44ba64f6064b25c9&pid=M8mtNRI3Qvzs4yEyW3G6RVnGhDP5zRM5&sid=3yOcPjOYv0DzGXquKnS0c5QBaXHpC5Zu&uid=QdeczigtXdrO9wANxYMwLq34Y25TzGzn&es=us-b4-p-e-qg12-audio.cdn.mdstrm.com&ote=1793260779164&ot=Ym0YU5WrJPwEoLaYD5BnXg&proto=https&pz=us&cP=128000&awCollectionId=68386a6e44ba64f6064b25c9&liveId=6839e1c82cc4c480fcd318dd&listenerId=QdeczigtXdrO9wANxYMwLq34Y25TzGzn
 #EXTINF:-1,Radio Moda Star
 https://sp.onliveperu.com/8004/stream
-#EXTINF:-1,Radio Moderna
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-moderna-logo.jpg",Radio Moderna
 https://radio.transmite.pe/8020/stream/;type=mp3
 #EXTINF:-1,Radio Nacional del Peru radio
 http://cdnhd.iblups.com/hls/0773874174fd4eba8bb9eff741d190dc.m3u8
-#EXTINF:-1,Radio Neysan Plus
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55803/logo_tZqPGD8EFC.png",Radio Neysan Plus
 https://nazca.globalhost1.com:8040/
 #EXTINF:-1,Radio Nokaut – PE
 https://cloudstream.oppublicidad.com/8040/stream
-#EXTINF:-1,Radio Nor Andina
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55647/logo_UhU5plFzm6.png",Radio Nor Andina
 https://conectperu.com/8122/stream
 #EXTINF:-1,Radio Nor Andina
 https://live.nexostreaming.com/8148/stream
@@ -1413,16 +1343,14 @@ https://mediastreamm.com/norandina/stream
 https://mediastreamm.com/8012/stream
 #EXTINF:-1,Radio Nova
 https://panel.innovatestream.pe:10989/stream
-#EXTINF:-1,Radio Nova - Chiclayo
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55417/logo_sbVn23Dv0c.png",Radio Nova - Chiclayo
 https://panel.innovatestream.pe:10991/
-#EXTINF:-1,Radio Nova - Chiclayo
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-nova-chiclayo-logo.jpg",Radio Nova - Chiclayo
 https://panel.innovatestream.pe:10991/undefined
-#EXTINF:-1,Radio Nova - Piura
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55724/logo_he2KwKeArX.png",Radio Nova - Piura
 https://panel.innovatestream.pe:10987/undefined
-#EXTINF:-1,Radio Nova - Trujillo
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55720/logo_Oa4xzol6Qd.png",Radio Nova - Trujillo
 https://panel.innovatestream.pe:10989/
-#EXTINF:-1,Radio Nova - Trujillo
-https://panel.innovatestream.pe:10989/stream/1/
 #EXTINF:-1,Radio Nova peru
 https://panel.innovatestream.pe:10990/undefined
 #EXTINF:-1,Radio Nova peru
@@ -1441,14 +1369,14 @@ https://conectperu.com/8324/stream
 http://playerservices.streamtheworld.com/pls/CRP_NQ.pls
 #EXTINF:-1,Radio Nueva Q OCZ-4P, 107.1 MHz, Lima
 http://playerservices.streamtheworld.com/pls/CRP_NQ.pls?n=f08dcb3d66c6b5763f09
-#EXTINF:-1,Radio Nycoll en vivo - 90.9 FM
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55778/logo_HtOMf0Gr8z.png",Radio Nycoll en vivo - 90.9 FM
 https://mediastreamm.com/8068/stream
 #EXTINF:-1,Radio Oasis (OCX-4U, 100.1 MHz, Lima)
 http://playerservices.streamtheworld.com/pls/CRP_OAS.pls
-#EXTINF:-1,RADIO OD NOTICIAS
-https://dpfmadmin.radioca.st/
 #EXTINF:-1,Radio Od Noticias
 https://server.streamingradios.net/8028/;
+#EXTINF:-1,RADIO OD NOTICIAS
+https://dpfmadmin.radioca.st/
 #EXTINF:-1,Radio OD Noticias – PE-LIM
 https://conectperu.com:7176/
 #EXTINF:-1,Radio OK Lambayeque
@@ -1463,14 +1391,14 @@ https://server.streamingradios.net:7024
 https://server.streamingradios.net:7008/stream
 #EXTINF:-1,Radio Onda Cero
 https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/5fada54116646e098d97e6a5?aid=5faaeb72f92d7b07dfe10181&n=60bad72604ba9f4e2233&pid=F3rj9bb10hvWq81JORrf5EAhw5lFpBRC&sid=qZgZI0IeUc9b9N2FgFqW2YzMXYv1QC0r&uid=IVd61HaRY0OfCOALHyxmM97AGHQzH6FB&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1793088596471&ot=aXvQRJx6YD5JQn0d3EPYeA&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fada54116646e098d97e6a5&listenerId=IVd61HaRY0OfCOALHyxmM97AGHQzH6FB
-#EXTINF:-1,Radio Onda Cero
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/onda-cero-156883-logo.jpg",Radio Onda Cero
 https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/6598b65ab398c90871aff8cc?aid=658ddcc0b2c7835d48fee06d&property=onlineradiobox.com&pid=QOXKp5nIndqTnhX09VTLrDkGX9PmwFuj&sid=nM3OOf2CdRptmt4rMsMUmN9LKhDxXBKt&uid=EijVGdw0F0ItYZBJVrbt7tGBBrOOYl5K&es=us-b4-p-e-qg12-audio.cdn.mdstrm.com&ote=1793260945664&ot=zY4JOjd4CgKZkZkPXM1qzw&proto=https&pz=us&cP=128000&awCollectionId=658ddcc0b2c7835d48fee06d&aw_0_1st.playerId=onlineradiobox.com&liveId=6598b65ab398c90871aff8cc&propertyName=onlineradiobox.com&propertyType=rss-app&listenerId=EijVGdw0F0ItYZBJVrbt7tGBBrOOYl5K
-#EXTINF:-1,Radio Onda Cero  Vip
-https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/65af09faa17967560a0c8de9?aid=658ddcc0b2c7835d48fee06d&property=onlineradiobox.com&pid=XAtpTmpEIURjW7WFBUlmlTIpMlcaLZ8K&sid=9nhsojLryUcyC75DLS5KQedxySkMnNJr&uid=5GOfrQNVP6DFx7L96pHlz1Wo9sb7rAWI&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1793261011434&ot=gJ7ZSVpWd3KsXwLAEG9PQg&proto=https&pz=us&cP=128000&awCollectionId=658ddcc0b2c7835d48fee06d&aw_0_1st.playerId=onlineradiobox.com&liveId=65af09faa17967560a0c8de9&propertyName=onlineradiobox.com&propertyType=rss-app&listenerId=5GOfrQNVP6DFx7L96pHlz1Wo9sb7rAWI
 #EXTINF:-1,Radio Onda Cero 98.1
 https://conectperu.com:7089/
-#EXTINF:-1,Radio Onda Cero Leyendas
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-onda-cero-leyendas-logo.jpg",Radio Onda Cero Leyendas
 https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/6598b7aa2d0a19028625b2a7?aid=658ddcc0b2c7835d48fee06d&property=onlineradiobox.com&pid=dhMy7VfUSTweDBROt7QgbAQWRaXcysfw&sid=735c8n5ky4ceAvNIlrMSQIVJRWKqFvaM&uid=B29ucURNtKjwS0Pi6GizmkDdTQngLrRN&es=us-b4-p-e-jn18-audio.cdn.mdstrm.com&ote=1793261020487&ot=7r7jiA_kMt1pMBCXGHctMw&proto=https&pz=us&cP=128000&awCollectionId=658ddcc0b2c7835d48fee06d&aw_0_1st.playerId=onlineradiobox.com&liveId=6598b7aa2d0a19028625b2a7&propertyName=onlineradiobox.com&propertyType=rss-app&listenerId=B29ucURNtKjwS0Pi6GizmkDdTQngLrRN
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-onda-cero-vip-logo.jpg",Radio Onda Cero Vip
+https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/65af09faa17967560a0c8de9?aid=658ddcc0b2c7835d48fee06d&property=onlineradiobox.com&pid=XAtpTmpEIURjW7WFBUlmlTIpMlcaLZ8K&sid=9nhsojLryUcyC75DLS5KQedxySkMnNJr&uid=5GOfrQNVP6DFx7L96pHlz1Wo9sb7rAWI&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1793261011434&ot=gJ7ZSVpWd3KsXwLAEG9PQg&proto=https&pz=us&cP=128000&awCollectionId=658ddcc0b2c7835d48fee06d&aw_0_1st.playerId=onlineradiobox.com&liveId=65af09faa17967560a0c8de9&propertyName=onlineradiobox.com&propertyType=rss-app&listenerId=5GOfrQNVP6DFx7L96pHlz1Wo9sb7rAWI
 #EXTINF:-1,Radio Onda Digital
 https://conectperu.com/8180/stream
 #EXTINF:-1,Radio Onda Digital – PE-LIM
@@ -1487,21 +1415,21 @@ https://sonicpanel.streaming10.net/7040/stream
 https://cloud9.ldwebstudios.net:7005/
 #EXTINF:-1,Radio Ondas del Huallaga
 https://cloud9.ldwebstudios.net:7005/?n=d435b4956866160cb2d5
-#EXTINF:-1,Radio Ondas Del Misti
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55696/logo_hbVZHg96Xq.png",Radio Ondas Del Misti
 https://maximacenterdata.com/8124/stream
 #EXTINF:-1,Radio Ondas del Rio Mayo – 105.7 FM – PE-LIM
 https://sp.onliveperu.com/8090/stream/1/
 #EXTINF:-1,Radio Oriente 99.5 FM - Peru - Yurimaguas
 https://sechin.grupocentroserver.com/radio/8130/radio.mp3
-#EXTINF:-1,Radio Otuzco
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-otuzco-logo.jpg",Radio Otuzco
 http://Centova.perustream.com:8034/;stream.nsv
-#EXTINF:-1,Radio Otuzco
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55310/logo_OoBOQivxhG.png",Radio Otuzco
 http://Centova.perustream.com:8034/stream
 #EXTINF:-1,Radio Otuzco – Otuzco – PE-LAL
 http://centova.perustream.com:8034
 #EXTINF:-1,Radio Otuzco radio
 http://Centova.perustream.com:8034/stream.nsv
-#EXTINF:-1,Radio Ovación
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1002868/logo_x4y9tQ5Tus.jpg?v=20260529-media-restore",Radio Ovación
 https://5949aa132c8fb.streamlock.net:1963/ipradioovacion1/liveovacion1radio/playlist.m3u8
 #EXTINF:-1,Radio Oxígeno
 https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/5fab0687bcd6c2389ee9480c/playlist.m3u8?aid=5faaeb72f92d7b07dfe10181&n=bf530e37f1aa0e175af7&pid=d1n3I8GApvC6gIAAa68NvT5P8Nr2TxbM&sid=pswegP4ZDYDjhb5v1OdxN6Mpkek53t4b&uid=TVy9hdsKfGONbar9ZcDCoIr0ocw5fn0M&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1793088597010&ot=3Ykt4qh_84EHq5EolW1Zwg&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fab0687bcd6c2389ee9480c&listenerId=TVy9hdsKfGONbar9ZcDCoIr0ocw5fn0M
@@ -1517,11 +1445,9 @@ https://radio.blueditor.com/8246/stream
 https://sites.google.com/view/pacificoradio-640/p%C3%A1gina-principal
 #EXTINF:-1,RADIO PAMPA YURAC
 https://rr5200.globalhost1.com/8242/stream
-#EXTINF:-1,Radio Panamericana
-https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/6598b62dded1380470f4e539?aid=658ddcc0b2c7835d48fee06d&pid=BjCKfT5POFiMO3hK9rN9GaVwg95YDkQf&sid=jMWsVxRmA7hQ7X6elOLQeEbrq9VMzlbU&uid=PEkCFPAkU0gXCqE2zWW7keX3c9OhpLF4&es=us-b4-p-e-cg11-audio.cdn.mdstrm.com&ote=1710047469856&ot=wLNRuD_nFBE8jWOyvvUD9w&proto=https&pz=us&cP=128000&awCollectionId=658ddcc0b2c7835d48fee06d&liveId=6598b62dded1380470f4e539&listenerId=PEkCFPAkU0gXCqE2zWW7keX3c9OhpLF4
-#EXTINF:-1,Radio Panamericana
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-panamericana-logo.jpg",Radio Panamericana
 https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/6598b62dded1380470f4e539?aid=658ddcc0b2c7835d48fee06d&property=onlineradiobox.com&pid=eUY5LXaEEPsDtZ9NbGpA9n0KyC3vPWJC&sid=jKah4uEVgb89TQdx1aefI8DeTOafbeh7&uid=xA0HpjZoEytyZhUKgaXOOAgxQ2UFNbxt&es=us-b4-p-e-zs14-audio.cdn.mdstrm.com&ote=1793260945597&ot=41BezXWaGBven7t5eVcWuQ&proto=https&pz=us&cP=128000&awCollectionId=658ddcc0b2c7835d48fee06d&aw_0_1st.playerId=onlineradiobox.com&liveId=6598b62dded1380470f4e539&propertyName=onlineradiobox.com&propertyType=rss-app&listenerId=xA0HpjZoEytyZhUKgaXOOAgxQ2UFNbxt
-#EXTINF:-1,Radio Panamericana - Salsa Power
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-panamericana-salsa-power-logo.jpg",Radio Panamericana - Salsa Power
 https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/6598b751261d9e088a6deadd?aid=658ddcc0b2c7835d48fee06d&property=onlineradiobox.com&pid=NnahtYsryXHIf4MRL3zYJvlB7L2lMh95&sid=wHBNHWzUmGaZ2bh0XGPWUZTTxzIcZFw0&uid=uN0GvDRfVaAfPho3eY1uu11u4skttjJB&es=us-b4-p-e-zs14-audio.cdn.mdstrm.com&ote=1793261020598&ot=JqBubIqCA4K0ai-ow9XA2Q&proto=https&pz=us&cP=128000&awCollectionId=658ddcc0b2c7835d48fee06d&aw_0_1st.playerId=onlineradiobox.com&liveId=6598b751261d9e088a6deadd&propertyName=onlineradiobox.com&propertyType=rss-app&listenerId=uN0GvDRfVaAfPho3eY1uu11u4skttjJB
 #EXTINF:-1,Radio Panamericana radio
 https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/6598b62dded1380470f4e539?aid=658ddcc0b2c7835d48fee06d&pid=TsOQF8silSHcffnOmH0COl8pb6G3qP1Z&sid=7aecf05v8Z4OyTNS5MlsgX9ZEM5sGSZN&uid=Wvw6JoaxlmQL8gXjwdwQyohoFthSFiM7&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1793260188830&ot=MySV2hh-e8Yuh2JwkgmMDA&proto=https&pz=us&cP=128000&awCollectionId=658ddcc0b2c7835d48fee06d&liveId=6598b62dded1380470f4e539&listenerId=Wvw6JoaxlmQL8gXjwdwQyohoFthSFiM7
@@ -1531,27 +1457,27 @@ https://radio.sistemasandinos.org/7150/stream
 https://radio.sistemasandinos.org/7150/stream?n=4a9b4317b02ec31ddfe8
 #EXTINF:-1,Radio Patamarca
 https://radio.transmite.pe:7011/
-#EXTINF:-1,Radio Patamarca FM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-patamarca-fm-590118-logo.jpg",Radio Patamarca FM
 http://radio.transmite.pe:9400/;
 #EXTINF:-1,Radio Patamarca FM
 https://radio.transmite.pe/9400/stream
 #EXTINF:-1,Radio Patamarca FM 100.7
 http://radio.transmite.pe:9400/stream/
-#EXTINF:-1,Radio Paz - Poder De Dios
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55619/logo_vCA2VgGACt.png",Radio Paz - Poder De Dios
 https://sp.oyotunstream.com:8072/
-#EXTINF:-1,Radio Paz - Poder De Dios
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/55619/logo_Q2mdtgICDz.jpg?v=20260529-media-restore",Radio Paz - Poder De Dios
 https://sp.oyotunstream.com:8072/;
-#EXTINF:-1,Radio Pentagrama Paiján
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55561/logo_6LRRMdf8yi.png",Radio Pentagrama Paiján
 https://conectperu.com/8308/stream
 #EXTINF:-1,Radio Pentagrama Paiján
 https://conectperu.com/8340/stream
-#EXTINF:-1,Radio Perfeccion FM
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55322/logo_fJ8tEBVWir.png",Radio Perfeccion FM
 https://maximacenterdata.com/8092/stream
-#EXTINF:-1,RADIO PERÚ FIESTA
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/103930/logo_wXFMHwahy3.jpg?v=20260529-media-restore",RADIO PERÚ FIESTA
 https://app.sonicpanelradio.com:8172/stream
 #EXTINF:-1,Radio Peruana Union radio
 https://cloudstream2034.conectarhosting.com/8008/stream
-#EXTINF:-1,Radio Peruanisima
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/URHDJO.png",Radio Peruanisima
 http://cdn-radio.elim.org.sv:8007/mp3_320
 #EXTINF:-1,Radio Peruanisima
 http://stream10.usastreams.com:9348/stream
@@ -1559,9 +1485,7 @@ http://stream10.usastreams.com:9348/stream
 http://playerservices.streamtheworld.com/pls/CRP_PLA.pls
 #EXTINF:-1,Radio Planeta OCZ-4L, 107.7 MHz FM, Lima
 http://playerservices.streamtheworld.com/pls/CRP_PLA.pls?n=58b35aff71e86e3068f5
-#EXTINF:-1,Radio Platinium Rock And Pop
-https://app.sonicpanelradio.com:8218
-#EXTINF:-1,Radio Platinium Rock And Pop
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55682/logo_sqwAMKmChN.png",Radio Platinium Rock And Pop
 https://app.sonicpanelradio.com:8218/stream
 #EXTINF:-1,Radio Platinium Rock And Pop
 https://panelautodj.innovatestream.pe/8336/stream
@@ -1571,9 +1495,9 @@ http://conectperu.com/8038/stream
 https://music.poprockenlinea.com/listen/alternativo/radio.mp3
 #EXTINF:-1,Radio Poprock Heavin
 https://music.poprockenlinea.com/listen/heavin/radio.mp3
-#EXTINF:-1,Radio PortalCumbia.PE
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-portalcumbiape-logo.jpg",Radio PortalCumbia.PE
 https://conectperu.com/8320/stream
-#EXTINF:-1,Radio Positiva
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55849/logo_ul1EpAv2eA.png",Radio Positiva
 https://sp.oyotunstream.com:10923/stream
 #EXTINF:-1,Radio Positiva
 https://sp.oyotunstream.com:10923/stream.nsv
@@ -1609,9 +1533,9 @@ https://recuerdosdelayer-rowrigos.radioca.st/stream/1/
 http://online.radiodifusion.net:8054/stream
 #EXTINF:-1,Radio Reina de la Selva
 http://stream.eistreaming.com:7068/
-#EXTINF:-1,Radio Remembranzas del Criollismo
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-remembranzas-del-criollismo-logo.jpg",Radio Remembranzas del Criollismo
 https://sonic.sistemahost.es:7045/;stream.nsv
-#EXTINF:-1,Radio Retro
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-retro-157931-logo.jpg",Radio Retro
 http://stream.eistreaming.com:7068/;
 #EXTINF:-1,Radio Retro
 https://stream2.eistreaming.com/7068/stream
@@ -1621,33 +1545,27 @@ https://sp.dattavolt.com/8094/stream
 https://stream2.eistreaming.com:10992/
 #EXTINF:-1,Radio Revolucion Mix
 http://sp.tvcontrolcp.com/8012/stream
-#EXTINF:-1,Radio Ribereños Nauta
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-riberenos-nauta-logo.jpg",Radio Ribereños Nauta
 https://server.streamingradios.net:8116/;
 #EXTINF:-1,Radio Ritmo Romántica
 http://playerservices.streamtheworld.com/pls/CRP_RIT.pls
-#EXTINF:-1,Radio Ritmo Romántica
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1002710/logo_OCTM4IhWkh.jpg?v=20260529-media-restore",Radio Ritmo Romántica
 https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/6839e2376607bdf6b2fcde27?aid=68386a6e44ba64f6064b25c9&pid=vltYCcEgf0O9MitZcDhwDrKPlsNBgsjh&sid=71t1GVmKL91Gh8NgAODdN3S6CRmPwpig&uid=S5cTjb91apJejcqA8nIjm2TXtYdxZ3Bh&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1793260787581&ot=_J8dE4ShTFpPzq7D_4drXQ&proto=https&pz=us&cP=128000&awCollectionId=68386a6e44ba64f6064b25c9&liveId=6839e2376607bdf6b2fcde27&listenerId=S5cTjb91apJejcqA8nIjm2TXtYdxZ3Bh
-#EXTINF:-1,Radio Ritmo Romantica
-https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/6839e2376607bdf6b2fcde27?aid=68386a6e44ba64f6064b25c9&property=aiir&pid=nC2PwTvc5ZAW0m0PwOKqrHCksT2D1vIv&sid=i8U1otmty4dPP0X9l6cTinFsD4O8Wqcr&uid=sshyt2SWXUGcLa3sxvxvgBJKsi79dyWz&es=us-b4-p-e-qg12-audio.cdn.mdstrm.com&ote=1793092821388&ot=ISjpy88o4SluiqaU_rF8rA&proto=https&pz=us&cP=128000&awCollectionId=68386a6e44ba64f6064b25c9&aw_0_1st.playerId=aiir&liveId=6839e2376607bdf6b2fcde27&propertyName=aiir&propertyType=rss-app&listenerId=sshyt2SWXUGcLa3sxvxvgBJKsi79dyWz
-#EXTINF:-1,Radio Rock
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55645/logo_T5xdNdSKgB.png",Radio Rock
 http://mediastreamm.com:8134/stream
-#EXTINF:-1,Radio rock peruano
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55796/logo_FbcdtvuRny.png",Radio rock peruano
 https://mediastreamm.com:7066/stream
 #EXTINF:-1,Radio Rockas
 https://radio.perustreaming.net/8008/stream
 #EXTINF:-1,Radio Roliz
 https://radio.sistemasandinos.org/7420/stream
-#EXTINF:-1,Radio Románticas Inolvidables
-https://www.radiojar.com/g/404/
 #EXTINF:-1,Radio RPP Mundial
 https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/5faee885eb830d06cf22ed4a
 #EXTINF:-1,Radio RPP Mundial
 https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/5faee885eb830d06cf22ed4a?n=e830126f69092645285e
 #EXTINF:-1,Radio RPP Noticias
-https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/5fab3416b5f9ef165cfab6e9?aid=5faaeb72f92d7b07dfe10181&pid=UAD2eDvbsxnQq8SFCT3H3zuMUdHVqRBA&sid=7GKMxEzHFtsStOTVzHMPIsPyMx53fieF&uid=4RPXgYZahiejMEvK4yATbmtIG3xqVBXC&es=us-b4-p-e-cg11-audio.cdn.mdstrm.com&ote=1793092582585&ot=WUd3UePLcBtxVfzCPAhajA&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fab3416b5f9ef165cfab6e9&listenerId=4RPXgYZahiejMEvK4yATbmtIG3xqVBXC
-#EXTINF:-1,Radio RPP Noticias
 https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/5fab3416b5f9ef165cfab6e9?aid=5faaeb72f92d7b07dfe10181&n=2aa6dda308255c866deb&pid=DfSQjc46fzhcxyQ5vigMNEFb4vI3w9SC&sid=bXXaEwfDH6pbS8BJ7ABckVfiRikDTM91&uid=3StkSnfVYRDWEtfWlxualSNZS28gk6M2&es=us-b4-p-e-qg12-audio.cdn.mdstrm.com&ote=1793088599991&ot=p0tHDlvqOoOGyvYuVe1GeQ&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fab3416b5f9ef165cfab6e9&listenerId=3StkSnfVYRDWEtfWlxualSNZS28gk6M2
-#EXTINF:-1,Radio Rumba
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55314/logo_NdEz74TvKn.png",Radio Rumba
 https://radio.sistemasandinos.org/7504/stream
 #EXTINF:-1,Radio Rumba radio
 https://dattavolt.com/8248/stream
@@ -1655,13 +1573,11 @@ https://dattavolt.com/8248/stream
 https://mediastreamm.com/8008/stream
 #EXTINF:-1,Radio Rumbo La Radio Que Se Ve
 https://fps3.listen2myradio.com:2199/listen.php?ip=109.169.23.124&port=8404&type=ice&mount=stream
-#EXTINF:-1,Radio Rutas Peru
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55455/logo_3zz7qu9aIu.png",Radio Rutas Peru
 https://securestream.radioshd.info/9376/stream
-#EXTINF:-1,Radio Rutas Travel
-https://media.licdn.com/media/AAMB_wQiAAgAAQAAAAAAAA0WAAAAJGY1ZGY1NGUxLTY2MzUtNDY0OC1hNGYxLWMwYjRiZDdmMWE4Ng.bin
 #EXTINF:-1,RADIO S M M 98.5 FM
 https://maximacenterdata.com/8116/stream
-#EXTINF:-1,Radio Sabor Mix - Majes Pedregal
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55802/logo_lBBB2wx7Gu.png",Radio Sabor Mix - Majes Pedregal
 https://a11.asurahosting.com:8070/radio.mp3
 #EXTINF:-1,Radio Sabor Mix 95.3 FM
 https://dattavolt.com:7066/
@@ -1691,7 +1607,7 @@ http://conectperu.com:8166/stream/
 https://conectperu.com/8166/stream?n=e48f03bb5ff9cea92274
 #EXTINF:-1,Radio Satélite Callao
 https://cloudstream2032.conectarhosting.com/9558/stream
-#EXTINF:-1,Radio Sensación Universe
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/55717/logo_5ZqAxqo13C.jpg?v=20260529-media-restore",Radio Sensación Universe
 https://conectperu.com/8218/stream/;.m4a
 #EXTINF:-1,Radio Sensación Universe 97.7
 http://conectperu.com:8218/stream/
@@ -1701,9 +1617,9 @@ https://c30.radioboss.fm:18415/stream
 https://cloudstream.oppublicidad.com/8048/stream
 #EXTINF:-1,Radio Shilipoder
 http://mediastreamm.com/shilipoder/
-#EXTINF:-1,Radio Silencio 101.3 Fm
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55396/logo_WZc97jAY6Q.png",Radio Silencio 101.3 Fm
 https://maxradio.azuracast.com.es:8020/RADIOSILENCIOAREQUIPA.mp3
-#EXTINF:-1,Radio Sin Patrones
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55781/logo_74OkjP8DvG.png",Radio Sin Patrones
 https://panelautodj.innovatestream.pe:10685/
 #EXTINF:-1,Radio Sinaí Alternativa
 https://whmsonic.playerfullhd.com/8116/stream
@@ -1711,13 +1627,13 @@ https://whmsonic.playerfullhd.com/8116/stream
 http://whmsonic.playerfullhd.com:8114/stream/
 #EXTINF:-1,Radio SinPatrones
 https://jvmlaestacion.stream.laut.fm/jvmlaestacion?t302=2026-09-11_14-17-49&uuid=011b3e4a-78f9-48cf-9306-3dbc56be85e1
-#EXTINF:-1,Radio SinPatrones
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55564/logo_FPUoQjJaa8.png",Radio SinPatrones
 https://panelautodj.innovatestream.pe:10685/puno
 #EXTINF:-1,Radio SinPatrones - Peru - Arequipa
 https://panelautodj.innovatestream.pe:10685/;
 #EXTINF:-1,Radio Sintonia - La Q pega Bien
 https://sonic.globalstream.pro/8044/stream
-#EXTINF:-1,Radio Sintonia - La Q pega Bien
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55749/logo_ag3gKlsACE.png",Radio Sintonia - La Q pega Bien
 https://sonic.globalstream.pro/8112/stream
 #EXTINF:-1,Radio Sistemas (Cusco)
 https://player.xcast.com.br/proxy/7362
@@ -1739,17 +1655,15 @@ https://sonica-zikoxweb2.radioca.st/stream/;
 https://sonica-zikoxweb2.radioca.st/stream
 #EXTINF:-1,Radio Sonrisa
 https://conectperu.com/8600/stream
-#EXTINF:-1,Radio Sotelo Llamellin 101.3FM
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55361/logo_TN9bcewgRu.png",Radio Sotelo Llamellin 101.3FM
 https://live.radiofolkperu.com/listen/radiosotelo/radio.mp3
 #EXTINF:-1,Radio Sound Play
 https://dattavolt.com/8214/stream
-#EXTINF:-1,Radio Sound Play 90.1 Fm
-https://dattavolt.com/8180/stream
-#EXTINF:-1,Radio Stacion San Alejandro
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/55806/logo_WgGS0wZcEK.jpg?v=20260529-media-restore",Radio Stacion San Alejandro
 https://radio.piuraserverslive.com:8288/stream
 #EXTINF:-1,Radio Star Mix
 https://conectperu.com/8638/stream
-#EXTINF:-1,Radio Star Mollendo
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55626/logo_q1l3XtaFfq.png",Radio Star Mollendo
 https://maximacenterdata.com/8004/stream
 #EXTINF:-1,Radio Stereo 99 - Bagua Grande
 https://sechin.grupocentroserver.com/radio/8300/radio.mp3
@@ -1757,8 +1671,6 @@ https://sechin.grupocentroserver.com/radio/8300/radio.mp3
 https://sechin.grupocentroserver.com/radio/8300/radio.mp3?n=da3962e84fde4260fcb6
 #EXTINF:-1,Radio Stereo 99 - Bagua Grande
 https://sp.oyotunstream.com:10979/;
-#EXTINF:-1,Radio Stereo A
-https://sonic.cloudstreaming.eu/8046/stream
 #EXTINF:-1,Radio Stereo A 103.9 Fm
 https://stream2.eistreaming.com:10992/stream.nsv
 #EXTINF:-1,Radio Stereo G La Grande - Rodriguez de Mendoza
@@ -1769,7 +1681,7 @@ https://dattavolt.com/8138/stream?n=47d0f048e44edfb19ed4
 https://sonic.globalstream.pro/8096/;
 #EXTINF:-1,Radio Stereo Mix
 https://radio.sistemasandinos.org/7208/stream
-#EXTINF:-1,Radio Stereo Network
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-stereo-network-logo.jpg",Radio Stereo Network
 https://sonic.cloudstreaming.eu/8122/stream;stream.nsv
 #EXTINF:-1,Radio Stereo Network
 https://sonicpanel.globalstream.pro:10934/
@@ -1781,7 +1693,7 @@ https://sonic.cloudstreaming.eu/8122/stream
 https://sp.onliveperu.com/8098/stream
 #EXTINF:-1,Radio Stereo TV
 https://sp.onliveperu.com/8098/stream?n=115bd2ba24598c7b6238
-#EXTINF:-1,Radio Stereo Tv - Tarapoto
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-stereo-tv-tarapoto-logo.jpg",Radio Stereo Tv - Tarapoto
 https://radio.perustreaming.net/8010/;
 #EXTINF:-1,Radio Stereo Uno 102.9 FM – 102.9 FM – PE-HUC
 https://server.streamingradios.net:7040
@@ -1795,11 +1707,13 @@ https://sechin.grupocentroserver.com/radio/8140/radio.mp3
 https://sechin.grupocentroserver.com/radio/8140/radio.mp3?n=2bf7ee8e88c024a3c384
 #EXTINF:-1,Radio Studio 97 – Trujillo – PE-LAL
 https://rr5100.globalhost1.com/8598/stream
-#EXTINF:-1,Radio Studio Lider Fm
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/studio-lazer-648965-logo.jpg",Radio Studio Lazer
+https://www.radiojar.com/g/404/
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/55827/logo_Dyz5a7kJTG.jpg?v=20260529-media-restore",Radio Studio Lider Fm
 https://mediastreamm.com/8096/stream;/stream?icy=http
 #EXTINF:-1,Radio Sucre – PE-LIM
 https://server.streamingradios.net:7059
-#EXTINF:-1,Radio Sucre 100.5 Fm
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55726/logo_miqrgY2HDZ.png",Radio Sucre 100.5 Fm
 https://server.streamingradios.net:8120/stream
 #EXTINF:-1,Radio Sudamérica 1060 AM - Peru - Bambamarca
 https://sp.onliveperu.com:7078/;
@@ -1807,15 +1721,11 @@ https://sp.onliveperu.com:7078/;
 https://conectperu.com/8262/stream
 #EXTINF:-1,Radio Sudamericana Tarma radio
 https://conectperu.com/8262/stream.
-#EXTINF:-1,Radio Super Amor
-https://panelautodj.innovatestream.pe:10993/stream?icy=http
-#EXTINF:-1,Radio Super Color FM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-super-color-fm-logo.jpg",Radio Super Color FM
 https://conectperu.com:7132/;
 #EXTINF:-1,Radio Super Fiesta
 https://radio.sistemasandinos.org/7274/stream
-#EXTINF:-1,Radio Super Latina Huancavelica
-http://corporacionlatina.com:7004/
-#EXTINF:-1,Radio Super Latina Huancavelica
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-super-latina-huancavelica-logo.jpg",Radio Super Latina Huancavelica
 http://corporacionlatina.com:7004/;
 #EXTINF:-1,Radio Super Latina Mono (Huancayo)
 http://corporacionlatina.com:7004/stream/1/
@@ -1825,11 +1735,11 @@ https://sechin.grupocentroserver.com/listen/mi_super_radio/radio.mp3
 http://rautemusik.stream25.radiohost.de/charthits?upd-meta&upd-scheme=http&_art=dD0xNzkzMTcxODE3JmQ9NTAxZWM1YzQ0MjZlNTY5NDVjZDE
 #EXTINF:-1,Radio Superior Fm
 https://server.streamingradios.net/8134/stream
-#EXTINF:-1,Radio Superstereo
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/26277.v10.png",Radio Superstereo
 http://51.89.173.53:8031/stream
-#EXTINF:-1,Radio Sureña - Azangaro
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55815/logo_Ap3mERptYI.png",Radio Sureña - Azangaro
 https://sp.oyotunstream.com:8052/
-#EXTINF:-1,Radio Sureña Puno
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55534/logo_T4KLvCE0VZ.png",Radio Sureña Puno
 https://sp.oyotunstream.com:8050/stream
 #EXTINF:-1,Radio Surupana
 https://sonic.globalstream.pro/8094/stream
@@ -1853,8 +1763,6 @@ http://conectperu.com:8024/stream/
 https://conectperu.com/8024/stream/
 #EXTINF:-1,Radio Tacna radio
 https://mediastreamm.com/8056/stream
-#EXTINF:-1,Radio Tarma
-https://cloud9.ldwebstudios.net:7003/stream/1/
 #EXTINF:-1,Radio Tarma FM 99.3 - Peru - Tarma
 https://cloud9.ldwebstudios.net:7003/;
 #EXTINF:-1,Radio Terra
@@ -1863,31 +1771,31 @@ http://centova.radios.pt:9404/stream?type=.mp3
 https://rr5200.globalhost1.com/8364/stream
 #EXTINF:-1,Radio Tigre
 https://sp.oyotunstream.com/9352/stream
-#EXTINF:-1,Radio Top Hit 101.9
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-top-hit-1019-logo.jpg",Radio Top Hit 101.9
 http://sp.onliveperu.com:8050/;
 #EXTINF:-1,Radio Top Hit 101.9 radio
 http://sp.onliveperu.com:8050/
-#EXTINF:-1,Radio Top Latino
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/top-latino-153979-logo.jpg",Radio Top Latino
 http://online.radiodifusion.net:8028/;
 #EXTINF:-1,Radio Top Mix
 http://ip.peruhits.com:7232/stream/1/
-#EXTINF:-1,Radio Trinidad 1070 AM
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55846/logo_GKEne1ttGv.png",Radio Trinidad 1070 AM
 https://maximacenterdata.com/8056/stream
 #EXTINF:-1,Radio Tropical Tarapoto
 http://shoutcast.tmcreativos.com:8066/stream
-#EXTINF:-1,Radio Tropicana
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55847/logo_6VIikHtYIR.png",Radio Tropicana
 https://cloud9.ldwebstudios.net:7004/
-#EXTINF:-1,Radio Tropicana
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55311/logo_8x1pWwEqZ4.png",Radio Tropicana
 https://cloud9.ldwebstudios.net:7007/
 #EXTINF:-1,Radio Tropicana 94.5 FM – 94.5 FM – Huacho – Lima region – PE
 https://conectperu.com/8190/stream
 #EXTINF:-1,Radio Tropicana Perú
 https://streaming.serviclictecnologia.com/8032/stream
-#EXTINF:-1,Radio TropiPop.com
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-tropipopcom-logo.jpg",Radio TropiPop.com
 http://solid67.streamupsolutions.com:8048/;stream.nsv
 #EXTINF:-1,radio Trujillo web
 https://stream1.svrdedicado.org/8344/stream
-#EXTINF:-1,Radio Tucume
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55466/logo_A3gIoqKgOL.png",Radio Tucume
 https://sp.onliveperu.com:7023/stream
 #EXTINF:-1,Radio Tucume – PE-LAM
 https://sp.onliveperu.com:7023
@@ -1911,10 +1819,8 @@ https://radio13.servidorderadio.net/8002/stream?n=e8dbd9281c4baf65e12d
 http://sp.onliveperu.com/8008/stream
 #EXTINF:-1,Radio Union Cristiana 98.5 Fm
 https://stream2.eistreaming.com:10995/
-#EXTINF:-1,Radio Universo 88.3 FM
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55533/logo_ZgvkTvwM3F.png",Radio Universo 88.3 FM
 https://panel.innovatestream.pe:10896/
-#EXTINF:-1,Radio Universo 88.3 FM
-https://panel.innovatestream.pe:10896/stream/1/
 #EXTINF:-1,Radio Uno – PE-TAC
 https://stream2.eistreaming.com:10986/
 #EXTINF:-1,Radio Uno 102.9 FM - Peru - Ayabaca
@@ -1925,9 +1831,9 @@ https://stream2.eistreaming.com:10995/;
 http://reseller01.shockmedia.com.ar:9386/stream
 #EXTINF:-1,Radio Unsj 93.1 FM – 93.1 FM – San Juan – PE-CAJ
 https://streaming.radiosenlinea.com.ar/cp/links.php?p=8122&m=pls
-#EXTINF:-1,Radio UPN
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-radio-upn-logo.jpg",Radio UPN
 https://panelautodj.innovatestream.pe:10984/;
-#EXTINF:-1,Radio Urbana
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/55334/logo_LtLK0hhQs3.jpg?v=20260529-media-restore",Radio Urbana
 https://radio.sistemasandinos.org:10905/;/stream?icy=http
 #EXTINF:-1,Radio Urbana
 https://radio.sistemasandinos.org:10905//stream?icy=http
@@ -1947,14 +1853,14 @@ http://radio.sistemasandinos.org:7238/stream/
 https://radio.sistemasandinos.org/7238/stream;
 #EXTINF:-1,Radio Victoria – PE
 https://radio.sistemasandinos.org/7238/stream
-#EXTINF:-1,RADIO VICTORIA EN CRISTO
-https://server.streamingradios.net:7013/type=mp3
-#EXTINF:-1,Radio Victoria En Cristo
-https://server.streamingradios.net/8028/
-#EXTINF:-1,Radio Victoria En Cristo
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55344/logo_Cm4lj9JSL3.png",Radio Victoria En Cristo
 https://server.streamingradios.net/8028/stream
 #EXTINF:-1,Radio Victoria En Cristo
 https://server.streamingradios.net/8048/stream
+#EXTINF:-1,RADIO VICTORIA EN CRISTO
+https://server.streamingradios.net:7013/type=mp3
+#EXTINF:-1,RADIO VICTORIA EN CRISTO
+https://server.streamingradios.net/8028/
 #EXTINF:-1,Radio Victoria En Cristo radio
 https://server.streamingradios.net:8028/stream
 #EXTINF:-1,Radio Vida Cusco
@@ -1962,20 +1868,20 @@ http://radio.transmite.pe:9318/stream?icy=http
 #EXTINF:-1,Radio Vida Cusco - AM
 http://radio.transmite.pe:9318/stream
 #EXTINF:-1,Radio Vida Cusco – Cusco – PE
-https://radio.transmite.pe/9318/stream/
+https://radio.transmite.pe/9318/stream
 #EXTINF:-1,Radio Vida FM Cusco
 http://eu2.serviaudio.com:8020/stream/
-#EXTINF:-1,Radio Vilcanota Sicuani Cusco
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/103554/logo_6ApEhIFaEk.jpg?v=20260529-media-restore",Radio Vilcanota Sicuani Cusco
 https://sp.oyotunstream.com:8012/;
 #EXTINF:-1,Radio Vinilo Peru
 https://sp.onliveperu.com:7003/
 #EXTINF:-1,Radio Vinilo Perú radio
 https://panel.innovatestream.pe/7246/stream
-#EXTINF:-1,Radio Virú Star
-http://oyotunstream.com:7210/
 #EXTINF:-1,Radio Viru Star
 https://sp.oyotunstream.com:7004/
 #EXTINF:-1,Radio Virú Star
+http://oyotunstream.com:7210/
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/55562/logo_0hKpP4xt2t.jpg?v=20260529-media-restore",Radio Virú Star
 https://sp.oyotunstream.com:7004/;stream
 #EXTINF:-1,Radio Virú Star radio
 https://sp.oyotunstream.com:7004/stream
@@ -1991,12 +1897,10 @@ https://dattavolt.com/8086/stream
 https://sonic.globalstream.pro/8048/stream
 #EXTINF:-1,Radio Xtrema - Chachapoyas
 https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/6839e274f40e6b9832e37633?aid=68386a6e44ba64f6064b25c9&pid=XCjk5jKHdZ70qhEDSmxLOrt4Wt4uFB3w&sid=vpseitxdPyRFvFeuL2tdzKVAaDfHpwnl&uid=G1y8SsWzwRbxxrlV6zfVsIuXp0yaVbCM&es=us-b4-p-e-jn18-audio.cdn.mdstrm.com&ote=1786742777112&ot=ZfUrOwFwCXCkowILFIRcSw&proto=https&pz=us&cP=128000&awCollectionId=68386a6e44ba64f6064b25c9&liveId=6839e274f40e6b9832e37633&referer=https%3A%2F%2Fwww.radiosdelperu.com.pe%2F&listenerId=G1y8SsWzwRbxxrlV6zfVsIuXp0yaVbCM
-#EXTINF:-1,Radio Yakumama
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55693/logo_tQE06C5Mna.png",Radio Yakumama
 https://panelautodj.innovatestream.pe:10685/yakumama
 #EXTINF:-1,RADIO YARAVI
 https://cloud9.ldwebstudios.net:7011/;
-#EXTINF:-1,Radio Yaravi
-https://tupanel.info:2000/stream/radioyaravi/stream
 #EXTINF:-1,Radio Yaraví
 https://tupanel.info/stream/radioyaravi/stream
 #EXTINF:-1,Radio Yaravi (Arequipa)
@@ -2009,21 +1913,17 @@ https://sp.onliveperu.com:7021/
 https://conectperu.com/8058/stream/
 #EXTINF:-1,Radio-Citybeat Listen live
 https://antenne-wetterau.stream.laut.fm/antenne-wetterau?t302=2026-10-28_08-09-41&uuid=787b42d7-cc82-f751-c4da-a94fefdcb62e
-#EXTINF:-1,Radiomar
-https://cp.sonicpanel.stream/8204/stream
-#EXTINF:-1,Radiomar
-https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/6839e261d2efddf5bfbc2d3d?aid=68386a6e44ba64f6064b25c9&property=radioly&pid=lIvxCO0EoLuGqFrAsj4uTR2yCpL637vo&sid=kOoqpXX7rq7xQNzzbRJdIXy1qBHGSfTe&uid=h0TRNOUcCq0rRScSUanSFFJd3b0hJYct&es=us-b4-p-e-qg12-audio.cdn.mdstrm.com&ote=1793092821274&ot=VaI4GHmm9d9HuMirkzfhuQ&proto=https&pz=us&cP=128000&awCollectionId=68386a6e44ba64f6064b25c9&aw_0_1st.playerId=radioly&liveId=6839e261d2efddf5bfbc2d3d&propertyName=radioly&propertyType=rss-app&listenerId=h0TRNOUcCq0rRScSUanSFFJd3b0hJYct
 #EXTINF:-1,Radiomar Plus 106.3 Lima
 http://playerservices.streamtheworld.com/m3u/CRP_MARAAC.m3u
 #EXTINF:-1,Radiomar Plus 106.3 Lima
 http://playerservices.streamtheworld.com/m3u/CRP_MARAAC.m3u?n=50f4dcac7e015f8fbf78
-#EXTINF:-1,radiomegamixperufm
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/128217.v1.png",radiomegamixperufm
 https://sonicpanel.globalstream.pro/8070/stream
 #EXTINF:-1,Radiomundialrn radio
 https://sonic.globalstreaming.net:8238/live
 #EXTINF:-1,RadioMv - Spanish Christian Radio
 http://dfw1.radiomv.live/spanish.mp3
-#EXTINF:-1,RadioTV Qorisonqo
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55445/logo_idtR4IEkLZ.png",RadioTV Qorisonqo
 https://mediastreamm.com:7115/
 #EXTINF:-1,Radyo Play Listen live
 https://radyo1.radyo-dinle.tc/8036/server
@@ -2037,7 +1937,7 @@ https://dattavolt.com/8366/stream
 https://radio.rcclima.org.pe/listen/rcc_lima/radio.mp3
 #EXTINF:-1,RCM - Radio Cristo en Mí
 https://radio.andaina.net/8052/stream
-#EXTINF:-1,RCM - Radio CRISTO en MI - Música que te Habla
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/CAJJRK.png",RCM - Radio CRISTO en MI - Música que te Habla
 https://radio.andaina.net/rcm/stream
 #EXTINF:-1,Red FM
 https://whmsonic.playerfullhd.com/8214/stream
@@ -2051,17 +1951,17 @@ http://dattavolt.com:8164/stream/
 http://radio.sistemasandinos.org:7192/
 #EXTINF:-1,Red Vida Radio
 http://radio.sistemasandinos.org:7192/stream/
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/95725.v10.png",Remembranzas del Criollismo
+https://sonic.sistemahost.es:7045/
 #EXTINF:-1,Remembranzas del Criollismo
 https://sonic.sistemahost.es:7045/stream.nsv
-#EXTINF:-1,Remembranzas del Criollismo – PE
-https://sonic.sistemahost.es:7045
 #EXTINF:-1,Rescate Rock & Pop - Peru - Ferreñafe
 https://cloudstream2032.conectarhosting.com/9558/streamwww
 #EXTINF:-1,Rescate Rock and Pop radio – Callao – PE
 https://cloudstream2032.conectarhosting.com/9558/
 #EXTINF:-1,RetRock
 https://sonicpanel.streaming10.net/7044/stream/1/
-#EXTINF:-1,Ribereños Nauta Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55714/logo_Eg2HYVYCka.png",Ribereños Nauta Radio
 https://server.streamingradios.net:8116/
 #EXTINF:-1,Ritmo Romantica
 https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/6839e2376607bdf6b2fcde27/playlist.m3u8?aid=68386a6e44ba64f6064b25c9&property=aiir&pid=tx6Mq8KEOb8Mj0qjCRsIutKHINjPX72a&sid=7BOOUoiiosGZejd9szMp54wGxFpFiTWp&uid=BCUjZVfRXp0HLoAiplCqF9p7dz3Fl1pj&es=us-b4-p-e-jn18-audio.cdn.mdstrm.com&ote=1793261110726&ot=df6U6c1hD29dFFF6lVTQJQ&proto=https&pz=us&cP=128000&awCollectionId=68386a6e44ba64f6064b25c9&aw_0_1st.playerId=aiir&liveId=6839e2376607bdf6b2fcde27&propertyName=aiir&propertyType=rss-app&listenerId=BCUjZVfRXp0HLoAiplCqF9p7dz3Fl1pj
@@ -2069,7 +1969,7 @@ https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/6839e2376607bdf6b2fcde
 https://xxdelgado.radioca.st
 #EXTINF:-1,Rocio y Sus amigos – PE
 https://mx.hdaudiostreaming.com:7202
-#EXTINF:-1,Rock and Rally Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-rock-and-rally-radio-logo.jpg",Rock and Rally Radio
 https://servistream.info:8384/stream?icy=http
 #EXTINF:-1,Rock N bar radio
 https://sp.dattavolt.com/8018/stream
@@ -2095,7 +1995,7 @@ https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/5fab3416b5f9ef165cfab6
 https://pe-p4-p-e-cx1-audio.cdn.mdstrm.com/live-audio-aw/5faee448445c6107b3fee13f/playlist.m3u8?listeningSessionID=69f0808001cf2895_4181173_LOxDBfCQ_cGUtcDQtcC1lLWN4MS1hdWRpby5jZG4ubWRzdHJtLmNvbTo4MDAw_0000000I6al&downloadSessionID=0&aid=5faaeb72f92d7b07dfe10181&dnt=true&uid=XtRmM7BAs3XcxcxoMvzm2bLuF0AhZqOf&sid=oeKDIAFTGUom6Rdb4fYtg9WBGDutEkfM&pid=iSK9RYEIXoIzoAUGPwc7poSXB1mnd4OY&ref=rpp.pe&ext_pb=0&CMCD=cid%3D%225faee448445c6107b3fee13f%22%2Cmtp%3D13000%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22iSK9RYEIXoIzoAUGPwc7poSXB1mnd4OY%22&es=pe-p4-p-e-cx1-audio.cdn.mdstrm.com&ote=1781636788860&ot=KEgeLIFdM8e3HRdIBT_Rrw&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&aw_0_1st.playerId=audioplayer_web&liveId=5faee448445c6107b3fee13f&referer=https%3A%2F%2Frpp.pe%2F&propertyName=audioplayer_web&propertyType=web-app&propertyVersion=v1.0.79&listenerId=XtRmM7BAs3XcxcxoMvzm2bLuF0AhZqOf
 #EXTINF:-1,RTV Santa Monica – Cusco – PE
 https://player.voxhdnet.com/proxy/7014
-#EXTINF:-1,Rumba Music 106.9 Fm &quot;Esta Buenaza&quot; Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55425/logo_yGGdEmrH3S.png",Rumba Music 106.9 Fm "Esta Buenaza" Radio
 https://radio.sistemasandinos.org/7516/stream
 #EXTINF:-1,Sabrosa 1540 AM – 1540 AM – Trujillo – PE-LAL
 https://rr5100.globalhost1.com/8404/stream
@@ -2105,14 +2005,14 @@ https://sp.dattavolt.com/8140/stream
 https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,San Ignacio AM – Otuzco – PE-LAL
 https://rr5100.globalhost1.com/8512/stream
-#EXTINF:-1,San Miguel de Coina Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55616/logo_bGvc1c8d7y.png",San Miguel de Coina Radio
 https://server01.heplayer.com/8184/stream
-#EXTINF:-1,Senal Pirata Radio
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/26307.v11.png",Senal Pirata Radio
+https://conectperu.com:7040/
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/senal-pirata-radio-162714-logo.jpg",Senal Pirata Radio
 https://conectperu.com:7040/;stream.nsv
 #EXTINF:-1,Señal Pirata Radio
 https://conectperu.com/8082/stream
-#EXTINF:-1,Señal Pirata Radio – PE
-https://conectperu.com:7040
 #EXTINF:-1,Sensacion Radio
 https://conectperu.com:7108/
 #EXTINF:-1,Sentimiento Andino – Trujillo – PE-LAL
@@ -2125,27 +2025,25 @@ https://radio.livestreamingmundial.com/8346/stream
 http://stream20.usastreams.com:8194/stream
 #EXTINF:-1,Smooth Jazz Radio - All Stars
 https://sp1.streamingssl.com/8004/stream
-#EXTINF:-1,Sonica 95.5 Fm " la Radio a Colores"
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/55432/logo_uYt3HHA3W5.jpg?v=20260529-media-restore",Sonica 95.5 Fm " la Radio a Colores"
 https://streamlive2.hearthis.at:8000/10461530.ogg
+#EXTINF:-1,Sound Play
+https://dattavolt.com/8180/stream
 #EXTINF:-1,Soy Kalle
 https://technoplayerserver.net:8180/stream
-#EXTINF:-1,Soy Salsa Radio
-https://streaming.masrocknpop.com:7095/
 #EXTINF:-1,Stacion San Alejandro 91.3 FM – 91.3 FM – San Clemente – PE-ICA
 https://radio.livestreamingmundial.com:7015/stream?icy=http
 #EXTINF:-1,Starter FM Listen live
 https://streaming.starterfm.com/radio/8010/nc64
 #EXTINF:-1,Stereo 1
 https://cloudstream.oppublicidad.com/8026/stream
-#EXTINF:-1,Stereo 33 Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55566/logo_pNDNWAjHTa.png",Stereo 33 Radio
 https://maximacenterdata.com/8092/STEREO33
 #EXTINF:-1,Stereo Lima radio
 https://panel.innovatestream.pe/8042/stream
-#EXTINF:-1,Studio 92
-https://us-b4-p-e-ml19-audio.cdn.mdstrm.com/live-audio-aw/5fada553978fe1080e3ac5ea/playlist.m3u8?aid=5faaeb72f92d7b07dfe10181&pid=kmhEHtZFvHKlOqfaS3JhfLDkxlsfjsN9&sid=sqdbMtEyxGMGGa6Zqs2K53iuCAS5YAXO&uid=ntx4XiuTLz7jBNJpQcD0H0IAqv4uVCJr&es=us-b4-p-e-ml19-audio.cdn.mdstrm.com&ote=1793092662794&ot=cpMxrsuud-I2yw1zpemFyw&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fada553978fe1080e3ac5ea&listenerId=ntx4XiuTLz7jBNJpQcD0H0IAqv4uVCJr
 #EXTINF:-1,Studio 92 (92.5 FM Lima)
 https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/5fada553978fe1080e3ac5ea?aid=5faaeb72f92d7b07dfe10181&pid=G9MraGwmhCuJIXj8q4MnFrrCuiMMMX2c&sid=blFwBbJzTo67wN6iurHVoAvZ6CyrbVrF&uid=7ODMel5lNoUhVosk01uAYYH4i8TVjUB5&es=us-b4-p-e-jn18-audio.cdn.mdstrm.com&ote=1793257491950&ot=zaWS3ECC9n5NfhspR24LQA&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fada553978fe1080e3ac5ea&listenerId=7ODMel5lNoUhVosk01uAYYH4i8TVjUB5
-#EXTINF:-1,Studio Mix - Progreso -  Amazonas en Vivo - 0 - Peru -
+#EXTINF:-1,Studio Mix - Progreso - Amazonas en Vivo - 0 - Peru -
 http://icy.unitedradio.it/SubasioPerUnOraDAmore.mp3
 #EXTINF:-1,Studio92 - Peru - Lima
 https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/5fada553978fe1080e3ac5ea?aid=5faaeb72f92d7b07dfe10181&property=garden&pid=59ZviZFmBVMYXme4zfs6sJrTLJTdpUrE&sid=t0DMc8gCWGnbmLOjaD7aHbrbKqb7unY0&uid=Fkr8lVenGzxkJh9QDwpvo8mvq2nmQlyc&es=us-b4-p-e-zs1
@@ -2155,7 +2053,7 @@ https://conectperu.com/8366/stream
 https://conectperu.com:7132/
 #EXTINF:-1,Súper Vip
 https://rautemusik.stream37.radiohost.de/charthits?upd-meta&upd-scheme=https&_art=dD0xNzkzMTcxMzkyJmQ9Mjc4NTI4ZjQwNThjNjU2MjlkOTQ
-#EXTINF:-1,supermix juanjui Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55756/logo_GWAxYUVuwm.png",supermix juanjui Radio
 https://radio.juanjuiserver.com:8120/radiosupermix.mp3
 #EXTINF:-1,SuperStereo
 https://radio.pjcks.com/7230/stream
@@ -2179,15 +2077,13 @@ http://online.radiodifusion.net:8020/
 https://5cefcbf58ba2e.streamlock.net:543/latino/latino.stream/chunklist_w1029773597.m3u8
 #EXTINF:-1,Tropicalisima – 106.1 FM – Trujillo – PE-LAL
 https://rr5100.globalhost1.com/8574/stream
-#EXTINF:-1,Tropikana Radio
-https://26663.live.streamtheworld.com/TROPICANAAAC.aac
-#EXTINF:-1,Tropikana Radio
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/87254.v6.png",Tropikana Radio
 https://radios.cosit.pe/8007/stream.mp3
 #EXTINF:-1,Trotamundos
 https://listen.radioking.com/radio/213811/stream/256930
-#EXTINF:-1,TROTAMUNDOS
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/LMBMQ.png",TROTAMUNDOS
 https://listen.radioking.com/radio/213811/stream/258298
-#EXTINF:-1,UCV Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pe-ucv-radio-logo.jpg",UCV Radio
 https://conectperu.com/8402/stream
 #EXTINF:-1,Ultra Stereo
 https://sonic.globalstream.pro/8022/stream
@@ -2195,11 +2091,9 @@ https://sonic.globalstream.pro/8022/stream
 https://radio.sistemasandinos.org:10905/stream
 #EXTINF:-1,Victoria
 https://radio.sistemasandinos.org:10961/
-#EXTINF:-1,Vida Nueva
-https://ssl.gstatic.com/dictionary/static/sounds/20200429/snap--_gb_2.mp3
-#EXTINF:-1,Vida Nueva Radio
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/5BRTF4.png",Vida Nueva Radio
 https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&port=9760&type=s2&mount=1
-#EXTINF:-1,Vida Nueva Radio, Trujillo
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/93458.v9.png",Vida Nueva Radio, Trujillo
 https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&ampampport=9760&ampamptype=s2&ampampmount=1
 #EXTINF:-1,Vida Nueva Radio, Trujillo
 https://fpsnew2.listen2myradio.com:2199/listen.php?ip=212.84.160.3\u0026port=8924\u0026type=s2\u0026mount=1
@@ -2213,27 +2107,29 @@ https://tupanel.info:8780//stream
 https://tupanel.info:8780/stream
 #EXTINF:-1,VOX FM
 https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/60bfd82b9488941e9d86eb1d/playlist.m3u8?aid=5b8ea6f89ff52d0770a144c4&pid=CupTnKqJK07lu5BOZeqB5IrnhwzCwS6S&sid=GTHRBaWN0V6ayrGmr7csnlvS6pY0KIdN&uid=OCB0GpQhcgsn3OFEzj5mls5nXREs8mic&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1695206243496&ot=OkOnWgLo6P7CD-QTm9d47w&proto=https&pz=us&cP=128000&awCollectionId=5b8ea6f89ff52d0770a144c4&liveId=60bfd82b9488941e9d86eb1d&listenerId=OCB0GpQhcgsn3OFEzj5mls5nXREs8mic
-#EXTINF:-1,VOX FM Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55413/logo_ullSzmD0Dv.png",VOX FM Radio
 https://panel.innovatestream.pe:10887/stream
-#EXTINF:-1,Voz que clama en el desierto Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55813/logo_rO2lPJEFrh.png",Voz que clama en el desierto Radio
 https://hd.streamingfullhd.net/8162/stream/1/
 #EXTINF:-1,W80 – PE
 https://sonic.portalfoxmix.club:7130/
 #EXTINF:-1,WebR Radio
 https://s3.radio.co/s99c3ad220/listen
-#EXTINF:-1,Wiñaymarka Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55338/logo_9zkq2AZglE.png",Wiñaymarka Radio
 https://server.streamingradios.net:8184/
 #EXTINF:-1,WPSU 91.5 FM Listen live
 https://wpsu-ice.streamguys1.com/wpsu1
 #EXTINF:-1,Xtreme Radio – PE-LIM
 https://server.streamingradios.net:7003
+#EXTINF:-1,Yaraví
+https://tupanel.info:2000/stream/radioyaravi/stream
 #EXTINF:-1,Z Rock & Pop
 https://radioz.egostreaming.pe/radio/3e4f6a1b2c3d4e567890abcd/
 #EXTINF:-1,Zona 5 93.3
 https://panel.innovatestream.pe:10975/stream
 #EXTINF:-1,Zona Latina 97.1 FM
 https://sp.onliveperu.com:7021/stream
-#EXTINF:-1,Zona Radio Activa
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55604/logo_tORDzcFVq0.png",Zona Radio Activa
 https://tupanel.info:9940/stream
 #EXTINF:-1,Zona Retro FM Tu Musica
 https://conectperu.com/8602/stream

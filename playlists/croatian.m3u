@@ -41,7 +41,7 @@ http://patmos.cdnstream.com:8222/stream?type=http\u0026nocache=120427
 http://patmos.cdnstream.com:8222/stream?type=http&nocache=120427
 #EXTINF:-1,..:: RADiO LuDNiCA :: Original Croatian Internet Radio ::..
 http://patmos.cdnstream.com:8222/stream?type=http&nocache=120427?n=ff3a6bda1f15d3cec57b
-#EXTINF:-1,[laut.fm] ruleofthree - 128 -  -
+#EXTINF:-1,[laut.fm] ruleofthree - 128 - -
 http://ruleofthree.stream.laut.fm/ruleofthree?t302=2026-10-26_08-23-37&uuid=5e968a6b-c2a1-587b-98d6-71c9ef45a49f
 #EXTINF:-1,#1 Splash Christmas - 128 - Germany - christmas - christmas music - klassik weihnachten christmas - splash - weihnachten
 https://audio.alter-media.hr/9052/stream
@@ -93,13 +93,13 @@ https://stream01.radionetzwerk.net/listen/440hzradio/440hz-main.mp3
 https://stream.revma.ihrhls.com/zc1709
 #EXTINF:-1,790 AM - KCAM Glennallen Alaska - 128 - The United States Of America - alaska - christian
 https://stream.revma.ihrhls.com/zc4836
-#EXTINF:-1,7WAY 105.3 Way FM - Launceston -  TAS - 128 - Australia - christian - faith
+#EXTINF:-1,7WAY 105.3 Way FM - Launceston - TAS - 128 - Australia - christian - faith
 http://streams.harmonyfm.de/hrmchannels/mp3/hq80erkultnight.m3u
 #EXTINF:-1,80s christmas - 0 - Germany -
 https://regiocast.streamabc.net/regc-radiobobevent016699370-mp3-128-5503283?sABC=6nqrsssq%230%23qp3n14n89q9264oo4r2874sq2494688r%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792999421
 #EXTINF:-1,80s80s Christmas - 0 - Germany - 80s - christmas music
 http://regiocast.streamabc.net/regc-80s80sevent014441101-mp3-192-8841017?sABC=6nqrsssq%230%237s10809q5sn54n90118no049r2q0ss7q%23fgernzf.80f80f.qr&aw_0_1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;skey:1792999421
-#EXTINF:-1,89.0 RTL - Christmas - 0 -  -
+#EXTINF:-1,89.0 RTL - Christmas - 0 - -
 http://fhhalle.streamabc.net/fhhal-rtlchristmas-mp3-256-2763881?sABC=6nqrsssr%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792999422
 #EXTINF:-1,89.0 RTL FM - 0 - Germany - charts - chr - halle (saale) - pop - top40
 https://fhhalle.streamabc.net/fhhal-rtlchristmas-mp3-256-2763881?sABC=6nqrsssr%230%23qp3n14n89q9264oo4r2874sq2494688r%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792999422
@@ -111,13 +111,13 @@ https://stream.revma.ihrhls.com/zc2449
 https://stream.revma.ihrhls.com/zc6168
 #EXTINF:-1,94.4 Radio sapientia - 48 - Uganda - christian
 https://stream.revma.ihrhls.com/zc2281
-#EXTINF:-1,96three FM - Geelong -  Melbourne - 96.3 FM (MP3) - 96 - Australia - christian - community radio
+#EXTINF:-1,96three FM - Geelong - Melbourne - 96.3 FM (MP3) - 96 - Australia - christian - community radio
 https://stream.revma.ihrhls.com/zc4858
 #EXTINF:-1,97X - 128 - The United States Of America - 97.1 - 97.1 fm - 97x - 97x.fm - 97xfm - christian - christian hip hop - christian rock - city church - madison - wixl - wixl-lp
 https://stream.revma.ihrhls.com/zc697
 #EXTINF:-1,98.5 KTIS - 96 - The United States Of America - christian contemporary
 https://stream.revma.ihrhls.com/zc5128
-#EXTINF:-1,98.7 Mutundwe Christian Fellowship  - 128 - Uganda - christian
+#EXTINF:-1,98.7 Mutundwe Christian Fellowship - 128 - Uganda - christian
 https://stream.revma.ihrhls.com/zc3387
 #EXTINF:-1,Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
@@ -129,24 +129,24 @@ https://africagoesangeln.stream.laut.fm/africa_goes_angeln?t302=2026-10-26_17-16
 https://stream.revma.ihrhls.com/zc6563
 #EXTINF:-1,Alfa BBR
 http://ec2s.crolive.com.hr:2530/stream
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/24086.v5.png",Alfa BBR
+https://ec2s.crolive.com.hr:2535/stream
 #EXTINF:-1,Alfa radio
 https://ec2s.crolive.com.hr:2520/api/links/?t=web&l=radioalfa&c=1
 #EXTINF:-1,American Family Radio: Talk - 128 - The United States Of America - christian talk - conservative talk - talk radio
 http://stream.revma.ihrhls.com/zc4802/hls.m3u8
-#EXTINF:-1,Aniol Beskidów - 185 - Poland - christian
-http://live.antenazagreb.hr:8000/;
-#EXTINF:-1,Antena Zadar
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/32707.png",Antena Zadar
 https://fdsfdsfdsf.radio12345.com/intro.mp3
 #EXTINF:-1,Antena Zagreb - Live
 http://live.antenazagreb.hr:8000/?n=1e5c4952b2197a4ae202
 #EXTINF:-1,Antena Zagreb - Live
 http://streams.extrafm.hr:8110/;
 #EXTINF:-1,Antena Zagreb - Xmas
-http://live.antenazagreb.hr:8015/
-#EXTINF:-1,Antena Zagreb - Xmas
 http://live.antenazagreb.hr:8015/?n=9c2e0f6a9d1dbabf5ca6
 #EXTINF:-1,Antena Zagreb - Xmas - 64 - Croatia - christmas music - xmas
 http://live.antenazagreb.hr:8015/;
+#EXTINF:-1,Antena Zagreb -89.7 FM
+http://live.antenazagreb.hr:8015
 #EXTINF:-1,Antena Zagreb – Antena Hit
 http://live.antenazagreb.hr:8011/stream/
 #EXTINF:-1,Antena Zagreb – Zagreb – City of Zagreb – Croatia
@@ -189,7 +189,7 @@ https://audio.radio-banovina.hr:7010/stream
 http://centova.dukahosting.com:2022/stream
 #EXTINF:-1,Balkan Hip-Hop Radio
 http://centova.dukahosting.com:2022/stream?n=06637508d32a7df5d308
-#EXTINF:-1,Balkan Network Radio
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/Z78KXF.png",Balkan Network Radio
 https://my-radio.live:8000/
 #EXTINF:-1,Balkanbeatz
 https://listen.radioking.com/radio/719480/stream/785282
@@ -215,12 +215,14 @@ https://audiotainment-sw.streamabc.net/atsw-deutschrap-aac-128-9557159?sABC=6nqs
 https://audiotainment-sw.streamabc.net/atsw-deutschrap-aacplus-64-2694511?sABC=6nqs0002%230%23qp3n14n89q9264oo4r2874sq2494688r%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792999426
 #EXTINF:-1,bigFM Throwback - 0 - Germany -
 https://audiotainment-sw.streamabc.net/atsw-bigfmthrowback-aac-128-8119245?sABC=6nqs0002%230%23qp3n14n89q9264oo4r2874sq2494688r%23enqvboebjfre&aw_0_1st.playerid=radiobrowser&amsparams=playerid:radiobrowser;skey:1792999426
-#EXTINF:-1,Bijelo Plavi Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-bijelo-plavi-radio-logo.jpg",Bijelo Plavi Radio
 http://s8.iqstreaming.com:8028/stream;
 #EXTINF:-1,Bijelo Plavi Radio
 http://s8.iqstreaming.com:8028/stream/
 #EXTINF:-1,Bijelo-plavi radio
 http://s8.iqstreaming.com:8028/stream?n=58fb294d3513944d086e
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/26579.v5.png",BIR
+http://188.40.62.20:8090/stream
 #EXTINF:-1,Blechradio 1 - 128 - Austria - brass
 https://streamt.at/radio/8000/blechradio1.mp3
 #EXTINF:-1,Blechradio 3 - 128 - Austria -
@@ -233,7 +235,7 @@ https://stream.radiobn.net/
 https://drive.uber.radio/uber/bollywoodshahrukhkhan/icecast.audio
 #EXTINF:-1,Bollywood Shreya ghosal - 0 - India - music
 https://drive.uber.radio/uber/bollywoodshreyaghosal/icecast.audio
-#EXTINF:-1,Braniteljski radio &quot;Nepokoreni grad&quot;
+#EXTINF:-1,Braniteljski radio "Nepokoreni grad"
 http://s3.radio.co/se83499ee0/listen
 #EXTINF:-1,Braniteljski radio Nepokoreni grad
 http://s3.radio.co/se83499ee0/listen?n=91466c008d2d2e8d037a
@@ -241,12 +243,12 @@ http://s3.radio.co/se83499ee0/listen?n=91466c008d2d2e8d037a
 https://s8.iqstreaming.com:2000/stream/petrinjski_radio
 #EXTINF:-1,Bravo
 http://c5.hostingcentar.com:8059/stream
-#EXTINF:-1,Bravo FM
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/23601.v12.png",bravo!
 http://c5.hostingcentar.com:8059/
-#EXTINF:-1,Bravo!
-http://c5.hostingcentar.com:8059/?n=2d3b84ce8a7eb26e3d38
 #EXTINF:-1,bravo!
 http://c5.hostingcentar.com:8059/stream?4960
+#EXTINF:-1,Bravo!
+http://c5.hostingcentar.com:8059/?n=2d3b84ce8a7eb26e3d38
 #EXTINF:-1,Bravo! 107.1 FM - Croatia - Zagreb
 https://relay1.social3.hr/radio/8310/radio.mp3
 #EXTINF:-1,Bravo! AAAA!
@@ -259,25 +261,25 @@ http://c5.hostingcentar.com:8360/stream?1510?n=19fa426925348a49daab
 https://audio.social3.hr/listen/bravo_kids/stream?3367
 #EXTINF:-1,bravo! kids
 https://audio.social3.hr/listen/bravo_kids/stream?3367?n=744c6d515fa27851a092
-#EXTINF:-1,Bravo! Kids
-https://audio.social3.hr/listen/bravo_kids/stream?7713
 #EXTINF:-1,bravo! kids
 https://c8.hostingcentar.com/streams/radiotvornica/?type=http
+#EXTINF:-1,Bravo! Kids
+https://audio.social3.hr/listen/bravo_kids/stream?7713
 #EXTINF:-1,Bravo! Ljubav!
 http://c5.hostingcentar.com:8354/
 #EXTINF:-1,bravo! pop
 http://c5.hostingcentar.com:8354/;
 #EXTINF:-1,bravo! pop
 http://c5.hostingcentar.com:8354/stream?2340?n=c339e8a53345b8b2be1b
-#EXTINF:-1,Bravo! Rock
-http://c5.hostingcentar.com:8348/
 #EXTINF:-1,bravo! rock
 http://c5.hostingcentar.com:8348/;
 #EXTINF:-1,bravo! rock
 http://c5.hostingcentar.com:8348/stream?1996?n=7c98551354a3f0d5bc0f
+#EXTINF:-1,Bravo! Rock
+http://c5.hostingcentar.com:8348/
 #EXTINF:-1,BRN Radio - Arabic Channel - 128 - US Virgin Islands - bible - christian
 https://stream.revma.ihrhls.com/zc3973
-#EXTINF:-1,CBN Christmas Channel  - 128 - Uganda - christian
+#EXTINF:-1,CBN Christmas Channel - 128 - Uganda - christian
 https://streams.cbnradio.com/christmas-128K?%20Title1=CBN%20Christmas
 #EXTINF:-1,CBN Christmas Radio - 128 - The United States Of America -
 https://streams.cbnradio.com/christmas-128K?app=cbnplayer
@@ -288,7 +290,7 @@ http://cbnradio.streamguys1.com/country-christmas-128K?app=cbnplayer
 #EXTINF:-1,CCR Chronicles Christian Radio - 128 - The United States Of America - christian-gospel
 https://chronicles.radioca.st/stream
 #EXTINF:-1,Christelijke Omroep - 192 - The Netherlands - classical
-https://stream.christelijkeomroep.nl/192? gl=1*tymsna* ga*MTEwODM5OTM1MC4xNjgxMDcyNjUx* ga 1717X15JX8*MTY4MTEwMjQ5OC4yLjAuMTY4MTEwMjQ5OC4wLjAuMA..
+https://stream.christelijkeomroep.nl/192?%20gl=1*tymsna*%20ga*MTEwODM5OTM1MC4xNjgxMDcyNjUx*%20ga%201717X15JX8*MTY4MTEwMjQ5OC4yLjAuMTY4MTEwMjQ5OC4wLjAuMA..
 #EXTINF:-1,Christenfun - 128 - Germany - christian
 http://stream.laut.fm/christenfun.m3u
 #EXTINF:-1,Christian Classic Rock Dot Net - 128 - The United States Of America - christian - classic rock - christian classic rock - christianclassicrock.net - ccrdn
@@ -301,7 +303,7 @@ https://listen.christianrock.net/stream/15/
 https://shoutcast.christianrock.net/stream/5/
 #EXTINF:-1,Christian Industrial Radio - 128 - The United States Of America - christian - industrial
 https://christianindustrial.net/public/radio/playlist.pls
-#EXTINF:-1,Christian Oldies - 128 -  - christian - oldies
+#EXTINF:-1,Christian Oldies - 128 - - christian - oldies
 http://christianoldies.stream.laut.fm/christianoldies?t302=2026-10-26_08-23-49&uuid=3253f7d5-79de-92fa-1760-ed1bbda0c039
 #EXTINF:-1,Christian Power Praise Dot Net - 128 - The United States Of America - christian - praise - worship - christianpowerpraise.net - cppdn
 https://listen.christianrock.net/stream/13/
@@ -317,7 +319,7 @@ http://christmas-high.rautemusik.fm/listen.pls
 https://rautemusik.stream12.radiohost.de/christmas?ref=rmwp&upd-meta&upd-scheme=https&_art=dD0xNzkyOTk5NzMwJmQ9NWM1NjMwOWQ2OWQzY2UxNGRlNWQ
 #EXTINF:-1,Christmas choir - 192 - Uganda -
 https://rautemusik.stream37.radiohost.de/rm-christmas-chor_mp3-192?ref=radiobrowser+Find+more+stations+in+app+%3A+https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.atf.radiogalaxy&upd-meta&upd-scheme=https&_art=dD0xNzkyOTk5NzMxJmQ9NmQ4NGUzOGZhMjhjYjU2MjlkZDU
-#EXTINF:-1,CHRISTMAS CHOR   by rautemusik (rm.fm) - 192 - Germany - choral - christmas - christmas music - church - church of christ - klassik weihnachten christmas - weihnachten
+#EXTINF:-1,CHRISTMAS CHOR by rautemusik (rm.fm) - 192 - Germany - choral - christmas - christmas music - church - church of christ - klassik weihnachten christmas - weihnachten
 https://rautemusik.stream48.radiohost.de/rm-christmas-chor_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTk5NzE1JmQ9OGE5NTYxMWY5MzEwMmE3YTViMDk
 #EXTINF:-1,Christmas Lounge - 128 - The United States Of America -
 http://ice1.somafm.com/christmas-128-aac
@@ -329,7 +331,7 @@ http://xmasfm1.dmd2streaming.com/christmasradiofm-128.mp3
 http://edg1-iad-gold.streamguys1.com/christmasradio
 #EXTINF:-1,Christmas Radio Philippines - 64 - The Philippines - christmas
 https://us1.amfmph.com:2199/tunein/-stream/christmasradio.pls
-#EXTINF:-1,CHRISTMAS SCHLAGER   by rautemusik (rm.fm) - 192 - Germany - christmas - christmas music - discofox - klassik weihnachten christmas - schlager - schlagerhits - weihnachten - weihnachtsrock
+#EXTINF:-1,CHRISTMAS SCHLAGER by rautemusik (rm.fm) - 192 - Germany - christmas - christmas music - discofox - klassik weihnachten christmas - schlager - schlagerhits - weihnachten - weihnachtsrock
 https://rautemusik.stream12.radiohost.de/rm-christmas-schlager_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTk5NzE1JmQ9OGRjNTU2MjBmZDRmZDUwNjgwZGU
 #EXTINF:-1,Chromatique-Sky - 128 - Austria - epic - soundtracks
 http://chromatique-sky.stream.laut.fm/chromatique-sky?t302=2026-10-26_08-24-01&uuid=ff59db5f-d671-bde9-55a5-b391a769ca57
@@ -337,59 +339,59 @@ http://chromatique-sky.stream.laut.fm/chromatique-sky?t302=2026-10-26_08-24-01&u
 http://ais-sa1.streamon.fm/7135_48k.aac
 #EXTINF:-1,CITA-FM Harvesters FM - 128 - Canada - christian - educational - inspirational - music - talk
 https://stream.revma.ihrhls.com/zc1221
-#EXTINF:-1,City Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/city-radio-164731-logo.jpg",City Radio
 http://s8.iqstreaming.com:8058/;stream.nsv
 #EXTINF:-1,City Radio
 https://s8.iqstreaming.com:2020/stream/city_radioHR/stream
 #EXTINF:-1,City Radio 88.6 FM
 http://s8.iqstreaming.com:8058/stream.nsv
 #EXTINF:-1,City Radio 88.6 FM – 88.6 FM – Zagreb – City of Zagreb – Croatia
-http://s8.iqstreaming.com:8058/stream/
-#EXTINF:-1,City Radio, Velika Gorica
+http://s8.iqstreaming.com:8058/stream
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/67193.v6.png",City Radio, Velika Gorica
 http://s8.iqstreaming.com:8058/
 #EXTINF:-1,City-radio 88.6
 http://s8.iqstreaming.com:8058/stream;
 #EXTINF:-1,City-radio 88.6
 http://s8.iqstreaming.com:8058/stream?n=ac383bcc0f6db045d112
-#EXTINF:-1,CKWR 98.5  Real Community Radio Kitchener, ON
-https://stream2.statsradio.com:8150/stream?n=31be28ab30d124dfe451
 #EXTINF:-1,CKWR 98.5 "Real Community Radio" Kitchener, ON
 https://stream2.statsradio.com:8150/stream
-#EXTINF:-1,CKXY 91.5 "Cochrane Now" Cochrane -  AB  - 63 - Canada - country
+#EXTINF:-1,CKWR 98.5 Real Community Radio Kitchener, ON
+https://stream2.statsradio.com:8150/stream?n=31be28ab30d124dfe451
+#EXTINF:-1,CKXY 91.5 "Cochrane Now" Cochrane - AB - 63 - Canada - country
 https://stream.revma.ihrhls.com/zc6545
-#EXTINF:-1,Club Music Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/club-music-radio-585691-logo.jpg",Club Music Radio
 http://cmr-hosting.com:8010/;
 #EXTINF:-1,Club Music Radio - 70's 80's 90's
 https://cmr-hosting.com:7003/;stream/1
 #EXTINF:-1,Club Music Radio - 70s, 80s, 90s
 http://cmr-hosting.com:8030/;stream.nsv
-#EXTINF:-1,Club Music Radio - 70s, 80s, 90s
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40947/logo_RDHWIcpawH.png",Club Music Radio - 70s, 80s, 90s
 http://cmr-hosting.com:8030/stream
 #EXTINF:-1,Club Music Radio - CRO HITS
 http://cmr-hosting.com:8060/;stream.nsv
-#EXTINF:-1,Club Music Radio - CRO HITS
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40924/logo_dD9rFHXzjQ.png",Club Music Radio - CRO HITS
 http://cmr-hosting.com:8060/stream
 #EXTINF:-1,Club Music Radio - Dance
 http://cmr-hosting.com:8020/;stream.nsv
-#EXTINF:-1,Club Music Radio - Dance
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40937/logo_Qr42yjFzR2.png",Club Music Radio - Dance
 http://cmr-hosting.com:8020/stream
 #EXTINF:-1,Club Music Radio - ExYU POP-ROCK
 http://cmr-hosting.com:8080/stream
 #EXTINF:-1,Club Music Radio - ExYU-POP-ROCK
 https://cmr-hosting.com/8080/stream
-#EXTINF:-1,Club Music Radio - Folk
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/24222.v3.png",Club Music Radio - Folk
 http://cmr-hosting.com:8010/
-#EXTINF:-1,Club Music Radio - Folk
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-club-music-radio-folk-logo.jpg",Club Music Radio - Folk
 http://cmr-hosting.com:8010/;stream.nsv
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40892/logo_KPgLow4qOE.png",Club Music Radio - Folk
+http://cmr-hosting.com:8010/stream
 #EXTINF:-1,Club Music Radio - Folk
 http://cmr-hosting.com:8010/stream.nsv
-#EXTINF:-1,Club Music Radio - Folk
-http://cmr-hosting.com:8010/stream/
 #EXTINF:-1,Club Music Radio - FOLK
 https://cmr-hosting.com:7001/;stream/1
 #EXTINF:-1,Club Music Radio - ITALO DISCO
 http://cmr-hosting.com:8050/stream
-#EXTINF:-1,Club Music Radio - ITALO DISCO
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40941/logo_rCWlKKxRHL.png",Club Music Radio - ITALO DISCO
 https://cmr-hosting.com/8050/stream
 #EXTINF:-1,Club Music Radio - LOVE SONGS
 http://cmr-hosting.com:8040/;stream.nsv
@@ -407,7 +409,7 @@ http://cmr-hosting.com:8060/
 http://cmr-hosting.com:8020/
 #EXTINF:-1,Club Music Radio Italo Disco
 http://cmr-hosting.com:8050/
-#EXTINF:-1,Club Music Radio Love Song
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/club-music-radio-love-song-603454-logo.jpg",Club Music Radio Love Song
 http://cmr-hosting.com:8040/;
 #EXTINF:-1,Club Music Radio Love Song
 http://cmr-hosting.com:8040/stream
@@ -453,7 +455,7 @@ https://s2-webradio.rockantenne.de/deutschrock/stream/aacp
 https://pub0201.101.ru/stream/pro/aac/64/79
 #EXTINF:-1,Deise Christmas Radio - 128 - Ireland -
 https://stream.revma.ihrhls.com/zc4846/hls.m3u8
-#EXTINF:-1,delta radio - Top100 Deutschrap - 0 -  -
+#EXTINF:-1,delta radio - Top100 Deutschrap - 0 - -
 http://deltaradio.streamabc.net/regc-deltadeutschrap-aacplus-64-2616792?sABC=6nqs0015%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792999445
 #EXTINF:-1,Department Store Christmas - 256 - The United States Of America - christmas music
 http://streams.harmonyfm.de/hrmchannels/mp3/hqstars03.m3u
@@ -463,9 +465,9 @@ https://ondemand-mp3.dradio.de/file/dradio/nachrichten/nachrichten.mp3
 http://stream.laut.fm/deutschrap.m3u
 #EXTINF:-1,Deutschrap - 128 - Germany - deutscher hip-hop - deutschrap - german rap - hip-hop - hiphop - rap
 http://deutschrap.stream.laut.fm/deutschrap?t302=2026-10-26_08-24-07&uuid=2a315e22-df24-011e-120d-1343d6e37158
-#EXTINF:-1,DEUTSCHRAP CHARTS   by rautemusik (rm.fm) - 192 - Germany - charts - deutsch - deutschrap - german - hip-hop - hiphop - hits - rap - rap hiphop rnb - rnb - top charts - ä
+#EXTINF:-1,DEUTSCHRAP CHARTS by rautemusik (rm.fm) - 192 - Germany - charts - deutsch - deutschrap - german - hip-hop - hiphop - hits - rap - rap hiphop rnb - rnb - top charts - ä
 https://rautemusik.stream48.radiohost.de/rm-deutschrap-charts_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTk5NzE1JmQ9MmFhMzA1MDEyNGUxMTIzYjA0ZTI
-#EXTINF:-1,deutschrap Detmold  - 128 - Afghanistan - classical
+#EXTINF:-1,deutschrap Detmold - 128 - Afghanistan - classical
 http://deutschrapradio.stream.laut.fm/deutschrapradio?t302=2026-10-26_08-24-07&uuid=8c1555c0-b528-b301-844d-26398766ef7b
 #EXTINF:-1,Deutschrap-Deluxe von laut.fm - 128 - Germany - deutschrap - hiphop - rap
 http://deutschrap-deluxe.stream.laut.fm/deutschrap-deluxe?t302=2026-10-26_08-24-07&uuid=c08081f5-8cee-1042-6a30-c166821cda23
@@ -477,8 +479,6 @@ https://dieneue1077.stream14.radiohost.de/dieneue1077-pure_mp3-192?ar-distributo
 https://aphrodite.freespirits.gr:8010/radio.mp3
 #EXTINF:-1,Digital Impulse - Dance from 80s
 http://e15277.cloudrad.io:8166/stream
-#EXTINF:-1,Digital Impulse - Electro Swing & Funk
-http://live.enterzagreb.hr:8025/
 #EXTINF:-1,Digital Impulse - Jazz Channel
 https://orion.shoutca.st/tunein/asxjyzz.pls
 #EXTINF:-1,Digital Impulse - Movie Themes
@@ -515,10 +515,12 @@ https://a9.asurahosting.com:8980/radio.mp3
 https://edge07.streamonkey.net/energy-deutschrap?aggregator=shorty
 #EXTINF:-1,Energy NRJ Deutschrap - 0 - Germany -
 https://edge62.streamonkey.net/energy-deutschrap?aggregator=shorty
+#EXTINF:-1,Enjiri Radio - 0 - Uganda - christian - gospel - talk
+http://live.enterzagreb.hr:8023/
 #EXTINF:-1,Enter Club
 http://c5.hostingcentar.com:8341/
-#EXTINF:-1,Enter Zagreb
-http://live.enterzagreb.hr:8023/
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/TFFC75.png",Enter Zagreb
+http://live.enterzagreb.hr:8025/
 #EXTINF:-1,ENTER Zagreb
 http://live.enterzagreb.hr:8023/?n=8950f37d9ab1e2b3366c
 #EXTINF:-1,Enter Zagreb 97.0 FM - Croatia - Zagreb
@@ -531,7 +533,7 @@ https://tls-chrome.live24.gr/1510?http://stream2.proradio.gr:8004/erotokritos
 https://stream.revma.ihrhls.com/zc1697
 #EXTINF:-1,ERT Voice Of Greece
 https://radiostreaming.ert.gr/ert-voiceofgreece
-#EXTINF:-1,Euforija Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40860/logo_qz3EZ7q4Wn.png",Euforija Radio
 https://ec6.yesstreaming.net:1280/stream
 #EXTINF:-1,European Hit Radio - Russkie Hiti - 96 - Latvia - ehr - pop
 http://stream.europeanhitradio.com:8000/khr.aac
@@ -551,9 +553,7 @@ http://streams.extrafm.hr:8110/stream?2701
 http://c5.hostingcentar.com:8442/stream
 #EXTINF:-1,Extra FM
 http://streams.extrafm.hr:8110/?n=04e2c97d5d99e189874c
-#EXTINF:-1,Extra FM - Croatia - Zagreb
-https://audio.social3.hr/listen/extra_aac/stream
-#EXTINF:-1,Extra FM DAB+
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/127770.v1.png",Extra FM DAB+
 http://c5.hostingcentar.com:8442/
 #EXTINF:-1,Extra FM DAB+
 http://c5.hostingcentar.com:8442/;
@@ -563,11 +563,11 @@ http://c5.hostingcentar.com:8426/
 http://c5.hostingcentar.com:8432/
 #EXTINF:-1,Extra FM Throwback
 http://c5.hostingcentar.com:8432/;
-#EXTINF:-1,Extra FM, Zagreb
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/70680.v19.png",Extra FM, Zagreb
 http://streams.extrafm.hr:8110/
 #EXTINF:-1,Familie-Bass-Radio Listen live
 https://familie-bass-radio.stream.laut.fm/familie-bass-radio?t302=2026-10-26_17-16-13&uuid=1cfbeaa9-ef4d-aec4-6d9f-a38c0fb511b6
-#EXTINF:-1,FLUX FM Ohrspiel - 0 -  -
+#EXTINF:-1,FLUX FM Ohrspiel - 0 - -
 http://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-320-3394445?sABC=6nqs001p%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792999452
 #EXTINF:-1,FluxFM - Ohrspiel - 0 - Germany -
 http://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-128-5859035?sABC=6nqs001p%230%237s10809q5sn54n90118no049r2q0ss7q%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1792999452
@@ -575,7 +575,7 @@ http://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-128-5859035?sABC=6nqs001p%230%2
 http://stream.revma.ihrhls.com/zc6732/hls.m3u8
 #EXTINF:-1,FolkyTon
 https://29347.live.streamtheworld.com/PROGRAM3_SC
-#EXTINF:-1,FolkyTon
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47238.v3.png",FolkyTon
 https://ec2s.crolive.com.hr:6035/stream
 #EXTINF:-1,Fortschritt - 128 - Germany -
 https://fortschritt.stream.laut.fm/fortschritt
@@ -603,16 +603,16 @@ https://stream.revma.ihrhls.com/zc5322/hls.m3u8
 http://25503.live.streamtheworld.com/PROGRAM1.mp3
 #EXTINF:-1,Glas Hrvatske
 https://stream1.dns69it.com:443/
-#EXTINF:-1,GodsDjs - 192 -  - christian - christian dance music - christmas music - electronic dance music
+#EXTINF:-1,GodsDjs - 192 - - christian - christian dance music - christmas music - electronic dance music
 http://live.goldfm.hr:8068/listen.pls
 #EXTINF:-1,Gold - Velika Gorica
 http://live.goldfm.hr:8068/listen.pls?n=79e8bfb75b5cf20620a6
 #EXTINF:-1,Gold - Velika Gorica
 http://live.goldfm.hr:8068/stream
-#EXTINF:-1,Gold FM
-http://live.goldfm.hr:8068/
-#EXTINF:-1,Gold FM
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/A5C67H.png",Gold FM
 http://live.goldfm.hr:8070/
+#EXTINF:-1,Gold FM - 94.9 FM
+http://live.goldfm.hr:8068/
 #EXTINF:-1,Gold FM - 94.9 MHz FM, Velika Gorica, Croatia
 http://live.goldfm.hr:8068/stream.nsv
 #EXTINF:-1,Gold FM 94.9
@@ -625,8 +625,6 @@ http://live.goldfm.hr:8070/;
 https://uksoutha.streaming.broadcast.radio/ghr?1699804401378=
 #EXTINF:-1,Gradski Radio 97 Virovitica
 http://85.17.172.242:8040/live.mp3
-#EXTINF:-1,Gradski Radio Belisce 101.3
-https://mcp1.mydataknox.com:8006/stream
 #EXTINF:-1,Grga Radio
 http://cmr-hosting.com:8430/
 #EXTINF:-1,Hacker por Cristo Network - 96 - Guatemala - christian-gospel - education - educational - educativa - evangelical christian - gospel - gospel evangélica - gospel music - guatemala - guatemala city - mensajes cristianos - musica cristiana - radio cristiana - radio educación - radio evangelica
@@ -647,8 +645,6 @@ http://c5.hostingcentar.com:9543/stream?4923?n=03ac2ed7ebe8bf62c83e
 https://audio.social3.hr/listen/happy_aac/stream
 #EXTINF:-1,Happy FM - Live
 http://c5.hostingcentar.com:9543/?n=22384583216392319dca
-#EXTINF:-1,Happy FM – Velika Gorica – Zagrebačka – Croatia
-http://c5.hostingcentar.com:9543/
 #EXTINF:-1,Happy FM Croatia
 http://c5.hostingcentar.com:9543/stream?1820
 #EXTINF:-1,Happy FM Croatia
@@ -675,6 +671,8 @@ http://c5.hostingcentar.com:8390/stream?4606?n=2f670e09ef889bf9f25e
 http://c5.hostingcentar.com:8378/stream?3238
 #EXTINF:-1,Happy FM Tambura
 http://c5.hostingcentar.com:8378/stream?3238?n=6de2ca87fb0d8308c467
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/24525.v28.png",Happy FM, Velika Gorica
+http://c5.hostingcentar.com:9543/
 #EXTINF:-1,Happy Klape
 http://c5.hostingcentar.com:8384/
 #EXTINF:-1,Happy Legenda
@@ -697,17 +695,17 @@ http://herrlichkeit-fuer-christus.stream.laut.fm/herrlichkeit-fuer-christus?t302
 https://tntradio.hostingradio.ru:8027/hhr128.mp3
 #EXTINF:-1,His Rádio Z - 96 - The United States Of America - christian - gospel - religion - religious
 https://stream.revma.ihrhls.com/zc6395
-#EXTINF:-1,HIT RADIO
-http://25683.live.streamtheworld.com:3690/PULAAAC_SC
-#EXTINF:-1,HIT Radio
-http://s8.iqstreaming.com:8012/stream?type=http&nocache=4376
 #EXTINF:-1,Hit Radio
 http://s8.iqstreaming.com:8012/stream.mp3?n=640b3bfdced0fd48de72
 #EXTINF:-1,Hit Radio
 http://s8.iqstreaming.com:8012/stream/1/
+#EXTINF:-1,HIT Radio
+http://s8.iqstreaming.com:8012/stream?type=http&nocache=4376
+#EXTINF:-1,HIT RADIO
+http://25683.live.streamtheworld.com:3690/PULAAAC_SC
 #EXTINF:-1,Hit Radio N1 - Weihnachtsradio - 128 - Germany - christmas - nürnberg
 https://edge21.radio.hitradio-rtl.de/hrrtl-leipzig
-#EXTINF:-1,HIT Radio, Sinj
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47301.v4.png",HIT Radio, Sinj
 http://s8.iqstreaming.com:8012/stream.mp3
 #EXTINF:-1,Hit Rado Sinj
 http://s8.iqstreaming.com:8012/listen.pls?sid=1
@@ -741,7 +739,7 @@ https://25643.live.streamtheworld.com/VOICEOFCROATIAAAC_SC
 https://27913.live.streamtheworld.com/VOICEOFCROATIAAAC_SC?pname=TDSdk
 #EXTINF:-1,HR Klasik
 http://25503.live.streamtheworld.com/HR_CLASSICSAAC_SC?n=96d5d8022679ead06717
-#EXTINF:-1,HR Knin
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/WBJ5R3.png",HR Knin
 https://25683.live.streamtheworld.com/KNINAAC.aac?dist=streamitter
 #EXTINF:-1,HR Knin - Croatia - Knin
 https://23623.live.streamtheworld.com:443/KNINAAC.aac
@@ -881,7 +879,7 @@ https://f111.rndfnk.com/ard/hr/hr3/osthessen/mp3/128/stream.mp3?cid=01GQPPASA9SS
 https://hlshr3.akamaized.net/hls/live/2016536/hr3rheinmain/master.m3u8
 #EXTINF:-1,hr3 Südhessen - 128 - Germany - pop
 https://d141.rndfnk.com/ard/hr/hr3/suedhessen/mp3/128/stream.mp3?cid=01GQPPE7YFVJ3ACJ76G6WJQG73&sid=3LDrQYqAJhIjzcPJpghLtArIT6l&token=MzWyDSfzNHztJYUFv69hjVLbsUx8CUF6peD6Qq7oFjw&tvf=HXOZPSgX4hhkMTQxLnJuZGZuay5jb20
-#EXTINF:-1,hr4  - 128 - Germany -
+#EXTINF:-1,hr4 - 128 - Germany -
 https://f121.rndfnk.com/ard/hr/hr4/live/mp3/128/stream.mp3?cid=01FBPYFP189GDB4TY2ZT6BWBBB&sid=3LDrQaGoh9wnRnw3uNwV4Q5K29v&token=vOPJ8kWlMFkFhHbEEZG2-IgDtfiAwPZ6xTtuait8_9I&tvf=G1sKPigX4hhmMTIxLnJuZGZuay5jb20
 #EXTINF:-1,hr4 - 192 - Germany -
 https://hlshr4.akamaized.net/hls/live/2016537/hr4rheinmain/master.m3u8
@@ -893,25 +891,23 @@ https://d121.rndfnk.com/ard/hr/hr4/nord/mp3/128/stream.mp3?cid=01FBPYPGM7X8581S6
 https://d141.rndfnk.com/ard/hr/hr4/osthessen/mp3/128/stream.mp3?cid=01GQPPGADKFBSA6QQDQ091AQC5&sid=3LDrQUCcoXgytp0H3clOWjm9Nl3&token=Wod-JZ60_1BdcbGUJDjYXNeQHGAYwp3C6Wv0DQsP0CU&tvf=t-eESigX4hhkMTQxLnJuZGZuay5jb20
 #EXTINF:-1,hr4 Südhessen - 128 - Germany - oldies - schlager - volksmusik
 https://f111.rndfnk.com/ard/hr/hr4/suedhessen/mp3/128/stream.mp3?cid=01GQPPK1JXF65CN0RE5GV24896&sid=3LDrQW579JSIvXNl3ivH8VNCYhU&token=hlXS-L_F4oBhA4WZaGHsd0DHN1oHwO1egGLHHhImpWY&tvf=vQV2TigX4hhmMTExLnJuZGZuay5jb20
-#EXTINF:-1,HRT -  Radio Knin
-https://29053.live.streamtheworld.com/KNIN.mp3
-#EXTINF:-1,HRT - Drugi program
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/KUB0JG.png",HRT - Drugi program
 https://25553.live.streamtheworld.com/PROGRAM2AAC.aac
-#EXTINF:-1,HRT - Dubrovnik
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/ZP1F08.png",HRT - Dubrovnik
 https://27913.live.streamtheworld.com/DUBROVNIKAAC.aac
 #EXTINF:-1,HRT - Glas Hrvatske
 http://25603.live.streamtheworld.com/VOICEOFCROATIAAAC_SC
-#EXTINF:-1,HRT - HR1
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47245.v18.png",HRT - HR1
 https://23623.live.streamtheworld.com/PROGRAM1.mp3
-#EXTINF:-1,HRT - HR1
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47245.v18.png",HRT - HR1
 https://25643.live.streamtheworld.com/PROGRAM1.mp3
 #EXTINF:-1,HRT - HR1 - Croatia - Zagreb
 https://22183.live.streamtheworld.com:443/PROGRAM1AAC.aac
 #EXTINF:-1,HRT - HR1 radio
 https://25643.live.streamtheworld.com/PROGRAM1.mp3?dist=onlineradiobox
-#EXTINF:-1,HRT - HR2
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47240.v13.png",HRT - HR2
 https://23613.live.streamtheworld.com/PROGRAM2.mp3
-#EXTINF:-1,HRT - HR2
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47240.v13.png",HRT - HR2
 https://29341.live.streamtheworld.com/PROGRAM2.mp3
 #EXTINF:-1,HRT - HR2 - Croatia - Zagreb
 https://22183.live.streamtheworld.com:443/PROGRAM2AAC.aac
@@ -921,25 +917,27 @@ https://29103.live.streamtheworld.com/PROGRAM2.mp3?dist=onlineradiobox
 https://27913.live.streamtheworld.com/PROGRAM2.mp3?dist=onlineradiobox
 #EXTINF:-1,HRT - HR3
 https://23543.live.streamtheworld.com:443/PROGRAM3.mp3
-#EXTINF:-1,HRT - HR3
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47241.v9.png",HRT - HR3
 https://23623.live.streamtheworld.com/PROGRAM3.mp3
-#EXTINF:-1,HRT - HR3
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47241.v9.png",HRT - HR3
 https://29083.live.streamtheworld.com/PROGRAM3.mp3
 #EXTINF:-1,HRT - HR3 - Croatia - Zagreb
 https://22663.live.streamtheworld.com:443/PROGRAM3_ADP.aac
 #EXTINF:-1,HRT - HR3 radio
 https://23613.live.streamtheworld.com/PROGRAM3.mp3?dist=onlineradiobox
-#EXTINF:-1,HRT - Osijek
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/SO4JF.png",HRT - Osijek
 https://23613.live.streamtheworld.com/OSIJEK_SC
-#EXTINF:-1,HRT - Prvi program
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/72EPA8.png",HRT - Prvi program
 https://29344.live.streamtheworld.com/PROGRAM1_SC
-#EXTINF:-1,HRT - Pula
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/7XSQQ6.png",HRT - Pula
 https://25443.live.streamtheworld.com/PULA_SC
-#EXTINF:-1,HRT - Radio Knin
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-hrt-radio-knin-logo.jpg",HRT - Radio Knin
 https://25633.live.streamtheworld.com/KNIN.mp3?dist=onlineradiobox
 #EXTINF:-1,HRT - Radio Knin
+https://29053.live.streamtheworld.com/KNIN.mp3
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-hrt-radio-knin-logo.jpg",HRT - Radio Knin
 https://29345.live.streamtheworld.com/KNIN.mp3?dist=onlineradiobox
-#EXTINF:-1,HRT - Radio Osijek
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-hrt-radio-osijek-logo.jpg",HRT - Radio Osijek
 https://29347.live.streamtheworld.com/OSIJEK.mp3?dist=onlineradiobox
 #EXTINF:-1,HRT - Radio Osijek - Croatia - Osijek
 https://27863.live.streamtheworld.com:443/OSIJEKAAC.aac
@@ -947,11 +945,11 @@ https://27863.live.streamtheworld.com:443/OSIJEKAAC.aac
 https://23543.live.streamtheworld.com/OSIJEK.mp3
 #EXTINF:-1,HRT - Radio Pula
 https://25553.live.streamtheworld.com/PULA.mp3
-#EXTINF:-1,HRT - Radio Rijeka
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40825/logo_t64FmL0TXk.png",HRT - Radio Rijeka
 https://29334.live.streamtheworld.com/RIJEKAAAC.aac
-#EXTINF:-1,HRT - Radio Sljeme
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47244.v14.png",HRT - Radio Sljeme
 https://25603.live.streamtheworld.com/SLJEME.mp3
-#EXTINF:-1,HRT - Radio Sljeme
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47244.v14.png",HRT - Radio Sljeme
 https://25633.live.streamtheworld.com/SLJEME.mp3
 #EXTINF:-1,HRT - Radio Sljeme
 https://29345.live.streamtheworld.com/SLJEME.mp3?dist=onlineradiobox
@@ -959,23 +957,23 @@ https://29345.live.streamtheworld.com/SLJEME.mp3?dist=onlineradiobox
 https://27753.live.streamtheworld.com:443/SLJEMEAAC.aac
 #EXTINF:-1,HRT - Radio Split
 http://29103.live.streamtheworld.com/SPLIT.mp3
-#EXTINF:-1,HRT - Radio Split
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40906/logo_QW1YyBfQNK.png",HRT - Radio Split
 https://29345.live.streamtheworld.com/SPLIT_ADP.aac
 #EXTINF:-1,HRT - Radio Zadar
 http://25533.live.streamtheworld.com/ZADAR.mp3
-#EXTINF:-1,HRT - Radio Zadar
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hrt-radio-zadar-568747-logo.jpg",HRT - Radio Zadar
 https://27913.live.streamtheworld.com/ZADAR.mp3?dist=onlineradiobox
-#EXTINF:-1,HRT - Radio Zadar
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hrt-radio-zadar-568747-logo.jpg",HRT - Radio Zadar
 https://29335.live.streamtheworld.com/ZADAR.mp3?dist=onlineradiobox
-#EXTINF:-1,HRT - Rijeka
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/VH4U99.png",HRT - Rijeka
 https://23623.live.streamtheworld.com/RIJEKA_SC
-#EXTINF:-1,HRT - Sljeme
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/OQBHZK.png",HRT - Sljeme
 https://25693.live.streamtheworld.com/SLJEME_SC
-#EXTINF:-1,HRT - Split
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/L2I32.png",HRT - Split
 https://25633.live.streamtheworld.com/SPLIT_SC
-#EXTINF:-1,HRT - Treći program
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/9QDI9T.png",HRT - Treći program
 https://29347.live.streamtheworld.com/PROGRAM3AAC.aac
-#EXTINF:-1,HRT - Zadar
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/WRI5BX.png",HRT - Zadar
 https://27943.live.streamtheworld.com/ZADAR_SC
 #EXTINF:-1,HRT – Radio Knin
 http://29339.live.streamtheworld.com/KNIN.mp3
@@ -1127,12 +1125,10 @@ http://live.radio-cakovec.hr:7020/stream?n=b070aba79c96ff05dec7
 https://23543.live.streamtheworld.com/PROGRAM2AAC_SC
 #EXTINF:-1,Hrvatski Radio Drugi Program
 https://25643.live.streamtheworld.com/PROGRAM2AAC_SC
-#EXTINF:-1,Hrvatski Radio Frankfurt
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-hrvatski-radio-frankfurt-logo.jpg",Hrvatski Radio Frankfurt
 https://a9.asurahosting.com:7110/radio.mp3
 #EXTINF:-1,Hrvatski Radio HR 1
 https://radio.hrt.hr/stream/6
-#EXTINF:-1,Hrvatski Radio Karlovac
-http://s8.iqstreaming.com:8002/
 #EXTINF:-1,Hrvatski radio Karlovac
 http://s8.iqstreaming.com:8002/;
 #EXTINF:-1,Hrvatski radio Karlovac
@@ -1141,34 +1137,32 @@ http://s8.iqstreaming.com:8002/?n=b96cd9092b21834defb6
 https://22593.live.streamtheworld.com/HR_CLASSICSAAC.aac
 #EXTINF:-1,Hrvatski radio Klasik
 https://25503.live.streamtheworld.com:443/HR_CLASSICSAAC.aac
-#EXTINF:-1,Hrvatski radio Klasik
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-hrvatski-radio-klasik-logo.jpg",Hrvatski radio Klasik
 https://29053.live.streamtheworld.com/HR_CLASSICSAAC.aac?dist=onlineradiobox
-#EXTINF:-1,Hrvatski radio Klasik
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-hrvatski-radio-klasik-logo.jpg",Hrvatski radio Klasik
 https://29345.live.streamtheworld.com/HR_CLASSICSAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Hrvatski Radio Krugoval - Kassel
 http://krugoval.stream.laut.fm/krugoval
 #EXTINF:-1,Hrvatski Radio New York
 https://hrvatskiradiony.com/radio/8000/radio.mp3
-#EXTINF:-1,Hrvatski Radio Otocac 107.6 FM
-http://s8.iqstreaming.com:8024/stream
 #EXTINF:-1,Hrvatski radio Pop
 https://29083.live.streamtheworld.com/HR_POPAAC.aac
 #EXTINF:-1,Hrvatski Radio Prvi Program
 https://25643.live.streamtheworld.com/PROGRAM1AAC_SC
-#EXTINF:-1,Hrvatski Radio Valpovština
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/67198.v7.png",Hrvatski radio Valpovština
 http://s8.iqstreaming.com:8068/
-#EXTINF:-1,Hrvatski radio Valpovština
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-hrvatski-radio-valpovstina-logo.jpg",Hrvatski radio Valpovština
 http://s8.iqstreaming.com:8068/;
 #EXTINF:-1,Hrvatski radio Valpovština
 http://s8.iqstreaming.com:8068/stream
 #EXTINF:-1,HRVATSKI RADIO VALPOVŠTINA
 https://audio.alter-media.hr:7019/stream
-#EXTINF:-1,Hrvatski Radio Vukovar
-http://live.hrv.hr:8000/
-#EXTINF:-1,Hrvatski radio Vukovar
-http://live.hrv.hr:8000/hrv
 #EXTINF:-1,Hrvatski radio Vukovar
 http://live.hrv.hr:8000/hrv?n=2eaf95f500f6950222e1
+#EXTINF:-1,Hrvatski Radio Vukovar
+http://live.hrv.hr:8000/
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47445.v3.png",Hrvatski Radio Vukovar
+http://live.hrv.hr:8000/hrv
 #EXTINF:-1,https://clubmusic-1.com/
 http://cmr-hosting.com:8050/stream?type=http\u0026nocache=5796
 #EXTINF:-1,https://clubmusic-1.com/
@@ -1223,9 +1217,9 @@ https://stream.revma.ihrhls.com/zc2815
 https://stream.revma.ihrhls.com/zc1209
 #EXTINF:-1,KFM Contemporary - 128 - Canada - christian
 https://ample.revma.ihrhls.com/zc8528
-#EXTINF:-1,KFNX 1100 News-Talk Radio - Cave Creek -  AZ - 0 - The United States Of America - christian - news - phoenix
+#EXTINF:-1,KFNX 1100 News-Talk Radio - Cave Creek - AZ - 0 - The United States Of America - christian - news - phoenix
 http://stream.revma.ihrhls.com/zc37
-#EXTINF:-1,KHNC 1360 AM - 128 -  - christian - conservative - conspiracy - religious - talk
+#EXTINF:-1,KHNC 1360 AM - 128 - - christian - conservative - conspiracy - religious - talk
 https://stream.revma.ihrhls.com/zc4748/hls.m3u8
 #EXTINF:-1,KinderOhrenKino Radio - 128 - Germany - hörspiel
 http://kinderohrenkino.stream.laut.fm/kinderohrenkino?t302=2026-10-26_08-24-31&uuid=170956c8-b668-fd67-f0d0-1435e0606e45
@@ -1236,14 +1230,12 @@ http://stream.revma.ihrhls.com/zc285
 #EXTINF:-1,Kiss FM BiH
 http://stream.kissfm.ba:8010/live
 #EXTINF:-1,Klassik Radio - Christmas - 0 - Germany - christmas music - classical
-https://klassikr.streamabc.net/klassikr-christmas-aac-128-2059642?sABC=67588s30%230%23orq240r0103qo0337onr6o922140oq34%23&zrgnvq=s625qppp-7p99-475q-nq51-or7sn3889q24&ezfvq=fryrpg-jro&aw 0 1st.playerid=%26metaid%3Df625dccc-7c99-475d-ad51-be7fa3889d24%26rmsid%3Dselect-web&amsparams=playerid:%26metaid%3Df625dccc-7c99-475d-ad51-be7fa3889d24%26rmsid%3Dselect-web;skey:1733857072
+https://klassikr.streamabc.net/klassikr-christmas-aac-128-2059642?sABC=67588s30%230%23orq240r0103qo0337onr6o922140oq34%23&zrgnvq=s625qppp-7p99-475q-nq51-or7sn3889q24&ezfvq=fryrpg-jro&aw%200%201st.playerid=%26metaid%3Df625dccc-7c99-475d-ad51-be7fa3889d24%26rmsid%3Dselect-web&amsparams=playerid:%26metaid%3Df625dccc-7c99-475d-ad51-be7fa3889d24%26rmsid%3Dselect-web;skey:1733857072
 #EXTINF:-1,Klassik Radio Christmas - 0 - Germany -
 http://klassikr.streamabc.net/klassikr-christmas-mp3-192-5180661?sABC=6nqs002s%230%237s10809q5sn54n90118no049r2q0ss7q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792999471
 #EXTINF:-1,KLFM
 http://klfm.streamradio.com.hr:8500/
-#EXTINF:-1,KLFM - Croatia - Split
-https://klfmorgborg.radioca.st/;
-#EXTINF:-1,KLFM radio
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/24088.v5.png",KLFM
 https://klfmorgborg.radioca.st/
 #EXTINF:-1,KLFM.org
 http://klfm.streamradio.com.hr:8300/
@@ -1255,13 +1247,13 @@ https://klfmorgborg.radioca.st/stream?type=http\u0026nocache=1089
 https://klfmorgborg.radioca.st/stream?type=http&nocache=1089?n=a1aed16e3c524b7ae416
 #EXTINF:-1,Kloster Maria Linden - 0 - Germany - christian - katholic - katholik - religion
 https://stream.revma.ihrhls.com/zc3463
-#EXTINF:-1,KLTG-FM "The Beach 96.5" Corpus Christi -  TX - 64 - The United States Of America - adult top 40 - pop music - top 40
+#EXTINF:-1,KLTG-FM "The Beach 96.5" Corpus Christi - TX - 64 - The United States Of America - adult top 40 - pop music - top 40
 http://stream.revma.ihrhls.com/zc4315
-#EXTINF:-1,KNWC "Life 96.5" Sioux Falls -  SD - 96 - The United States Of America - contemporary christian - sioux falls
+#EXTINF:-1,KNWC "Life 96.5" Sioux Falls - SD - 96 - The United States Of America - contemporary christian - sioux falls
 http://stream.revma.ihrhls.com/zc389/hls.m3u8
 #EXTINF:-1,KOLU Christian Family Radio - 96 - The United States Of America - chtistian
-https://stream.revma.ihrhls.com/zc1217/hls.m3u8?streamid=1217&zip=&aw 0 1st.playerid=iHeartRadioWebPlayer&aw 0 1st.skey=9393373802&clientType=web&companionAds=false&deviceName=web-mobile&dist=iheart&host=webapp.US&listenerId=a8e941c281de9ef4f1d4b557dcd9e13f&playedFrom=157&pname=live profile&profileId=9393373802&stationid=1217&terminalId=159&territory=US
-#EXTINF:-1,KRASSE WEIHNACHTEN   by rautemusik (rm.fm) - 192 - Germany - baladas - christmas - christmas music - classic hits - hits - klassik weihnachten christmas - pop - weihnachten
+https://stream.revma.ihrhls.com/zc1217/hls.m3u8?streamid=1217&zip=&aw%200%201st.playerid=iHeartRadioWebPlayer&aw%200%201st.skey=9393373802&clientType=web&companionAds=false&deviceName=web-mobile&dist=iheart&host=webapp.US&listenerId=a8e941c281de9ef4f1d4b557dcd9e13f&playedFrom=157&pname=live%20profile&profileId=9393373802&stationid=1217&terminalId=159&territory=US
+#EXTINF:-1,KRASSE WEIHNACHTEN by rautemusik (rm.fm) - 192 - Germany - baladas - christmas - christmas music - classic hits - hits - klassik weihnachten christmas - pop - weihnachten
 https://rautemusik.stream48.radiohost.de/shredded_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzkyOTk5NzE2JmQ9NGQ0NDBlNDJkZGRlOGI3ZGEzZTc
 #EXTINF:-1,Kronehit Season Event (SpringBreak / Summer / Halloween / Christmas) - 128 - Austria - other
 https://stream.revma.ihrhls.com/zc181
@@ -1277,11 +1269,11 @@ https://stream.houstonpublicmedia.org/news-mp3
 http://www.kupreskiradio.com/kupreski.m3u?n=a4d7d6f07dafd883cb80
 #EXTINF:-1,KVNE 89.5 - 128 - The United States Of America - christian
 http://stream.revma.ihrhls.com/zc361
-#EXTINF:-1,KXEI "Your Network of Praise" 95.1 FM Havre -  MT - 32 - The United States Of America - christian contemporary - havre - ynop
+#EXTINF:-1,KXEI "Your Network of Praise" 95.1 FM Havre - MT - 32 - The United States Of America - christian contemporary - havre - ynop
 http://stream.revma.ihrhls.com/zc3018
-#EXTINF:-1,KZFM-FM 95.5 "Hot Z95" Corpus Christi -  TX - 64 - The United States Of America - hip-hop - hiphop - latin music - rap - top 40
+#EXTINF:-1,KZFM-FM 95.5 "Hot Z95" Corpus Christi - TX - 64 - The United States Of America - hip-hop - hiphop - latin music - rap - top 40
 https://stream.revma.ihrhls.com/zc3379
-#EXTINF:-1,La Ke Buena Cuernavaca 105.3 - 128 - Mexico - además de lo mejor en música del género grupero  y música del ayer y hoy 24hras - grupero
+#EXTINF:-1,La Ke Buena Cuernavaca 105.3 - 128 - Mexico - además de lo mejor en música del género grupero y música del ayer y hoy 24hras - grupero
 https://stream.revma.ihrhls.com/zc2345
 #EXTINF:-1,Laganini Brod
 http://radiolabin.streamradio.com.hr:9500/96.aac
@@ -1299,7 +1291,7 @@ https://deutschrock-station.stream.laut.fm/deutschrock-station?t302=2026-10-26_0
 http://ais-sa1.streamon.fm/7013_64k.aac
 #EXTINF:-1,LiSTNR - Santa Radio - 0 - Australia - christmas music - oldies - pop
 http://listen.littleraleighradio.org:8000/lrr.aacp
-#EXTINF:-1,Live Radio
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/131709.v2.png",Live Radio
 http://65.108.124.70:9294/stream
 #EXTINF:-1,Loughrea Community Radio - 128 - Ireland -
 http://stream1.hippynet.co.uk/stream/loughrea
@@ -1319,9 +1311,9 @@ https://stream.revma.ihrhls.com/zc3633
 https://stream.revma.ihrhls.com/zc1241
 #EXTINF:-1,Mistletoe Radio (Christmas) - 128 - The United States Of America - christmas music - holiday - oldies - traditional
 https://stream.revma.ihrhls.com/zc1149
-#EXTINF:-1,mojRADIO
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/106142.v2.png",mojRADIO
 http://live.mojradio.hr:8194/
-#EXTINF:-1,mojRADIO
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-mojradio-logo.jpg",mojRADIO
 http://live.mojradio.hr:8194/;
 #EXTINF:-1,mojRADIO – Zagreb – City of Zagreb – Croatia
 http://c5.hostingcentar.com:8194/
@@ -1347,8 +1339,6 @@ http://27863.live.streamtheworld.com:3690/ZADARAAC_SC
 http://c5.hostingcentar.com:8354/?n=05e77beaa4299fe250f7
 #EXTINF:-1,Narodni - Ne pitaj, samo sviraj!
 http://c5.hostingcentar.com:8348/?n=1369c12aee863fe79de5
-#EXTINF:-1,Narodni - Ne pitaj, samo sviraj!
-http://dreamsiteradiocp4.com:8080/
 #EXTINF:-1,Narodni - Totalno opušteno
 http://25443.live.streamtheworld.com:3690/KNINAAC_SC
 #EXTINF:-1,Narodni - Totalno opušteno
@@ -1367,9 +1357,9 @@ http://live.narodni.hr:8063/stream
 http://live.narodni.hr:8059/
 #EXTINF:-1,Narodni Radio Goga
 http://cmr-hosting.com:8440/stream
-#EXTINF:-1,Narodni Radio Goga
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/43399.v5.png",Narodni Radio Goga
 https://cmr-hosting.com:7013/
-#EXTINF:-1,Narodni Radio Goga
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-narodni-radio-goga-logo.jpg",Narodni Radio Goga
 https://cmr-hosting.com:7013/;
 #EXTINF:-1,Narodni Radio More
 http://live.narodni.hr:8063/
@@ -1379,33 +1369,33 @@ https://generationfm-underground.ice.infomaniak.ch/generationfm-underground-high
 http://stream.revma.ihrhls.com/zc6043
 #EXTINF:-1,Nova Throwbacks (MP3) - 96 - Australia - non-stop music - throwbacks
 https://stream.revma.ihrhls.com/zc913
-#EXTINF:-1,Novi Radio
-http://shoutcast.pondi.hr:8002/;stream.nsv
 #EXTINF:-1,novi radio
 http://stream.radio4you.cc:7154/stream.nsv
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47302.v2.png",Novi Radio
+http://s8.iqstreaming.com:8022/stream
+#EXTINF:-1,Novi Radio
+http://shoutcast.pondi.hr:8002/;stream.nsv
 #EXTINF:-1,Novi radio – 103.8 FM – Zadar – Zadarska – Croatia
 http://s8.iqstreaming.com:8022/
-#EXTINF:-1,Novi radio – Zadar
-http://s8.iqstreaming.com:8022/stream
 #EXTINF:-1,Novi Radio 89.3 FM - Croatia - Zadar
 https://s8.iqstreaming.com:2020/stream/novi_radio
-#EXTINF:-1,Novi Radio Djakovo
-https://ec2s.crolive.com.hr:2385/stream
 #EXTINF:-1,Novi radio Zadar
 http://116.202.235.114:8402/
-#EXTINF:-1,Novi Radio Zadar
-http://s8.iqstreaming.com:8022/stream?n=5f5762fb1e68c1c2f1d1
 #EXTINF:-1,Novi radio Zadar
 https://azuracast.novi-net.net/listen/radiomax/radiomax.aac
-#EXTINF:-1,Novi radio Zadar - #onlymusic
+#EXTINF:-1,Novi Radio Zadar
+http://s8.iqstreaming.com:8022/stream?n=5f5762fb1e68c1c2f1d1
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40850/logo_uC3LEByP78.png",Novi radio Zadar - #onlymusic
 https://s8.iqstreaming.com:2020/stream/novi_radio/stream
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47442.v4.png",NoviRadio
+https://ec2s.crolive.com.hr:2385/stream
 #EXTINF:-1,ntv Live Audio - 0 - Germany - live audio - n-tv - n24 - nachrichten - news - ntv - rtl - television audio - tv - welt
 https://stream.revma.ihrhls.com/zc9483/hls.m3u8
 #EXTINF:-1,Null Flops nur Hits Radio Listen live
 https://0-flops-nur-hits.stream.laut.fm/0-flops-nur-hits?t302=2026-10-26_17-16-24&uuid=498f10d2-4885-c398-6c2b-4094d29871da
 #EXTINF:-1,Obiteljski radio Ivanić
 http://s02.transmissaodigital.com:7076/?1588106543767
-#EXTINF:-1,Obiteljski Radio Ivanić
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/24094.v5.png",Obiteljski radio Ivanić
 http://s8.iqstreaming.com:8080/stream
 #EXTINF:-1,OBITELJSKI RADIO IVANIĆ
 https://klfmorgborg.radioca.st/stream?type=httpu0026nocache=1089
@@ -1419,11 +1409,11 @@ http://ohrenweide.stream.laut.fm/ohrenweide?t302=2026-10-26_08-24-45&uuid=38dd1d
 https://icecast.multhielemedia.de/radio/8000/ohrfunk
 #EXTINF:-1,Ohrka Radio - Gute Musik und Hörspiele von Ohrka.de - 128 - Germany - dance - familie - family - kids - kinderdisco - kinderlieder - kinderradio - neu - new
 https://ohrka.stream.laut.fm/ohrka?t302=2026-10-26_08-24-45&uuid=ce565808-8e28-b6ba-2edf-5892c391f594
-#EXTINF:-1,old Christmas hit channel  - 0 - Uganda - music
+#EXTINF:-1,old Christmas hit channel - 0 - Uganda - music
 http://regiocast.streamabc.net/regc-80s80sevent014441101-mp3-192-8841017?sABC=6nqs003r%231%23%20Svaq%20zber%20fgngvbaf%20va%20ncc%20:%20uggcf:%23fgernzf.80f80f.qr&id=com.atf.radiogalaxy&aw_0_1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;skey:1792999486
 #EXTINF:-1,One Christian Radio - 128 - New Zealand - christian - hymn - praise
 https://radio.wanderingsheep.net:33001/onechristianradio
-#EXTINF:-1,Onyx
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/26535.v4.png",Onyx
 https://stream.master-dizajn.com/8030/stream
 #EXTINF:-1,Orthodoxia kai Paradosi - 128 - Greece - christian - greek traditional
 http://oesterreichradio.stream.laut.fm/oesterreichradio?t302=2026-10-26_08-24-48&uuid=75bf9278-105d-e60a-eab1-1825ec8e1889
@@ -1437,18 +1427,16 @@ https://tls-chrome.live24.gr/3858?http://37.157.242.101:24467/
 https://listen.radioking.com/radio/64968/stream/102579
 #EXTINF:-1,Petrinjski radio
 http://s8.iqstreaming.com:8062/?n=4c98ddd3e192c935695c
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/119447.v1.png",Petrinjski radio
+https://s8.iqstreaming.com:2020/stream/petrinjski_radio
 #EXTINF:-1,Petrinjski Radio
 http://s8.iqstreaming.com:8062/stream/
-#EXTINF:-1,Petrinjski Radio 106.9
-https://s8.iqstreaming.com:2020/stream/petrinjski_radio
 #EXTINF:-1,Petrinjski Radio Petrinja
 http://s8.iqstreaming.com:8062/
-#EXTINF:-1,Petrinjski Radio Petrinja
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/petrinjski-radio-petrinja-171019-logo.jpg",Petrinjski Radio Petrinja
 http://s8.iqstreaming.com:8062/;
 #EXTINF:-1,PHCC Gospel Radio - 192 - The United States Of America - christian - gospel
 http://streams.harmonyfm.de/hrmchannels/mp3/hqstars02.m3u
-#EXTINF:-1,Pitomi Radio Pitomaca
-http://live.radio101.hr:9531/
 #EXTINF:-1,Polynésie la 1ère Listen live
 https://polynesie.ice.infomaniak.ch/polynesie-128.mp3
 #EXTINF:-1,Pomorski Radio - 95.8 FM
@@ -1469,19 +1457,19 @@ https://klfmorgborg.radioca.st/stream?type=http&nocache=1089
 http://publichealthradio.ice.infomaniak.ch/publichealthradio-192.mp3
 #EXTINF:-1,Prvi karlovački - Grill Mix
 http://s8.iqstreaming.com:8006/stream?type=http&nocache=1695
-#EXTINF:-1,Prvi karlovački - Grill Mix Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40980/logo_Nyl31rZqQT.png",Prvi karlovački - Grill Mix Radio
 http://s8.iqstreaming.com:8006/stream?type=http&ampnocache=1695
-#EXTINF:-1,Prvi karlovački - NOW Dance 90&#039;s
+#EXTINF:-1,Prvi karlovački - NOW Dance 90's
 http://s8.iqstreaming.com:8010/stream?type=http&nocache=15540
-#EXTINF:-1,Prvi karlovački - NOW Dance 90&#x27;s Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40976/logo_aXdzIToZMi.png",Prvi karlovački - NOW Dance 90's Radio
 http://s8.iqstreaming.com:8010/stream?type=http&ampnocache=15540
 #EXTINF:-1,Prvi karlovački - Sweet memories
 http://s8.iqstreaming.com:8008/;stream.nsv
-#EXTINF:-1,Prvi karlovački - Sweet memories Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40979/logo_LtLkfXMocd.png",Prvi karlovački - Sweet memories Radio
 http://s8.iqstreaming.com:8008/stream
 #EXTINF:-1,Prvi karlovački - WOW Hits
 http://s8.iqstreaming.com:8030/stream?type=http&nocache=790
-#EXTINF:-1,Prvi karlovački - WOW Hits Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40978/logo_IKvJj1XASE.png",Prvi karlovački - WOW Hits Radio
 http://s8.iqstreaming.com:8030/stream?type=http&ampnocache=790
 #EXTINF:-1,Prvi karlovački – Grill Mix – Karlovac – Karlovačka – Croatia
 http://s8.iqstreaming.com:8006/
@@ -1495,7 +1483,9 @@ http://s8.iqstreaming.com:8030/
 http://lyra.shoutca.st:8248/
 #EXTINF:-1,Prvi Karlovački FM - 90.1
 http://s8.iqstreaming.com:8002/stream.nsv
-#EXTINF:-1,Prvi karlovački Live Radio
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/76998.v10.png",Prvi karlovački Live
+http://s8.iqstreaming.com:8002/
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40972/logo_CFEAtZaRtG.png",Prvi karlovački Live Radio
 http://s8.iqstreaming.com:8002/stream
 #EXTINF:-1,Prvi Karlovacki Radio Karlovac
 https://azuracast.novi-net.net/radio/8020/radio1.mp3
@@ -1505,11 +1495,11 @@ http://shoutcast.pondi.hr:8000/?n=f3d51830b7e4f25de40a
 https://audio.alter-media.hr:7016/stream
 #EXTINF:-1,RadCap - Thrash Metal (48) - 48 - The Russian Federation - metal - radio caprice - thrash metal
 http://79.120.77.11:8002/thrashmetal
-#EXTINF:-1,Radio 1 - Croatia
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47416.v5.png",Radio 1, Čakovec
 https://azuracast.novi-net.net/radio/8020/radio1.aac
 #EXTINF:-1,Radio 101 - Croatia - Zagreb
 https://live.radio101.hr:9531/stream/;
-#EXTINF:-1,Radio 101 Croatia
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-101-croatia-568607-logo.jpg",Radio 101 Croatia
 http://live.radio101.hr:9531/;
 #EXTINF:-1,Radio 101 Croatia
 http://shoutcast.pondi.hr:8000/
@@ -1521,45 +1511,47 @@ https://101fm.stream.laut.fm/101fm?t302=2026-10-26_17-29-46&ref=radiode&uuid=1cc
 https://live.radio101.hr:8010/;
 #EXTINF:-1,Radio 101 Rock – Zagreb – Centar – City of Zagreb – Croatia
 http://live.radio101.hr:9531/stream.mp3
-#EXTINF:-1,Radio 101 Rock Zagreb
-https://stream3.dns69it.com:443/*.mp3
 #EXTINF:-1,Radio 101 Soft Sound
 http://live.radio101.hr:8020/stream
 #EXTINF:-1,Radio 101 Soft Sound
 https://live.radio101.hr:8020/
 #EXTINF:-1,Radio 101 Soft Sound
 https://live.radio101.hr:8020/?n=066c21bb638dc0271cfc
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/23850.v6.png",Radio 101, Zagreb
+http://live.radio101.hr:9531/
 #EXTINF:-1,Radio 105 FM
 https://azuracast.novi-net.net/radio/8050/radio105.mp3
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/23783.v9.png",Radio 105 Selnica
+https://azuracast.novi-net.net/radio/8050/radio105.aac
 #EXTINF:-1,Radio 105 Selnica (HR)
 http://de4.streamingpulse.com:7117/stream
 #EXTINF:-1,Radio 105 Selnica (HR)
 https://27743.live.streamtheworld.com/PROGRAM1AAC.aac
 #EXTINF:-1,Radio 105 Selnica HR
 https://azuracast.novi-net.net/radio/8050/radio105.aac?n=28ac89d536066be83589
-#EXTINF:-1,Radio 105-105.0 FM
-http://azuracast.novi-net.net/radio/8050/radio105.aac
 #EXTINF:-1,Radio 2
 http://s31.myradiostream.com:64442/listen.mp3
 #EXTINF:-1,Radio 4 You
 http://84.16.232.202:7154/stream
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47219.v4.png",Radio 4 YoU
+http://84.16.232.202:7154/stream?
 #EXTINF:-1,Radio 4 YoU
 http://dc1.serverse.com:7154/
 #EXTINF:-1,Radio 4 YoU
 http://stream.radio4you.cc:7154/stream/
-#EXTINF:-1,Radio 4 YoU radio
-http://84.16.232.202:7154/stream?
-#EXTINF:-1,Radio 808
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/PDMYZ5.png",Radio 808
 http://178.218.161.14/
 #EXTINF:-1,Radio 92FM
 https://audio.radio-banovina.hr:9998/stream
 #EXTINF:-1,Radio Aleluya 840 AM - 96 - The United States Of America - christian
 https://radioalexfmchristmas.stream.laut.fm/radioalexfmchristmas?t302=2026-10-26_08-24-48&uuid=0187d45a-8f48-657d-bfdd-a98407dfdc2f
-#EXTINF:-1,Radio Alfa Bjelovar
-https://ec2s.crolive.com.hr:2535/stream
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/antena-zagreb-159723-logo.jpg",Radio Antena Zagreb
+http://live.antenazagreb.hr:8000/;
 #EXTINF:-1,Radio Bahrain - 1066 - Bahrain -
 http://stream1.radio-banovina.hr:8008/;
-#EXTINF:-1,Radio Balkan Music (HRV)
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47474.v4.png",Radio Balkan EU
+http://cast2.name.ba:8185/
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/128219.v2.png",Radio Balkan Music (HRV)
 https://media.radioexs.com/stream/radiobalkanmusic
 #EXTINF:-1,Radio Banovina
 http://stream1.radio-banovina.hr:8008/
@@ -1579,16 +1571,16 @@ http://161.97.93.84:9000/;stream.nsv
 http://161.97.93.84:9000/stream.nsv
 #EXTINF:-1,Radio Baranja
 http://s8.iqstreaming.com:8036/
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47440.v4.png",Radio Baranja
+http://s8.iqstreaming.com:8036/stream
 #EXTINF:-1,Radio Baranja
 https://s8.iqstreaming.com:2020/stream/radio_baranja/stream
-#EXTINF:-1,Radio Baranja - 88.0 FM
-http://s8.iqstreaming.com:8036/stream
 #EXTINF:-1,Radio Baranja FM 88 - Croatia - Beli Manastir
 https://s8.iqstreaming.com:2020/stream/radio_baranja/stream/;
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47439.v4.png",Radio Belišće
+https://mcp1.mydataknox.com:8006/stream
 #EXTINF:-1,Radio Biblia - 64 - Portugal - bible - christian
 https://c8.hostingcentar.com/streams/bnm_eter/
-#EXTINF:-1,Radio BIR
-http://188.40.62.20:8090/stream
 #EXTINF:-1,Radio BnM - Biograd na moru - POP
 http://c5.hostingcentar.com:8360/stream?1510
 #EXTINF:-1,Radio BnM - Biograd na moru 94,0; 100,5 MHz
@@ -1599,23 +1591,23 @@ http://regiocast.streamabc.net/regc-radiobobevent016699370-mp3-192-7087907?sABC=
 https://regiocast.streamabc.net/regc-radiobobevent016699370-mp3-192-7087907?sABC=6nqs0041%230%23qp3n14n89q9264oo4r2874sq2494688r%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1792999489
 #EXTINF:-1,Radio Bobs Christmas Rock - 0 - Germany -
 https://regiocast.streamabc.net/regc-radiobobevent016699370-mp3-128-5503283?sABC=6nqs0042%230%23qp3n14n89q9264oo4r2874sq2494688r%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1792999490
-#EXTINF:-1,Radio Borovo 100.7 FM
-http://audio.radio-banovina.hr/9018/stream
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/24785.v5.png",Radio Borovo
+https://audio.radio-banovina.hr/9018/stream
 #EXTINF:-1,Radio Brac
 http://s8.iqstreaming.com:8066/
-#EXTINF:-1,Radio Brač
-http://s8.iqstreaming.com:8066/stream
 #EXTINF:-1,Radio Brac
 http://s8.iqstreaming.com:8066/stream?1523529523792
-#EXTINF:-1,Radio Bravo! Kids
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/69170.v4.png",Radio Brač
+http://s8.iqstreaming.com:8066/stream
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-bravo-kids-logo.jpg",Radio Bravo! Kids
 https://audio.social3.hr/listen/bravo_kids/stream?9878
-#EXTINF:-1,Radio bravo! rock
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-bravo-rock-logo.jpg",Radio bravo! rock
 http://c5.hostingcentar.com:8348/stream
 #EXTINF:-1,Radio Buon Consiglio - 128 - Italy - catholic - christian
 https://ec2s.crolive.com.hr:1510/stream
 #EXTINF:-1,Radio Busovača
 https://ec2s.crolive.com.hr:1510/stream?n=5bb5a5d9c9977bcffbd6
-#EXTINF:-1,Radio Cakovec
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/24540.v5.png",Radio Cakovec
 http://live.radio-cakovec.hr:7020/stream
 #EXTINF:-1,Radio Čapljina
 http://s8.iqstreaming.com:8016/stream
@@ -1623,41 +1615,41 @@ http://s8.iqstreaming.com:8016/stream
 http://79.120.77.11:8000/thrashmetal.m3u
 #EXTINF:-1,Radio Caprice - Thrash Metal - 320 - The Russian Federation - thrash metal
 http://79.120.39.202:8000/mathrock
-#EXTINF:-1,Radio Centar - Studio Poreč
-http://radiocentar.hr:8282/stream.aac
-#EXTINF:-1,Radio Centar Studio Poreč
-http://radiocentar.hr:8282/mp3?n=37211975695a26608485
 #EXTINF:-1,Radio Centar Studio Porec
 http://radiocentar.hr:8282/mp3?type=.mp3
-#EXTINF:-1,Radio Centar Studio Porec 89.6 FM
-http://radiocentar.hr:8282/mp3
+#EXTINF:-1,Radio Centar Studio Poreč
+http://radiocentar.hr:8282/mp3?n=37211975695a26608485
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/Y9NO88.png",Radio Centar-Poreč
+https://radiocentar.hr:8282/stream.aac
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40882/logo_wvzAj1mHdG.png",Radio Centar-studio Poreč
+https://radiocentar.hr:8282/mp3
 #EXTINF:-1,Radio Centar-studio Poreč
 https://www.radiocentar.hr:8282/stream.aac
 #EXTINF:-1,Radio Chrystusa Króla - 128 - Poland - catolic tradition
 http://radiochrystusakrola.pl:8080/;stream.mp3
 #EXTINF:-1,Radio Crash
 http://live.radiocrash.net:8000/
-#EXTINF:-1,Radio Crash
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47397.v12.png",Radio Crash
 https://live.radiocrash.net/
-#EXTINF:-1,Radio Crash
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-radio-crash-logo.jpg",Radio Crash
 https://live.radiocrash.net/;stream.nsv
 #EXTINF:-1,Radio Crash - Croatia - Zagreb
 https://live.radiocrash.net/;stream/1
 #EXTINF:-1,Radio Crash radio
 https://live.radiocrash.net/stream.nsv
-#EXTINF:-1,Radio Crkvica
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/114388.v5.png",Radio Crkvica
 http://178.218.163.171:8016/stream
-#EXTINF:-1,Radio Crkvica
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-radio-crkvica-logo.jpg",Radio Crkvica
 https://stream.plusvps.com:8116/stream
 #EXTINF:-1,Radio Cultural TGN - 128 - Guatemala - christian-gospel - evangelical
 http://shoutcast.pondi.hr:8000/listen.pls
-#EXTINF:-1,Radio Đakovo
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47441.v6.png",Radio Đakovo
 https://ec2s.crolive.com.hr:8305/stream
 #EXTINF:-1,Radio Dakovo- 100.2 FM
 http://s8.iqstreaming.com:8012
 #EXTINF:-1,Radio Dalmacija
 http://5.9.210.22:8000/
-#EXTINF:-1,Radio Dalmacija
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-dalmacija-167577-logo.jpg",Radio Dalmacija
 http://shoutcast.pondi.hr:8000/;stream/1
 #EXTINF:-1,Radio Dalmacija - Fjaka
 http://c5.hostingcentar.com:8203/stream?n=004925e9a8faa8e39139
@@ -1683,21 +1675,21 @@ http://c5.hostingcentar.com:8215/stream
 http://c5.hostingcentar.com:8221/stream
 #EXTINF:-1,Radio Dalmacija Mix
 http://c5.hostingcentar.com:8281/stream
-#EXTINF:-1,Radio Dalmacija Oliver
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40842/logo_Qglv3rftv9.png",Radio Dalmacija Oliver
 http://c5.hostingcentar.com:8275/stream
 #EXTINF:-1,Radio Dalmacija Rokija
 http://c5.hostingcentar.com:8209/stream
 #EXTINF:-1,Radio Deejay
 http://144.76.39.214:7002/stream/
-#EXTINF:-1,Radio DEEJAY
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/24073.v3.png",Radio Deejay
 https://c2.hostingcentar.com/streams/radiodj/
-#EXTINF:-1,Radio Deejay
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-deejay-567856-logo.jpg",Radio Deejay
 https://c2.hostingcentar.com/streams/radiodj/;
 #EXTINF:-1,Radio Deejay 105.6 FM
-http://live.deejay.hr:7002/
+http://live.deejay.hr:7002
 #EXTINF:-1,Radio Deejay HR
 http://live.deejay.hr:7002/?n=06a1136de434e5b06e2f
-#EXTINF:-1,Radio Delta 97.0 FM radio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/7485274.png",Radio Delta 97.0 FM
 https://ec2s.crolive.com.hr:1815/stream
 #EXTINF:-1,Radio DJ Grga
 http://cmr-hosting.com:8430/stream?type=http\u0026nocache=343
@@ -1709,18 +1701,22 @@ http://s8.iqstreaming.com:8078/
 http://s8.iqstreaming.com:8078/stream
 #EXTINF:-1,Radio Drava 92.5 FM
 http://sonic.brziserver.com/8006/stream
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/24531.v4.png",Radio Drnis
+https://ec2s.crolive.com.hr:2415/stream
 #EXTINF:-1,Radio Drniš 89,0 MHz
 http://23543.live.streamtheworld.com:3690/KNINAAC_SC
-#EXTINF:-1,Radio Drugi program HR
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/drugi-program-hr-158868-logo.jpg",Radio Drugi program HR
 https://www.hrt.hr/
-#EXTINF:-1,RADIO DUKI BG
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2023/12/79772.v6.png",RADIO DUKI BG
 http://stream1.srvnetplus.com:8009/
-#EXTINF:-1,RADIO DUKI BG
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/rs-radio-duki-bg-logo.jpg",RADIO DUKI BG
 http://stream1.srvnetplus.com:8009/;
-#EXTINF:-1,Radio Eurostar
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47389.v3.png",Radio Eurostar
 http://mcp1.mydataknox.com:8012/stream
 #EXTINF:-1,Radio Eurostar Umag
 http://mcp1.mydataknox.com:8012/stream?n=43ad8914cb5a2ee7fd78
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-extra-fm-logo.jpg",Radio Extra FM
+https://audio.social3.hr/listen/extra_aac/stream
 #EXTINF:-1,Radio Gbg - Laganini
 http://62.210.188.38:8040/
 #EXTINF:-1,Radio Glas Podravine 94.1 FM
@@ -1731,39 +1727,39 @@ https://sonic.brzioblak.eu/8002/stream
 http://188.40.95.74:8012/*.mp3
 #EXTINF:-1,Radio Grand Ciel - 128 - France - christian
 https://ec2s.crolive.com.hr:8215/stream
-#EXTINF:-1,Radio Grude
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/84366.v13.png",Radio Grude
 http://radio.pa-hosting.de:1040/
-#EXTINF:-1,Radio Happy FM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-happy-fm-logo.jpg",Radio Happy FM
 http://c5.hostingcentar.com:9543/;
-#EXTINF:-1,Radio Happy FM DAB+
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-happy-fm-dab-logo.jpg",Radio Happy FM DAB+
 http://c5.hostingcentar.com:8446/;
-#EXTINF:-1,Radio Happy Klape
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-happy-klape-logo.jpg",Radio Happy Klape
 http://c5.hostingcentar.com:8384/;
 #EXTINF:-1,Radio Helle Welle - 128 - Germany - christian
 https://uksoutha.streaming.broadcast.radio/hrhillingdonaac?1699805800701=
-#EXTINF:-1,Radio HRT - HR3
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-hrt-hr3-logo.jpg",Radio HRT - HR3
 https://25683.live.streamtheworld.com/PROGRAM3.mp3?dist=onlineradiobox
-#EXTINF:-1,Radio Hrvatsko Zagorje - Krapina
-https://s8.iqstreaming.com:2020/stream/rhzk1
 #EXTINF:-1,Radio Hrvatsko Zagorje – Krapina – Krapina – Krapinsko-Zagorska – Croatia
 http://s3.iqstreaming.com/tunein.php/rhzk/playlist.pls
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/32721.png",Radio Hrvatsko zagorje Krapina
+https://s8.iqstreaming.com:2020/stream/rhzk1
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/24076.v4.png",Radio Hrvatsko zagorje Krapina
+https://s8.iqstreaming.com:2020/stream/rhzk1/stream
 #EXTINF:-1,RADIO HRVATSKO ZAGORJE KRAPINA
 http://s8.iqstreaming.com:8072/stream
-#EXTINF:-1,Radio Hrvatsko zagorje Krapina
-https://s8.iqstreaming.com:2020/stream/rhzk1/stream
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/25104.v11.png",Radio Imotski
+http://radioimotski.radioca.st:8662/stream
 #EXTINF:-1,Radio Imotski
 https://radioimotski.radioca.st/stream?type=http
 #EXTINF:-1,Radio Imotski – Imotski – Split-Dalmatia – Croatia
 https://radioimotski.radioca.st/stream
 #EXTINF:-1,Radio Imotski 107.4 FM
 http://radioimotski.radioca.st/stream?n=37f892dd24ea6d545916
-#EXTINF:-1,Radio Imotski radio
-http://radioimotski.radioca.st:8662/stream
 #EXTINF:-1,Radio Imotski- 107.4 FM
 http://radiostubica.hc.hr:7010
 #EXTINF:-1,Radio Iskrica
 http://server4p.com:8010/
-#EXTINF:-1,Radio Iskrica
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47446.v13.png",Radio Iskrica
 https://server4p.com/8010/stream/
 #EXTINF:-1,Radio Istra – Pazin – Istria – Croatia
 http://uk1.streamingpulse.com:7117/stream
@@ -1771,49 +1767,49 @@ http://uk1.streamingpulse.com:7117/stream
 http://65.21.202.84:8356/stream
 #EXTINF:-1,Radio Jaguar Zelja
 http://s2.free-shoutcast.com:18076/
-#EXTINF:-1,Radio Jaska
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/23873.v3.png",Radio Jaska
 http://uk1.streamingpulse.com:7041/stream
-#EXTINF:-1,Radio Kaj
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/23677.v8.png",Radio Kaj
 https://s8.iqstreaming.com:2020/stream/radio-kaj2/stream
-#EXTINF:-1,Radio Kaj - Zagreb
-https://ec2s.crolive.com.hr:2415/stream
 #EXTINF:-1,Radio Kaj – Zagreb – Centar – City of Zagreb – Croatia
 http://s3.iqstreaming.com/tunein.php/kaj1/playlist.pls
 #EXTINF:-1,Radio Kaj 95.3 FM
 http://s8.iqstreaming.com:8050/stream
 #EXTINF:-1,Radio Kali Sara
 https://c8.hostingcentar.com/streams/kalisara/
-#EXTINF:-1,Radio Kampus 104.1 FM radio
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/69169.v12.png",Radio Kampus
 https://audio.alter-media.hr/9128/stream
 #EXTINF:-1,Radio Kastav – 90.3 FM – Kastav – Primorsko-Goranska – Croatia
 https://proxima.shoutca.st/tunein/radiokastav.pls
-#EXTINF:-1,Radio Kaštela
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40863/logo_QPpZpFHnvY.png",Radio Kaštela
 https://streams.radio.co/s1b59a32d7/listen
 #EXTINF:-1,Radio Kiss Split
 https://sonic.mediacp.eu/8106/stream
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-klfm-logo.jpg",Radio KLFM
+https://klfmorgborg.radioca.st/;
 #EXTINF:-1,Radio Knin
 https://29345.live.streamtheworld.com/KNIN.mp3
 #EXTINF:-1,Rádio Koleda - 64 - Czechia - christmas music
 http://shoutcast.pondi.hr:8005/listen.pls?sid=1
 #EXTINF:-1,Radio Koprivnica radio
 https://ec2s.crolive.com.hr/RadioKoprivnica
-#EXTINF:-1,Radio Korcula
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/40819/logo_TDaTxQdBiQ.jpg?v=20260529-media-restore",Radio Korcula
 http://shoutcast.pondi.hr:8005/;Title1=Radio
 #EXTINF:-1,Radio Korčula – 107.5 FM – Korčula – Dubrovačko-Neretvanska – Croatia
 http://shoutcast.pondi.hr:8005/Title1=Radio
 #EXTINF:-1,Radio Korčula 107,5FM
 http://shoutcast.pondi.hr:8005/;
 #EXTINF:-1,Radio Korcula 107.5 FM
-http://shoutcast.pondi.hr:8005/
+http://shoutcast.pondi.hr:8005
 #EXTINF:-1,Radio Krizevci
 https://s8.iqstreaming.com:8048/
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47428.v6.png",Radio Križevci
+https://s8.iqstreaming.com:8048/stream?1597337833918
 #EXTINF:-1,Radio Križevci
 https://s8.iqstreaming.com:8048/stream?n=f1c9b84b587eefd75a69
 #EXTINF:-1,Radio Krizevci 96.6
 https://s8.iqstreaming.com:8048/stream
-#EXTINF:-1,Radio Križevci radio
-https://s8.iqstreaming.com:8048/stream?1597337833918
-#EXTINF:-1,Radio Krka
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/119264.v1.png",Radio Krka
 https://cmr-hosting.com/9700/stream
 #EXTINF:-1,Radio Krka - Croatia - Kistanje
 https://cmr-hosting.com:7020/;
@@ -1821,9 +1817,9 @@ https://cmr-hosting.com:7020/;
 https://cmr-hosting.com:7020
 #EXTINF:-1,Radio Kupljenovo
 http://www.listen2myradio.com/
-#EXTINF:-1,Radio Labin
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-labin-170945-logo.jpg",Radio Labin
 http://radiolabin.streamradio.com.hr:9100/;stream.nsv
-#EXTINF:-1,Radio Labin
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40896/logo_qYEFUzVuOb.png",Radio Labin
 http://radiolabin.streamradio.com.hr:9100/stream
 #EXTINF:-1,Radio Labin
 http://radiolabin.streamradio.com.hr:9100/stream?type=http
@@ -1837,28 +1833,28 @@ http://stream1.srvnetplus.com:8063/stream
 http://shnpdecct1.dihostnet.com:8129/stream.mp3
 #EXTINF:-1,Radio Livno
 https://r.name.ba:7322/stream
-#EXTINF:-1,Radio Ljubavi
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/ba-radio-ljubavi-logo.jpg",Radio Ljubavi
 https://cmr-hosting.com/9760/stream
-#EXTINF:-1,Radio Lucky
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-radio-lucky-logo.jpg",Radio Lucky
 http://cmr-hosting.com:8470/;stream.nsv
 #EXTINF:-1,Radio Lucky
 http://cmr-hosting.com:8470/stream.nsv
 #EXTINF:-1,Radio Lucky – Zagreb – Centar – City of Zagreb – Croatia
 http://cmr-hosting.com:8470/
-#EXTINF:-1,Radio Ludbreg
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40894/logo_Q8IOUn776Z.png",Radio Ludbreg
 https://a1.asurahosting.com/listen/radioludbreg/radio.mp3
 #EXTINF:-1,Radio Ludnica
 http://patmos.cdnstream.com:8222/
 #EXTINF:-1,Rádio Lumen - 128 - Slovakia - catholic - christian
 http://ec2s.crolive.com.hr:1630/stream
-#EXTINF:-1,Radio Maestral
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47386.v8.png",Radio Maestral
 https://ec2s.crolive.com.hr:1635/stream
 #EXTINF:-1,Rádio Maiorca - 128 - Portugal - christian - local news - local radio - pop music
 https://play.wrhradios.com/8044/stream
-#EXTINF:-1,Radio Makarska Riviera
-http://radio.pa-hosting.de:1080/;
-#EXTINF:-1,Radio Makarska Rivijera
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47287.v7.png",Radio Makarska Riviera
 http://radio.pa-hosting.de:1080/
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-radio-makarska-riviera-logo.jpg",Radio Makarska Riviera
+http://radio.pa-hosting.de:1080/;
 #EXTINF:-1,RADIO MARIA
 http://dreamsiteradiocp.com:8026/stream?type=http\u0026nocache=215
 #EXTINF:-1,RADIO MARIA
@@ -1869,7 +1865,7 @@ http://dreamsiteradiocp.com:8026/stream?type=httpu0026nocache=215
 http://dreamsiteradiocp4.com:8080/stream
 #EXTINF:-1,Radio Maria Croatia - Radio Marija
 http://cast2.my-control-panel.com:8356/stream
-#EXTINF:-1,Radio Marija
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-marija-569572-logo.jpg",Radio Marija
 http://dreamsiteradiocp.com:8026/;
 #EXTINF:-1,Radio Marija
 http://dreamsiteradiocp4.com:8080/?n=027404f872fd9993d1b0
@@ -1877,53 +1873,55 @@ http://dreamsiteradiocp4.com:8080/?n=027404f872fd9993d1b0
 http://dreamsiteradiocp2.com:8076/
 #EXTINF:-1,Radio Marija Bistrica
 http://178.218.163.171:8024/stream?n=e2a72d66044ec242e781
-#EXTINF:-1,Radio Marija Bistrica – RMB
-http://178.218.163.171:8024/stream
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/EG10OO.png",Radio Marija Hrvatska
+http://dreamsiteradiocp4.com:8080/
 #EXTINF:-1,Radio Marija Hrvatska - 96 - Croatia - catholic - christian
 http://live.mediaservis.hr:8084/stream?type=http&nocache=557757
 #EXTINF:-1,RADIO MARIJA Hrvatska – Marija Bistrica – Krapinsko-Zagorska – Croatia
 http://dreamsiteradiocp2.com:8054/
-#EXTINF:-1,Radio Martin
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/32709.png",Radio Martin
 https://radiocentar.hr:8585/
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/24613.v11.png",Radio Max
+https://azuracast.novi-net.net/radio/8010/radiomax.aac
 #EXTINF:-1,Radio Max - 99.3 FM
 http://stream1.radio-banovina.hr:8005/stream
-#EXTINF:-1,Radio Max - 99.3 FM
-https://azuracast.novi-net.net/radio/8010/radiomax.aac
 #EXTINF:-1,Radio Max 99.3 (Cerje Nebojse, Maruševec)
 https://azuracast.novi-net.net/listen/radiomax/radiomax.aac?refresh=1676766574706
 #EXTINF:-1,Radio Max 99.3 (Cerje Nebojse, Maruševec)
 https://c8.hostingcentar.com/streams/radiotvornica/?type=httpu0026nocache=50001
-#EXTINF:-1,Radio Media Servis
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/24237.v4.png",Radio Media Servis
 http://live.mediaservis.hr:8084/
-#EXTINF:-1,Radio Media Servis
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-radio-media-servis-logo.jpg",Radio Media Servis
 http://live.mediaservis.hr:8084/;stream.nsv
 #EXTINF:-1,Radio Media Servis
 http://live.mediaservis.hr:8084/stream?type=http\u0026nocache=557757
 #EXTINF:-1,Radio Media Servis radio
 http://live.mediaservis.hr:8084/stream.nsv
-#EXTINF:-1,Radio Megaton - 104.9 FM
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/24615.v8.png",Radio Megaton
 https://chopin.bizmusic.net/radio/8030/radio.mp3
 #EXTINF:-1,Radio Menda
 http://listen.radioking.com/radio/378886/stream/429745
-#EXTINF:-1,Radio Merak
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/12793.v31.png",Radio Merak
 http://176.9.113.180:8084/stream
 #EXTINF:-1,Radio Merak
 https://merak-gecko.radioca.st/stream
-#EXTINF:-1,Radio More
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/127788.v2.png",Radio More
 https://s5.radio.co/s8cf5effc6/listen
-#EXTINF:-1,Radio Moslavina
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/32741.png",Radio Moslavina
 https://s8.iqstreaming.com:2020/stream/rmoslavina/stream
 #EXTINF:-1,Radio Moslavina 101.4 FM - Croatia - Kutina
 https://s8.iqstreaming.com:2020/stream/rmoslavina
 #EXTINF:-1,Radio Mozaik
 http://c8.hostingcentar.com:9090/radiomozaik-320.mp3
-#EXTINF:-1,Radio Mrežnica
-https://stream3.dns69it.com/
-#EXTINF:-1,Radio Mreznica
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/40910/logo_3Q6UAH4bIH.jpg?v=20260529-media-restore",Radio Mreznica
 https://stream3.dns69it.com/;*.mp3
-#EXTINF:-1,Radio Mreznica
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/24789.v4.png",Radio Mreznica
+https://stream3.dns69it.com/*.mp3
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40910/logo_ym6nFYhtAl.png",Radio Mreznica
 https://stream3.dns69it.com/%2A.mp3
 #EXTINF:-1,Radio Mrežnica
+https://stream3.dns69it.com/
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/GNURRK.png",Radio Mrežnica
 https://stream3.dns69it.com/stream?type=http&nocache=123
 #EXTINF:-1,Radio Mreznica - Croatia - Mrežnica
 https://stream3.dns69it.com/;
@@ -1937,78 +1935,80 @@ http://www.radio-banovina.hr/light/
 https://regiocast.streamabc.net/regc-noraoldie-mp3-192-4426850?sABC=6nqs004p%231%2305rr3oqro60pr97o7o5n8q8261306o0o%23ubzrcntr&mode=preroll&aw%200%20req.gdpr=true&aw%200%201st.kuid=vhyh95oqv&aw%200%201st.ksg=[%22tsrazhtr3%22%20-%20%22tow60dxfp%22%20-%20%22s7lqc5jxe%22%20-%20%22upxsvbudn%22%20-%20%22uphudti45%22%20-%20%22tz4swml9u%22%20-%20%22s697d7eir%22%20-%20%22s7ljhri17%22%20-%20%22s7lo2do21%22%20-%20%22s7lqvksor%22%20-%20%22s7ltd00sq%22%20-%20%22s7lul8vls%22%20-%20%22s7lvpn712%22%20-%20%22s7lwsqck7%22%20-%20%22s78nn0wkd%22%20-%20%22s71hrmzou%22%20-%20%22s8cm9eyzj%22%20-%20%22s8siicaeb%22%20-%20%22takaaes6u%22%20-%20%22ti505y9ml%22%20-%20%22tan9djjrm%22%20-%20%22ti54veycf%22%20-%20%22tow80eky2%22%20-%20%22uchw4pz1v%22]&listenerid=05ee3bdeb60ce97b7b5a8d8261306b0b&awparams=companionAds:true&aw_0_1st.playerid=homepage&amsparams=playerid:homepage;skey:1792999500
 #EXTINF:-1,Radio NG (Radio Nova Gradiška)
 http://comet.shoutca.st:8050/stream?type=http&nocache=542
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47429.v6.png",Radio Nova Gradiška
+http://comet.shoutca.st:8050/stream
 #EXTINF:-1,Radio Nova Gradiska 98.1 FM
 http://comet.shoutca.st:8050/
-#EXTINF:-1,Radio Nova Gradiška radio
-http://comet.shoutca.st:8050/stream
 #EXTINF:-1,Radio Novi Marof
 https://keepone.net/gtstrm/get123.php?surl=https://rnm.radio12345.com/
 #EXTINF:-1,Radio Novi Marof FM 97.5 - Croatia - Novi Marof
 https://ec2s.crolive.com.hr:1295/stream
-#EXTINF:-1,Radio NU
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40852/logo_ZT9oiaycV2.png",Radio NU
 https://slusaj.hr:10445/
-#EXTINF:-1,Radio NU
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/40852/logo_dCCkzsilCl.jpg?v=20260529-media-restore",Radio NU
 https://slusaj.hr:10445/;
-#EXTINF:-1,Radio Ogulin
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/40872/logo_4p3QaEXo9U.jpg?v=20260529-media-restore",Radio Ogulin
 http://144.76.172.23:8002/;stream.mp3
-#EXTINF:-1,Radio Ogulin – Ogulin – Karlovačka – Croatia
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/23849.v5.png",Radio Ogulin
 http://144.76.172.23:8002/stream.mp3
 #EXTINF:-1,Radio Ogulin 96.6
 http://144.76.172.23:8002/stream/
 #EXTINF:-1,Radio Ogulin 96.6
 http://144.76.172.23:8008/stream/
-#EXTINF:-1,Radio Oméga  - 128 - France - chrétien
-https://ec2s.crolive.com.hr:2595/stream
 #EXTINF:-1,Radio Op Top
 http://213.239.205.210:8112/stream
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47435.v5.png",Radio Orahovica
+https://ec2s.crolive.com.hr:2595/stream
 #EXTINF:-1,Radio Orahovica – Orahovica – Virovitičk-Podravska – Croatia
 https://ec2s.crolive.com.hr/orahovica
 #EXTINF:-1,Radio Orlovo Polje
 http://solid24.streamupsolutions.com:8005/
 #EXTINF:-1,Radio Osijek
 https://29334.live.streamtheworld.com/OSIJEKAAC.aac
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47310.v2.png",Radio Otočac
+http://s8.iqstreaming.com:8024/stream
 #EXTINF:-1,Radio Ploce
 http://178.218.163.171:8010/
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47284.v2.png",Radio Ploče
+http://178.218.163.171:8010/ploce
 #EXTINF:-1,Radio Ploče
 http://178.218.163.171:8010/stream?n=cd9c2cc23ce71b7e610e
 #EXTINF:-1,Radio Ploče - 94.5 MHz FM, Ploče, Croatia
-http://144.76.172.23:8002/
+http://144.76.172.23:8002
 #EXTINF:-1,Radio Ploce 64,5 MHz
 http://178.218.163.171:8010/ploce?n=663c1c1a1280e9f79111
 #EXTINF:-1,Radio Pop Spin
 https://streaming.brol.tech/rtfmlounge
-#EXTINF:-1,Radio Posavina
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/23626.v2.png",Radio Posavina
+http://cmr-hosting.com:8500/
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-posavina-175878-logo.jpg",Radio Posavina
 http://cmr-hosting.com:8500/;
 #EXTINF:-1,Radio Posavina
 http://cmr-hosting.com:8500/stream.mp3
 #EXTINF:-1,Radio Posavina – Zagreb – City of Zagreb – Croatia
 https://cmr-hosting.com/8500/stream
-#EXTINF:-1,Radio Posavina radio
-http://cmr-hosting.com:8500/
-#EXTINF:-1,Radio Postaja
-http://178.218.163.171:8010/ploce
 #EXTINF:-1,Radio Prolaznik Evergreen Lepoglava
 https://s8.ssl-stream.com:1195/stream
-#EXTINF:-1,Radio Prolaznik Evergreen Lepoglava radio
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/82832.v10.png",Radio Prolaznik Evergreen Lepoglava
 https://s8.ssl-stream.com/prolaznik
-#EXTINF:-1,Radio Prvi karlovački - Grill Mix
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-prvi-karlovacki-grill-mix-logo.jpg",Radio Prvi karlovački - Grill Mix
 http://s8.iqstreaming.com:8006/stream?type=httpu0026nocache=1695
-#EXTINF:-1,Radio Prvi karlovački - NOW Dance 90's
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-prvi-karlovacki-now-dance-90s-logo.jpg",Radio Prvi karlovački - NOW Dance 90's
 http://s8.iqstreaming.com:8010/stream?type=httpu0026nocache=15540
-#EXTINF:-1,Radio Prvi karlovački - WOW Hits
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-prvi-karlovacki-wow-hits-logo.jpg",Radio Prvi karlovački - WOW Hits
 http://s8.iqstreaming.com:8030/stream?type=httpu0026nocache=790
-#EXTINF:-1,Radio Prvi karlovački Live
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-prvi-karlovacki-live-logo.jpg",Radio Prvi karlovački Live
 http://s8.iqstreaming.com:8002/;stream.nsv
 #EXTINF:-1,Radio Pula HRT - Croatia - Pula
 https://27753.live.streamtheworld.com:443/PULAAAC.aac
 #EXTINF:-1,Radio Quirinus
 http://s8.iqstreaming.com:8064/
-#EXTINF:-1,Radio Quirinus 91.7
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40914/logo_D4vQtDLvMH.png",Radio Quirinus
 http://s8.iqstreaming.com:8064/stream
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-quirinus-174357-logo.jpg",Radio Quirinus
+http://s8.iqstreaming.com:8064/stream?
 #EXTINF:-1,Radio Quirinus 91.7
 http://shoutcast.pondi.hr:8002/;*.mp3
-#EXTINF:-1,Radio Quirinus radio
-http://s8.iqstreaming.com:8064/stream?
 #EXTINF:-1,Radio Razbibriga
 http://213.239.205.210:8046/
 #EXTINF:-1,Radio Record - Christmas - 0 - The Russian Federation - christmas
@@ -2023,7 +2023,7 @@ http://25693.live.streamtheworld.com/RIJEKAAAC.aac
 http://29083.live.streamtheworld.com/RIJEKAAAC.aac
 #EXTINF:-1,Radio Rijeka - Croatia - Rijeka
 https://22663.live.streamtheworld.com:443/RIJEKA_ADP.aac
-#EXTINF:-1,Radio Ritam
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/23836.v4.png",Radio Ritam
 https://ec2s.crolive.com.hr:8455/stream
 #EXTINF:-1,Radio Ritam 106.4 FM
 http://ec2s.crolive.com.hr:2410/stream
@@ -2037,7 +2037,7 @@ https://stm6.conectastreaming.com:8272/
 http://live.radiorodnagruda.net:9203/stream
 #EXTINF:-1,Radio Rojc
 https://cf.widecastcdn.live/Z07ww1NUNl/live.m3u8
-#EXTINF:-1,Radio Rojc
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/111681.v2.png",Radio Rojc
 https://cf.widecastcdn.live/Z07ww1NUNl/live.mp3
 #EXTINF:-1,RADIO ROJC PULA 87.7 FM
 https://live.radio101.hr:8010/
@@ -2045,15 +2045,15 @@ https://live.radio101.hr:8010/
 https://server15671.streamplus.de/stream.mp3
 #EXTINF:-1,Radio S EX YU
 https://stream.radios.rs:9042/stream
-#EXTINF:-1,Radio Samobor
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-samobor-170014-logo.jpg",Radio Samobor
 http://185.150.235.162:80/;
 #EXTINF:-1,Radio Samobor – Zagreb – City of Zagreb – Croatia
 http://185.150.235.162/
-#EXTINF:-1,Radio Sanja Zrenjanin
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2023/12/87267.v6.png",Radio Sanja Zrenjanin
 http://stream1.srvnetplus.com:8004/stream
-#EXTINF:-1,Radio Seni
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2023/12/13023.v10.png",Radio Seni
 https://server4p.com:7001/
-#EXTINF:-1,Radio Seni
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/rs-radio-seni-logo.jpg",Radio Seni
 https://server4p.com:7001/;
 #EXTINF:-1,Radio Sibenik
 http://144.76.219.22:8215/stream
@@ -2065,27 +2065,25 @@ http://144.76.219.22:8215/stream.mp3
 https://s8.iqstreaming.com:2020/stream/radio_quirinus/stream
 #EXTINF:-1,Radio Sisak
 http://c5.hostingcentar.com:8092
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/73467.v5.png",Radio Sisak
+http://c5.hostingcentar.com:8092/stream
 #EXTINF:-1,Radio Sisak – Sisak – Sisačko-Moslavačka – Croatia
 http://c5.hostingcentar.com:8092/listen.pls?sid=1
-#EXTINF:-1,Radio Sisak radio
-http://c5.hostingcentar.com:8092/stream
-#EXTINF:-1,Radio Sjeverni FM | 92.8 MHz
-https://live.sjeverni.fm/radio/8000/radio.mp3
-#EXTINF:-1,Radio Sjeverozapad
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40874/logo_yQITTnVrxN.png",Radio Sjeverozapad
 https://a4.asurahosting.com:7840/radio.mp3
 #EXTINF:-1,Radio Slatina FM 107.4 - Croatia - Slatina
 https://a1.asurahosting.com/listen/radio_slatina/radio.mp3
-#EXTINF:-1,Radio Slavonija
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/24605.v4.png",Radio Slavonija
 http://s8.iqstreaming.com:8026/stream
-#EXTINF:-1,Radio Slavonija
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-radio-slavonija-logo.jpg",Radio Slavonija
 http://s8.iqstreaming.com:8026/stream;
 #EXTINF:-1,Radio Slavonija 88.6 FM
 http://cmr-hosting.com:8440
 #EXTINF:-1,Radio Slunj
 http://s8.iqstreaming.com:8070/
-#EXTINF:-1,Radio Slunj
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40909/logo_BqXdIkNGv6.png",Radio Slunj
 https://s8.iqstreaming.com:2020/stream/radio-slunj1/stream
-#EXTINF:-1,Radio Slunj  95.2
+#EXTINF:-1,Radio Slunj 95.2
 http://s3.iqstreaming.com/tunein.php/slunj/playlist.pls
 #EXTINF:-1,Radio Soundset Ragusa
 http://178.218.163.171:8012/
@@ -2093,19 +2091,19 @@ http://178.218.163.171:8012/
 http://evcast.mediacp.eu:1960/stream
 #EXTINF:-1,RADIO SPLIT - HRVATSKI RADIO
 http://23543.live.streamtheworld.com/SPLIT.mp3
-#EXTINF:-1,Radio Srce Posavine
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47447.v3.png",Radio Srce Posavine
 http://s2.free-shoutcast.com:18246/
-#EXTINF:-1,Radio Srce Posavine
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-srce-posavine-632671-logo.jpg",Radio Srce Posavine
 http://s2.free-shoutcast.com:18246/;
 #EXTINF:-1,RADIO SRCE ZAGORJA
 http://shaincast.caster.fm:30175/listen.mp3?authn4b24db4fbc5e04d47d2734752dee2677
 #EXTINF:-1,Radio Stari Grad 104.3
 https://stream.rsg.rs/live/
-#EXTINF:-1,Radio Stubica
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/40879/logo_1s53u1aRgn.jpg?v=20260529-media-restore",Radio Stubica
 http://radiostubica.hc.hr:7010/;&type=mp3
-#EXTINF:-1,Radio Stubica
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-stubica-183487-logo.jpg",Radio Stubica
 http://radiostubica.hc.hr:7010/;u0026type=mp3
-#EXTINF:-1,Radio Stubica
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40879/logo_pc5Jj7fFUA.png",Radio Stubica
 http://radiostubica.hc.hr:7010/&amptype=mp3
 #EXTINF:-1,Radio Stubica - 95.6 FM
 http://radiostubica.hc.hr:7010/stream?type=http&nocache=898
@@ -2115,9 +2113,9 @@ http://radiostubica.hc.hr:7010/&type=mp3
 http://radiostubica.hc.hr:7010/\u0026type=mp3
 #EXTINF:-1,Radio Student Zagreb
 http://shoutcast.pondi.hr:8002/*.mp3
-#EXTINF:-1,Radio Studio M
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/87569229.png",Radio Studio M
 https://a4.asurahosting.com:7090/studiom.mp3
-#EXTINF:-1,Radio Sunce
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40915/logo_nwWCrzH4pX.png",Radio Sunce
 http://shoutcast.pondi.hr:8002/stream
 #EXTINF:-1,Radio Sunce – Vinkovci – Vukovar-Sirmium – Croatia
 http://shoutcast.pondi.hr:8002/listen.pls
@@ -2125,17 +2123,17 @@ http://shoutcast.pondi.hr:8002/listen.pls
 https://shoutcast.pondi.hr:8002/;
 #EXTINF:-1,Radio Sunce radio
 http://shoutcast.pondi.hr:8002/stream.nsv
-#EXTINF:-1,Radio Sunce, Split
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47290.v3.png",Radio Sunce, Split
 http://shoutcast.pondi.hr:8002/
-#EXTINF:-1,Radio SVN Sveta Nedelja
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-radio-svn-sveta-nedelja-logo.jpg",Radio SVN Sveta Nedelja
 https://ec2s.crolive.com.hr:2205/stream
 #EXTINF:-1,Radio Techno Zagreb
 http://mercury.reliastream.com:8085/stream.mp3
-#EXTINF:-1,Radio Terezija
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/24599.v5.png",Radio Terezija
 https://ec2s.crolive.com.hr:2315/stream
-#EXTINF:-1,Radio The Room FM
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-the-room-fm-logo.jpg",Radio The Room FM
 http://65.108.198.245:8856/;stream.nsv
-#EXTINF:-1,Radio The Titletown Music Archive
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/us-the-titletown-music-archive-logo.jpg",Radio The Titletown Music Archive
 https://das-edge93-live365-dal05.cdnstream.com/a60459
 #EXTINF:-1,Radio Titograd 2
 http://ca.rcast.net:8024/
@@ -2143,11 +2141,9 @@ http://ca.rcast.net:8024/
 http://ca3.rcast.net:8054/
 #EXTINF:-1,Radio todamax - 128 - Germany - covers - electronic - guitar - heavy metal - metal - ndw - pop - punk - techno - thrash metal
 http://radioton.stream26.radiohost.de/radioton-hn_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkyOTk5ODA0JmQ9NGFkMzg2NjA2NzY2OGU5YWU2YjI
-#EXTINF:-1,Radio Tranzistor
-http://cast2.name.ba:8185/
-#EXTINF:-1,Radio Tranzistor
-https://ec2s.crolive.com.hr/tranzistor
-#EXTINF:-1,Radio Tvornica
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/110464.v2.png",Radio Tvornica
+http://c8.hostingcentar.com:10004/
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-radio-tvornica-logo.jpg",Radio Tvornica
 http://c8.hostingcentar.com:10004/;
 #EXTINF:-1,Radio Tvornica
 https://c8.hostingcentar.com/streams/radiotvornica/
@@ -2157,11 +2153,7 @@ https://c8.hostingcentar.com/streams/radiotvornica/?type=http\u0026nocache=50001
 https://c8.hostingcentar.com/streams/radiotvornica/?type=http&nocache=50001
 #EXTINF:-1,Radio Tvornica – Zagreb – Centar – City of Zagreb – Croatia
 https://c8.hostingcentar.com/streams/radiotvornica/?type=http&nocache=62641
-#EXTINF:-1,Radio Tvornica radio
-http://c8.hostingcentar.com:10004/
-#EXTINF:-1,Radio Ultra Split 93.6
-http://c5.hostingcentar.com:8061/stream
-#EXTINF:-1,Radio Vallis Aurea
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/24256.v6.png",Radio Vallis Aurea
 https://ec2s.crolive.com.hr:2265/stream
 #EXTINF:-1,Radio Vallis Aurea – Požega – Požeško-Slavonska – Croatia
 http://ec2s.crolive.com.hr:2260/stream
@@ -2173,10 +2165,10 @@ https://s8.iqstreaming.com:2020/stream/rvg
 https://stm1.srvif.com:7294/stream
 #EXTINF:-1,Radio Vestea Buna - 128 - Romania - christian
 https://radio.orbis.hr/8006/stream
-#EXTINF:-1,Radio Virovitica
-https://streaming.icv.hr/8002/stream/;
-#EXTINF:-1,Radio Virovitica FM 92.9 - Croatia - Virovitica
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40873/logo_RB7nqmSJX1.png",Radio Virovitica
 https://streaming.icv.hr/8002/stream/
+#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/40873/logo_LGBzauFb9d.jpg?v=20260529-media-restore",Radio Virovitica
+https://streaming.icv.hr/8002/stream/;
 #EXTINF:-1,Radio Wegbereiter - 128 - Germany - christian
 https://stream.revma.ihrhls.com/zc7332
 #EXTINF:-1,Radio Yoo (MP3) - 0 - Uganda - christian - entertainment - gospel - hits - news - religious - talk
@@ -2189,15 +2181,15 @@ http://5.189.168.133:8020/1
 https://ecmanager4.pro-fhi.net:2540/api/links/?t=wmp&l=chrshdph&c=1
 #EXTINF:-1,Radio Zupanja
 http://cmr-hosting.com:8040/
-#EXTINF:-1,Radio Županja
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40823/logo_cH9yUW2c8Z.png",Radio Županja
 https://audio.alter-media.hr:7019/
 #EXTINF:-1,Radio Županja FM 94.5 - Croatia - Županja
 https://audio.alter-media.hr/8150/stream
 #EXTINF:-1,Radio100.5 Student Zagreb
 http://www.radiostudent.hr/aacPlus48.pls
-#EXTINF:-1,Radio808
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/OD3OQP.png",Radio808
 http://stream.radio808.info:80/
-#EXTINF:-1,Radio808
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio808-158720-logo.jpg",Radio808
 http://stream.radio808.info:80/;
 #EXTINF:-1,RadioBOB Christmas Rock (64 kbps AAC) - 0 - Germany - christmas music - rock
 http://regiocast.streamabc.net/regc-radiobobevent016699370-aacplus-64-7431915?sABC=6nqs0051%230%237s10809q5sn54n90118no049r2q0ss7q%23zrqvncynlre&aw_0_1st.playerid=mediaplayer&amsparams=playerid:mediaplayer;skey:1792999505
@@ -2213,23 +2205,25 @@ https://stream1.srvnetplus.com:18157/stream
 https://rautemusik.stream48.radiohost.de/country?upd-meta&upd-scheme=https&_art=dD0xNzkzMDMxNjgyJmQ9MDE3MTYxZWMxYmI1NjgwNGU1OWY
 #EXTINF:-1,RauteMusik Deutschrap - 192 - Germany - hiphop - rap
 http://rautemusik.stream37.radiohost.de/deutschrap?upd-meta&upd-scheme=http&_art=dD0xNzkyOTk5ODA5JmQ9ODc3MjE3OGYwODk3ZjVkY2UxMjE
-#EXTINF:-1,Reach 96.3 FM  - 63 - Canada - christian - inspirational - music - news - talk
+#EXTINF:-1,Reach 96.3 FM - 63 - Canada - christian - inspirational - music - news - talk
 https://stream.revma.ihrhls.com/zc6967
-#EXTINF:-1,Real Presence Radio Fargo -  ND - 80 - The United States Of America - catholic - christian - religious - talk - talk radio
+#EXTINF:-1,Real Presence Radio Fargo - ND - 80 - The United States Of America - catholic - christian - religious - talk - talk radio
 https://stream.revma.ihrhls.com/zc297
 #EXTINF:-1,REGENBOGEN 2 – DEUTSCHROCK - 0 - Germany - deutsch rock - deutschrock - rock
 https://audiotainment-sw.streamabc.net/atsw-deutschrock-mp3-128-1153662?sABC=6nqs0058%230%23qp3n14n89q9264oo4r2874sq2494688r%23enqvboebjfre&aw_0_1st.playerid=radiobrowser&amsparams=playerid:radiobrowser;skey:1792999512
-#EXTINF:-1,REPLAY NEWS - Hrvatski         Radio informacija svakih 5 minuta
+#EXTINF:-1,REPLAY NEWS - Hrvatski Radio informacija svakih 5 minuta
 https://replaynewshr.ice.infomaniak.ch/replaynewshr-128.mp3
 #EXTINF:-1,REYFM - #Deutschrap - 320 - Germany - music - rap
 https://reyfm.stream37.radiohost.de/reyfm-deutschrap_mp3-320?upd-meta&upd-scheme=https&_art=dD0xNzkyOTk5ODEzJmQ9ZmIxMzYwYjU0Y2M2N2Y1Y2YxNTI
 #EXTINF:-1,Rhema FM 99.9 Port Macquarie - 80 - Australia - christian - community
 https://stream.revma.ihrhls.com/zc1965
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/24627.v4.png",Rmb Marija Bistrica
+http://178.218.163.171:8024/stream
 #EXTINF:-1,Rmb Marija Bistrica - 100.4 MHz FM, Marija Bistrica, Croatia
-http://dreamsiteradiocp.com:8026/
+http://dreamsiteradiocp.com:8026
 #EXTINF:-1,RMF Swieta + FAKTY - 64 - Poland - christmas music
 https://stream.revma.ihrhls.com/zc1349
-#EXTINF:-1,Rock &amp; Off Radio
+#EXTINF:-1,Rock & Off Radio
 http://s8.iqstreaming.com:8012/;stream.mp3
 #EXTINF:-1,Rock Antenne Heavy Metal - 0 - Germany - black metal - death metal - heavy metal - metal - symphonic metal - thrash metal
 http://audiotainment-sw.streamabc.net/atsw-chrsitmasrock-mp3-128-1868570?sABC=6nqs0059%230%237s10809q5sn54n90118no049r2q0ss7q%23enqvboebjfre&aw_0_1st.playerid=radiobrowser&amsparams=playerid:radiobrowser;skey:1792999513
@@ -2251,21 +2245,23 @@ http://212.200.230.50:1935/rns3/treciprogram/livestream/stream.m3u8
 http://212.200.230.50:1935/rns3/treciprogram/livestream/stream.m3u8?n=5c1094a8c92bb7237504
 #EXTINF:-1,SBS - Croatian
 https://audiomedia-sbs.akamaized.net/croatian_170820_newspodcast.mp3
-#EXTINF:-1,Schranz.in - 128 -  - hardtechno - schranz
+#EXTINF:-1,Schranz.in - 128 - - hardtechno - schranz
 http://schranz.in:8000/;stream/1
-#EXTINF:-1,Schranz.in - Hardtechno - 128 -  -
+#EXTINF:-1,Schranz.in - Hardtechno - 128 - -
 http://schranz.in:8000/stream
 #EXTINF:-1,Schwendermarkt
 https://schwendermarkt.stream.laut.fm/schwendermarkt
-#EXTINF:-1,Shripad Radio  - 48 - India -
-https://shripadradio.radioca.st/;
 #EXTINF:-1,Shripad Radio - 48 - India -
 http://shripadradio.radioca.st:8020/stream
+#EXTINF:-1,Shripad Radio - 48 - India -
+https://shripadradio.radioca.st/;
 #EXTINF:-1,Sjeverni FM
 https://live.sjeverni.fm/radio/8000/radio.mp3?_=1
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/70639.v13.png",Sjeverni.FM
+https://live.sjeverni.fm/radio/8000/radio.mp3
 #EXTINF:-1,Sky Radio Christmas - 128 - The Netherlands - christmas music
 https://stream.revma.ihrhls.com/zc5112
-#EXTINF:-1,Slavonski Radio Osijek
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47436.v4.png",Slavonski Radio
 https://ec2s.crolive.com.hr:8035/stream
 #EXTINF:-1,Smooth Christmas - 128 - The United Kingdom Of Great Britain And Northern Ireland - christmas music
 https://stream.revma.ihrhls.com/zc7390
@@ -2273,11 +2269,11 @@ https://stream.revma.ihrhls.com/zc7390
 https://somafm.com/christmas256.pls
 #EXTINF:-1,SomaFM Christmas Lounge 64k - 64 - The United States Of America - chillout - christmas
 https://somafm.com/christmas64.pls
-#EXTINF:-1,Soundset Ragusa
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47276.v5.png",Soundset Ragusa
 http://178.218.163.171:8012/stream
 #EXTINF:-1,spiritual Christian radio - 0 - The United States Of America - classical
 https://tls-chrome.live24.gr/2497?http://130.185.234.108:8095/;.mp3
-#EXTINF:-1,Studio M Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40948/logo_8JBOFbzGU6.png",Studio M Radio
 https://a4.asurahosting.com:7090/studiom.aac
 #EXTINF:-1,SunCity 104.9 FM Listen live
 https://edge.mixlr.com/channel/ibrdq
@@ -2287,13 +2283,13 @@ https://stream.revma.ihrhls.com/zc1341
 https://mcp1.mydataknox.com:8014/stream
 #EXTINF:-1,Super Radio – Čazma – Bjelovarsko-Bilogorska – Croatia
 http://194.36.45.6:8010/stream
-#EXTINF:-1,Super Radio- 89.9 FM
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/24229.v21.png",Super Radio, Čazma
 https://mcp1.mydataknox.com:8010/stream
 #EXTINF:-1,Synthradio - 192 - The Russian Federation - new wave - synth - synthesizer - synthwave
 https://synth-radio.ru/synthradio192.m3u
 #EXTINF:-1,Szent István Rádió - 128 - Hungary - christian - katholic - katoliški
 http://stream.revma.ihrhls.com/zc229
-#EXTINF:-1,Tamburaški radio - Croatia - Vukovar
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/125633.v1.png",Tamburaški Radio
 https://listen.radioking.com/radio/552965/stream/612287
 #EXTINF:-1,TECHNO - 128 - Germany - deutschrap - edm - techno
 https://stream.revma.ihrhls.com/zc3290
@@ -2301,15 +2297,15 @@ https://stream.revma.ihrhls.com/zc3290
 https://stream.revma.ihrhls.com/zc4886
 #EXTINF:-1,The Best Of - Christmas Pop - 0 - The United Arab Emirates - pop
 https://streaming.exclusive.radio/er/christmaspop/icecast.audio
-#EXTINF:-1,THE CHRISTMAS CHANNEL   by rautemusik (rm.fm) - 192 - Germany - balada - baladas - christmas - christmas music - holiday - klassik weihnachten christmas - seasonal - weihnachten
-https://rautemusik.stream48.radiohost.de/christmas?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTk5NzE3JmQ9NDM0ZGQ2NWIzYTdmNTI5NjFiNWI
 #EXTINF:-1,The Christmas Channel - 64 - The United States Of America -
 https://prod-54-172-213-63.amperwave.net/townsquare-tsmchristmasaac-ibc3?
+#EXTINF:-1,THE CHRISTMAS CHANNEL by rautemusik (rm.fm) - 192 - Germany - balada - baladas - christmas - christmas music - holiday - klassik weihnachten christmas - seasonal - weihnachten
+https://rautemusik.stream48.radiohost.de/christmas?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyOTk5NzE3JmQ9NDM0ZGQ2NWIzYTdmNTI5NjFiNWI
 #EXTINF:-1,The Miller Lights Radio - 192 - The United States Of America - christmas
 https://stream.revma.ihrhls.com/zc7731
 #EXTINF:-1,The Overcomer (High) - 96 - The United States Of America - christian - walterboro
 https://stream.revma.ihrhls.com/zc197
-#EXTINF:-1,The Room FM Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40966/logo_8OSmqo0re5.png",The Room FM Radio
 http://65.108.198.245:8856/stream
 #EXTINF:-1,The Room FM Virovitica
 http://65.108.198.245:8856/
@@ -2361,8 +2357,6 @@ http://116.202.235.114:8408/stream
 http://116.202.235.114:8402/stream
 #EXTINF:-1,TOP RADIO 101 – 101 FM – Zagreb – City of Zagreb – Croatia
 http://c5.hostingcentar.com:8319
-#EXTINF:-1,Top Radio 101.0 FM
-https://c5.hostingcentar.com/streams/topradio/
 #EXTINF:-1,Top Radio Gold
 https://audio.social3.hr/listen/top_radio_gold/stream?7802
 #EXTINF:-1,Top Radio Pop
@@ -2379,6 +2373,8 @@ https://audio.social3.hr/listen/top_exyu/stream?8298
 https://audio.social3.hr/listen/top_exyu/stream?8298?n=a8449a72e33e5e359c3b
 #EXTINF:-1,Top Radio Yugo
 https://cmr-hosting.com:7005/;stream/1
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/108317.v2.png",Top Radio, Zagreb
+https://c5.hostingcentar.com/streams/topradio/
 #EXTINF:-1,TOP ROCK
 http://116.202.235.114:8408/
 #EXTINF:-1,TOP ROCK
@@ -2391,24 +2387,28 @@ http://116.202.235.114:8402/;
 http://116.202.235.114:8402/?n=8c93fc93a8a4c7f6f015
 #EXTINF:-1,Traditional Radio 95.0 - 0 - Bahrain - bahrain - traditional radio 95.0
 http://stream.revma.ihrhls.com/zc5144/hls.m3u8
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/76545.v6.png",Tranzistor
+https://ec2s.crolive.com.hr/tranzistor
 #EXTINF:-1,Tranzistor Radio
 https://ec2s.crolive.com.hr:8105/stream
-#EXTINF:-1,Trend Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-trend-radio-logo.jpg",Trend Radio
 https://stream1.dns69it.com/;stream.mp3
 #EXTINF:-1,Trend Radio
 https://stream1.dns69it.com/?n=157523b2854af8036fb7
-#EXTINF:-1,Trend Radio
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/Y71ZH3.png",Trend Radio
 https://stream1.dns69it.com/stream?type=http&nocache=178
-#EXTINF:-1,Trend Radio 102.1-106.9 FM
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/47390.v4.png",Trend Radio
 https://stream1.dns69it.com/stream.mp3
 #EXTINF:-1,Trend Radio Karlovac
 https://stream1.dns69it.com/;
-#EXTINF:-1,True Life in God Radio Croatian
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/24230.v12.png",True Life in God Radio Croatian
 https://stream.tligradio.org/listen/croatian/radio.mp3
 #EXTINF:-1,Truth fm - 128 - The United States Of America - christian-gospel
 https://stream.revma.ihrhls.com/zc577
 #EXTINF:-1,ugnjamz - 128 - The United Kingdom Of Great Britain And Northern Ireland - christian rap - hip hop - rap - ridwan - urban gospel
 https://prod-32-195-42-22.amperwave.net/rcomm-xhrysfmaac-hlsc4.m3u8?source=v7player
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/24896.v6.png",Ultra Split
+http://c5.hostingcentar.com:8061/stream
 #EXTINF:-1,ULTRA Split
 http://c5.hostingcentar.com:8061/listen.pls?sid=1
 #EXTINF:-1,Ultra Split 93.6 FM
@@ -2421,23 +2421,23 @@ http://c5.hostingcentar.com:8239/
 http://c5.hostingcentar.com:8227/
 #EXTINF:-1,UltraFM – Resistance
 http://c5.hostingcentar.com:8233/
-#EXTINF:-1,Up!  - 0 - The United States Of America - christian - christian pop
+#EXTINF:-1,Up! - 0 - The United States Of America - christian - christian pop
 https://stream.revma.ihrhls.com/zc7203
 #EXTINF:-1,UP! 98.7 - 0 - The United States Of America - christian contemporary
 https://stream.revma.ihrhls.com/zc6656
 #EXTINF:-1,Urk FM - 128 - The Netherlands - christian - preaching
 https://stream.revma.ihrhls.com/zc2673
-#EXTINF:-1,Uživo Lucky Radio Osijek
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/NA0XET.png",Uživo Lucky Radio Osijek
 http://cmr-hosting.com:8470/stream
 #EXTINF:-1,Victory Radio AM 1380 WLRV - 128 - The United States Of America - bible - christian - music - sermon - southern gospel
 https://stream.revma.ihrhls.com/zc7078/hls.m3u8
-#EXTINF:-1,Vrbovecki Narodni Radio
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/40982/logo_yZdbk42mC1.png",Vrbovecki Narodni Radio
 https://beethoven.streamwarp.com/listen/vrbovecki_narodni_radio/radio.mp3
-#EXTINF:-1,Vrbovecki Narodni Radio
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hr-vrbovecki-narodni-radio-logo.jpg",Vrbovecki Narodni Radio
 https://vrboveckinr-prowebhr.radioca.st/stream.mp3?_=1
 #EXTINF:-1,Wandering Sheep Radio - Christian Smooth Jazz - 128 - New Zealand - christian - smooth jazz
 http://radio.wanderingsheep.tv:8021/christianjazz
-#EXTINF:-1,Wave Radio  - 128 - Romania - chr - dance - pop - top40
+#EXTINF:-1,Wave Radio - 128 - Romania - chr - dance - pop - top40
 http://stream.revma.ihrhls.com/zc1465/hls.m3u8
 #EXTINF:-1,WBGL - 96 - The United States Of America - christian - inspirational - music
 https://stream.revma.ihrhls.com/zc9
@@ -2457,7 +2457,7 @@ https://stream.revma.ihrhls.com/zc6737
 https://stream.revma.ihrhls.com/zc2819
 #EXTINF:-1,WFDD HD3 - Wake Radio
 https://wfdd.streamguys1.com/wfdd3
-#EXTINF:-1,WGNV 88.5 - The Family Christian Rock Milladore -  WI - 32 - The United States Of America - misc
+#EXTINF:-1,WGNV 88.5 - The Family Christian Rock Milladore - WI - 32 - The United States Of America - misc
 http://stream.revma.ihrhls.com/zc1505/hls.m3u8
 #EXTINF:-1,WiGRadio - 0 - Nigeria - christian - sermons - talk
 http://stream.revma.ihrhls.com/zc305
@@ -2471,7 +2471,7 @@ https://stream.revma.ihrhls.com/zc1713/hls.m3u8
 https://stream.revma.ihrhls.com/zc1373/hls.m3u8?streamid=1373
 #EXTINF:-1,WOFR Music Station - 0 - The United States Of America - christian
 https://stream.revma.ihrhls.com/zc1165
-#EXTINF:-1,WPOZ "Zradio" 88.3 FM Orlando -  FL - 128 - The United States Of America - christian contemporary
+#EXTINF:-1,WPOZ "Zradio" 88.3 FM Orlando - FL - 128 - The United States Of America - christian contemporary
 https://stream.revma.ihrhls.com/zc1429/hls.m3u8?streamid=1429
 #EXTINF:-1,WQXR Holiday Channel - 128 - The United States Of America - christmas - christmas music - holiday - holiday music
 http://stream.revma.ihrhls.com/zc6287
@@ -2505,7 +2505,7 @@ http://mp3.wunschradio.de/wunschradio-top100.mp3
 https://stream.revma.ihrhls.com/zc2085
 #EXTINF:-1,WVYN 90.9/105.5 The Vine Mt. Vernoin IL - 96 - The United States Of America - christian - christian contemporary - christian music
 https://stream.revma.ihrhls.com/zc2665/hls.m3u8
-#EXTINF:-1,WYDE 92.5 FM 1260 AM  - 64 - The United States Of America - christian - conservative talk - country - news talk
+#EXTINF:-1,WYDE 92.5 FM 1260 AM - 64 - The United States Of America - christian - conservative talk - country - news talk
 https://stream.revma.ihrhls.com/zc3506
 #EXTINF:-1,XFM Radijas - 185 - Lithuania - christian - klaipėda - uab aukštaitijos radijas - uab centro medija - uab labas
 https://stream.revma.ihrhls.com/zc1677
@@ -2527,12 +2527,12 @@ https://stream.revma.ihrhls.com/zc1077
 https://stream.revma.ihrhls.com/zc1493/hls.m3u8
 #EXTINF:-1,Zabavni Radio - Croatia - Zagreb
 https://radiocentar.hr:8585/;
-#EXTINF:-1,Zagorski radio
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/111246.png",Zagorski radio
 https://s8.iqstreaming.com:2020/stream/zagorski/stream
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/24593.v6.png",Zarazno Dobar Radio
+https://ec2s.crolive.com.hr:7015/stream
 #EXTINF:-1,Zfm - Zarazno Dobar Radio
 http://stream3.dns69it.com:8000/stream
-#EXTINF:-1,Zfm - Zarazno Dobar Radio
-https://ec2s.crolive.com.hr:7015/stream
 #EXTINF:-1,Županijski Radio Šibenik
 https://radiosibenik-prowebhr.radioca.st/
 #EXTINF:-1,Γαλιλαία - 128 - Greece - christian - orthodox
@@ -2544,7 +2544,7 @@ https://tls-chrome.live24.gr/1361?http://s3.onweb.gr:8878/;
 #EXTINF:-1,Παύλειος Λόγος 90.2 - 96 - Greece - orthodox christian
 https://tls-chrome.live24.gr/831?http://stream.sy3dud.com:8000/stream/2/
 #EXTINF:-1,Φλόγα Ορθόδοξο Ραδιόφωνο - 0 - Greece - orthodox christian - religion
-https://hroma.gr/player1058/?pl=wmp&c=%CE%A7%CF%81%CF%8E%CE%BC%CE%B1%20105 - 8
+https://hroma.gr/player1058/?pl=wmp&c=%CE%A7%CF%81%CF%8E%CE%BC%CE%B1%20105%20-%208
 #EXTINF:-1,Пумпај Радио (Pumpaj Radio)
 https://stream.pumpaj.info/listen/pumpaj_radio/radio.mp3
 #EXTINF:-1,ХАЙП FM - HYPE FM - 128 - The Russian Federation - amg - chr - pop - russian - top40
