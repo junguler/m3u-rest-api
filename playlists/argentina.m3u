@@ -689,8 +689,6 @@ https://01.solumedia.com.ar:8176/stream
 https://radios.solumedia.com/6136/stream
 #EXTINF:-1,De la Nueva Bahía 106.1 FM
 https://srv1.streamingradio.ar:7134/live
-#EXTINF:-1,del Aire
-https://streaming.radiosenlinea.com.ar/8780/stream
 #EXTINF:-1,Del Este 94.7 FM radio
 https://cdn.instream.audio/:9261/stream?
 #EXTINF:-1,Del Siglo
@@ -827,6 +825,8 @@ https://sonic.host-live.com/8344/stream
 https://streaming01.shockmedia.com.ar:10605/
 #EXTINF:-1,ElDestape Radio
 https://streaming01.shockmedia.com.ar:10453/stream?icy=http
+#EXTINF:-1,Electrobit Radio
+https://electrobitradio.caster.fm/
 #EXTINF:-1,Electronic Music
 http://173.255.205.241:8200/;stream.nsv
 #EXTINF:-1,Elevate 102.1 FM Rosario
@@ -1244,6 +1244,8 @@ https://01.solumedia.com.ar:7119/;?_=0.08321317716753107
 #EXTINF:-1,Fm Dale 96.1
 http://01.solumedia.com.ar:8238/
 #EXTINF:-1,Fm Dale 96.1
+http://01.solumedia.com.ar:8238/;
+#EXTINF:-1,Fm Dale 96.1
 http://01.solumedia.com.ar:8238/?n=bd6eb335bc4bea36b6f8
 #EXTINF:-1,FM de la Bahia
 http://icecast.hostingbahia.com.ar:8010/live?2529
@@ -1595,6 +1597,8 @@ http://streaming.radiosenlinea.com.ar/8452/stream
 https://streaming01.shockmedia.com.ar/9218/stream
 #EXTINF:-1,FM Miel – AR-X
 http://genexservicios.com:8202/
+#EXTINF:-1,FM Milenium Clásica
+https://sonicpanel.hostradios.com/8002/stream
 #EXTINF:-1,FM Milenium radio
 https://sonicpanel.hostradios.com:7000/stream
 #EXTINF:-1,FM Milenium Tucumán
@@ -2208,13 +2212,19 @@ https://srv1.streamingradio.ar:7045/stream
 #EXTINF:-1,La 100 - 99.9 FM - Grupo Clarín - Buenos Aires, Argentina
 https://23243.live.streamtheworld.com/FM999_56.mp3?n=730d0a9b15a752698f1e
 #EXTINF:-1,La 100 - 99.9 FM - Grupo Clarín - Buenos Aires, Argentina
+https://26653.live.streamtheworld.com/FM999_56.mp3
+#EXTINF:-1,La 100 - 99.9 FM - Grupo Clarín - Buenos Aires, Argentina
 https://27343.live.streamtheworld.com/FM999_56.mp3
 #EXTINF:-1,La 100 Carlos Casares 101.5 FM
 https://01.solumedia.com.ar:8810/stream?icy=http
 #EXTINF:-1,La 100 Clásicos - Disco Retro Clásicos
 https://27323.live.streamtheworld.com/FCLASICOS_56AAC.aac?
+#EXTINF:-1,La 100 Clásicos 80 y 90
+https://la100.cienradios.com/player/la100-4-clasicos/
 #EXTINF:-1,La 100 FM 99.9 - Argentina - Buenos Aires
 https://27413.live.streamtheworld.com:443/FM999_56.mp3
+#EXTINF:-1,La 100 Latino
+https://la100.cienradios.com/player/la100-5-latino/
 #EXTINF:-1,La 100 Necochea
 https://cdn.instream.audio:9560/stream
 #EXTINF:-1,La 100 Nogoyá
@@ -2847,8 +2857,6 @@ https://27323.live.streamtheworld.com/FM1041_56.mp3
 https://24443.live.streamtheworld.com/FM1041_56AAC.aac
 #EXTINF:-1,Milenium 106.7 FM
 https://sonicpanel.hostradios.com/8002/stream?n=b72b3278a1fd24a936a8
-#EXTINF:-1,Milenium FM 106.7
-http://sonicpanel.hostradios.com/8002/stream
 #EXTINF:-1,Mitre AM 790. AAC Alta. Ciudad de Buenos Aires
 https://20603.live.streamtheworld.com/AM790_56AAC.aac
 #EXTINF:-1,Mitre AM 790. AAC Alta. Ciudad de Buenos Aires
@@ -2875,6 +2883,8 @@ http://server3.veemesoft.com.ar:26004/
 https://24463.live.streamtheworld.com/MUCHA_RADIO.mp3
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ar-mucha-radio-947-fm-logo.jpg",Mucha Radio 94.7 FM
 https://27603.live.streamtheworld.com/MUCHA_RADIO.mp3?dist=onlineradiobox
+#EXTINF:-1,Mucha Radio 94.7 FM
+https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw-bkp/60a2765c40105808346c569f/playlist.m3u8?aid=60106eadf34de307dd720e7b&pid=lxzfgMBjQ5eMoqEBCtsMxNdB23kpzIYx&sid=vfJXJsg0Mr2QNWT3akKylCbTF9zUfA6x&uid=OkpPwiPxVt9IbWlC1zQofHd4DYnLemvo&es=us-b4-p-e-qg12-audio.cdn.mdstrm.com&ote=1695205501550&ot=4rHC84U8lS6mFbH8OMznFg&proto=https&pz=us&cP=128000&awCollectionId=60106eadf34de307dd720e7b&liveId=60a2765c40105808346c569f&listenerId=OkpPwiPxVt9IbWlC1zQofHd4DYnLemvo
 #EXTINF:-1,Mucha Radio FM – AR-B
 https://24463.live.streamtheworld.com/MUCHA_RADIO_SC
 #EXTINF:-1,muitoradio - Argentina - Buenos Aires
@@ -3331,6 +3341,8 @@ http://radio.solumedia.com.ar:8014/stream/1/
 https://24283.live.streamtheworld.com/AM750AAC.aac
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ar-radio-am-750-logo.jpg",Radio AM 750
 https://24283.live.streamtheworld.com/AM750AAC.aac?dist=onlineradiobox
+#EXTINF:-1,Radio AM 750
+https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw-bkp/6237761f64b72676f05cf6ab/playlist.m3u8?aid=60106eadf34de307dd720e7b&pid=b2qVW7WlbQePXvjfOHfRH9EI9y8xPp9l&sid=O56pnI5QyWYgLhhYywqwbMaf2e29vCxp&uid=3RaXy2nDpjyangc9PN4lZkLDa6QpFbk5&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1695205020732&ot=E0qZk0uudZTwPEOUMfmjHA&proto=https&pz=us&cP=128000&awCollectionId=60106eadf34de307dd720e7b&aw_0_1st.playerId=mediastream-player-750-pie&liveId=6237761f64b72676f05cf6ab&propertyName=mediastream-player-750-pie&listenerId=3RaXy2nDpjyangc9PN4lZkLDa6QpFbk5
 #EXTINF:-1,Radio AM 750 - Eclectic Mix from Argentina
 https://27423.live.streamtheworld.com/AM750AAC.aac?dist=stream
 #EXTINF:-1,Radio Amarilla
@@ -4201,6 +4213,8 @@ https://radio15.servidorderadio.net/8138/stream
 http://radio01.ferozo.com:8994/stream/
 #EXTINF:-1,Radio Fun radio
 https://streaming6.locucionar.com:24110/stream
+#EXTINF:-1,Radio Futurock
+https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio/5942a3a05fa68cca2efb4264/5d9d019112cbbb45d6a50960/playlist.m3u8?aid=5942a3a05fa68cca2efb4264&pid=zs0a9EeRpFEPudu9fnQ7JoWkeyvmvQFh&sid=tsVD5GBbiCYKNqcJOUIYJAFt8xOJAUso&uid=hgoQJf3RZLEJTqSmAcFd3mHJcUTIuVxA&es=us-b4-p-e-qg12-audio.cdn.mdstrm.com&ote=1695205037045&ot=-PxZy6nEOccaI72hwyV49A&proto=https&pz=us&cP=128000
 #EXTINF:-1,Radio G - Argentina - Florencio Varela
 https://streaming.radiosenlinea.com.ar:10795/;
 #EXTINF:-1,Radio Galena FM 94.5 - Argentina - Rafaela
@@ -4283,6 +4297,8 @@ http://streaming01.shockmedia.com.ar:8192/;stream
 https://server.radiostreaming.com.ar/8558/stream
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-holistic-633988-logo.jpg",Radio Holistic
 http://myradiostream.com/RadioHolistic
+#EXTINF:-1,Radio Horacio Guarany
+https://ssl.xcast.com.br:8046/;
 #EXTINF:-1,Radio Horacio Guarany
 https://ssl.xcast.com.br:8046/index.html?sid=1
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ar-radio-horacio-guarany-logo.jpg",Radio Horacio Guarany
@@ -4561,6 +4577,8 @@ http://server.radiostreaming.com.ar/8104/stream?1627304116067
 https://streaming01.shockmedia.com.ar:10886/stream
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ar-radio-malena-logo.jpg",Radio Malena
 https://26573.live.streamtheworld.com/MALENAAAC.aac?dist=onlineradiobox
+#EXTINF:-1,Radio Malena
+https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw-bkp/6049507371d6ec5d285ae798/playlist.m3u8?aid=60106eadf34de307dd720e7b&pid=j3zpjVWv1huYghp5XtBvCCsYjjjjkZn7&sid=wuwRtFlSxvvy27YqNSI1tKMa8r2q9bD7&uid=robyrpE8Z91xfftcQmjJpHWJmjAJAiDu&es=us-b4-p-e-zs14-audio.cdn.mdstrm.com&ote=1695205091004&ot=PulkCGGu0rOim7k5VYMC9Q&proto=https&pz=us&cP=128000&awCollectionId=60106eadf34de307dd720e7b&liveId=6049507371d6ec5d285ae798&listenerId=robyrpE8Z91xfftcQmjJpHWJmjAJAiDu
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-malon-581396-logo.jpg",Radio Malon
 https://radiomalon.blogspot.com/2011/11/blog-post_18.html
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55188/logo_my4dIQtchi.png",Radio Malvinas Ciudad 88.7
@@ -5667,6 +5685,8 @@ https://sonicpanel.hostradios.com/8032/stream
 https://sonicpanel.hostradios.com/8032/stream?n=00d43f0705d61275cd22
 #EXTINF:-1,Rio FM 96.9 Rosario
 https://streaming.redboing.com/radio/8070/radio.mp3
+#EXTINF:-1,RitmoLatinosMX
+https://sonic.mediacp.eu:8084/stream
 #EXTINF:-1,Rivadavia AM 630 AAC Alta. Ciudad de Buenos Aires
 https://24233.live.streamtheworld.com/RIVADAVIAAAC.aac?n=9fc31c1f7cc5d11538bf
 #EXTINF:-1,Rivadavia Córdoba
@@ -5817,6 +5837,8 @@ http://cdn.instream.audio:9288/stream
 https://cdn.instream.audio/:9288/stream
 #EXTINF:-1,Sonic.FM
 https://streams.cloudcast.media/radio/8000/listen.mp3
+#EXTINF:-1,Sonido FM
+https://streaming.radiosenlinea.com.ar/8780/stream
 #EXTINF:-1,Sonido Selecto 102.9 FM - Argentina - La Plata
 https://radios.solumedia.com:6590/stream
 #EXTINF:-1,Sonifo FM 103.5 - El clásico sonido de Buenos Aires
@@ -5911,6 +5933,8 @@ https://cdn.instream.audio:9256/stream
 http://albireo.shoutca.st:9740/stream
 #EXTINF:-1,THE MUSICAL BOX RADIO
 https://tmbradio.radioca.st/
+#EXTINF:-1,THE MUSICAL BOX RADIO
+https://tmbradio.radioca.st/;
 #EXTINF:-1,The Voice Radio 101.5 FM
 https://server.streamcasthd.com/8246/stream
 #EXTINF:-1,Thrash or Die Listen live
