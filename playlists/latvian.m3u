@@ -345,10 +345,10 @@ https://listen.radioking.com/radio/672094/stream/736255
 https://25443.live.streamtheworld.com/RETRO_LATVIJA_FM_70_80_90S.mp3
 #EXTINF:-1,Retro FM Disco
 https://22653.live.streamtheworld.com/RETRO_FM_LATVIJA_DISCO.mp3
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/31599.png",Retro FM Latvija
+https://live.retrofm.lv/retrofmlatvia
 #EXTINF:-1,Retro FM Latvija
 https://stream.ehrhiti.lv:8000/Stream_RE.aac
-#EXTINF:-1,RETRO FM Latvija
-https://live.retrofm.lv/retrofmlatvia
 #EXTINF:-1,rockvibes Listen live
 https://rockvibes.stream.laut.fm/rockvibes?uuid=63154ba3-4279-e762-773f-eeda3b3c4656&ref=radiode&t302=2026-10-26_11-36-44
 #EXTINF:-1,Schlager Time
@@ -405,9 +405,11 @@ https://23613.live.streamtheworld.com/RETRO_FM.mp3
 https://topradio.live.advailo.com/topradio/mp3/icecast.audio?n=ff08e17b3966e5403772
 #EXTINF:-1,TOP radio lv
 https://live.advailo.com/topradio/hls/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/31598.png",TOPradio
+https://29340.live.streamtheworld.com/TOP_RADIOAAC_SC
 #EXTINF:-1,TOPradio radio
 https://topradio.live.advailo.com/topradio/mp3/icecast.audio
-#EXTINF:-1,True Life In God Radio Latvian
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/48616545.jpg",True Life in God Radio Latvian
 https://stream.tligradio.org/listen/latvian/radio.mp3
 #EXTINF:-1,True Life in God Radio Latvian - Spiritual Sounds from Latvia
 https://stream.tligradio.org/listen/english/radio.mp3

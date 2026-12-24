@@ -229,8 +229,6 @@ http://sgp1.onlivestreaming.net:10690/stream
 http://s9.viastreaming.net/7030/
 #EXTINF:-1,BAS Radio 103.3 FM
 https://stream.statsradio.com:8040/stream
-#EXTINF:-1,Bass FM 93.2 Salatiga
-http://live.bassfm.id/login
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/82745/logo_RzHvfgzrjO.jpg?v=20260529-media-restore",Batam FM
 https://i.klikhost.com/8174/batamfm
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/82745/logo_kDR8vMp18T.png",Batam FM Radio
@@ -275,8 +273,6 @@ http://167.114.131.90:5316/
 http://i.klikhost.com:8096/
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/blessing-streaming-radio-makassar-601799-logo.jpg",Blessing Streaming Radio Makassar
 http://i.klikhost.com:8096/;
-#EXTINF:-1,Bliss Full Love 2013
-https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,Bob Marley
 https://stream04.pcradio.app/bob_marley-hi
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83231/logo_MGRIA9DZM9.png",Bogel Stream Radio
@@ -343,14 +339,14 @@ http://classyfm.onlivestreaming.net:1034/;
 https://c4.siar.us:10340/stream.mp3?n=2bb8afd09510a7e67577
 #EXTINF:-1,Classy FM 103.4
 https://c4.siar.us:10340/stream.mp3?n=9e5cedf28f007d52a5ab
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/94556098.png",Classy NetRadio
+https://streaming.classynetradio.com/radio/8000/classyHD
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/28758744.jpg",Classy NetRadio
 https://streaming.classynetradio.com/radio/8000/classyUHD
 #EXTINF:-1,CLASSY NetRadio
 https://streaming.classynetradio.com:8000/classySD?n=1b964d19fb6fbfd67d36
 #EXTINF:-1,Classy NetRadio – Surabaya – East Java – ID
 https://streaming.classynetradio.com/listen/classy_netradio_indonesia/classyHD
-#EXTINF:-1,Classy NetRadio Indonesia
-https://streaming.classynetradio.com/radio/8000/classyHD
 #EXTINF:-1,CLASSY NetRadio Indonesia
 https://streaming.classynetradio.com:8000/classyHD
 #EXTINF:-1,Classy NetRadio radio
@@ -479,12 +475,12 @@ https://c1.siar.us:9130/live?listening-from-radio-garden=1685414820
 http://103.28.149.117:8032/stream?n=72021c1525611ee9cc37
 #EXTINF:-1,El John FM Palembang – 95.9 FM – Palembang – South Sumatra – ID
 http://103.28.149.117:8032/stream
-#EXTINF:-1,El Shaddai FM
-http://shaddai.onlivestreaming.net:9130/live
 #EXTINF:-1,EL SHADDAI FM SOLO
 http://shaddai.onlivestreaming.net:9130/live?n=d5b979e3338b6dc6073f
 #EXTINF:-1,El-Shaddai FM
 http://menarafm.onlivestreaming.net:10280/menarafmbali
+#EXTINF:-1,El-Shaddai FM
+http://shaddai.onlivestreaming.net:9130/live
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/14624.png",El-Shaddai FM
 https://c1.siar.us:9130/live?listening-from-radio-garden=1663663889
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/82849/logo_4BOLCktIKC.png",Elfara FM Radio
@@ -601,7 +597,7 @@ http://103.246.184.62:1935/noice_genfm/genfm/chunklist.m3u8?n=099e6e9c02802166b9
 https://wz.mari.co.id:1936/noice_genfm/genfm/playlist.m3u8
 #EXTINF:-1,Genre Radio TV - Indonesia - Padang
 https://stream2.jejestreaming.com:8076/stream
-#EXTINF:-1,Genta Bali FM 96.1
+#EXTINF:-1,Genta Bali 96.1 FM
 http://stream.werdimedia.com:8200/
 #EXTINF:-1,Genta FM Bali
 http://stream.werdimedia.com:8200/?n=e20bfa9afda4b67b914b
@@ -623,6 +619,8 @@ https://i.klikhost.com/8098/stream
 https://fdsfdsfdsf.radio12345.com/intro.mp3
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/18969.v7.png",Global Radio Jakarta
 http://202.147.199.98/
+#EXTINF:-1,Global Radio Jakarta
+http://202.147.199.98/;
 #EXTINF:-1,Global Radio Jakarta
 http://202.147.199.98/?1737921496499
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/id-global-radio-palembang-logo.jpg",Global Radio Palembang
@@ -931,6 +929,8 @@ http://103.120.218.22:8088/stream.nsv
 https://stream2.jejestreaming.com:8100/stream
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83516/logo_aBgr5Zrkyx.png",Lutfi Radio
 https://sv.rti.my.id:8020/radio.mp3
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/14570.png",M Radio Surabaya
+https://c4.siar.us:8026/stream
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/116038.v6.png",M-StreamRadio
 https://fps4.listen2myradio.com:2199/listen.php?ip=109.169.23.123&ampampport=8053&ampamptype=ice&ampampmount=stream
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83339/logo_YAuTqLJQyD.png",M-StreamRadio
@@ -1057,8 +1057,6 @@ https://mettaswara.com:8700/metta90
 https://mettaswara.com:8700//metta90
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83461/logo_QEMOpU289u.png",Mettaswara Campursari Radio
 https://mettaswara.com:8700/cps
-#EXTINF:-1,Mettaswara Dangdut
-http://202.147.199.101:8000/;stream.nsv
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/124069.v4.png",Mettaswara Dangdut
 https://mettaswara.com:8700/d4d
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83472/logo_vwMavZIk37.png",Mettaswara DhutKop Remix Radio
@@ -1091,7 +1089,7 @@ https://mettaswara.com:8700//koplo
 https://mettaswara.com:8700/koplo
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83480/logo_qxYAjNCLam.png",Mettaswara Love Song Radio
 https://mettaswara.com:8700/love
-#EXTINF:-1,Mettaswara Relax
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/106019910.jpg",Mettaswara Relax
 https://mettaswara.com:8700/metta
 #EXTINF:-1,Mettaswara Relax – Tangerang – West Java – ID
 https://mettaswara.com:8700//metta
@@ -1151,6 +1149,8 @@ http://103.246.184.62:1935/noice_mostfm/mostfm/chunklist_w118038145.m3u8?n=f6eb0
 http://103.246.184.62:1935/noice_mostfm/mostfm/chunklist_w118038145.m3u8?n=ff3808e2e5884b67192b
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/73707.v89.png",Most Radio 105.8 FM
 https://wz.mari.co.id:1936/web_mostfm/mostfm/playlist.m3u8
+#EXTINF:-1,Motion Radio
+https://vm.motionfm.com/motionone_free
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/id-move-online-radio-logo.jpg",Move Online Radio
 https://stream.algotech.co.id/8758/stream
 #EXTINF:-1,MQFM Bandung – Bandung – West Java – ID
@@ -1237,8 +1237,8 @@ http://51.79.167.17:7046/;stream.nsv
 https://void.idserverhost.com/8042/stream
 #EXTINF:-1,Pandu Musik Radio
 https://fpsnew2.listen2myradio.com:2199/listen.php?ip=212.84.160.3&port=5182&type=ice&mount=stream
-#EXTINF:-1,Paradise FM 100.9
-http://stream2.cnmns.net/paradisefm-mp3
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/14831.png",Paradise FM
+https://stream2.cnmns.net/paradisefm-mp3
 #EXTINF:-1,PARAMUDA Radio Bandung
 https://i.klikhost.com/8332/
 #EXTINF:-1,Pas FM
@@ -1289,7 +1289,7 @@ https://play.bilitonesefm.com/listen/radiobfm/stream
 https://i.klikhost.com/9604/stream.aac
 #EXTINF:-1,Polaris FM 101.0 - Indonesia - Magelang
 https://i.klikhost.com:9608/stream
-#EXTINF:-1,Poliyama Top FM
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/14798.png",Poliyama Top FM
 https://live4.rs3fm.com:8000/poliyama
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/72043.v29.png",Poliyama Top FM
 https://live4.rs3fm.com:8001/poliyama
@@ -1333,6 +1333,8 @@ https://i.klikhost.com/8618/stream?1708788698312
 https://i.klikhost.com/8618/stream?1708788698312?n=515c683d4886c9455839
 #EXTINF:-1,Prosalina FM 101.3 - Indonesia - Jember
 https://i.klikhost.com/8618/;stream.aac
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/32619693.jpg",Prosalina FM 101.3 FM
+https://i.klikhost.com/8618/stream
 #EXTINF:-1,Prosalina Radio - 101.3 FM
 https://i.klikhost.com/8618/stream?1648532089002
 #EXTINF:-1,PRSSNI JATIM
@@ -1393,6 +1395,8 @@ https://live.gbibrahrang.com:8000/stream
 https://d3ctxlq1ktw2nl.cloudfront.net/staging/2020-8-10/b6d1b57b-e42e-f157-e9c6-d1e211b0c26d.mp3
 #EXTINF:-1,Radio Alam Seni FM
 http://s1.cmesolution.my:6178/stream.mp3
+#EXTINF:-1,Radio Aljihad
+http://i.klikhost.net:8044/stream
 #EXTINF:-1,RADIO ALTERNATIF FM 98.1 MHZ JAKARTA
 https://void.idserverhost.com:8016/stream/1/
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/id-amber-hd2-logo.jpg",Radio Amber HD2
@@ -1447,10 +1451,14 @@ https://stream.swadesifm.com/radio/8130/radio.mp3
 https://i.klikhost.com/8326/;stream
 #EXTINF:-1,Radio Bass FM
 http://bassfm.radio.yufid.com:80/
+#EXTINF:-1,Radio Bass FM Salatiga
+http://live.bassfm.id/login
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/103886.v1.png",Radio BE 107 FM
 http://befm.onlivestreaming.net:10700/stream
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/id-be-fm-gorontalo-logo.jpg",Radio Be FM Gorontalo
 https://live4.rs3fm.com:8001/befm
+#EXTINF:-1,Radio BeFM
+http://hdv3.nkansai.tv/befm
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/id-bellasalam-fm-logo.jpg",Radio Bellasalam FM
 http://listen.bellasalamfm.com:8760/;
 #EXTINF:-1,Radio Bercahaya 94.3 FM Cilacap – 94.3 FM – Cilacap – Central Java – ID
@@ -1463,6 +1471,8 @@ https://i.klikhost.com/9030/rojer.mp3
 https://i.klikhost.com/8390/stream;stream.nsv
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/83643/logo_oMELCv9aPf.jpg?v=20260529-media-restore",Radio Bintang Tenggara
 https://sv.stri.my.id:3310/rbtfm
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/33582043.jpg",Radio BKKBN Bengkulu
+https://stream2.jejestreaming.com:8242/stream
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/117609226.jpg",Radio Blessing Indonesia
 https://cdn.plyr.io/static/blank.mp4
 #EXTINF:-1,Radio BNR
@@ -1611,6 +1621,8 @@ https://s1.gntr.net/listen/gentara_campursari/radio
 http://play.xajist.com:8180/
 #EXTINF:-1,Radio GPIB - Indonesia - Jakarta
 https://a1.siar.us/radio/8490/radio.mp3
+#EXTINF:-1,Radio Grace Alone Surabaya
+http://u.klikhost.com:8000/gracealone
 #EXTINF:-1,Radio Gundaling 96.1 FM – 96.1 FM – Berastagi – North Sumatra – ID
 http://fusion.shoutca.st:8234/stream
 #EXTINF:-1,Radio Guyub Rukun FM – Tulungagung – East Java – ID
@@ -1663,10 +1675,10 @@ https://ssg.streamingmurah.com:8406/stream/;
 https://usa11.fastcast4u.com/tunein/radioi01.pls
 #EXTINF:-1,Radio Jam Bicara radio
 https://sv.stri.my.id/radio/8240/radio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41206948.jpg",Radio Jeng Sri Fm 107.2
+https://c4.siar.us:8083/stream
 #EXTINF:-1,Radio Jeng Sri FM 107.2
 https://c4.siar.us:8083/live
-#EXTINF:-1,RADIO JENG SRI FM 107.2
-https://c4.siar.us:8083/stream
 #EXTINF:-1,Radio JFM – Semarang – Central Java – ID
 https://stream.tujuhcahaya.com/radio/8030/radio.mp3
 #EXTINF:-1,Radio Jreng
@@ -1701,6 +1713,8 @@ https://a3.alhastream.com/listen/station_81/radio
 http://i.klikhost.com:8822/
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-kencana-bandung-595058-logo.jpg",Radio Kencana Bandung
 http://i.klikhost.com:8822/;
+#EXTINF:-1,Radio Kencana Bandung
+http://i.klikhost.com:8822/stream?type=http&nocache=66
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/72468.v13.png",Radio Kesehatan
 http://pu.klikhost.com:8202/radiokesehatan
 #EXTINF:-1,Radio Kharisma FM 96.8 - Indonesia - Bandung
@@ -1768,6 +1782,8 @@ https://uk4freenew.listen2myradio.com/live.mp3?typeportmount=s1_26986_stream_850
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/19441.v11.png",Radio Mendhut FM
 http://c4.siar.us:8790/stream
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/86530309.jpg",Radio Metro 88.5 FM
+https://28973.live.streamtheworld.com/METROFMAAC.aac
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/86530309.jpg",Radio Metro 88.5 FM
 https://29333.live.streamtheworld.com/METROFMAAC.aac
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/metro-tv-news-582878-logo.jpg",Radio Metro TV News
 https://www.metrotvnews.com/
@@ -1821,8 +1837,6 @@ https://s2.radio.co/sd3c7f8539/listen
 http://i.klikhost.com:8118/;
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/42270777.jpg",Radio Prosalina
 https://i.klikhost.com/8618/stream.aac?1620680128670
-#EXTINF:-1,Radio Prosalina – 101.3 FM – Jember – East Java – ID
-https://i.klikhost.com/8618/stream
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/purbowangi-fm-gombong-594991-logo.jpg",Radio Purbowangi FM Gombong
 http://u.klikhost.net:7130/;
 #EXTINF:-1,Radio Purbowangi FM Gombong
@@ -1883,8 +1897,6 @@ https://a8.siar.us/listen/samhanjakarta/radio.mp3
 https://www.sarkub.com/wp-content/uploads/2020/04/Radio-Sarkub-Gab..mp3
 #EXTINF:-1,Radio Sayang Quran
 https://radio.sayangquran.com/listen/radiosq/radio.mp3
-#EXTINF:-1,RADIO SEHATI
-https://c4.siar.us:8026/stream
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/102493528.jpg",Radio Seribatu - Komodo
 https://komodo.out.airtime.pro:8000/komodo_a
 #EXTINF:-1,Radio Seribatu - Komodo
@@ -2089,6 +2101,8 @@ https://i.klikhost.com/8334/
 https://i.klikhost.com/8338/
 #EXTINF:-1,Rapemda Pringsewu 107.2
 https://r5.siar.us:10720/pringsewufm
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/107519569.jpg",Rapma FM
+https://c2.siar.us:9999/stream
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/83937.v4.png",Rapma FM
 https://c2.siar.us/radio/8270/stream
 #EXTINF:-1,RAS FM
@@ -2099,6 +2113,8 @@ https://i.klikhost.com/9006/stream
 http://sci.streamingmurah.com:8063/stream
 #EXTINF:-1,RASI 906 FM |MAGETAN
 http://rasifm.onlivestreaming.net:9060/live?n=8ff122212188190aa0cc
+#EXTINF:-1,RASI FM MAGETAN
+http://rasifm.onlivestreaming.net:9060/live?listening-from-radio-garden=1659627711
 #EXTINF:-1,RASIL - 720 AM
 https://ssg.streamingmurah.com:9300/?1666782752422
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/92632.v7.png",Rasti
@@ -2137,6 +2153,8 @@ http://202.147.199.99:8000/stream
 http://202.147.199.99:8000/stream?n=7177ff2b694bea549c86
 #EXTINF:-1,RDI 97.1 FM Jakarta
 http://202.147.199.99:8000/stream?n=aee4bfdf3de3a19353ef
+#EXTINF:-1,RDI FM
+http://202.147.199.99:8000/stream.mp3
 #EXTINF:-1,RDK FM - Indonesia - South Tangerang
 https://a1.siar.us/listen/rdk/autodj.mp3
 #EXTINF:-1,Real Radio Indonesia
@@ -2153,6 +2171,8 @@ http://45.64.97.82:9940/?n=5f9802d2140f1ec68fe4
 http://jkt.jogjastreamers.com:8000/rbfm456789stereo
 #EXTINF:-1,Retjo Buntung FM 99.4 – 99.4 FM – Surabaya – East Java – ID
 https://ssg.streamingmurah.com:9940/stream
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/14658.png",RGS FM
+https://r5.siar.us:9420/aac
 #EXTINF:-1,RGS Wonogiri - (Radio Giri Swara Wonogiri 94.0 FM)
 http://rgs.us.myradio.web.id:8000/rgs
 #EXTINF:-1,Rhema Christian Radio
@@ -2256,10 +2276,12 @@ https://i.klikhost.com/9160/radio.mp3
 #EXTINF:-1,Simpati 106.3 FM - Indonesia - Cirebon
 https://ars.mitradio.com:8060/radio.mp3
 #EXTINF:-1,Sindo Trijaya 104.6 FM Jakarta
+http://202.147.199.101:8000/;stream.nsv
+#EXTINF:-1,Sindo Trijaya 104.6 FM Jakarta
 http://202.147.199.101:8000/stream.nsv
 #EXTINF:-1,Sindo Trijaya 104.6 FM Jakarta
 http://202.147.199.101:8000/stream.nsv?n=01b4a3054c61f171a465
-#EXTINF:-1,SIPP FM
+#EXTINF:-1,Sipp FM 105.8
 http://i.klikhost.com:9138/
 #EXTINF:-1,SISnet Radio
 https://i.klikhost.com/8716/stream?1688380512584
@@ -2291,6 +2313,8 @@ http://i.klikhost.com:9624
 http://i.klikhost.com:9624/;
 #EXTINF:-1,Soka Radio Jember - Indonesia - Jember
 https://i.klikhost.com/8692/;
+#EXTINF:-1,Solo Radio
+https://radioserver.dk/solo
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/82738/logo_0nXbT2PPjV.png",SoloposFM Radio
 https://live.solopos.com:8002/stream
 #EXTINF:-1,Sonata
@@ -2305,6 +2329,8 @@ http://scg.streamingmurah.com:8072/stream
 http://45.32.103.238:8092/stream
 #EXTINF:-1,Sonora FM 92 Jakarta
 https://sonora-radio.arenastreaming.com/8130/stream
+#EXTINF:-1,Sonora FM 92.0 FM - PM2FGJ
+https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,Sonora FM Palembang
 https://mediacp-sg2.arenastreaming.com:8004/stream
 #EXTINF:-1,soulmate Listen live
@@ -2353,10 +2379,10 @@ https://das-edge93-live365-dal05.cdnstream.com/a65639
 https://das-edge93-live365-dal05.cdnstream.com/a76931
 #EXTINF:-1,StarStream Radio - The Vinyl Vibe
 https://das-edge93-live365-dal05.cdnstream.com/a29175
+#EXTINF:-1,Start FM Panyabungan 102.6 FM
+https://ssg.streamingmurah.com:9944/stream
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/99553.v9.png",StArtFM Madina
 https://ssg.streamingmurah.com:9944/
-#EXTINF:-1,StArtFM Madina
-https://ssg.streamingmurah.com:9944/stream
 #EXTINF:-1,StArtFM Madina
 https://ssg.streamingmurah.com:9944/stream.nsv
 #EXTINF:-1,Streaming Murah
@@ -2551,14 +2577,14 @@ https://streaming.classynetradio.com/listen/utaindo_radio/utaindo-aac
 http://utyfmedari.us.myradio.web.id:8000/utyfmedari
 #EXTINF:-1,UTY 90.7 FM Medari
 http://utyfmedari.us.myradio.web.id:8000/utyfmedari?n=bffea580711d91103a93
-#EXTINF:-1,V Radio
-http://202.147.199.100:8000/stream.nsv
 #EXTINF:-1,V Radio - Jakarta
 http://8.215.206.157:8008/;
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/19108.v6.png",V Radio Jakarta
 http://202.147.199.100:8000/
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/v-radio-jakarta-594290-logo.jpg",V Radio Jakarta
 http://202.147.199.100:8000/;
+#EXTINF:-1,V Radio Jakarta
+http://202.147.199.100:8000/stream.nsv
 #EXTINF:-1,V-Radio Jakarta 106.6 FM – 106.6 FM – Jakarta – Jakarta Special Capital Region – ID
 http://202.147.199.100:8000/stream.mp3
 #EXTINF:-1,Venus FM makassar
