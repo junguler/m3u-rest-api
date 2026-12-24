@@ -11,8 +11,6 @@ https://radio.kapchosting.com/8020/stream
 http://grupomundodigital.com:8697/live
 #EXTINF:-1,Alpha Radio FM 104.1 - Ecuador - Guayaquil
 https://www.alfa.com.ec/radios/en-vivo/
-#EXTINF:-1,Alterground Radio
-https://aacplus.rstreaminghd.com:7081/stream.nsv
 #EXTINF:-1,Amazonas FM 92.1
 https://dattavolt.com/8346/stream?n=753452816a46f3134c7a
 #EXTINF:-1,America Estereo FM 104.5 - Ecuador - Quito
@@ -51,6 +49,8 @@ https://cloudstream2036.conectarhosting.com/8262/
 https://audio-edge-sb7rk.ams.i.radiomast.io/475ebed1-595e-4717-b888-64fe8fc6b09f
 #EXTINF:-1,BBN Ecuador
 https://audio-edge-5bkfj.fra.h.radiomast.io/475ebed1-595e-4717-b888-64fe8fc6b09f
+#EXTINF:-1,BBN Radio
+https://audio-edge-5bkfj.fra.h.radiomast.io/844b0a81-f4b9-485e-adaa-aab8d3ea9f7f?disc=thenonstopradio.com
 #EXTINF:-1,BBN Radio 96.5 FM
 https://audio-edge-5bkfj.fra.h.radiomast.io/844b0a81-f4b9-485e-adaa-aab8d3ea9f7f
 #EXTINF:-1,Beatss Radio – Cuenca – EC-A
@@ -119,16 +119,18 @@ https://canelaradio.makrodigital.com:9250/stream
 https://canelaradio.makrodigital.com:9260/stream
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/76059/logo_jnKXm6mNzH.png",Canela Radio
 https://canelaradio.makrodigital.com:9290/stream
-#EXTINF:-1,Caravana
-https://streamingecuador.net:9006/stream
 #EXTINF:-1,Caricias FM
 http://streamfgh.com:8915/stream
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/76232/logo_pXxyEDq8k8.png",Carisma Radio 95.7 FM
 https://aacplus.rstreaminghd.com:7081/live
+#EXTINF:-1,Carisma Radio 95.7 FM
+https://aacplus.rstreaminghd.com:7081/stream.nsv
 #EXTINF:-1,Carisma Radio 95.7 FM – 95.7 FM – Ibarra – EC-I
 https://aacplus.rstreaminghd.com:7081/
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/76529/logo_aFu3OML68S.png",Catolica Cuenca Ecuador Radio
 https://radiohdstreaming.com/listen/catolica/catolica
+#EXTINF:-1,Cenepa de Gualaquiza
+https://radiohdstreaming.com/radio/8200/cenepa
 #EXTINF:-1,Centro 101.3 FM
 http://streamingecuador.com:7046/stream
 #EXTINF:-1,Cero Latitud - Ecuador - Quito
@@ -137,7 +139,7 @@ https://as100.globalhost1.com/8096/stream
 https://streamingecuador.com:7034/stream
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/76587/logo_X8jhiA5vkS.png",Chicherita Radio
 https://tuneinradi.online:8070/radio.mp3
-#EXTINF:-1,Cholita 593 FM
+#EXTINF:-1,Cholita 593 Fm
 https://aacplus.rstreaminghd.com/8018/stream
 #EXTINF:-1,CHUQUIRAGUA RADIO
 https://sonic.globalstreaming.net/8052/stream
@@ -175,6 +177,8 @@ https://mars.streamerr.co/8210/stream
 https://panel.innovatestream.pe:10852/stream
 #EXTINF:-1,Cosmos 97.3
 http://dattavolt.com:8102/Cosmos
+#EXTINF:-1,Cosmos IR
+https://dattavolt.com/8102/CosmosIr
 #EXTINF:-1,Cosmos IR - Soft
 http://dattavolt.com:8102/CosmosSoft
 #EXTINF:-1,COSMOS radio
@@ -185,8 +189,6 @@ https://dattavolt.com/8102/CosmosSoft
 https://s31.radiolize.com/radio/8090/radio.mp3
 #EXTINF:-1,Cultura FM
 https://grupomundodigital.com:8700/stream
-#EXTINF:-1,Democracia
-https://streamingecuador.net:9048/radiodemocracia
 #EXTINF:-1,Derkimihd Listen live
 https://derkimihd.stream.laut.fm/derkimihd?t302=2026-10-27_22-54-54&uuid=576c422e-0e52-0cd9-cb51-4224b4d951b1
 #EXTINF:-1,Diario El Tiempo – Cuenca – EC-A
@@ -199,6 +201,8 @@ http://aacplus.rstreaming.net:9062/
 http://s28.myradiostream.com:18784/
 #EXTINF:-1,Disney
 https://24253.live.streamtheworld.com/DISNEY_ECU_GY_SC
+#EXTINF:-1,Disney Ecuador
+https://24283.live.streamtheworld.com/DISNEY_ECU_GY.mp3?dist=onlineradiobox
 #EXTINF:-1,Disney Ecuador radio
 https://27423.live.streamtheworld.com/DISNEY_ECU_GY.mp3?dist=onlineradiobox
 #EXTINF:-1,Diversiómetro
@@ -291,6 +295,8 @@ http://88.99.185.157/radio/8000/evafm
 https://27423.live.streamtheworld.com/ECUADORAAC_SC
 #EXTINF:-1,Exa FM
 https://27353.live.streamtheworld.com/ECUADOR_SC?dist=keepone.net
+#EXTINF:-1,Exa FM
+https://27593.live.streamtheworld.com/ECUADOR_SC?dist=onlineradiobox
 #EXTINF:-1,Exa FM 92.5 Ecuador
 http://playerservices.streamtheworld.com/pls/ECUADORAAC.pls
 #EXTINF:-1,Exa FM 92.5 radio
@@ -349,6 +355,8 @@ https://freefmrock.radioca.st/stream
 https://rocafmadrid.radioca.st/stream
 #EXTINF:-1,Frekuencia.com
 https://aacplus.rstreaminghd.com:7043/stream
+#EXTINF:-1,Fuerza Torera
+https://aacplus.rstreaminghd.com/8050/stream
 #EXTINF:-1,Fusion Stereo
 https://streamingecuador.net:8033/stream
 #EXTINF:-1,Génesis 93.3 FM radio
@@ -363,8 +371,6 @@ https://securestream.radioshd.info/9312/stream
 https://stream1.svrdedicado.org/8338/stream
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/118581.v4.png",Guala Radio
 https://tuneinradi.online:8030/radio.mp3
-#EXTINF:-1,Hallo Radio
-https://aacplus.rstreaminghd.com/8050/stream
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/120650.v6.png",Hallo Radio
 https://dattavolt.com/8288/stream
 #EXTINF:-1,HCJB - HCJB2
@@ -389,10 +395,14 @@ https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17\u0026port=10447
 https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&ampampport=10447&ampamptype=ice&ampampmount=stream
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/76430/logo_qhz23dMP7y.png",Infección Auditiva Radio
 https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&ampport=10447&amptype=ice&ampmount=stream
+#EXTINF:-1,Infección Auditiva Radio
+https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&port=10447&type=ice&mount=stream
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ec-infeccion-auditiva-radio-logo.jpg",Infección Auditiva Radio
 https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17u0026port=10447u0026type=iceu0026mount=stream
 #EXTINF:-1,Ingapirca Stereo
 https://ecuamedios.net:10937/;
+#EXTINF:-1,Interés Social tu Radio
+https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&port=8672&type=s1
 #EXTINF:-1,interoceanica fm
 http://streaming.hdserver.biz:9442/
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/76049/logo_isqZQnhCMV.png",Irfeyal Radio
@@ -413,6 +423,8 @@ https://streamingecuador.net:9352/stream
 https://aacplus.rstreaminghd.com:7030/stream.nsv
 #EXTINF:-1,JM Radio FM – Machachi – EC-P
 https://radio.kapchosting.com/8010/stream
+#EXTINF:-1,Jolubur Radio Stereo
+https://fps2.listen2myradio.com:2199/listen.php?ip=109.169.23.17&port=8852&type=s1
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/120139.v18.png",Jolubur Radio Stereo
 https://fpsnew2.listen2myradio.com:2199/listen.php?ip=212.84.160.3&ampport=8550&amptype=s1
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ec-jolubur-radio-stereo-logo.jpg",Jolubur Radio Stereo
@@ -443,6 +455,8 @@ https://aacplus.rstreaminghd.com/8118/stream
 https://audiohdstreaming.ovh/listen/buenota/radio
 #EXTINF:-1,La Chicherita
 http://grupomundodigital.com:8697/stream
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/28407359.jpg",La Chismosa 104.1 FM
+https://dattavolt.com/8256/stream/2/
 #EXTINF:-1,La Chismosa Fm
 https://dattavolt.com/8256/stream
 #EXTINF:-1,La Chismosa Fm radio
@@ -463,13 +477,13 @@ http://ecuamedios.net:8889/stream
 https://radiolatina.info/9930/stream
 #EXTINF:-1,La Main Street Radios Ecuador Online
 https://radiolatina.info/9930/stream?n=26cd8bdc017d0ad70d87
-#EXTINF:-1,La Mega Q radio
+#EXTINF:-1,La Mega Q-Radio
 https://rr5100.globalhost1.com/8410/stream
 #EXTINF:-1,La Migrante Del Ecuador
 http://usamedios.enhd.co:8760/
 #EXTINF:-1,La Mosita Radio
 https://aacplus.rstreaminghd.com/8030/stream
-#EXTINF:-1,La Nueva Capital
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/30922.png",La Nueva Capital
 https://streamingecuador.net:8010/stream
 #EXTINF:-1,La Oficial 94.9 FM
 https://radios.medialive.stream/8014/stream
@@ -501,12 +515,16 @@ https://laredondafm.makrodigital.com:9550/stream?n=fee201cb92790cf8b0a0
 https://stream20.usastreams.com/8032/stream
 #EXTINF:-1,La Rocka
 http://5.135.183.124:8243/stream/
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/30725.png",La Super Mix
+https://securestream.radioshd.info:7003/stream/1/
 #EXTINF:-1,La Super Mix radio
 http://play.enhd.co:8748/
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/76359/logo_nWzD28XhcW.jpg?v=20260529-media-restore",La Suprema Estacion
 https://smartstreamec.com/8004/stream
 #EXTINF:-1,La Suprema Estacion 96.1 FM
 http://dattavolt.com/8150/stream
+#EXTINF:-1,La Suprema Radio Fm
+https://aacplus.rstreaminghd.com/8008/streamstream.nsv
 #EXTINF:-1,La Tropi Radio
 https://securestream.conectarhosting.com:8260/stream
 #EXTINF:-1,La tukka Ec
@@ -571,8 +589,6 @@ https://mediastreamm.com/labonitafm/stream
 https://sonicpanel.zonaradio.net/8214/lms
 #EXTINF:-1,Locura Stereo
 http://grupomundodigital.com:8634/stream
-#EXTINF:-1,Los 40
-https://streamingecuador.com:8006/radiocaravana
 #EXTINF:-1,Los 40 Ecuador
 https://streamingecuador.com:7051/stream.m3u
 #EXTINF:-1,Los 40 Ecuador
@@ -599,6 +615,8 @@ https://streamingecuador.net:9170/machdeportes
 https://ss.ecuastreamhd.com:8186/stream
 #EXTINF:-1,Maggica 921 FM
 http://dattavolt.com/8192/stream
+#EXTINF:-1,Magia fm
+http://ecuamedios.net:8036/stream
 #EXTINF:-1,Mágica Estereo
 https://radiohdstreaming.com/radio/8170/magica
 #EXTINF:-1,Majestad FM 89.7 - Ecuador - Quito
@@ -611,7 +629,7 @@ https://servidor18-1.brlogic.com:8306/live
 http://eu4.fastcast4u.com:5104/
 #EXTINF:-1,MAXIMA LATINA
 https://securestream.radioshd.info:7027/
-#EXTINF:-1,Maxima XE Radio
+#EXTINF:-1,MAXIMA XE Radio
 https://dattavolt.com/8196/stream
 #EXTINF:-1,Máxima XE Radio
 http://dattavolt.com:8196/stream
@@ -690,6 +708,8 @@ https://panelautodj.innovatestream.pe:10898/
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ec-palmita-radio-tv-logo.jpg",Palmita Radio TV
 https://panelautodj.innovatestream.pe:10898/;stream.nsv
 #EXTINF:-1,Palmita Radio TV
+https://panelautodj.innovatestream.pe:10898/stream.nsv
+#EXTINF:-1,Palmita Radio TV
 https://panelautodj.innovatestream.pe/8026/stream
 #EXTINF:-1,Paltas Stereo FM - Ecuador - Paltas
 https://radio.kapchosting.com:7006/;
@@ -717,6 +737,8 @@ https://streamingecuador.com:7060/laguaridaradio
 https://radio.kapchosting.com:7013/;stream.nsv
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/76548/logo_MpP76Laasm.png",Punto G Radio
 https://radio.kapchosting.com:7013/stream
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/30686.png",Punto Rojo
+https://streamingecuador.net:9086/stream
 #EXTINF:-1,Que Buena 100.1 FM - Ecuador - Guayaquil
 https://streamingecuador.com:7054/stream
 #EXTINF:-1,Radiante 97.7 FM
@@ -729,6 +751,8 @@ https://streamingecuador.net:8012/radio11q.m3u
 https://streamingecuador.net:8012/radio11q.m3u?n=ab3733406740c8abe3f0
 #EXTINF:-1,Radio 27 Electro
 https://cast1.prosandoval.com/listen/radio_27_network/radio.mp3
+#EXTINF:-1,Radio 593 Tu Sangre
+https://aacplus.rstreaminghd.com:7037/stream
 #EXTINF:-1,Radio 593 Tu Sangre
 https://aacplus.rstreaminghd.com/8022/stream
 #EXTINF:-1,Radio 593NYC
@@ -813,6 +837,8 @@ https://radiohdstreaming.com/radio/8040/armonia
 https://streamingecuador.net:9016/radioiluman
 #EXTINF:-1,Radio Atalaya HCVP2
 https://streamingecuador.net:8014/forever
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/30763.png",Radio Autentica
+https://play10.tikast.com:20113/stream
 #EXTINF:-1,Radio Aventura
 http://streaming.hdserver.biz:9424/
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ec-radio-aventura-logo.jpg",Radio Aventura
@@ -837,7 +863,7 @@ http://grupomundodigital.com:9310/live
 http://dattavolt.com:8224/stream
 #EXTINF:-1,Radio Bakana 100.5 FM radio
 https://dattavolt.com/8224/stream
-#EXTINF:-1,Radio Biblian Stereo 89.3 FM
+#EXTINF:-1,Radio Biblian Stereo 89.3 Fm
 https://radio.kapchosting.com/8006/stream
 #EXTINF:-1,Radio Bubble Gum
 http://eu8.fastcast4u.com:5232/stream
@@ -885,6 +911,10 @@ https://canelaradio.makrodigital.com/stream/canelaradioquito
 https://cloudstream2032.conectarhosting.com/9316/;
 #EXTINF:-1,Radio Caracol 91.3
 https://cloudstream2032.conectarhosting.com/9316/
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/30652.png",Radio Caravana
+https://streamingecuador.com:8006/radiocaravana
+#EXTINF:-1,Radio Caravana
+https://streamingecuador.net:9006/stream
 #EXTINF:-1,Radio Caribe
 https://aacplus.rstreaminghd.com:7023/
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/OGACKV.png",Radio Caribe 104.9
@@ -892,7 +922,7 @@ https://vivo.miradio.in:7038/
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/130161.v2.png",Radio Caribe FM
 https://aacplus.rstreaminghd.com/8060/stream
 #EXTINF:-1,Radio Casa de la Cultura Ecuatoriana
-https://grupomundodigital.com:9200/stream
+http://grupomundodigital.com:9200/stream
 #EXTINF:-1,Radio Catedral radio
 https://c19.radioboss.fm:8035/live
 #EXTINF:-1,Radio Catolica Cuenca
@@ -901,8 +931,6 @@ https://radiohdstreaming.com/radio/8230/catolica
 http://radiohdstreaming.com:8230/catolica
 #EXTINF:-1,Radio Católica Nacional
 http://dattavolt.com:8358/stream
-#EXTINF:-1,Radio Cenepa
-https://radiohdstreaming.com/radio/8200/cenepa
 #EXTINF:-1,Radio Centro 97.7 FM - Ecuador - Quito
 https://sonicpanel.zonaradio.net/8292/stream
 #EXTINF:-1,RADIO CENTRO AM AMBATO
@@ -941,7 +969,7 @@ http://www.streamingecuador.net:9062/stream
 https://dattavolt.com/8422/stream?n=d7c249b7548c0ab0255e
 #EXTINF:-1,Radio Comunal Santo Domingo FM 97.5
 http://server1.veemesoft.com.ar:10087/stream/
-#EXTINF:-1,Radio Comunidad Catlica Los Amigos de Jesus
+#EXTINF:-1,Radio Comunidad Católica Los Amigos de Jesus
 http://stream1.305stream.com:8086/live
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ec-radio-condor-susudel-logo.jpg",Radio Cóndor Susudel
 https://accplus.tecnohost.ec:8012/;
@@ -969,6 +997,8 @@ https://sonic.globalstreaming.net/8122/stream
 https://dattavolt.com/8320/stream
 #EXTINF:-1,Radio de Rock y Metal
 https://aacplus.rstreaminghd.com/8036/stream
+#EXTINF:-1,Radio Democracia EXA
+https://streamingecuador.net:9048/radiodemocracia
 #EXTINF:-1,Radio Diblu FM – Machala – EC-O
 https://streamingecuador.net:9002/stream
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/dimension-latina-fm-601849-logo.jpg",Radio Dimension Latina Fm
@@ -991,6 +1021,8 @@ http://usamedios.enhd.co:8752
 http://usamedios.enhd.co:8752/;
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ecua-chicherita-604990-logo.jpg",Radio Ecua Chicherita
 http://usamedios.enhd.co:8719/;
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/30896.png",Radio Ecua Stereo HD
+https://26653.live.streamtheworld.com/CARACOL_RADIOAAC_SC
 #EXTINF:-1,Radio Ecualatina Mix
 https://sonic.globalstreaming.net/8118/stream
 #EXTINF:-1,Radio Ecualatina Mix radio
@@ -1031,15 +1063,15 @@ http://streaming.veloturbo.com.br:8000/encanto.aac
 http://stream.hdserver.biz:9422/;
 #EXTINF:-1,RADIO ENCANTO FM 101.1
 http://stream.hdserver.biz:9422/stream/
-#EXTINF:-1,Radio EnergiaFm
-http://servers58.com:9840/stream.nsv
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/71519.v12.png",Radio EnergiaFM
 http://servers58.com:9840/
 #EXTINF:-1,Radio EnergiaFM
 http://servers58.com:9840/;stream.nsv
+#EXTINF:-1,Radio EnergiaFM
+http://servers58.com:9840/stream.nsv
 #EXTINF:-1,Radio Equidad - Ecuador - Cuenca
 https://radiohdstreaming.com/listen/equidad/radio
-#EXTINF:-1,Radio Eres
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/30748.png",Radio Eres
 https://sv70.ecuaradiotv.net:8000/eres933
 #EXTINF:-1,Radio Es Musica – Azogues – EC-F
 https://server.streamingradios.net/8128/stream
@@ -1141,7 +1173,7 @@ https://ecuastream.com/medios/mp3/ecuastreamingleinforma_radio_off.mp3?type=.mp3
 http://radio.kapchosting.com:8008/
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ec-radio-integracion-1041fm-logo.jpg",Radio Integración 104.1fm
 https://tuneinradi.online:8000/radio.mp3
-#EXTINF:-1,Radio Internacional TVO S.A
+#EXTINF:-1,Radio Internacional Tvo S.A
 https://aacplus.rstreaminghd.com/8154/stream
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/interoceanica-fm-616375-logo.jpg",Radio interoceanica fm
 http://streaming.hdserver.biz:9442/;
@@ -1181,8 +1213,6 @@ https://ecuamedios.net/8889/stream/?type=http&ampnocache=107036
 https://www.lametro.com.ec/radios/en-vivo/
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/la-migrante-del-ecuador-621910-logo.jpg",Radio La Migrante Del Ecuador
 http://usamedios.enhd.co:8760/;
-#EXTINF:-1,Radio La nika Mix
-http://ecuastreaming.enhd.co:8715/
 #EXTINF:-1,Radio La Nuestra FM
 https://accplus.tecnohost.ec/8140/stream
 #EXTINF:-1,Radio La Otra - 91.3 FM
@@ -1213,6 +1243,8 @@ http://usamedios.enhd.co:8766/
 https://grupomundodigital.com:8673/stream
 #EXTINF:-1,Radio La Única 100.1 FM – 100.1 FM – Zamora – Zamora-Chinchipe – EC
 https://ecuamedios.net/8016/stream
+#EXTINF:-1,Radio La Únika Mix
+http://ecuastreaming.enhd.co:8715/
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ec-radio-la-unika-mix-logo.jpg",Radio La Únika Mix
 http://ecuastreaming.enhd.co:8715/;
 #EXTINF:-1,Radio La Únika Mix
@@ -1267,6 +1299,8 @@ https://radio.kapchosting.com/8020/stream;stream;stream.nsv
 https://radio.kapchosting.com/8020/streamstream
 #EXTINF:-1,Radio Macas radio
 https://radio.kapchosting.com/8020/streamstreamstream.nsv
+#EXTINF:-1,Radio Mach Deportes 91.7 FM
+https://streamingecuador.net:9170/stream?1681540610435
 #EXTINF:-1,Radio Magia Satelital radio
 https://cast.uncuartocomunicacion.com/hls/magiasatelital/live.m3u8
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/SO8I2R.png",Radio Mágica 87.7
@@ -1317,8 +1351,8 @@ https://cdn.cloudrad.io/radiomariaecuador/listen.asx
 http://grupomundodigital.com:8512/matiavihd
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/maxima-latina-587878-logo.jpg",Radio maxima latina
 http://eu4.fastcast4u.com:5104/;
-#EXTINF:-1,Radio Mega 103.3 FM
-http://radiohdstreaming.com/radio/8010/mega
+#EXTINF:-1,RADIO MEGA 103.3 FM
+https://radiohdstreaming.com/radio/8010/mega
 #EXTINF:-1,RADIO MEGA 103.3 FM
 https://vivo.miradio.in/8094/stream
 #EXTINF:-1,Radio Mix 105.7 FM
@@ -1357,10 +1391,10 @@ https://server6.hostradios.com/8204/stream
 https://streamingecuador.net:7004/stream
 #EXTINF:-1,Radio Nexo 97.7 fm
 http://192.99.41.102:5064/;stream.mp3
+#EXTINF:-1,Radio Nexo 97.7 fm
+https://sonica.cloudstreaming.eu/8018/stream
 #EXTINF:-1,Radio Nexo 97.7 FM
 http://192.99.41.102:5064/stream.mp3
-#EXTINF:-1,Radio NEXO 97.7 FM
-https://sonica.cloudstreaming.eu/8018/stream
 #EXTINF:-1,Radio Nuevo Amanecer 87.7 FM
 http://aacplus.rstreaminghd.com:8042/stream/
 #EXTINF:-1,Radio Nuevo Amanecer 87.7 FM – Cayambe – EC-P
@@ -1371,6 +1405,8 @@ https://ecuamedios.net/9314/;
 https://ecuamedios.net/9314/
 #EXTINF:-1,Radio Olímpica radio
 https://panelautodj.innovatestream.pe/8126/stream
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/31014.png",Radio Onda Loja
+https://stream.radiofutura.es:8090/stream
 #EXTINF:-1,Radio Onda Positiva 94.1 FM
 https://streamingecuador.net:8011/radioondapositiva
 #EXTINF:-1,Radio Onda Positiva 94.1 FM
@@ -1417,6 +1453,8 @@ http://s7.myradiostream.com:59906/
 https://s7.myradiostream.com:59906/listen.mp3?nocache=1793138734
 #EXTINF:-1,Radio Paz Y Bien 104.5 FM - Ecuador - Ambato
 https://s7.myradiostream.com:59906/listen.mp3?nocache=1735983819
+#EXTINF:-1,Radio Peleusi
+https://c19.radioboss.fm:8039/live
 #EXTINF:-1,Radio Peleusi radio
 https://c19.radioboss.fm:8039/stream
 #EXTINF:-1,Radio Pirata radio
@@ -1445,8 +1483,6 @@ https://streamingecuador.net:7044/radiopoder
 http://s3.free-shoutcast.com:18434/
 #EXTINF:-1,Radio Prisma (Loja)
 http://razmus.klump.free.fr/musique/MP3%20upload/colombia/el%20preso.mp3
-#EXTINF:-1,Radio Punto Rojo
-https://streamingecuador.net:9086/stream
 #EXTINF:-1,Radio Punto Rojo - Ecuador - Guayaquil
 https://streamingecuador.com:8970/stream
 #EXTINF:-1,Radio Punto Rojo 89.7 FM
@@ -1477,6 +1513,8 @@ https://securestream.radioshd.info/9308/stream
 http://play.enhd.co:7710
 #EXTINF:-1,Radio Rocio
 https://sonic.globalstreaming.net/8066/stream
+#EXTINF:-1,Radio Rocío Chicago
+http://ecuastreaming.enhd.co:8709/
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ec-radio-rocio-chicago-logo.jpg",Radio Rocío Chicago
 http://ecuastreaming.enhd.co:8709/;
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/82110.v2.png",Radio Rocio Ecuador
@@ -1487,8 +1525,6 @@ https://securestream.radioshd.info:7085/;stream.nsv
 https://securestream.radioshd.info:7085/stream
 #EXTINF:-1,Radio Rocio Ecuador
 https://securestream.radioshd.info:7085/stream.nsv
-#EXTINF:-1,Radio Roco Chicago
-http://ecuastreaming.enhd.co:8709/
 #EXTINF:-1,Radio Romance
 https://streamingecuador.net:9090/stream
 #EXTINF:-1,Radio Romance 90.1 FM
@@ -1537,6 +1573,8 @@ https://radio.kapchosting.com/8034/stream
 http://eu4.fastcast4u.com:5764/listen.pls
 #EXTINF:-1,Radio Sin Frontera
 https://dj91.hostingnuclear.com/8036/stream
+#EXTINF:-1,Radio Sin Fronteras
+https://aacplus.rstreaminghd.com/8040/stream
 #EXTINF:-1,Radio Sin Limites
 http://cloudstream2036.conectarhosting.com:8280/stream
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/76694/logo_sGswGtA1LC.png",Radio Sol
@@ -1589,6 +1627,8 @@ https://s47.myradiostream.com:15636/listen.mp3?nocache=1735984222
 https://aacplus.rstreaminghd.com/8028/stream
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/tc-television-569808-logo.jpg",Radio TC Televisión
 https://tctelevision.com/
+#EXTINF:-1,Radio Tentacion
+https://securestream.radioshd.info:7093/
 #EXTINF:-1,Radio Tía
 http://grupomundodigital.com:9170/stream?n=dd28a76076ba1cc9f62e
 #EXTINF:-1,Radio Tia Ecuador
@@ -1605,6 +1645,8 @@ https://server.efrasystem.com:7086
 http://server.efrasystem.com:7086/live
 #EXTINF:-1,Radio Tropicana
 https://24223.live.streamtheworld.com/TR_CARTAGENA.mp3
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/30810.png",Radio Tropicana
+https://27423.live.streamtheworld.com/TR_CARTAGENA.mp3?dist=radioly
 #EXTINF:-1,Radio Tropicana 98.7 FM radio
 https://26573.live.streamtheworld.com/TR_CARTAGENA.mp3?dist=onlineradiobox
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ec-tropicana-hd-logo.jpg",Radio TROPICANA HD
@@ -1633,8 +1675,10 @@ https://udaradio.uazuay.edu.ec:8443/radiouda/;
 http://stream.miradio.in:8479/stream
 #EXTINF:-1,Radio Virtual Plus
 https://radiovirtualplus.radio12345.com/
-#EXTINF:-1,Radio Vision Cristiana
+#EXTINF:-1,Radio Visión Cristiana
 http://livestreamcdn.net:1935/RadioVisionCristiana/RadioVisionCristiana/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/30906.png",Radio Visión Cristiana
+https://livestreamcdn.net:2000/stream/RadioVisionCristianaRadio/stream
 #EXTINF:-1,Radio VIVA 91.1
 https://streamingecuador.net:8132/radioviva
 #EXTINF:-1,Radio Viva 91.1 FM radio
@@ -1715,6 +1759,8 @@ https://aacplus.rstreaminghd.com/8064/stream
 https://rr5200.globalhost1.com/8146/stream
 #EXTINF:-1,Rumba 88.9 FM - Ecuador - Ambato
 https://radio.kapchosting.com/8100/stream
+#EXTINF:-1,Rumba Stereo
+https://server6.globalhostla.com:9302/stream
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/130271.v6.png",Rva Puyo Ec Tu Radionline
 https://cloudstream2036.conectarhosting.com/8010/stream
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1008073/logo_kInUpugxiS.jpg?v=20260529-media-restore",Salsa Mix 105.5 FM
@@ -1731,12 +1777,14 @@ https://securestream.radioshd.info:7076/
 https://securestream.radioshd.info:7076/stream
 #EXTINF:-1,SBC Radio TV on-line – Ambato – EC-T
 https://securestream.radioshd.info/9452/stream
-#EXTINF:-1,Select Stereo 275 FM
+#EXTINF:-1,Select Stereo 275 Fm
 https://aacplus.rstreaminghd.com/8120/stream
 #EXTINF:-1,Sensacion 106.5 fm radio
 https://dattavolt.com/8330/stream
 #EXTINF:-1,Sentimiento Latino
 http://eu4.fastcast4u.com:5764/1/
+#EXTINF:-1,Sentimientos
+https://radiohdstreaming.com/radio/8120/sentimientos
 #EXTINF:-1,Seven Station &amp#34Latina Como Tu&amp#34
 https://rr5100.globalhost1.com/8468/stream
 #EXTINF:-1,Smart FM 94.1
@@ -1745,8 +1793,6 @@ https://dattavolt.com:7097/
 https://dattavolt.com/8168/stream
 #EXTINF:-1,Somos Radio – Quito – EC-P
 https://rr5100.globalhost1.com/8016/stream
-#EXTINF:-1,Sonido102.1
-https://dattavolt.com/8022/stream
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/61648.v6.png",SR Radio
 https://stream.hospedandosites.com.br/8098/stream
 #EXTINF:-1,SR Radio - Ecuador - Loja
@@ -1757,10 +1803,12 @@ http://ecuamedios.net:8044/stream
 http://ecuamedios.net:8044/stream?1591546252841
 #EXTINF:-1,Stereo Fiesta (Ambato)
 https://rr5200.globalhost1.com/8148/stream
-#EXTINF:-1,STEREO SAQUISILI
+#EXTINF:-1,Stereo Saquisilí
 http://streaming.hdserver.biz:9326/
 #EXTINF:-1,Stereo Saquisilí
 http://streaming.hdserver.biz:9326/;
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/30907.png",Stereo Saquisilí
+https://securestream.radioshd.info:7013/stream/1/
 #EXTINF:-1,Stereo Saquisilí radio
 https://securestream.radioshd.info:7013/
 #EXTINF:-1,Stream Latina FM
@@ -1777,12 +1825,14 @@ https://aacplus.rstreaminghd.com:7072/
 http://dattavolt.com:8028/stream
 #EXTINF:-1,Super 93.3
 http://ecuamedios.net:8177/stream
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/30718.png",Super FM
+https://dattavolt.com/8028/stream
 #EXTINF:-1,Super Laser FM
 http://online.radiodifusion.net:8052/
 #EXTINF:-1,Super Rock FM 949
-https://dattavolt.com/8028/stream
-#EXTINF:-1,Super Rock FM 949
 https://dattavolt.com/8028/stream?n=e1211df2ce124290520b
+#EXTINF:-1,Tomebamba FM
+https://dattavolt.com/8022/stream
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1008084/logo_QTtvGVGGaK.jpg?v=20260529-media-restore",Tropical Chichona Mix 105.5 FM
 https://sonic.cloudstreaming.eu:10935/stream
 #EXTINF:-1,Tropicana HD
@@ -1825,8 +1875,6 @@ https://streamingecuador.net:7040/stream
 https://sonic.streamseguro.com/8116/stream
 #EXTINF:-1,Voz Andina Internacional - Ecuador - Quito
 https://rr5100.globalhost1.com/8638/stream
-#EXTINF:-1,WILAR
-https://c19.radioboss.fm:8039/live
 #EXTINF:-1,WQ radio
 https://web.archive.org/web/20220930033513oe_/https://streamingecuador.net:8163/wqradio
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/76663/logo_hvKJwGADF2.png",WQ Radio
