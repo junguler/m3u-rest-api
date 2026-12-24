@@ -10,8 +10,6 @@ https://ais-sa2.cdnstream1.com/2053_128.mp3?cache=244caef556831cc9
 #EXTINF:-1,1974 TICK TOCK RADIO
 https://n12a-eu.rcs.revma.com/e0tdah74hv8uv?rj-ttl=5&rj-tok=AAABiLQY3NwAPdd41IfT2mtOfw
 #EXTINF:-1,2020 TICK TOCK RADIO
-https://ly729.out.airtime.pro/ly729_b
-#EXTINF:-1,2020 TICK TOCK RADIO
 https://n12a-eu.rcs.revma.com/xpgtqc74hv8uv?rj-ttl=5&rj-tok=AAABiLQOoGUA2VEcvA8KNxL-rA
 #EXTINF:-1,500 Çin Altın Şarkısı
 http://ls.qingting.fm/live/3412131.m3u8?bitrate=64
@@ -151,6 +149,8 @@ https://brtv-radiolive.rbc.cn/alive/fm945.m3u8
 https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv2_1/index.m3u8?adapt=0&BR=audio
 #EXTINF:-1,BTV生活伴音
 https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv7_1/index.m3u8?adapt=0&BR=audio
+#EXTINF:-1,BTV科教伴音
+https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv3_1/index.m3u8?adapt=0&BR=audio
 #EXTINF:-1,BTV财经伴音
 https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv5_1/index.m3u8?adapt=0&BR=audio
 #EXTINF:-1,C-Pop (Chinese Popular Music)
@@ -379,6 +379,8 @@ https://satellitepull.cnr.cn/live/wxmzzs/playlist.m3u8?wsSession=a919bd0baf31a1a
 http://satellitepull.cnr.cn/live/wxwyzs/playlist.m3u8
 #EXTINF:-1,Country Thunder Australia
 https://studio27.radiolize.com/radio/8050/radio.mp3
+#EXTINF:-1,CRI China Radio Internacional
+https://cdn.lizhi.fm/audio/2020/01/03/5086390940922924678_hd.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2
 #EXTINF:-1,CRI China Radio Internacional
 https://cdn.lizhi.fm/audio/2020/01/03/5086390940922924678_hd.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2?n=92befc8ee2ab7f3fb7e9
 #EXTINF:-1,CRI Hit FM
@@ -779,6 +781,8 @@ http://139.162.89.191:8010/radio.mp3
 https://radio.dripfeed.net/listen/radiolantau/radio.mp3?n=c507d0fbbfb09ab2aa30
 #EXTINF:-1,Radio Liangyou Tongxing Channel
 http://ly729.out.airtime.pro:8000/ly729_b
+#EXTINF:-1,Radio Liangyou Tongxing Channel
+https://ly729.out.airtime.pro/ly729_b
 #EXTINF:-1,Radio Linguas
 https://radiolinguas.eu:8001/radiolinguas
 #EXTINF:-1,Radio Maria Macau
@@ -1287,6 +1291,8 @@ https://5b2959fe11444.streamlock.net/radio/fm961.stream/playlist.m3u8
 https://5b2959fe11444.streamlock.net/radio/fm961.stream/playlist.m3u8?n=9ec948466e7d101a380a
 #EXTINF:-1,加拿大中文电台FM94.7
 https://5b2959fe11444.streamlock.net/radio/fm947.stream/playlist.m3u8
+#EXTINF:-1,北京BTV新闻伴音
+https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv9_1/index.m3u8?adapt=0&BR=audio
 #EXTINF:-1,北京卫视伴音
 https://piccpndali.v.myalicdn.com/audio/btv1_2.m3u8
 #EXTINF:-1,北京延庆之声
