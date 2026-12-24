@@ -4,7 +4,7 @@
  *
  * Usage: node merge-similar-playlists.js [input-dir] [output-dir] (no flags needed)
  *
- * Overrides: --min=N  --null=N (0 = off)  --no-prune
+ * Overrides: --min=N  --null=N (0 = off)  --max-playlists=N  --no-prune
  *
  * 1. IDENTITY  Names that mean the same thing get the same key: ISO codes and
  *              demonyms, spellings/typos, filler words, plurals, decades,
@@ -31,6 +31,7 @@ const path = require('path');
 const DEFAULT_MIN = 100;       // compound lists smaller than this get folded
 const DEFAULT_NULL = 10;       // lists smaller than this go into null.m3u
 const DEFAULT_PRUNE = true;    // drop small lists whose links all exist elsewhere
+const MAX_PLAYLISTS = 0;       // Optional cap; 0 = OFF (unlimited). Set to 500 to cap at 499 + null.m3u.
 const SAME_CONTENT = 0.8;      // link-set Jaccard that means "same playlist"
 const CONTENT_MIN_LINKS = 5;   // don't judge content on tiny lists
 const TYPO_MIN_BIG = 10;       // the correct spelling needs this many stations
@@ -123,7 +124,7 @@ for (const [good, bad] of Object.entries({
   bulgarian: 'bielgarski',
   greenlandic: 'kalaallisut',
   england: 'gb british',
-  united_states: 'us usa',
+  united_states_of_america: 'us usa',
   comedy: 'humor humour',
   variety: 'various varied variada varios varoius variouys var',
   uncategorized: 'others',
@@ -135,7 +136,7 @@ for (const [good, bad] of Object.entries({
   gothic: 'goth',
   indie: 'indi',
   light: 'lite',
-  hiphop: 'hip',
+  hiphop: 'hip hh',
   rnb: 'rb',
   psytrance: 'psy',
   synthpop: 'synthiepop',
@@ -197,7 +198,9 @@ const TRAILING = new Set(['radio', 'radios', 'station', 'stations', 'playlist',
 // Bare 2-3 letter FILE names that are safe to read as a language/country.
 // (lang_xx and loca_xx files accept every code.)
 const BARE_SAFE = new Set(('de deu ger fr fre fra es nl pl pt ru rus tr cz dk gr hu jp ' +
-  'jpn cn zh kr ua uk us usa br mx uae ie nz ro bg hr fi sk rs ba ir hin eng en por pol').split(' '));
+  'jpn cn zh kr ua uk us usa br mx uae ie nz ro bg hr fi sk rs ba ir hin eng en por pol ' +
+  'ae at au by ch cl ec el gh gt he hn id il it lv ng ni no pe ph pk pr pri py ' +
+  'sg spa th tw va ve wi za ny nyc dc').split(' '));
 // Aliases too ambiguous to translate when they appear inside a longer name
 const INNER_SKIP = new Set(('latin java creole gaelic jersey jordan kiwi platt pars ' +
   'alba male mann guy chad multi misc other var various min may sun ice cat car').split(' '));
@@ -642,8 +645,9 @@ const COUNTRY_FAMILIES = {
   ukraine: 'ukrainian',
   united_arab_emirates: ['ae', 'are', 'uae', 'united arab emirates',
                          'emirates', 'emirati', 'trucial'],
-  united_states: ['us', 'usa', 'united states', 'america', 'american',
-                  'u s a', 'stateside', 'yankee', 'yankees', 'murica'],
+  united_states_of_america: ['us', 'usa', 'united states', 'united states of america',
+                             'america', 'american', 'u s a', 'stateside',
+                             'yankee', 'yankees', 'murica'],
   uruguay: ['uy', 'ury', 'uruguay', 'uruguayan'],
   uzbekistan: 'uzbek',
   saint_helena_ascension_tristan_da_cunha: ['sh', 'shn', 'saint helena', 'ascension', 'tristan da cunha'],
@@ -860,6 +864,98 @@ for (const [key, val] of Object.entries(COUNTRY_FAMILIES)) {
 }
 countryIndex.set('am', 'armenian');
 countryIndex.set('gl', 'kalaallisut');
+
+// Exact geographic aliases: city, metro-area and state playlists join the
+// country family. Keep this list explicit; don't infer countries from fuzzy
+// city-name matches. Targets are the canonical families already used above.
+const GEO_ALIASES = {
+  united_states_of_america: [
+    // States and state-level names
+    'alabama', 'alaska', 'arizona', 'arkansas', 'california', 'colorado',
+    'connecticut', 'delaware', 'florida', 'georgia state', 'hawaii', 'idaho', 'illinois', 'indiana',
+    'iowa', 'kansas', 'kentucky', 'louisiana', 'maine', 'maryland',
+    'massachusetts', 'michigan', 'minnesota', 'mississippi', 'missouri',
+    'montana', 'nebraska', 'nevada', 'new hampshire', 'new jersey',
+    'new mexico', 'new york', 'new york state', 'north carolina',
+    'north dakota', 'ohio', 'oklahoma', 'oregon', 'pennsylvania',
+    'rhode island', 'south carolina', 'south dakota', 'tennessee', 'texas',
+    'utah', 'vermont', 'virginia', 'washington', 'west virginia',
+    'wisconsin', 'wyoming', 'ny', 'nyc', 'dc', 'district of columbia', 'usa georgia', 'va', 'wi',
+    // Cities and metro-area playlists present in the source tree
+    'akron', 'albuquerque', 'amarillo', 'anchorage', 'aspen', 'augusta',
+    'atlanta', 'austin', 'baton rouge', 'bakersfield',
+    'baltimore', 'boise', 'boston', 'buffalo', 'burlington', 'charleston',
+    'charleston sc', 'charlotte', 'charlotte gastonia rock hill',
+    'chattanooga', 'chicago', 'cincinnati', 'cleveland', 'columbus',
+    'dallas', 'dayton', 'denver', 'detroit', 'durham', 'fargo', 'fresno',
+    'greenville new bern jacksonville', 'houston', 'houston galveston',
+    'indianapolis', 'jackson',
+    'jackson ms', 'jacksonville', 'knoxville', 'louisville', 'madison',
+    'miami', 'miami fort lauderdale hollywood', 'milwaukee', 'minneapolis',
+    'nashville', 'new orleans', 'new york city', 'usa new york', 'usa new york city',
+    'las vegas',
+    'orlando', 'philadelphia', 'phoenix', 'portland', 'providence', 'reno',
+    'pittsburgh pa', 'richmond', 'riverside', 'sacramento', 'san antonio',
+    'san diego', 'san francisco',
+    'san jose', 'seattle', 'tampa st petersburg clearwater', 'troy', 'tucson',
+    'tulsa', 'washington', 'washington dc', 'wichita', 'buffalo niagara falls',
+    'albany schenectady troy', 'allentown', 'allentown bethlehem',
+    'raleigh durham'
+  ],
+  england: [
+    'london', 'london gb', 'london united kingdom', 'birmingham', 'bristol'
+  ],
+  dutch: ['amsterdam', 'amsterdam zuidoost', 'rotterdam'],
+  german: ['aachen', 'baden wuerttemberg', 'berlin', 'frankfurt', 'hamburg', 'munich', 'bavaria', 'bavarian', 'frankisch'],
+  spanish: ['albacete', 'barcelona', 'bilbao', 'madrid', 'palma', 'catalonia'],
+  french: ['paris', 'auvergne rhone alpes'],
+  italian: ['alpignano', 'rome'],
+  russian: ['moscow', 'moscow ru'],
+  turkish: ['istanbul'],
+  colombia: ['antioquia', 'anserma', 'bogota', 'bogota dc', 'cali'],
+  chile: ['santiago', 'santiago metropolitan'],
+  mexico: ['cdmx', 'mexico city', 'chihuahua', 'coahuila', 'guadalajara',
+           'jalisco', 'monterrey', 'sinaloa', 'sonora', 'veracruz'],
+  portuguese: ['bahia', 'ceara', 'goias', 'paraiba', 'pernambuco',
+                'rio de janeiro', 'sao paulo'],
+  australia: ['adelaide', 'melbourne', 'melbourne au', 'sydney', 'sydney au'],
+  chinese: ['beijing', 'shanghai'],
+  egypt: ['cairo', 'cairo eg'],
+  canada: ['calgary', 'montreal', 'ontario', 'ottawa', 'quebec', 'toronto', 'vancouver'],
+  vietnamese: ['hanoi'],
+  finnish: ['helsinki'],
+  hong_kong: ['hong kong s'],
+  indonesian: ['jakarta'],
+  south_africa: ['johannesburg'],
+  pakistan: ['karachi', 'lahore'],
+  nigeria: ['lagos ng'],
+  japanese: ['tokyo'],
+  korean: ['seoul'],
+  bulgarian: ['sofia capital'],
+  greek: ['attica'],
+  argentina: ['buenos aires', 'buenos aires fd'],
+  estonian: ['harjumaa'],
+  azerbaijani: ['baku'],
+  congo: ['kinshasa'],
+  croatian: ['zagreb'],
+  el_salvador: ['san salvador'],
+  iraq: ['baghdad'],
+  lebanon: ['beirut'],
+  peru: ['lima', 'lima pe'],
+  paraguay: ['asuncion'],
+  saint_lucia: ['castries'],
+  saudi_arabia: ['riyadh'],
+  sri_lanka: ['colombo'],
+  thai: ['bangkok'],
+  ivory_coast: ['abidjan']
+};
+for (const [family, aliases] of Object.entries(GEO_ALIASES)) {
+  for (const alias of aliases) {
+    // Preserve language codes; explicit place aliases may resolve country-code
+    // collisions from this corpus (for example, bare 'va' is Virginia here).
+    if (!langIndex.has(alias)) countryIndex.set(alias, family);
+  }
+}
 const lookup = a => langIndex.get(a) || countryIndex.get(a);
 // long aliases made of several words ("saudi arabia", "puerto rico")
 const MULTI = [...new Set([...langIndex.keys(), ...countryIndex.keys()])]
@@ -894,7 +990,7 @@ function words(file) {
     const fam = (slug[1][2] === 'c' ? countryIndex : langIndex).get(slug[2]);
     return [fam || s.replace(/ /g, '')];
   }
-  if (s === 'uk') return ['ukrainian'];   // ISO 639 code; the country is gb
+  if (s === 'uk') return ['england'];    // bare UK is geographic; lang_uk remains Ukrainian
   // whole name is a known code / demonym
   if (!SYNONYMS[s] && (s.length > 3 || BARE_SAFE.has(s))) {
     const fam = lookup(s);
@@ -1126,12 +1222,35 @@ function main() {
   // 6. optional: move tiny lists into null.m3u
   const nullFlag = args.find(a => a.startsWith('--null='));
   const NULL_MIN = nullFlag ? Number(nullFlag.slice(7)) : DEFAULT_NULL;
+  const maxFlag = args.find(a => a.startsWith('--max-playlists='));
+  const MAX = maxFlag ? Number(maxFlag.slice(16)) : MAX_PLAYLISTS;
+  if (!Number.isSafeInteger(MAX) || MAX < 0) {
+    console.error('Error: --max-playlists must be a non-negative integer (0 = unlimited).');
+    process.exit(1);
+  }
   let moved = 0;
   for (const g of list) {
     if (g.dead || g.entries.size >= NULL_MIN) continue;
     pour(g, sink);
     g.dead = true;
     moved++;
+  }
+
+  // 7. optional hard cap: keep the largest playlists and pour the rest into
+  // null.m3u. null itself is a reserved slot, never a candidate for removal.
+  let capped = 0;
+  if (MAX > 0) {
+    const live = list.filter(g => !g.dead && g !== sink)
+      .sort((a, b) => b.entries.size - a.entries.size || a.key.localeCompare(b.key));
+    const keepCount = MAX - 1; // reserve one slot for null if overflow exists
+    const overflow = live.length > (sink.entries.size ? keepCount : MAX)
+      ? live.slice(keepCount)
+      : [];
+    for (const g of overflow) {
+      pour(g, sink);
+      g.dead = true;
+      capped++;
+    }
   }
 
   // write
@@ -1179,7 +1298,8 @@ function main() {
   console.log(`Endpoints written : ${out.length}`);
   console.log(`Folded compounds  : ${folded}`);
   console.log(`Pruned (redundant) : ${pruned.length}`);
-  console.log(`Moved to null.m3u : ${moved} lists (${sink.entries.size} stations in null.m3u)`);
+  console.log(`Moved to null.m3u : ${moved} small + ${capped} cap overflow (${sink.entries.size} stations)`);
+  console.log(`Max playlists     : ${MAX || 'unlimited'} (including null.m3u)`);
   console.log(`Under ${MIN} stations : ${small}`);
   console.log(`Station entries   : ${refs}`);
   console.log(`Output            : ${outDir}`);
