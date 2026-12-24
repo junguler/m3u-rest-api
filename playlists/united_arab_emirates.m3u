@@ -9,6 +9,8 @@ https://makri.cdnstream.com/1898_128
 https://streams.radio.co/sce558c2e6/listen
 #EXTINF:-1,105.4 Radio Spice Listen live
 https://streamdb8web.securenetsystems.net/v5/1054
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/55862311.jpg",181.fm - Vocal Jazz
+https://listen.181fm.com/181-vocals_128k.mp3
 #EXTINF:-1,4 The Music
 https://streamlive2.hearthis.at:8000/9968224.ogg
 #EXTINF:-1,80-90 Channel Listen live
@@ -21,7 +23,7 @@ https://15233.live.streamtheworld.com/KUPDFM.mp3
 https://admn-radio-cdn-lb.starzplayarabia.com/out/v1/admn_radio_enc/abudhabi_fm/abudhabi_fm_hls_nd/index.m3u8
 #EXTINF:-1,Al Arabiya FM
 https://fm.alarabiya.net/fm/myStream/chunklist_w1173383407.m3u8
-#EXTINF:-1,Al Rabia FM radio
+#EXTINF:-1,Al Rabia 107.8 FM
 https://s2.radio.co/s770fa24b6/listen
 #EXTINF:-1,Albtimes Radio Listen live
 https://28933.live.streamtheworld.com/VIRGIN_RADIO.mp3
@@ -38,8 +40,6 @@ https://antenne-halle.stream.laut.fm/antenne-halle?t302=2026-10-27_01-07-03&uuid
 #EXTINF:-1,Aretha Franklin
 https://streaming.exclusive.radio/er/arethafranklin/icecast.audio?n=16bec55fae5faab9ea15
 #EXTINF:-1,Arturo Toscanini - Classical Radio
-https://drive.uber.radio/uber/crarturotoscanini/icecast.audio
-#EXTINF:-1,Arturo Toscanini - Classical Radio
 https://drive.uber.radio/uber/crarturotoscanini/icecast.audio?n=994401a4c238d799ede4
 #EXTINF:-1,ASMR Mix
 https://drive.uber.radio/uber/asmrmix/icecast.audio
@@ -55,8 +55,6 @@ https://drive.uber.radio/uber/crbavarianradioorchestra/icecast.audio?n=b7ee876f1
 https://nl4.mystreaming.net/uber/crbavarianradioorchestra/icecast.audio
 #EXTINF:-1,BB RADIO - Schlager Listen live
 https://irmedia.streamabc.net/irm-bbrschlager-mp3-192-8069320?sABC=6nqsro15%230%2395q64q64o5955spp88231s902311qo31%23jro&aw_0_1st.playerid=web&amsparams=playerid:web;skey:1793059605
-#EXTINF:-1,Beethoven - Classical Radio
-http://drive.uber.radio/uber/crbeethoven/icecast.audio
 #EXTINF:-1,Best of Rock.FM - Nonstop Metal.FM Listen live
 https://radio21.streamabc.net/radio21-metal-mp3-256-1277714
 #EXTINF:-1,Black Magic Dwarf Listen live
@@ -77,7 +75,7 @@ https://drive.uber.radio/uber/bollywoodalkayagnik/icecast.audio
 https://drive.uber.radio/uber/bollywoodamittrivedi/icecast.audio
 #EXTINF:-1,Bollywood Arijit Singh
 https://drive.uber.radio/uber/bollywoodaruitsingh/icecast.audio
-#EXTINF:-1,Bollywood Armaan Malik
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/81709963.jpg",Bollywood Armaan Malik
 https://drive.uber.radio/uber/bollywoodarmaanmalik/icecast.audio
 #EXTINF:-1,Bollywood Asha Bhosle
 https://drive.uber.radio/uber/bollywoodashabhosle/icecast.audio
@@ -85,17 +83,23 @@ https://drive.uber.radio/uber/bollywoodashabhosle/icecast.audio
 https://drive.uber.radio/uber/bollywoodatifaslam/icecast.audio
 #EXTINF:-1,Bollywood Badshah
 https://drive.uber.radio/uber/bollywoodbadshah/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/28192973.jpg",Bollywood Dance
+https://drive.uber.radio/uber/bollywooddance/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/3014332.jpg",Bollywood Diwali Party
+https://drive.uber.radio/uber/bollywooddiwali/icecast.audio
 #EXTINF:-1,Bollywood Gold
 https://drive.uber.radio/uber/bollywoodgold/icecast.audio
 #EXTINF:-1,Bollywood Kishore Kumar
 https://drive.uber.radio/uber/bollywoodkishorekumar/icecast.audio
 #EXTINF:-1,Bollywood Lata Mangeshkar
 https://drive.uber.radio/uber/bollywoodlatamangeshkar/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/49733636.jpg",Bollywood Mix
+https://drive.uber.radio/uber/bollywoodmix/icecast.audio
 #EXTINF:-1,Bollywood Neha Kakkar
 https://drive.uber.radio/uber/bollywoodneharkakkar/icecast.audio
 #EXTINF:-1,Bollywood Pritam
 https://drive.uber.radio/uber/bollywoodpritam/icecast.audio
-#EXTINF:-1,Bollywood Shah Rukh Khan
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/114142859.jpg",Bollywood Shah Rukh Khan
 https://drive.uber.radio/uber/bollywoodshahrukhkhan/icecast.audio
 #EXTINF:-1,Bollywood Shreya Ghoshal
 https://drive.uber.radio/uber/bollywoodshreyaghosal/icecast.audio
@@ -103,10 +107,12 @@ https://drive.uber.radio/uber/bollywoodshreyaghosal/icecast.audio
 https://drive.uber.radio/uber/bollywoodsonunigam/icecast.audio
 #EXTINF:-1,Bollywood Udit Narayan
 http://drive.uber.radio/uber/bollywooduditnarayan/icecast.audio
-#EXTINF:-1,Bollywood Vishal & Shekhar
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/67284329.jpg",Bollywood Vishal & Shekhar
 https://drive.uber.radio/uber/bollywoodvishalandshekhar/icecast.audio
 #EXTINF:-1,Bollywood Work Out
 https://drive.uber.radio/uber/%20bollywoodshahrukhkhan/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/117635112.jpg",Bollywood Work Out
+https://drive.uber.radio/uber/bollywoodworkout/icecast.audio
 #EXTINF:-1,Bollywood Yo Yo Honey Singh
 https://drive.uber.radio/uber/bollywoodyoyohoneysingh/icecast.audio
 #EXTINF:-1,Boomerang 2000s
@@ -152,8 +158,6 @@ https://drive.uber.radio/uber/boomerang1990s/icecast.audio?n=6813e5e0ed66103fe3d
 #EXTINF:-1,Brain Radio Listen live
 https://brainradio.stream.laut.fm/brainradio?t302=2026-10-27_01-07-04&uuid=fa42b48f-8c99-da7f-530c-8f529585949c
 #EXTINF:-1,Bryn Terfel - Classical Radio
-https://drive.uber.radio/uber/crbrynterfel/icecast.audio
-#EXTINF:-1,Bryn Terfel - Classical Radio
 https://drive.uber.radio/uber/crbrynterfel/icecast.audio?n=c7f51832c9d250af518f
 #EXTINF:-1,Bryn Terfel - Classical Radio
 https://nl4.mystreaming.net/uber/crbrynterfel/icecast.audio
@@ -173,6 +177,8 @@ https://drive.uber.radio/uber/calmdreamscape/icecast.audio
 https://drive.uber.radio/uber/calmgongs/icecast.audio
 #EXTINF:-1,Calm Harp
 https://drive.uber.radio/uber/calmharp/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/1791872.jpg",Calm Harp
+https://nl4.mystreaming.net/uber/calmharp/icecast.audio
 #EXTINF:-1,Calm Jungle
 https://drive.uber.radio/uber/calmjungle/icecast.audio
 #EXTINF:-1,Calm Kids
@@ -209,7 +215,7 @@ https://nl4.mystreaming.net/uber/calmsmooth/icecast.audio
 https://drive.uber.radio/uber/calminstrumental/icecast.audio
 #EXTINF:-1,Calm Soundscapes
 https://drive.uber.radio/uber/calmsoundscapes/icecast.audio
-#EXTINF:-1,Calm Spa
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/35161292.jpg",Calm Spa
 https://drive.uber.radio/uber/calmspa/icecast.audio
 #EXTINF:-1,Calm Stress Relief
 https://drive.uber.radio/uber/calmstressrelief/icecast.audio
@@ -223,6 +229,62 @@ https://streaming.exclusive.radio/er/carpenters/icecast.audio?n=1ae850e8a67f046f
 https://ais-sa1.streamon.fm/7260_64k.aac
 #EXTINF:-1,Classica Radio - Ravel
 https://drive.uber.radio/uber/crravel/icecast.audio?n=a9c195510a0e6821f696
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/74363734.jpg",Classical - Arturo Toscanini
+https://drive.uber.radio/uber/crarturotoscanini/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/80190059.jpg",Classical - Beethoven
+https://drive.uber.radio/uber/crbeethoven/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/96313424.jpg",Classical - Berlin Philharmonic
+https://drive.uber.radio/uber/crberlinphilharmonic/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/62958440.jpg",Classical - Bryn Terfel
+https://drive.uber.radio/uber/crbrynterfel/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/108022240.jpg",Classical - Dame Joan Sutherland
+https://drive.uber.radio/uber/crjoansutherland/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/84414462.jpg",Classical - Dame Kiri Te Kanawa
+https://drive.uber.radio/uber/crkiritekanawa/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/9218894.jpg",Classical - Debussy
+https://drive.uber.radio/uber/crdebussy/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/95102589.jpg",Classical - Handel
+https://drive.uber.radio/uber/crhandel/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/77512456.jpg",Classical - Herbert von Karajan
+https://drive.uber.radio/uber/crherbertvonkarajan/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/70647849.jpg",Classical - Jose Carreras
+https://drive.uber.radio/uber/crjosevarreras/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/117539220.jpg",Classical - Liszt
+https://drive.uber.radio/uber/crliszt/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/86447097.jpg",Classical - Lorin Maazel
+https://drive.uber.radio/uber/crlorinmaazel/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/91424912.jpg",Classical - Luciano Pavarotti
+https://drive.uber.radio/uber/crlucianopavarotti/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/73028295.jpg",Classical - Maria Callas
+https://drive.uber.radio/uber/crmariacallas/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/4532826.jpg",Classical - Marin Alsop
+https://drive.uber.radio/uber/crmarinalsop/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/52304349.jpg",Classical - Monserrat Caballe
+https://drive.uber.radio/uber/crmonserratcaballe/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/101312218.jpg",Classical - Nadia Boulanger
+https://drive.uber.radio/uber/crnadiaboulanger/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/48268007.jpg",Classical - Placido Domingo
+https://drive.uber.radio/uber/crplacidodomingo/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/31054218.jpg",Classical - Ralph Vaughan Williams
+https://drive.uber.radio/uber/crralphvaughanwilliams/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/2923274.jpg",Classical - Ravel
+https://drive.uber.radio/uber/crravel/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/107942153.jpg",Classical - Shostakovich
+https://drive.uber.radio/uber/crshostakovich/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/67062813.jpg",Classical - Sibelius
+https://drive.uber.radio/uber/crsibelius/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/87541910.jpg",Classical - Sir Adrian Boult
+https://drive.uber.radio/uber/cradrianboult/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/30723117.jpg",Classical - Sir Malcolm Sargent
+https://drive.uber.radio/uber/crmalcolmsargent/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/59032753.jpg",Classical - Stravinsky
+https://drive.uber.radio/uber/crstravinsky/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/19831772.jpg",Classical - Verdi
+https://drive.uber.radio/uber/crverdi/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/119136562.jpg",Classical - Vivaldi
+https://drive.uber.radio/uber/crvivaldi/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/29967877.jpg",Classical - Wagner
+https://drive.uber.radio/uber/crwagner/icecast.audio
 #EXTINF:-1,Classical Radio - André Rieu
 https://drive.uber.radio/uber/crandrerieu/icecast.audio?n=5ffd3538ef955986d4a5
 #EXTINF:-1,Classical Radio - Andrea Bocelli
@@ -235,12 +297,12 @@ https://nl4.mystreaming.net/er/garthbrooks/icecast.audio
 http://2.mystreaming.net/er/jonimitchell/icecast.audio
 #EXTINF:-1,Classical Radio - Andrea Segovia
 https://drive.uber.radio/uber/crandressegovia/icecast.audio?n=925a658cd483e0ba5ef7
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/105696047.jpg",Classical Radio - Andres Segovia
+https://drive.uber.radio/uber/crandressegovia/icecast.audio
 #EXTINF:-1,Classical Radio - Andres Segovia
 https://drive.uber.radio/uber/crandressegovia/icecast.audio?n=050321f1f79dab2cc484
 #EXTINF:-1,Classical Radio - Andres Segovia
 https://nl4.mystreaming.net/uber/crandressegovia/icecast.audio
-#EXTINF:-1,Classical Radio - Andres Segovia (Guitar)
-https://drive.uber.radio/uber/crandressegovia/icecast.audio
 #EXTINF:-1,Classical Radio - Andrأ© Rieu
 https://drive.uber.radio/uber/crandrerieu/icecast.audio
 #EXTINF:-1,Classical Radio - Bavarian Radio Symphony Orchestr
@@ -249,8 +311,6 @@ https://drive.uber.radio/uber/crbavarianradioorchestra/icecast.audio?n=ea7c46c32
 https://drive.uber.radio/uber/crbavarianradioorchestra/icecast.audio
 #EXTINF:-1,Classical Radio - Beethoven
 https://drive.uber.radio/uber/crbeethoven/icecast.audio?n=aafd26eaaaceccdedc8b
-#EXTINF:-1,Classical Radio - Berlin Philharmonic
-https://drive.uber.radio/uber/crberlinphilharmonic/icecast.audio
 #EXTINF:-1,Classical Radio - Berlin Philharmonic
 https://drive.uber.radio/uber/crberlinphilharmonic/icecast.audio?n=328491b1aaa384650e25
 #EXTINF:-1,Classical Radio - Berlin Philharmonic
@@ -273,12 +333,6 @@ https://drive.uber.radio/uber/crchicagosymphonyorchestra/icecast.audio?n=fd03509
 https://drive.uber.radio/uber/crchopin/icecast.audio
 #EXTINF:-1,Classical Radio - Chopin
 https://drive.uber.radio/uber/crchopin/icecast.audio?n=2b5a4aefb5bb5e7f80a8
-#EXTINF:-1,Classical Radio - Dame Joan Sutherland
-https://drive.uber.radio/uber/crjoansutherland/icecast.audio
-#EXTINF:-1,Classical Radio - Dame Kiri Te Kanawa
-https://drive.uber.radio/uber/crkiritekanawa/icecast.audio
-#EXTINF:-1,Classical Radio - Debussy
-https://drive.uber.radio/uber/crdebussy/icecast.audio
 #EXTINF:-1,Classical Radio - Debussy
 https://drive.uber.radio/uber/crdebussy/icecast.audio?n=d1daf62265ff3ca204d9
 #EXTINF:-1,Classical Radio - Essential Classics
@@ -287,8 +341,6 @@ https://drive.uber.radio/uber/cressentialclassics/icecast.audio
 https://drive.uber.radio/uber/cressentialclassics/icecast.audio?n=1361c27a37dc9f283414
 #EXTINF:-1,Classical Radio - Essential Classics
 https://nl4.mystreaming.net/uber/cressentialclassics/icecast.audio
-#EXTINF:-1,Classical Radio - Handel
-https://drive.uber.radio/uber/crhandel/icecast.audio
 #EXTINF:-1,Classical Radio - Handel
 https://drive.uber.radio/uber/crhandel/icecast.audio?n=51f8892643d5cb1b06b6
 #EXTINF:-1,Classical Radio - Jacqueline Du Pre (Cello)
@@ -313,12 +365,10 @@ https://drive.uber.radio/uber/crjulianlloydwebber/icecast.audio
 https://drive.uber.radio/uber/crkatherinejenkins/icecast.audio?n=a746670cb8ed6c96dc49
 #EXTINF:-1,Classical Radio - Katherine Jenkins
 https://nl4.mystreaming.net/uber/crkatherinejenkins/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41320769.jpg",Classical Radio - Lang Lang
+https://drive.uber.radio/uber/crlanglang/icecast.audio
 #EXTINF:-1,Classical Radio - Lang Lang
 https://drive.uber.radio/uber/crlanglang/icecast.audio?n=1087cda9299f16e5eb8a
-#EXTINF:-1,Classical Radio - Lang Lang (Piano)
-https://drive.uber.radio/uber/crlanglang/icecast.audio
-#EXTINF:-1,Classical Radio - Liszt
-https://drive.uber.radio/uber/crliszt/icecast.audio
 #EXTINF:-1,Classical Radio - Liszt
 https://drive.uber.radio/uber/crliszt/icecast.audio?n=6c0076efa77de19eaf34
 #EXTINF:-1,Classical Radio - Liszt
@@ -330,8 +380,6 @@ https://drive.uber.radio/uber/crlso/icecast.audio?n=7422be32322020d1dde9
 #EXTINF:-1,Classical Radio - Los Angeles Philharmonic
 https://drive.uber.radio/uber/crlap/icecast.audio
 #EXTINF:-1,Classical Radio - Luciano Pavarotti
-https://drive.uber.radio/uber/crlucianopavarotti/icecast.audio
-#EXTINF:-1,Classical Radio - Luciano Pavarotti
 https://drive.uber.radio/uber/crlucianopavarotti/icecast.audio?n=7110967d7d43c4e30131
 #EXTINF:-1,Classical Radio - Malcolm Sargent
 https://drive.uber.radio/uber/crmalcolmsargent/icecast.audio?n=b3b99c9d74e90fd6583a
@@ -341,28 +389,22 @@ https://nl4.mystreaming.net/uber/crmalcolmsargent/icecast.audio
 https://drive.uber.radio/uber/crmozart/icecast.audio
 #EXTINF:-1,Classical Radio - Mozart
 https://drive.uber.radio/uber/crmozart/icecast.audio?n=91d58dbaba945e48ac53
-#EXTINF:-1,Classical Radio - New Releases
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/16772341.jpg",Classical Radio - New Releases
 https://drive.uber.radio/uber/crnewreleases/icecast.audio
 #EXTINF:-1,Classical Radio - New Releases
 https://drive.uber.radio/uber/crnewreleases/icecast.audio?n=2a8afed5db47ac916124
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/119845114.jpg",Classical Radio - Nigel Kennedy
+https://drive.uber.radio/uber/crnigelkennedy/icecast.audio
 #EXTINF:-1,Classical Radio - Nigel Kennedy
 https://drive.uber.radio/uber/crnigelkennedy/icecast.audio?n=873da7d7a91958136b3a
 #EXTINF:-1,Classical Radio - Nigel Kennedy
 https://nl4.mystreaming.net/uber/crnigelkennedy/icecast.audio
-#EXTINF:-1,Classical Radio - Nigel Kennedy (Violin)
-https://drive.uber.radio/uber/crnigelkennedy/icecast.audio
-#EXTINF:-1,Classical Radio - Placido Domingo
-https://drive.uber.radio/uber/crplacidodomingo/icecast.audio
 #EXTINF:-1,Classical Radio - Placido Domingo
 https://drive.uber.radio/uber/crplacidodomingo/icecast.audio?n=1c7e53c357b7039a30c2
-#EXTINF:-1,Classical Radio - Ralph Vaughan Williams
-https://drive.uber.radio/uber/crralphvaughanwilliams/icecast.audio
 #EXTINF:-1,Classical Radio - Ralph Vaughan Williams
 https://drive.uber.radio/uber/crralphvaughanwilliams/icecast.audio?n=94fc94d9faf9c8e93a1c
 #EXTINF:-1,Classical Radio - Ralph Vaughan Williams
 https://nl4.mystreaming.net/uber/crralphvaughanwilliams/icecast.audio
-#EXTINF:-1,Classical Radio - Ravel
-https://drive.uber.radio/uber/crravel/icecast.audio
 #EXTINF:-1,Classical Radio - Royal Concert Orchestra of the Netherlands
 https://drive.uber.radio/uber/crrcon/icecast.audio
 #EXTINF:-1,Classical Radio - Schubert
@@ -370,49 +412,37 @@ https://drive.uber.radio/uber/crschubert/icecast.audio
 #EXTINF:-1,Classical Radio - Schubert
 https://drive.uber.radio/uber/crschubert/icecast.audio?n=b6ca096b91ac6b5c5434
 #EXTINF:-1,Classical Radio - Shostakovich
-https://drive.uber.radio/uber/crshostakovich/icecast.audio
-#EXTINF:-1,Classical Radio - Shostakovich
 https://drive.uber.radio/uber/crshostakovich/icecast.audio?n=c371b75ead01a33c881f
 #EXTINF:-1,Classical Radio - Sibelius
-https://drive.uber.radio/uber/crsibelius/icecast.audio
-#EXTINF:-1,Classical Radio - Sibelius
 https://drive.uber.radio/uber/crsibelius/icecast.audio?n=938734a1a3611d88f4e6
-#EXTINF:-1,Classical Radio - Sir Adrian Boult
-https://drive.uber.radio/uber/cradrianboult/icecast.audio
 #EXTINF:-1,Classical Radio - Sir Colin Davis
 https://drive.uber.radio/uber/crcolindavis/icecast.audio
 #EXTINF:-1,Classical Radio - Sir Colin Davis
 https://drive.uber.radio/uber/crcolindavis/icecast.audio?n=37dd4685ce127db0fc21
 #EXTINF:-1,Classical Radio - Sir Colin Davis
 https://nl4.mystreaming.net/uber/crcolindavis/icecast.audio
-#EXTINF:-1,Classical Radio - Sir Malcolm Sargent
-https://drive.uber.radio/uber/crmalcolmsargent/icecast.audio
-#EXTINF:-1,Classical Radio - Sir Simon Rattle
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/110446653.jpg",Classical Radio - Sir Simon Rattle
 https://drive.uber.radio/uber/crsimonrattle/icecast.audio
 #EXTINF:-1,Classical Radio - Sir Simon Rattle
 https://drive.uber.radio/uber/crsimonrattle/icecast.audio?n=ea2d7ad299d2c8e25f75
 #EXTINF:-1,Classical Radio - Sir Simon Rattle
 https://nl4.mystreaming.net/uber/crsimonrattle/icecast.audio
-#EXTINF:-1,Classical Radio - Sleep
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/5827358.jpg",Classical Radio - Sleep
 https://drive.uber.radio/uber/crsleep/icecast.audio
 #EXTINF:-1,Classical Radio - Sleep Baby
 https://drive.uber.radio/uber/crsleepbaby/icecast.audio
 #EXTINF:-1,Classical Radio - Strauss
 https://drive.uber.radio/uber/crstrauss/icecast.audio
 #EXTINF:-1,Classical Radio - Stravinsky
-https://drive.uber.radio/uber/crstravinsky/icecast.audio
-#EXTINF:-1,Classical Radio - Stravinsky
 https://drive.uber.radio/uber/crstravinsky/icecast.audio?n=3ff90483ffbe8a418e8e
 #EXTINF:-1,Classical Radio - Tchaikovsky
 https://drive.uber.radio/uber/crtchaikovsky/icecast.audio
 #EXTINF:-1,Classical Radio - Tchaikovsky
 https://drive.uber.radio/uber/crtchaikovsky/icecast.audio?n=0b86a105ec5bb6d8104d
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/101632135.jpg",Classical Radio - Vanessa Mae
+https://drive.uber.radio/uber/crvanessamae/icecast.audio
 #EXTINF:-1,Classical Radio - Vanessa Mae
 https://drive.uber.radio/uber/crvanessamae/icecast.audio?n=eb881b987a6345e035fe
-#EXTINF:-1,Classical Radio - Vanessa Mae (Violin)
-https://drive.uber.radio/uber/crvanessamae/icecast.audio
-#EXTINF:-1,Classical Radio - Verdi
-https://drive.uber.radio/uber/crverdi/icecast.audio
 #EXTINF:-1,Classical Radio - Verdi
 https://drive.uber.radio/uber/crverdi/icecast.audio?n=1861635a7bd2dff1455d
 #EXTINF:-1,Classical Radio - Verdi
@@ -424,17 +454,13 @@ https://drive.uber.radio/uber/crviennaphilharmonic/icecast.audio?n=d6b734bd14f3f
 #EXTINF:-1,Classical Radio - Vienna Philharmonic
 https://nl4.mystreaming.net/uber/crviennaphilharmonic/icecast.audio
 #EXTINF:-1,Classical Radio - Vivaldi
-https://drive.uber.radio/uber/crvivaldi/icecast.audio
-#EXTINF:-1,Classical Radio - Vivaldi
 https://drive.uber.radio/uber/crvivaldi/icecast.audio?n=e49ea0359dffed112c85
 #EXTINF:-1,Classical Radio - Vivaldi
 https://nl4.mystreaming.net/uber/crvivaldi/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/45349128.jpg",Classical Radio - Vladamir Horowitz
+https://drive.uber.radio/uber/crvladamirhorowitz/icecast.audio
 #EXTINF:-1,Classical Radio - Vladamir Horowitz
 https://drive.uber.radio/uber/crvladamirhorowitz/icecast.audio?n=7ea37e9976b8a1ba59d2
-#EXTINF:-1,Classical Radio - Vladamir Horowitz (Piano)
-https://drive.uber.radio/uber/crvladamirhorowitz/icecast.audio
-#EXTINF:-1,Classical Radio - Wagner
-https://drive.uber.radio/uber/crwagner/icecast.audio
 #EXTINF:-1,Classical Radio - Wagner
 https://drive.uber.radio/uber/crwagner/icecast.audio?n=3bf53404ec7d7429c4a2
 #EXTINF:-1,Classical Radio - Yehudi Menuin
@@ -479,31 +505,31 @@ https://drive.uber.radio/uber/cmr70scountry/icecast.audio
 https://drive.uber.radio/uber/cmr80scountry/icecast.audio
 #EXTINF:-1,Country Music Radio - 90's Country
 https://drive.uber.radio/uber/cmr90scountry/icecast.audio
-#EXTINF:-1,Country Music Radio - Alabama
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/85336124.jpg",Country Music Radio - Alabama
 https://drive.uber.radio/uber/cmralabama/icecast.audio
 #EXTINF:-1,Country Music Radio - Big & Rich
 https://drive.uber.radio/uber/cmrbigandrich/icecast.audio
 #EXTINF:-1,Country Music Radio - Bill Monroe
 https://drive.uber.radio/uber/cmrbillmonroe/icecast.audio
-#EXTINF:-1,Country Music Radio - Blake Shelton
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/5727814.jpg",Country Music Radio - Blake Shelton
 https://drive.uber.radio/uber/cmrblakeshelton/icecast.audio
-#EXTINF:-1,Country Music Radio - Bob Wills
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/4063891.jpg",Country Music Radio - Bob Wills
 https://drive.uber.radio/uber/cmrbobwills/icecast.audio
-#EXTINF:-1,Country Music Radio - Bobby Bare
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/120169748.jpg",Country Music Radio - Bobby Bare
 https://drive.uber.radio/uber/cmrbobbybare/icecast.audio
 #EXTINF:-1,Country Music Radio - Brad Paisley
 https://drive.uber.radio/uber/cmrbradpaisley/icecast.audio
-#EXTINF:-1,Country Music Radio - Brantley Gilbert
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/88197780.jpg",Country Music Radio - Brantley Gilbert
 https://drive.uber.radio/uber/cmrbrantleygilbert/icecast.audio
-#EXTINF:-1,Country Music Radio - Brooks & Dunn
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/72647183.jpg",Country Music Radio - Brooks & Dunn
 https://drive.uber.radio/uber/cmrbrooksanddunn/icecast.audio
 #EXTINF:-1,Country Music Radio - Brothers Osborne
 https://drive.uber.radio/uber/cmrbrothersosbourne/icecast.audio
 #EXTINF:-1,Country Music Radio - Buck Owens
 https://drive.uber.radio/uber/cmrbuckowens/icecast.audio
-#EXTINF:-1,Country Music Radio - Carly Pearce
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/50019904.jpg",Country Music Radio - Carly Pearce
 https://drive.uber.radio/uber/cmrcarlypearce/icecast.audio
-#EXTINF:-1,Country Music Radio - Carrie Underwood
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/64984647.jpg",Country Music Radio - Carrie Underwood
 https://drive.uber.radio/uber/cmrcarrieunderwood/icecast.audio
 #EXTINF:-1,Country Music Radio - Carter Family
 https://drive.uber.radio/uber/cmrcarterfamily/icecast.audio
@@ -511,95 +537,99 @@ https://drive.uber.radio/uber/cmrcarterfamily/icecast.audio
 https://drive.uber.radio/uber/cmrcharleypride/icecast.audio
 #EXTINF:-1,Country Music Radio - Charlie Rich
 https://drive.uber.radio/uber/cmrcharlierich/icecast.audio
-#EXTINF:-1,Country Music Radio - Chicks
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/68489947.jpg",Country Music Radio - Chicks
 https://drive.uber.radio/uber/cmrchicks/icecast.audio
 #EXTINF:-1,Country Music Radio - Chris Cagle
 https://drive.uber.radio/uber/cmrchriscagle/icecast.audio
 #EXTINF:-1,Country Music Radio - Chris Stapleton
 https://drive.uber.radio/uber/cmrchrisstapleton/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/112523523.jpg",Country Music Radio - Classic Country
+https://drive.uber.radio/uber/cmrclassiccountry/icecast.audio
 #EXTINF:-1,Country Music Radio - Colt Ford
 https://drive.uber.radio/uber/cmrcoltford/icecast.audio
 #EXTINF:-1,Country Music Radio - Conway Twitty
 https://drive.uber.radio/uber/cmrconwaytwitty/icecast.audio
-#EXTINF:-1,Country Music Radio - Country Christmas
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/66999718.jpg",Country Music Radio - Country Christmas
 https://drive.uber.radio/uber/cmrcountrychristmas/icecast.audio
 #EXTINF:-1,Country Music Radio - Country Love
 https://drive.uber.radio/uber/cmrcountrylove/icecast.audio
 #EXTINF:-1,Country Music Radio - Country Mix
 https://drive.uber.radio/uber/cmrcountrymix/icecast.audio
-#EXTINF:-1,Country Music Radio - Crystal Gayle
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/91941848.jpg",Country Music Radio - Crystal Gayle
 https://drive.uber.radio/uber/cmrcrystalgayle/icecast.audio
 #EXTINF:-1,Country Music Radio - Dierks Bentley
 https://drive.uber.radio/uber/cmrdierksbentley/icecast.audio
-#EXTINF:-1,Country Music Radio - Dolly Parton
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/117587419.jpg",Country Music Radio - Dolly Parton
 https://drive.uber.radio/uber/cmrdollyparton/icecast.audio
-#EXTINF:-1,Country Music Radio - Don Gibson
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/90072818.jpg",Country Music Radio - Don Gibson
 https://drive.uber.radio/uber/cmrdongibson/icecast.audio
-#EXTINF:-1,Country Music Radio - Don Williams
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/61259356.jpg",Country Music Radio - Don Williams
 https://drive.uber.radio/uber/cmrdonwilliams/icecast.audio
 #EXTINF:-1,Country Music Radio - Easy Country
 https://drive.uber.radio/uber/cmreasycountry/icecast.audio
-#EXTINF:-1,Country Music Radio - Faith Hill
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/45515534.jpg",Country Music Radio - Faith Hill
 https://drive.uber.radio/uber/cmrfaithhill/icecast.audio
 #EXTINF:-1,Country Music Radio - Florida Georgia Line
 https://drive.uber.radio/uber/cmrfloridageorgialine/icecast.audio
-#EXTINF:-1,Country Music Radio - Garth Brooks
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/75367593.jpg",Country Music Radio - Garth Brooks
 https://drive.uber.radio/uber/cmrgarthbrooks/icecast.audio
 #EXTINF:-1,Country Music Radio - George Jones
 https://drive.uber.radio/uber/cmrgeorgejones/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/84709555.jpg",Country Music Radio - George Jones
+https://nl4.mystreaming.net/uber/cmrgeorgejones/icecast.audio
 #EXTINF:-1,Country Music Radio - George Strait
 https://drive.uber.radio/uber/cmrgeorgestrait/icecast.audio
-#EXTINF:-1,Country Music Radio - Glen Campbell
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/50034765.jpg",Country Music Radio - Glen Campbell
 https://drive.uber.radio/uber/cmrclencampbell/icecast.audio
-#EXTINF:-1,Country Music Radio - Gretchen Peters
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/43447598.jpg",Country Music Radio - Gretchen Peters
 https://drive.uber.radio/uber/cmrgretchenpeters/icecast.audio
 #EXTINF:-1,Country Music Radio - Gretchen Wilson
 https://drive.uber.radio/uber/cmrgretchenwilson/icecast.audio
-#EXTINF:-1,Country Music Radio - Hank Williams
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/39418437.jpg",Country Music Radio - Hank Williams
 https://drive.uber.radio/uber/cmrhankwilliams/icecast.audio
 #EXTINF:-1,Country Music Radio - Irish Country
 https://drive.uber.radio/uber/cmririshcountry/icecast.audio
-#EXTINF:-1,Country Music Radio - Jace Everett
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/101975370.jpg",Country Music Radio - Jace Everett
 https://drive.uber.radio/uber/cmrjaceeverett/icecast.audio
 #EXTINF:-1,Country Music Radio - Jason Aldean
 https://drive.uber.radio/uber/cmrjasonaldean/icecast.audio
-#EXTINF:-1,Country Music Radio - Jerry Lee Lewis
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/636675.jpg",Country Music Radio - Jerry Lee Lewis
 https://drive.uber.radio/uber/cmrjerryleelewis/icecast.audio
 #EXTINF:-1,Country Music Radio - Jim Reeves
 https://drive.uber.radio/uber/cmrjimreeves/icecast.audio
 #EXTINF:-1,Country Music Radio - Jimmie Rodgers
 https://drive.uber.radio/uber/cmrjimmyrodgers/icecast.audio
-#EXTINF:-1,Country Music Radio - Joe Nichols
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41210383.jpg",Country Music Radio - Joe Nichols
 https://drive.uber.radio/uber/cmrjoenichols/icecast.audio
 #EXTINF:-1,Country Music Radio - John Denver
 https://drive.uber.radio/uber/cmrjohndenver/icecast.audio
-#EXTINF:-1,Country Music Radio - Johnny Cash
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/91125762.jpg",Country Music Radio - Johnny Cash
 https://drive.uber.radio/uber/cmrjohnnycash/icecast.audio
-#EXTINF:-1,Country Music Radio - Johnny Paycheck
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/94076777.jpg",Country Music Radio - Johnny Paycheck
 https://drive.uber.radio/uber/cmrjohnnypaycheck/icecast.audio
-#EXTINF:-1,Country Music Radio - Josh Turner
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/45828755.jpg",Country Music Radio - Josh Turner
 https://drive.uber.radio/uber/cmrjoshturner/icecast.audio
 #EXTINF:-1,Country Music Radio - Kacey Musgraves
 https://drive.uber.radio/uber/cmrkaceymusgraves/icecast.audio
-#EXTINF:-1,Country Music Radio - Keith Urban
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/9567766.jpg",Country Music Radio - Keith Urban
 https://drive.uber.radio/uber/cmrkeithurban/icecast.audio
-#EXTINF:-1,Country Music Radio - Kenny Chesney
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/16764308.jpg",Country Music Radio - Kenny Chesney
 https://drive.uber.radio/uber/cmrkennychesney/icecast.audio
 #EXTINF:-1,Country Music Radio - Kenny Rogers
 https://drive.uber.radio/uber/cmrkennyrogers/icecast.audio
-#EXTINF:-1,Country Music Radio - Kiefer Sutherland
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/105615881.jpg",Country Music Radio - Kiefer Sutherland
 https://drive.uber.radio/uber/cmrkiefersutherland/icecast.audio
 #EXTINF:-1,Country Music Radio - Kip Moore
 https://drive.uber.radio/uber/cmrkipmoore/icecast.audio
-#EXTINF:-1,Country Music Radio - Kitty Wells
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/80376985.jpg",Country Music Radio - Kitty Wells
 https://drive.uber.radio/uber/cmrkittywells/icecast.audio
-#EXTINF:-1,Country Music Radio - Lady A
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/114417993.jpg",Country Music Radio - Lady A
 https://drive.uber.radio/uber/cmrladya/icecast.audio
-#EXTINF:-1,Country Music Radio - Lefty Frizzel
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/109653552.jpg",Country Music Radio - Lefty Frizzel
 https://drive.uber.radio/uber/cmrleftyfrizzel/icecast.audio
-#EXTINF:-1,Country Music Radio - Legendary Country Boys
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/14176027.jpg",Country Music Radio - Legendary Country Boys
 https://drive.uber.radio/uber/cmrlegendarycountryboys/icecast.audio
-#EXTINF:-1,Country Music Radio - Legendary Country Girls
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/11944219.jpg",Country Music Radio - Legendary Country Girls
 https://drive.uber.radio/uber/cmrlegendarycountrygirls/icecast.audio
 #EXTINF:-1,Country Music Radio - Little Big Town
 https://drive.uber.radio/uber/cmrligglebigtown/icecast.audio
@@ -607,59 +637,61 @@ https://drive.uber.radio/uber/cmrligglebigtown/icecast.audio
 https://drive.uber.radio/uber/cmrlorettalynn/icecast.audio
 #EXTINF:-1,Country Music Radio - Luke Bryan
 https://drive.uber.radio/uber/cmrlukebryan/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/19899365.jpg",Country Music Radio - Luke Combs
+https://2.mystreaming.net/uber/cmrlukecombs/icecast.audio
 #EXTINF:-1,Country Music Radio - Luke Combs
 https://drive.uber.radio/uber/cmrlukecombs/icecast.audio
 #EXTINF:-1,Country Music Radio - Mary Chapin Carpenter
 https://drive.uber.radio/uber/cmrmarychapincarpenter/icecast.audio
-#EXTINF:-1,Country Music Radio - Merle Haggard
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/9796577.jpg",Country Music Radio - Merle Haggard
 https://drive.uber.radio/uber/cmrmerlehaggard/icecast.audio
-#EXTINF:-1,Country Music Radio - Miranda Lambert
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/110115622.jpg",Country Music Radio - Miranda Lambert
 https://drive.uber.radio/uber/cmrmirandalambert/icecast.audio
-#EXTINF:-1,Country Music Radio - Old Dominion
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/78346849.jpg",Country Music Radio - Old Dominion
 https://drive.uber.radio/uber/cmrolddominion/icecast.audio
-#EXTINF:-1,Country Music Radio - Patsy Cline
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/45976600.jpg",Country Music Radio - Patsy Cline
 https://drive.uber.radio/uber/cmrpatsycline/icecast.audio
-#EXTINF:-1,Country Music Radio - Porter Wagoner
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/111982755.jpg",Country Music Radio - Porter Wagoner
 https://drive.uber.radio/uber/cmrporterwagoner/icecast.audio
 #EXTINF:-1,Country Music Radio - Randy Travis
 https://drive.uber.radio/uber/cmrrandytravis/icecast.audio
 #EXTINF:-1,Country Music Radio - Rascal Flatts
 https://drive.uber.radio/uber/cmrrascalflatts/icecast.audio
-#EXTINF:-1,Country Music Radio - Ray Price
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/10557768.jpg",Country Music Radio - Ray Price
 https://drive.uber.radio/uber/cmrrayprice/icecast.audio
-#EXTINF:-1,Country Music Radio - Reba McEntire
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/38157792.jpg",Country Music Radio - Reba McEntire
 https://drive.uber.radio/uber/cmrrebamcentire/icecast.audio
 #EXTINF:-1,Country Music Radio - Rodney Atkins
 https://drive.uber.radio/uber/cmrrodneyatkins/icecast.audio
-#EXTINF:-1,Country Music Radio - Ronnie Milsap
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/75818131.jpg",Country Music Radio - Ronnie Milsap
 https://drive.uber.radio/uber/cmrronniemilsap/icecast.audio
 #EXTINF:-1,Country Music Radio - Shania Twain
 https://drive.uber.radio/uber/cmrshaniatwain/icecast.audio
-#EXTINF:-1,Country Music Radio - Tammy Wynette
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/42432686.jpg",Country Music Radio - Tammy Wynette
 https://drive.uber.radio/uber/cmrtammywynette/icecast.audio
 #EXTINF:-1,Country Music Radio - Tanya Tucker
 https://drive.uber.radio/uber/cmrtanyatucker/icecast.audio
-#EXTINF:-1,Country Music Radio - The Band Perry
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/30121033.jpg",Country Music Radio - The Band Perry
 https://drive.uber.radio/uber/cmrthebandperry/icecast.audio
 #EXTINF:-1,Country Music Radio - The Judds
 https://drive.uber.radio/uber/cmrthejudds/icecast.audio
-#EXTINF:-1,Country Music Radio - The Mavericks
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/80505743.jpg",Country Music Radio - The Mavericks
 https://drive.uber.radio/uber/cmrthemavericks/icecast.audio
 #EXTINF:-1,Country Music Radio - Tim McGraw
 https://drive.uber.radio/uber/cmrtimmcgraw/icecast.audio
 #EXTINF:-1,Country Music Radio - Toby Keith
 https://drive.uber.radio/uber/cmrtobykeith/icecast.audio
-#EXTINF:-1,Country Music Radio - Today's Country
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/40382774.jpg",Country Music Radio - Today's Country
 https://drive.uber.radio/uber/cmrtodayscountry/icecast.audio
-#EXTINF:-1,Country Music Radio - Today's Country Boys
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/84088837.jpg",Country Music Radio - Today's Country Boys
 https://drive.uber.radio/uber/cmrtodayscountryboys/icecast.audio
-#EXTINF:-1,Country Music Radio - Today's Country Girls
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/63217859.jpg",Country Music Radio - Today's Country Girls
 https://drive.uber.radio/uber/cmrtodayscountrygirls/icecast.audio
 #EXTINF:-1,Country Music Radio - Waylon Jennings
 https://drive.uber.radio/uber/cmrwaylonjennings/icecast.audio
 #EXTINF:-1,Country Music Radio - Willie Nelson
 https://drive.uber.radio/uber/cmrwillienelson/icecast.audio
-#EXTINF:-1,Country Music Radio - Zac Brown Band
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/8263332.jpg",Country Music Radio - Zac Brown Band
 https://drive.uber.radio/uber/cmrzacbrownband/icecast.audio
 #EXTINF:-1,Country Music Radio – Bill Monroe
 https://streaming.exclusive.radio/er/zztop/icecast.audio
@@ -675,8 +707,6 @@ https://streaming.exclusive.radio/er/kpop/icecast.audio
 https://streaming.exclusive.radio/er/twentyonepilots/icecast.audio
 #EXTINF:-1,Country Music Radio – Today’s Country Boys
 https://streaming.exclusive.radio/er/deeppurple/icecast.audio
-#EXTINF:-1,Country Western Radio - Classic Country
-http://drive.uber.radio/uber/cmrclassiccountry/icecast.audio
 #EXTINF:-1,Country Western Radio - Vince Gill
 http://drive.uber.radio/uber/cmrvincegill/icecast.audio
 #EXTINF:-1,Dance Classics Listen live
@@ -689,6 +719,8 @@ https://a7.asurahosting.com:7440/radio.mp3
 https://listen.radioking.com/radio/623812/stream/685903
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/82205/logo_hd0ExwtmTh.png",Dubai Dragon City Voice Radio
 https://a10.asurahosting.com:7030/radio.mp3
+#EXTINF:-1,Dubai Holy Quran
+http://uk5.internet-radio.com:8079/stream.mp3
 #EXTINF:-1,Easy 00's
 https://streaming.exclusive.radio/uber/easy00/icecast.audio
 #EXTINF:-1,Easy 00s
@@ -731,7 +763,7 @@ https://streaming.exclusive.radio/uber/easybarbrastreisand/icecast.audio?n=c92da
 https://streaming.exclusive.radio/uber/easybarrymanilow/icecast.audio
 #EXTINF:-1,Easy Bert Kaempfert – Dubai – AE
 https://streaming.exclusive.radio/uber/easybertkaempfert/icecast.audio
-#EXTINF:-1,Easy Bette Midler
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/51734335.jpg",Easy Bette Midler
 https://streaming.exclusive.radio/uber/easybettemidler/icecast.audio
 #EXTINF:-1,Easy Bing Crosby
 https://streaming.exclusive.radio/uber/easybingcrosby/icecast.audio
@@ -739,7 +771,7 @@ https://streaming.exclusive.radio/uber/easybingcrosby/icecast.audio
 https://streaming.exclusive.radio/uber/easybread/icecast.audio
 #EXTINF:-1,Easy Burt Bacharach – Dubai – AE
 https://streaming.exclusive.radio/uber/easyburtbacharach/icecast.audio
-#EXTINF:-1,Easy Carly Simon
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/89559677.jpg",Easy Carly Simon
 https://streaming.exclusive.radio/uber/easycarlysimon/icecast.audio
 #EXTINF:-1,Easy Carole King
 https://streaming.exclusive.radio/uber/easycaroleking/icecast.audio
@@ -763,13 +795,13 @@ https://streaming.exclusive.radio/uber/easycrooners/icecast.audio?n=8e761af42683
 https://streaming.exclusive.radio/uber/easydavidsoul/icecast.audio
 #EXTINF:-1,Easy Dean Martin
 https://streaming.exclusive.radio/uber/easydeanmartin/icecast.audio
-#EXTINF:-1,Easy Diana Krall – Dubai – AE
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/76171523.jpg",Easy Diana Krall
 https://streaming.exclusive.radio/uber/easydianakrall/icecast.audio
 #EXTINF:-1,Easy Doris Day
 https://streaming.exclusive.radio/uber/easydorisday/icecast.audio?n=247333f2e5f932236ac5
 #EXTINF:-1,Easy Doris Day – Dubai – AE
 https://streaming.exclusive.radio/uber/easydorisday/icecast.audio
-#EXTINF:-1,Easy Dr Hook
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/28862535.jpg",Easy Dr Hook
 https://streaming.exclusive.radio/uber/easydrhook/icecast.audio
 #EXTINF:-1,Easy Ella Fitzgerald
 https://streaming.exclusive.radio/uber/easyellafitzgerald/icecast.audio
@@ -815,7 +847,7 @@ https://streaming.exclusive.radio/uber/easyjazz/icecast.audio
 https://streaming.exclusive.radio/uber/easyjimreeves/icecast.audio
 #EXTINF:-1,Easy John Denver
 https://streaming.exclusive.radio/uber/easyjohndenver/icecast.audio
-#EXTINF:-1,Easy Johnny Mathis
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/4842151.jpg",Easy Johnny Mathis
 https://streaming.exclusive.radio/uber/easyjohnnymathis/icecast.audio
 #EXTINF:-1,Easy Josh Groban
 https://streaming.exclusive.radio/uber/easyjoshgroban/icecast.audio
@@ -831,9 +863,9 @@ https://streaming.exclusive.radio/uber/easyliberace/icecast.audio
 https://streaming.exclusive.radio/uber/easylighthouse/icecast.audio
 #EXTINF:-1,Easy Lionel Richie – Dubai – AE
 https://streaming.exclusive.radio/uber/easylionelrichie/icecast.audio
-#EXTINF:-1,Easy Matt Monro – Dubai – AE
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/105856868.jpg",Easy Matt Monro
 https://streaming.exclusive.radio/uber/easymattmonro/icecast.audio
-#EXTINF:-1,Easy Michael Bolton
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/22824919.jpg",Easy Michael Bolton
 https://streaming.exclusive.radio/uber/easymichaelbolton/icecast.audio
 #EXTINF:-1,Easy Michael Buble
 https://streaming.exclusive.radio/uber/easymichaelbuble/icecast.audio
@@ -867,7 +899,7 @@ https://streaming.exclusive.radio/uber/easyreggae/icecast.audio
 http://nl4.mystreaming.net/uber/easyrock/icecast.audio
 #EXTINF:-1,Easy Rock
 https://streaming.exclusive.radio/uber/easyrock/icecast.audio
-#EXTINF:-1,Easy Sade
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/15574354.jpg",Easy Sade
 https://streaming.exclusive.radio/uber/easysade/icecast.audio
 #EXTINF:-1,Easy Simon & Garfunkel – Dubai – AE
 https://streaming.exclusive.radio/uber/easysimonandgarfunkel/icecast.audio
@@ -885,7 +917,7 @@ http://streaming.exclusive.radio/er/willienelson/icecast.audio?n=9af63e2a495e3d2
 https://ep128.hostingradio.ru:8030/ep128?type=.mp3
 #EXTINF:-1,Europa Plus Light
 https://emg02.hostingradio.ru/ep-light128.mp3
-#EXTINF:-1,Europa Plus New
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/73692645.jpg",Europa Plus New
 https://emg02.hostingradio.ru/ep-new128.mp3
 #EXTINF:-1,exclusive BB King
 https://streaming.exclusive.radio/er/bbking/icecast.audio?n=f89a084c41e7504c2a1a
@@ -1059,7 +1091,7 @@ https://streaming.exclusive.radio/er/airsupply/icecast.audio?n=794af3d7b03c83ddf
 https://streaming.exclusive.radio/er/algreen/icecast.audio
 #EXTINF:-1,Exclusively Alabama
 https://streaming.exclusive.radio/er/alabama/icecast.audio
-#EXTINF:-1,Exclusively Alanis Morissette
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/108093133.jpg",Exclusively Alanis Morissette
 https://streaming.exclusive.radio/er/alanismorissette/icecast.audio
 #EXTINF:-1,Exclusively Alice Cooper – Dubai – AE
 https://streaming.exclusive.radio/er/alicecooper/icecast.audio
@@ -1155,6 +1187,8 @@ https://nl4.mystreaming.net/er/thebeegeeshits/icecast.audio
 https://streaming.exclusive.radio/er/thebeegeeshits/icecast.audio
 #EXTINF:-1,Exclusively Belinda Carlisle
 https://streaming.exclusive.radio/er/belindacarlisle/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/26401793.jpg",Exclusively Bette Midler
+https://2.mystreaming.net/uber/easybettemidler/icecast.audio
 #EXTINF:-1,Exclusively Big Country
 https://2.mystreaming.net/er/bigcountry/icecast.audio
 #EXTINF:-1,Exclusively Big Country
@@ -1176,7 +1210,7 @@ https://streaming.exclusive.radio/er/billyjoelhits/icecast.audio
 #EXTINF:-1,Exclusively Billy Joel Hits
 https://nl4.mystreaming.net/er/billyjoelhits/icecast.audio
 #EXTINF:-1,Exclusively Bing Crosby
-http://streaming.exclusive.radio/er/bingcrosby/icecast.audio
+https://streaming.exclusive.radio/er/bingcrosby/icecast.audio
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/PQRCB5.png",Exclusively Black Sabbath
 https://streaming.exclusive.radio/er/blacksabbath/icecast.audio?auth=7833958186-4166-apjk3g53-14912eeb3b89f481e1847c4987a1c2f3
 #EXTINF:-1,Exclusively Black Uhuru – Dubai – AE
@@ -1203,25 +1237,17 @@ https://streaming.exclusive.radio/er/bobdylan/icecast.audio
 https://streaming.exclusive.radio/er/bobmarleyhits/icecast.audio
 #EXTINF:-1,Exclusively Bollywood
 https://nl4.mystreaming.net/er/bollywood/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/65247434.jpg",Exclusively Bollywood
+https://streaming.exclusive.radio/er/bollywood/icecast.audio
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/FAE84M.png",Exclusively Bollywood
 https://streaming.exclusive.radio/er/bollywood/icecast.audio?token=fb8165f1ab80182c151d74a67f493983%2Fc25e38c6
-#EXTINF:-1,Exclusively Bollywood Dance
-https://drive.uber.radio/uber/bollywooddance/icecast.audio
-#EXTINF:-1,Exclusively Bollywood Diwali Party
-https://drive.uber.radio/uber/bollywooddiwali/icecast.audio
-#EXTINF:-1,Exclusively Bollywood Listen live
-https://streaming.exclusive.radio/er/bollywood/icecast.audio
 #EXTINF:-1,Exclusively Bollywood Love
 https://drive.uber.radio/uber/bollywoodlove/icecast.audio
-#EXTINF:-1,Exclusively Bollywood Mix
-https://drive.uber.radio/uber/bollywoodmix/icecast.audio
 #EXTINF:-1,Exclusively Bollywood Now
 https://drive.uber.radio/uber/bollywoodnow/icecast.audio
-#EXTINF:-1,Exclusively Bollywood Workout
-https://drive.uber.radio/uber/bollywoodworkout/icecast.audio
 #EXTINF:-1,Exclusively Bonnie Raitt
 http://2.mystreaming.net/er/bonnieraitt/icecast.audio
-#EXTINF:-1,Exclusively Bonnie Raitt
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/35054856.jpg",Exclusively Bonnie Raitt
 https://streaming.exclusive.radio/er/bonnieraitt/icecast.audio
 #EXTINF:-1,Exclusively Booker T & The MG's
 https://2.mystreaming.net/er/bookert/icecast.audio
@@ -1231,10 +1257,8 @@ https://streaming.exclusive.radio/er/bookert/icecast.audio
 https://nl4.mystreaming.net/er/boston/icecast.audio
 #EXTINF:-1,Exclusively Boston
 https://streaming.exclusive.radio/er/boston/icecast.audio
-#EXTINF:-1,Exclusively Brad Paisley
-https://streaming.exclusive.radio/er/bradpaisley/icecast.audio
 #EXTINF:-1,Exclusively Brantley Gilbert
-http://streaming.exclusive.radio/er/brantleygilbert/icecast.audio
+https://streaming.exclusive.radio/er/brantleygilbert/icecast.audio
 #EXTINF:-1,Exclusively Bread
 https://streaming.exclusive.radio/er/bread/icecast.audio
 #EXTINF:-1,Exclusively Britney Spears
@@ -1303,7 +1327,7 @@ https://streaming.exclusive.radio/er/catstevens/icecast.audio?r=511200
 https://streaming.exclusive.radio/er/catstevens/icecast.audio
 #EXTINF:-1,Exclusively Charley Pride – Dubai – AE
 https://streaming.exclusive.radio/er/charleypride/icecast.audio
-#EXTINF:-1,Exclusively Charli XCX
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/55213498.jpg",Exclusively Charli XCX
 https://streaming.exclusive.radio/er/charlixcx/icecast.audio
 #EXTINF:-1,Exclusively Charlie Parker – Dubai – AE
 https://streaming.exclusive.radio/er/charlieparker/icecast.audio
@@ -1349,13 +1373,15 @@ https://streaming.exclusive.radio/er/cliffrichardhits/icecast.audio
 https://streaming.exclusive.radio/er/coldplay/icecast.audio
 #EXTINF:-1,Exclusively Coldplay – HITS
 https://streaming.exclusive.radio/er/coldplayhits/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/56745066.jpg",Exclusively Colt Ford
+https://streaming.exclusive.radio/er/theyardbirds/icecast.audio
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/81446/logo_bElEuGqH1Q.png",Exclusively Country Radio
 https://drive.uber.radio/uber-app/starboxcountry/icecast.audio
 #EXTINF:-1,Exclusively Cream
 https://streaming.exclusive.radio/er/cream/icecast.audio
 #EXTINF:-1,Exclusively Creedence Clearwater Revival
 https://nl4.mystreaming.net/er/creedence/icecast.audio
-#EXTINF:-1,Exclusively Creedence Clearwater Revival
+#EXTINF:-1,Exclusively Creedence Clearwater Revival.
 https://streaming.exclusive.radio/er/creedence/icecast.audio
 #EXTINF:-1,Exclusively Crosby Stills Nash & Young
 https://streaming.exclusive.radio/er/csny/icecast.audio
@@ -1440,7 +1466,7 @@ https://streaming.exclusive.radio/er/drdre/icecast.audio?auth=7192570959-6621-47
 #EXTINF:-1,Exclusively Dr Dre – Dubai – AE
 https://streaming.exclusive.radio/er/drdre/icecast.audio
 #EXTINF:-1,Exclusively Dr Hook
-http://streaming.exclusive.radio/er/drhook/icecast.audio
+https://streaming.exclusive.radio/er/drhook/icecast.audio
 #EXTINF:-1,Exclusively Drake – HITS
 https://streaming.exclusive.radio/er/drakehits/icecast.audio
 #EXTINF:-1,Exclusively Drifters
@@ -1495,12 +1521,14 @@ https://2.mystreaming.net/er/eltonjohn/icecast.audio
 https://streaming.exclusive.radio/er/eltonjohn/icecast.audio
 #EXTINF:-1,Exclusively Elton John – HITS
 https://streaming.exclusive.radio/er/eltonjohnhits/icecast.audio
-#EXTINF:-1,Exclusively Elvis Presley
-http://streaming.exclusive.radio/er/elvispresley/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/38369945.jpg",Exclusively Elvis Costello
+https://2.mystreaming.net/er/elvispresley/icecast.audio
 #EXTINF:-1,Exclusively Elvis Presley
 http://streaming.exclusive.radio/er/elvispresley/icecast.audio?n=99834028d160a388a7b8
 #EXTINF:-1,Exclusively Elvis Presley
 https://nl4.mystreaming.net/er/elvispresley/icecast.audio
+#EXTINF:-1,Exclusively Elvis Presley
+https://streaming.exclusive.radio/er/elvispresley/icecast.audio
 #EXTINF:-1,Exclusively Elvis Presley – HITS
 https://streaming.exclusive.radio/er/elvispresleyhits/icecast.audio
 #EXTINF:-1,Exclusively Emerson, Lake & Palmer
@@ -1541,13 +1569,13 @@ https://streaming.exclusive.radio/er/fatsdomino/icecast.audio
 https://streaming.exclusive.radio/er/fleetwoodmac/icecast.audio
 #EXTINF:-1,Exclusively Fleetwood Mac – HITS
 https://streaming.exclusive.radio/er/fleetwoodmachits/icecast.audio
-#EXTINF:-1,Exclusively Florida Georgia Line
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/112530383.jpg",Exclusively Florida Georgia Line
 https://streaming.exclusive.radio/er/floridageorgialine/icecast.audio
 #EXTINF:-1,Exclusively Foo Fighters Listen live
 https://streaming.exclusive.radio/er/foofighters/icecast.audio
 #EXTINF:-1,Exclusively Foreigner – Dubai – AE
 https://streaming.exclusive.radio/er/foreigner/icecast.audio
-#EXTINF:-1,Exclusively Four Tops
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/102938753.jpg",Exclusively Four Tops
 https://streaming.exclusive.radio/er/fourtops/icecast.audio
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/W4Y09.png",Exclusively Four Tops
 https://streaming.exclusive.radio/er/fourtops/icecast.audio?s=1424407399
@@ -1557,6 +1585,8 @@ https://2.mystreaming.net/er/franksinatra/icecast.audio
 https://streaming.exclusive.radio/er/franksinatra/icecast.audio
 #EXTINF:-1,Exclusively Frank Sinatra – HITS
 https://streaming.exclusive.radio/er/franksinatrahits/icecast.audio
+#EXTINF:-1,Exclusively Future Islands
+https://streaming.exclusive.radio/er/bradpaisley/icecast.audio
 #EXTINF:-1,Exclusively Garth Brooks
 https://streaming.exclusive.radio/er/garthbrooks/icecast.audio
 #EXTINF:-1,Exclusively Gary Moore
@@ -1697,10 +1727,10 @@ https://streaming.exclusive.radio/er/jimihendrixhits/icecast.audio
 https://streaming.exclusive.radio/er/hendrix/icecast.audio
 #EXTINF:-1,Exclusively Jimmy Cliff – Dubai – AE
 https://streaming.exclusive.radio/er/jimmycliff/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/92303650.jpg",Exclusively Joan Baez
+https://streaming.exclusive.radio/er/joanbaez/icecast.audio
 #EXTINF:-1,Exclusively Joan Baez
 https://streaming.exclusive.radio/er/joanbaez/icecast.audio?n=dd8145c1765b12fa7c89
-#EXTINF:-1,Exclusively Joan Baez – Dubai – AE
-https://streaming.exclusive.radio/er/joanbaez/icecast.audio
 #EXTINF:-1,Exclusively Joan Jett
 https://2.mystreaming.net/er/joanjett/icecast.audio
 #EXTINF:-1,Exclusively Joe Bonamassa – Dubai – AE
@@ -1708,7 +1738,7 @@ https://streaming.exclusive.radio/er/joebonamassa/icecast.audio
 #EXTINF:-1,Exclusively Joe Satriani
 https://streaming.exclusive.radio/er/joesatriani/icecast.audio
 #EXTINF:-1,Exclusively John Coltrane
-http://streaming.exclusive.radio/er/johncoltrane/icecast.audio
+https://streaming.exclusive.radio/er/johncoltrane/icecast.audio
 #EXTINF:-1,Exclusively John Denver
 https://streaming.exclusive.radio/er/johndenver/icecast.audio
 #EXTINF:-1,Exclusively John Denver – HITS
@@ -1743,6 +1773,8 @@ https://streaming.exclusive.radio/er/jonimitchellhits/icecast.audio
 https://streaming.exclusive.radio/er/joshgroban/icecast.audio
 #EXTINF:-1,Exclusively Journey – Dubai – AE
 https://streaming.exclusive.radio/er/journey/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/45189189.jpg",Exclusively Juicewrld
+https://2.mystreaming.net/er/juicewrld/icecast.audio
 #EXTINF:-1,Exclusively Juicewrld
 https://streaming.exclusive.radio/er/juicewrld/icecast.audio
 #EXTINF:-1,Exclusively Justin Bieber
@@ -1774,7 +1806,7 @@ https://nl4.mystreaming.net/er/keithurban/icecast.audio
 #EXTINF:-1,Exclusively Keith Urban
 https://streaming.exclusive.radio/er/keithurban/icecast.audio
 #EXTINF:-1,Exclusively Kelly Clarkson
-http://streaming.exclusive.radio/er/kellyclarkson/icecast.audio
+https://streaming.exclusive.radio/er/kellyclarkson/icecast.audio
 #EXTINF:-1,Exclusively Kendrick Lamar – Dubai – AE
 https://streaming.exclusive.radio/er/kendricklamar/icecast.audio
 #EXTINF:-1,Exclusively Kenny Chesney
@@ -1787,7 +1819,7 @@ https://streaming.exclusive.radio/er/kennyg/icecast.audio
 https://streaming.exclusive.radio/er/kennyrogers/icecast.audio
 #EXTINF:-1,Exclusively Kenny Rogers – HITS
 https://streaming.exclusive.radio/er/kennyrogershits/icecast.audio
-#EXTINF:-1,Exclusively Kings Of Leon – Dubai – AE
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/47378134.jpg",Exclusively Kings Of Leon
 https://streaming.exclusive.radio/er/kingsofleon/icecast.audio
 #EXTINF:-1,Exclusively KISS – Dubai – AE
 https://streaming.exclusive.radio/er/kiss/icecast.audio
@@ -1807,8 +1839,10 @@ https://streaming.exclusive.radio/er/ladygaga/icecast.audio
 https://streaming.exclusive.radio/er/ladygagahits/icecast.audio
 #EXTINF:-1,Exclusively Lady Gaga Hits
 https://2.mystreaming.net/er-app/ladygagahits/icecast.audio
-#EXTINF:-1,Exclusively Lana Del Rey
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/115270565.jpg",Exclusively Lana Del Rey
 https://streaming.exclusive.radio/er/lanadelrey/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/47103017.jpg",Exclusively LANY
+https://nl4.mystreaming.net/er/lanadelrey/icecast.audio
 #EXTINF:-1,Exclusively Led Zeppelin
 https://streaming.exclusive.radio/er-app/ledzeppelin/icecast.audio
 #EXTINF:-1,Exclusively Led Zeppelin - Only Hits
@@ -1885,7 +1919,7 @@ https://streaming.exclusive.radio/er/maroon5/icecast.audio
 https://streaming.exclusive.radio/er/marvingaye/icecast.audio
 #EXTINF:-1,Exclusively Mary J. Blige
 https://streaming.exclusive.radio/er/maryjblige/icecast.audio
-#EXTINF:-1,Exclusively Matt Monro
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/91611223.jpg",Exclusively Matt Monro
 https://streaming.exclusive.radio/er/mattmonro/icecast.audio
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/IR3QZ0.png",Exclusively Matt Monro
 https://streaming.exclusive.radio/er/mattmonro/icecast.audio?token=afc41ab97eb16befc577343281a4cae2%2Ff53dc957
@@ -1893,11 +1927,11 @@ https://streaming.exclusive.radio/er/mattmonro/icecast.audio?token=afc41ab97eb16
 https://streaming.exclusive.radio/er/meatloaf/icecast.audio
 #EXTINF:-1,Exclusively Meghan Trainor
 https://streaming.exclusive.radio/er/meghantrainor/icecast.audio
-#EXTINF:-1,Exclusively Merle Haggard – Dubai – AE
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/59470558.jpg",Exclusively Merle Haggard
 https://streaming.exclusive.radio/er/merlehaggard/icecast.audio
 #EXTINF:-1,Exclusively Metallica
 https://streaming.exclusive.radio/er/metallica/icecast.audio
-#EXTINF:-1,Exclusively Michael Bolton
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/40947407.jpg",Exclusively Michael Bolton
 https://streaming.exclusive.radio/er/michaelbolton/icecast.audio
 #EXTINF:-1,Exclusively Michael Buble
 https://streaming.exclusive.radio/er/michaelbuble/icecast.audio
@@ -1927,7 +1961,7 @@ https://streaming.exclusive.radio/er/milesdavis/icecast.audio
 https://streaming.exclusive.radio/er/mileycyrus/icecast.audio
 #EXTINF:-1,Exclusively Mobi
 https://streaming.exclusive.radio/er/moby/icecast.audio?n=08f6a91f747843656136
-#EXTINF:-1,Exclusively Moby
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/111873930.jpg",Exclusively Moby
 https://streaming.exclusive.radio/er/moby/icecast.audio
 #EXTINF:-1,Exclusively Moody Blues
 https://nl4.mystreaming.net/er/moodyblues/icecast.audio
@@ -1945,8 +1979,6 @@ https://streaming.exclusive.radio/er/muddywaters/icecast.audio
 https://streaming.exclusive.radio/er/muse/icecast.audio
 #EXTINF:-1,Exclusively Mأ¶tley Crأ¼e
 https://streaming.exclusive.radio/er/motleycrue/icecast.audio
-#EXTINF:-1,Exclusively Nat King Cole
-https://streaming.exclusive.radio/er/natkingcole/icecast.audio
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/F8CFB5.png",Exclusively Nat King Cole
 https://streaming.exclusive.radio/er/natkingcole/icecast.audio?_=1407335635
 #EXTINF:-1,Exclusively Nat King Cole – HITS
@@ -1959,12 +1991,12 @@ https://streaming.exclusive.radio/er/neildiamondhits/icecast.audio
 https://nl4.mystreaming.net/er/neilyoung/icecast.audio
 #EXTINF:-1,Exclusively Neil Young
 https://streaming.exclusive.radio/er/neilyoung/icecast.audio
-#EXTINF:-1,Exclusively New Order Listen live
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/73029269.jpg",Exclusively New Order
 https://streaming.exclusive.radio/er/neworder/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/95775800.jpg",Exclusively Niall Horan
+https://streaming.exclusive.radio/er/niallhoran/icecast.audio
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/9K8NWC.png",Exclusively Niall Horan
 https://streaming.exclusive.radio/er/niallhoran/icecast.audio?r=428589
-#EXTINF:-1,Exclusively Niall Horan – Dubai – AE
-https://streaming.exclusive.radio/er/niallhoran/icecast.audio
 #EXTINF:-1,Exclusively Nickelback Listen live
 https://streaming.exclusive.radio/er/nickelback/icecast.audio
 #EXTINF:-1,Exclusively Nicki Minaj – Dubai – AE
@@ -1984,7 +2016,7 @@ https://streaming.exclusive.radio/er/norahjones/icecast.audio
 #EXTINF:-1,Exclusively Oasis
 https://streaming.exclusive.radio/er/oasis/icecast.audio
 #EXTINF:-1,Exclusively Olivia Newton John
-http://streaming.exclusive.radio/er/onj/icecast.audio
+https://streaming.exclusive.radio/er/onj/icecast.audio
 #EXTINF:-1,Exclusively Olivia Newton-John
 https://2.mystreaming.net/er/onj/icecast.audio
 #EXTINF:-1,Exclusively Olivia Rodrigo
@@ -2024,10 +2056,10 @@ https://streaming.exclusive.radio/er/petshopboys/icecast.audio
 #EXTINF:-1,Exclusively Pete Seeger
 http://2.mystreaming.net/er/peteseeger/icecast.audio
 #EXTINF:-1,Exclusively Pete Seeger
-http://streaming.exclusive.radio/er/peteseeger/icecast.audio
-#EXTINF:-1,Exclusively Pete Seeger
 https://nl4.mystreaming.net/er/peteseeger/icecast.audio
-#EXTINF:-1,Exclusively Peter Frampton
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/38627878.jpg",Exclusively Pete Seeger
+https://streaming.exclusive.radio/er/peteseeger/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/13267647.jpg",Exclusively Peter Frampton
 https://streaming.exclusive.radio/er/peterframpton/icecast.audio
 #EXTINF:-1,Exclusively Peter Gabriel
 https://nl4.mystreaming.net/er/petergabriel/icecast.audio
@@ -2111,7 +2143,7 @@ https://streaming.exclusive.radio/er/raycharleshits/icecast.audio
 https://streaming.exclusive.radio/er/raycharles/icecast.audio
 #EXTINF:-1,Exclusively Reba Mcentire
 https://streaming.exclusive.radio/er/rebamcentire/icecast.audio?n=53228c0e71e9a97451a5
-#EXTINF:-1,Exclusively Reba McEntire
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/113809217.jpg",Exclusively Reba McEntire
 https://streaming.exclusive.radio/er/rebamcentire/icecast.audio
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/OE2XO6.png",Exclusively Red Hot Chili Peppers
 https://streaming.exclusive.radio/er/chilipeppers/icecast.audio?s=1418026654
@@ -2122,7 +2154,7 @@ https://drive.uber.radio/uber-app/starboxreggae/icecast.audio
 #EXTINF:-1,Exclusively REM
 https://streaming.exclusive.radio/er/rem/icecast.audio?n=dcac1658b323d2491acc
 #EXTINF:-1,Exclusively Rihanna
-http://streaming.exclusive.radio/er/rihanna/icecast.audio
+https://streaming.exclusive.radio/er/rihanna/icecast.audio
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/82160/logo_bBwy1QFDjR.png",Exclusively Rihanna - HITS Radio
 https://streaming.exclusive.radio/er/rihannahits/icecast.audio
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/J1QGPW.png",Exclusively Rita Ora
@@ -2138,7 +2170,7 @@ https://streaming.exclusive.radio/er/robertcray/icecast.audio
 #EXTINF:-1,Exclusively Robert Palmer – Dubai – AE
 https://streaming.exclusive.radio/er/robertpalmer/icecast.audio
 #EXTINF:-1,Exclusively Rock N Roll Party
-http://streaming.exclusive.radio/er/rocknrollparty/icecast.audio
+https://streaming.exclusive.radio/er/rocknrollparty/icecast.audio
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/E7PVVK.png",Exclusively Rock N Roll Party
 https://streaming.exclusive.radio/er/rocknrollparty/icecast.audio?_=1446416881
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/81336/logo_fcpAzoyGyr.png",Exclusively Rock Radio
@@ -2174,8 +2206,8 @@ https://streaming.exclusive.radio/er/rush/icecast.audio
 #EXTINF:-1,Exclusively Sabrina Carpenter
 https://streaming.exclusive.radio/er/sabrinacarperpenter/icecast.audio
 #EXTINF:-1,Exclusively Sade
-http://streaming.exclusive.radio/er/sade/icecast.audio
-#EXTINF:-1,Exclusively Sam Cooke
+https://streaming.exclusive.radio/er/sade/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/110746435.jpg",Exclusively Sam Cooke
 https://streaming.exclusive.radio/er/samcooke/icecast.audio
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/0Z4DIN.png",Exclusively Sam Cooke
 https://streaming.exclusive.radio/er/samcooke/icecast.audio?_=1439019821
@@ -2197,7 +2229,7 @@ https://streaming.exclusive.radio/er/shaggy/icecast.audio
 https://streaming.exclusive.radio/er/shakirahits/icecast.audio
 #EXTINF:-1,Exclusively Shakira – Dubai – AE
 https://streaming.exclusive.radio/er/shakira/icecast.audio
-#EXTINF:-1,Exclusively Shania Twain
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/13821643.jpg",Exclusively Shania Twain
 https://streaming.exclusive.radio/er/shaniatwain/icecast.audio
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/82179/logo_brRNUHkxNH.png",Exclusively Shania Twain - HITS Radio
 https://streaming.exclusive.radio/er/shaniatwainhits/icecast.audio
@@ -2297,7 +2329,7 @@ https://streaming.exclusive.radio/er/taylorswift/icecast.audio
 https://streaming.exclusive.radio/er/taylorswifthits/icecast.audio
 #EXTINF:-1,Exclusively Tears for Fears
 https://nl4.mystreaming.net/er/tearsforfears/icecast.audio
-#EXTINF:-1,Exclusively Tears For Fears
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/106766817.jpg",Exclusively Tears For Fears
 https://streaming.exclusive.radio/er/tearsforfears/icecast.audio
 #EXTINF:-1,Exclusively Texas
 https://nl4.mystreaming.net/er/texas/icecast.audio
@@ -2325,8 +2357,8 @@ https://streaming.exclusive.radio/er/beegees/icecast.audio
 https://streaming.exclusive.radio/er/thebyrds/icecast.audio
 #EXTINF:-1,Exclusively The Cars
 https://streaming.exclusive.radio/er/thecars/icecast.audio
-#EXTINF:-1,Exclusively The Clash
-http://streaming.exclusive.radio/er/theclash/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/88996509.jpg",Exclusively The Clash
+https://streaming.exclusive.radio/er/theclash/icecast.audio
 #EXTINF:-1,Exclusively The Cure
 https://streaming.exclusive.radio/er/thecure/icecast.audio
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/4QVBID.png",Exclusively The Cure
@@ -2353,10 +2385,12 @@ https://streaming.exclusive.radio/er/thehollies/icecast.audio
 https://streaming.exclusive.radio/er/humanleague/icecast.audio
 #EXTINF:-1,Exclusively The Killers – Dubai – AE
 https://streaming.exclusive.radio/er/thekillers/icecast.audio
-#EXTINF:-1,Exclusively The Kinks
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/77569510.jpg",Exclusively The Kinks
 https://streaming.exclusive.radio/er/thekinks/icecast.audio
 #EXTINF:-1,Exclusively The Mavericks
 https://streaming.exclusive.radio/er/themavericks/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/99448277.jpg",Exclusively The Monkees
+https://2.mystreaming.net/er/themonkees/icecast.audio
 #EXTINF:-1,Exclusively The Monkees
 https://streaming.exclusive.radio/er/themonkees/icecast.audio
 #EXTINF:-1,Exclusively The Moody Blues
@@ -2374,9 +2408,9 @@ https://2.mystreaming.net/er/thestranglers/icecast.audio
 #EXTINF:-1,Exclusively The Stranglers
 https://streaming.exclusive.radio/er/thestranglers/icecast.audio
 #EXTINF:-1,Exclusively The Temptations
-http://streaming.exclusive.radio/er/thetemptations/icecast.audio
-#EXTINF:-1,Exclusively The Temptations
 https://nl4.mystreaming.net/er/thetemptations/icecast.audio
+#EXTINF:-1,Exclusively The Temptations
+https://streaming.exclusive.radio/er/thetemptations/icecast.audio
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/2SXYR.png",Exclusively The Velvet Underground
 https://streaming.exclusive.radio/er/velvetunderground/icecast.audio?_=1448077553
 #EXTINF:-1,Exclusively The Velvet Underground – Dubai – AE
@@ -2391,8 +2425,6 @@ https://streaming.exclusive.radio/er-app/whohits/icecast.audio
 https://streaming.exclusive.radio/er-app/whohits/icecast.audio?n=3713f2b489896ef31d7a
 #EXTINF:-1,Exclusively The Who – Dubai – AE
 https://streaming.exclusive.radio/er/thewho/icecast.audio
-#EXTINF:-1,Exclusively The Yardbirds
-https://streaming.exclusive.radio/er/theyardbirds/icecast.audio
 #EXTINF:-1,Exclusively Tim McGraw – Dubai – AE
 https://streaming.exclusive.radio/er/timmcgraw/icecast.audio
 #EXTINF:-1,Exclusively Tina Turner
@@ -2403,7 +2435,7 @@ https://streaming.exclusive.radio/er/tinaturnerhits/icecast.audio
 https://streaming.exclusive.radio/er/tinaturner/icecast.audio
 #EXTINF:-1,Exclusively Toby Keith
 https://nl4.mystreaming.net/er/tobykeith/icecast.audio
-#EXTINF:-1,Exclusively Toby Keith
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/23876602.jpg",Exclusively Toby Keith
 https://streaming.exclusive.radio/er/tobykeith/icecast.audio
 #EXTINF:-1,Exclusively Tom Jones
 https://streaming.exclusive.radio/er/tomjones/icecast.audio
@@ -2419,9 +2451,9 @@ https://streaming.exclusive.radio/er/tompetty/icecast.audio
 https://nl4.mystreaming.net/er/tomwaits/icecast.audio
 #EXTINF:-1,Exclusively Tom Waits
 https://streaming.exclusive.radio/er/tomwaits/icecast.audio
-#EXTINF:-1,Exclusively Tony Bennett
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/120807564.jpg",Exclusively Tony Bennett
 https://streaming.exclusive.radio/er/tonybennett/icecast.audio
-#EXTINF:-1,Exclusively Toots & The Maytals
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/97861645.jpg",Exclusively Toots & The Maytals
 https://streaming.exclusive.radio/er/tootsandthemaytals/icecast.audio
 #EXTINF:-1,Exclusively Toto
 https://streaming.exclusive.radio/er/toto/icecast.audio
@@ -2450,6 +2482,8 @@ https://streaming.exclusive.radio/er/wham/icecast.audio
 #EXTINF:-1,Exclusively Whitesnake Listen live
 https://streaming.exclusive.radio/er/whitesnake/icecast.audio
 #EXTINF:-1,Exclusively Whitney Houston
+https://streaming.exclusive.radio/er/natkingcole/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/84890676.jpg",Exclusively Whitney Houston
 https://streaming.exclusive.radio/er/whitneyhouston/icecast.audio
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/88MQ9A.png",Exclusively Whitney Houston
 https://streaming.exclusive.radio/er/whitneyhouston/icecast.audio?token=05b49cda868d0d313e04a14e8797c101%2F46063de9
@@ -2574,8 +2608,6 @@ https://drive.uber.radio/uber/ghr/icecast.audio
 #EXTINF:-1,Hardstyle And Hardcore Listen live
 https://hardstyle-and-hardcore.stream.laut.fm/hardstyle-and-hardcore?t302=2026-10-27_01-07-21&ref=radiode&uuid=6aa4875d-4ae7-4f19-4871-fedd88eb2850
 #EXTINF:-1,Herbert Von Karajan - Classical Radio
-https://drive.uber.radio/uber/crherbertvonkarajan/icecast.audio
-#EXTINF:-1,Herbert Von Karajan - Classical Radio
 https://drive.uber.radio/uber/crherbertvonkarajan/icecast.audio?n=fe50e52ad280ed4c794d
 #EXTINF:-1,Herbert Von Karajan - Classical Radio
 https://nl4.mystreaming.net/uber/crherbertvonkarajan/icecast.audio
@@ -2597,6 +2629,8 @@ http://drive.uber.radio/uber/crjsbach/icecast.audio
 https://drive.uber.radio/uber/crjacquelinedurpre/icecast.audio?n=48d4c25578d3605ef686
 #EXTINF:-1,Jacqueline Du Pre' - Classical Radio
 https://nl4.mystreaming.net/uber/crjacquelinedurpre/icecast.audio
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/2591225.jpg",JAM Central
+https://ice42.securenetsystems.net/KZJM?playSessionID=70AEB521-DAC2-6D43-F362A47CF67B04EE
 #EXTINF:-1,jazzloft Listen live
 https://jazzloft.stream.laut.fm/jazzloft?t302=2026-10-27_01-06-50&ref=radiode&uuid=6305c0a6-e99e-5d5c-a170-1f9f291d50e3
 #EXTINF:-1,Jimi Hendrix
@@ -2605,8 +2639,6 @@ https://streaming.exclusive.radio/er/hendrix/icecast.audio?n=f1a8b9c494f04431063
 https://drive.uber.radio/uber/crjoansutherland/icecast.audio?n=4479187433e89bc04cc7
 #EXTINF:-1,Joni Mitchell 2
 https://nl4.mystreaming.net/er/jonimitchellhits/icecast.audio
-#EXTINF:-1,José Carreras - Classical Radio
-https://drive.uber.radio/uber/crjosevarreras/icecast.audio
 #EXTINF:-1,José Carreras - Classical Radio
 https://drive.uber.radio/uber/crjosevarreras/icecast.audio?n=da6daef85b8d2d742cbb
 #EXTINF:-1,José Carreras - Classical Radio
@@ -2776,8 +2808,6 @@ https://latina.streeemer.com/listen/latina/radio.aac
 #EXTINF:-1,LCR - Linedance & Country Radio Listen live
 https://streaming.radio.co/sba5c95896/listen
 #EXTINF:-1,Lorin Maazel - Classical Radio
-https://drive.uber.radio/uber/crlorinmaazel/icecast.audio
-#EXTINF:-1,Lorin Maazel - Classical Radio
 https://drive.uber.radio/uber/crlorinmaazel/icecast.audio?n=3e5a0bd6e3f6f6f56a97
 #EXTINF:-1,Love Radio - 1950's
 https://drive.uber.radio/uber/lr1950s/icecast.audio
@@ -2896,13 +2926,9 @@ https://drive.uber.radio/uber/lrcantopop/icecast.audio
 #EXTINF:-1,Love Radio -Cantopop Love
 https://drive.uber.radio/uber/lrcantopop/icecast.audio?n=d955b8957f8682714c98
 #EXTINF:-1,Maria Callas - Classical Radio
-https://drive.uber.radio/uber/crmariacallas/icecast.audio
-#EXTINF:-1,Maria Callas - Classical Radio
 https://drive.uber.radio/uber/crmariacallas/icecast.audio?n=a21385ceb6f083bc613c
 #EXTINF:-1,Maria Callas - Classical Radio
 https://nl4.mystreaming.net/uber/crmariacallas/icecast.audio
-#EXTINF:-1,Marin Alsop - Classical Radio
-https://drive.uber.radio/uber/crmarinalsop/icecast.audio
 #EXTINF:-1,Marin Alsop - Classical Radio
 https://drive.uber.radio/uber/crmarinalsop/icecast.audio?n=dad5a02a6d084fd3f361
 #EXTINF:-1,MBC Loud 105.5 FM
@@ -2919,12 +2945,8 @@ http://29093.live.streamtheworld.com/DUB_HIN_GSTAAC.aac
 http://51.255.235.165:5476/;
 #EXTINF:-1,Montserrat Caballe - Classical Radio
 https://drive.uber.radio/uber/crmonserratcaballe/icecast.audio?n=703200dd2a46fa8bc60b
-#EXTINF:-1,Montserrat Caballe' - Classical Radio
-https://drive.uber.radio/uber/crmonserratcaballe/icecast.audio
 #EXTINF:-1,Mozart - Classical Radio
 https://nl4.mystreaming.net/uber/crmozart/icecast.audio
-#EXTINF:-1,Nadia Boulanger - Classical Radio
-https://drive.uber.radio/uber/crnadiaboulanger/icecast.audio
 #EXTINF:-1,Nadia Boulanger - Classical Radio
 https://drive.uber.radio/uber/crnadiaboulanger/icecast.audio?n=fd6390def244c5a45a91
 #EXTINF:-1,nodj Radio
@@ -2975,8 +2997,6 @@ https://nl4.mystreaming.net/pr/posi80s/icecast.audio
 https://streaming.positivity.radio/pr/posi80s/icecast.audio
 #EXTINF:-1,Positively 1980s
 https://streaming.positivity.radio/pr/posi80s/icecast.audio?n=0fdb6308483a6ef63c3c
-#EXTINF:-1,Positively 1990's
-https://streaming.positivity.radio/pr/posi90s/icecast.audio
 #EXTINF:-1,Positively 1990s
 https://streaming.positivity.radio/pr/posi90s/icecast.audio?n=d64d5fcc8189390c08be
 #EXTINF:-1,Positively 2000s
@@ -2993,6 +3013,8 @@ https://streaming.positivity.radio/pr/1930/icecast.audio?r=328456
 https://streaming.positivity.radio/pr/1940/icecast.audio
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/64NYBV.png",Positively 50s
 https://streaming.positivity.radio/pr/1950/icecast.audio?r=184704
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/70408122.jpg",Positively 90's
+https://streaming.positivity.radio/pr/posi90s/icecast.audio
 #EXTINF:-1,Positively Birdsong
 https://streaming.positivity.radio/pr/posibirdsong/icecast.audio
 #EXTINF:-1,Positively Bowls
@@ -3006,7 +3028,7 @@ https://streaming.positivity.radio/pr/calming/icecast.audio?h=dde555b575206a81a9
 #EXTINF:-1,Positively Calming 396Hz -om
 https://streaming.positivity.radio/pr/calming/icecast.audio
 #EXTINF:-1,Positively Cascade
-http://streaming.positivity.radio/pr/posicascade/icecast.audio
+https://streaming.positivity.radio/pr/posicascade/icecast.audio
 #EXTINF:-1,Positively Christmas Carols -om
 https://2.mystreaming.net/er/christmascarols/icecast.audio
 #EXTINF:-1,Positively Classical -om
@@ -3016,7 +3038,7 @@ https://streaming.positivity.radio/pr/compassion/icecast.audio
 #EXTINF:-1,Positively Compassion 639Hz -om
 https://nl4.mystreaming.net/pr/compassion/icecast.audio
 #EXTINF:-1,Positively Country
-http://streaming.positivity.radio/pr/country/icecast.audio
+https://streaming.positivity.radio/pr/country/icecast.audio
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/N7MB74.png",Positively Detox 741 Hz
 https://streaming.positivity.radio/pr/detox/icecast.audio?_=1464638243
 #EXTINF:-1,Positively Detox 741Hz -om
@@ -3031,6 +3053,8 @@ https://nl4.mystreaming.net/pr/energy/icecast.audio
 https://streaming.positivity.radio/pr/energy/icecast.audio
 #EXTINF:-1,Positively Enlightening 936 Hz
 https://streaming.positivity.radio/pr/enlightening/icecast.audio
+#EXTINF:-1,Positively Enlightening 936 Hz
+https://streaming.positivity.radio/pr/rejuvenate/icecast.audio
 #EXTINF:-1,Positively Enlightening 936Hz -om
 https://nl4.mystreaming.net/pr/enlightening/icecast.audio
 #EXTINF:-1,Positively Gold -om
@@ -3067,7 +3091,7 @@ https://streaming.positivity.radio/pr/intuition/icecast.audio?_=1439727274
 https://nl4.mystreaming.net/pr/intuition/icecast.audio
 #EXTINF:-1,Positively Intuition 852Hz -om
 https://streaming.positivity.radio/pr/intuition/icecast.audio
-#EXTINF:-1,Positively Jazz – Dubai – AE
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/68087780.jpg",Positively Jazz
 https://streaming.positivity.radio/pr/jazz/icecast.audio
 #EXTINF:-1,Positively Love -om
 https://nl4.mystreaming.net/pr/posilove/icecast.audio
@@ -3084,9 +3108,9 @@ https://streaming.positivity.radio/pr/posimeditation/icecast.audio
 #EXTINF:-1,Positively Motivation -om
 https://nl4.mystreaming.net/pr/motivation/icecast.audio
 #EXTINF:-1,Positively Noughties
-http://streaming.positivity.radio/pr/posi00s/icecast.audio
-#EXTINF:-1,Positively Noughties
 https://ep128.hostingradio.ru:8030/ep128
+#EXTINF:-1,Positively Noughties
+https://streaming.positivity.radio/pr/posi00s/icecast.audio
 #EXTINF:-1,Positively Ocean
 https://streaming.positivity.radio/pr/posiocean/icecast.audio
 #EXTINF:-1,Positively Pain Relief 174Hz -om
@@ -3109,8 +3133,6 @@ https://streaming.positivity.radio/pr/posiplants/icecast.audio
 https://streaming.positivity.radio/pr/reiki/icecast.audio
 #EXTINF:-1,Positively Rejuvenate 528 Hz -om
 https://nl4.mystreaming.net/pr/rejuvenate/icecast.audio
-#EXTINF:-1,Positively Rejuvinate 528 Hz
-https://streaming.positivity.radio/pr/rejuvenate/icecast.audio
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/N74ADG.png",Positively Rejuvinate 528 Hz
 https://streaming.positivity.radio/pr/rejuvenate/icecast.audio?s=1458795334
 #EXTINF:-1,Positively Relaxation -om
@@ -3135,9 +3157,9 @@ https://streaming.positivity.radio/pr/sleepclassical/icecast.audio?_=1449228911
 https://nl4.mystreaming.net/pr/sleepclassical/icecast.audio
 #EXTINF:-1,Positively Sleep Classical – Dubai – AE
 https://streaming.positivity.radio/pr/sleepclassical/icecast.audio
-#EXTINF:-1,Positively Sleep Kids – Dubai – AE
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/57941549.jpg",Positively Sleep Kids
 https://streaming.positivity.radio/pr/sleepkids/icecast.audio
-#EXTINF:-1,Positively Sleep Max Richter -om
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/117547101.jpg",Positively Sleep Max Richter
 https://streaming.positivity.radio/pr/maxrichter/icecast.audio
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/UF94PP.png",Positively Sleep Relax
 https://streaming.positivity.radio/pr/sleeprelax/icecast.audio?_=1402219341
@@ -3162,7 +3184,7 @@ https://streaming.positivity.radio/pr/spa/icecast.audio
 #EXTINF:-1,Positively Stress Relief -om
 https://nl4.mystreaming.net/pr/stressrelief/icecast.audio
 #EXTINF:-1,Positively Successful
-http://streaming.positivity.radio/pr/posisuccessful/icecast.audio
+https://streaming.positivity.radio/pr/posisuccessful/icecast.audio
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/CVCYZV.png",Positively Tai Chi
 https://streaming.positivity.radio/pr/taichi/icecast.audio?_=1457603106
 #EXTINF:-1,Positively Tai Chi – AE
@@ -3219,7 +3241,7 @@ https://ice31.securenetsystems.net/RADIOKERAL
 https://us-b4-p-e-ml19-audio.cdn.mdstrm.com/live-audio-aw/5fab0687bcd6c2389ee9480c?aid=5faaeb72f92d7b07dfe10181&pid=fRbFOd24Sn1Ox6DljuyeeC3LAT9xy4tt&sid=EVVQVMV0VtqN14hdNID3XnWGF9uygzI3&uid=nOfVymxDBGCZ1lzWXsiaT7U5P85PWaw0&es=us-b4-p-e-ml19-audio.cdn.mdstrm.com&ote=1793145983645&ot=r_EK5MjaVtgsjWEYmMj8Bw&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&liveId=5fab0687bcd6c2389ee9480c&listenerId=nOfVymxDBGCZ1lzWXsiaT7U5P85PWaw0
 #EXTINF:-1 tv-logo="",Radio Quran AD
 https://starzplay.com/ar/live?category=radio&utm_source=adtv_admn&utm_medium=redirect&utm_campaign=adtv_admn_migration_2025
-#EXTINF:-1,Radio Russian Emirates Listen live
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/82298352.jpg",Radio Russian Emirates
 https://a4.radioheart.ru:9041/RH32763
 #EXTINF:-1,Radio Sama
 https://radio.radiosama.org/sama_128
@@ -3269,7 +3291,7 @@ https://drive.uber.radio/uber/rtwclassics/icecast.audio
 https://streaming.exclusive.radio/er/rollingstones/icecast.audio?n=0f28661b56213848d911
 #EXTINF:-1,RWSfm 103.3 Listen live
 https://s3.radio.co/s15a98efff/listen
-#EXTINF:-1,Sharjah Radio
+#EXTINF:-1,Sharjah FM 94.4
 https://l3.itworkscdn.net/smcradiolive/smcradiolive/icecast.audio
 #EXTINF:-1,Sky Arabia News TV
 https://stream.skynewsarabia.com/hls/sna_720.m3u8
@@ -3283,39 +3305,39 @@ https://stream.skynewsarabia.com/hls/sna.m3u8
 https://stream.skynewsarabia.com/hls/sna.m3u8?n=fc2a116bdb5b38f807ca
 #EXTINF:-1,spinnin-charts Listen live
 https://spinnin-charts.stream.laut.fm/spinnin-charts?t302=2026-10-27_01-07-11&ref=radiode&uuid=cdcc6748-b541-c2de-14fb-9bc3f96ea04d
-#EXTINF:-1,Sportify - 00's Throwbacks
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/119646028.jpg",Sportify - 00's Throwbacks
 https://drive.uber.radio/uber/sportifythrowbacks00s/icecast.audio
-#EXTINF:-1,Sportify - 80's Throwbacks
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/111142791.jpg",Sportify - 80's Throwbacks
 https://drive.uber.radio/uber/sportifythrowbacks80s/icecast.audio
-#EXTINF:-1,Sportify - 90's Throwbacks
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/110059019.jpg",Sportify - 90's Throwbacks
 https://drive.uber.radio/uber/sportifythrowbacks90s/icecast.audio
-#EXTINF:-1,Sportify - Aerobics Workout
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/90788037.jpg",Sportify - Aerobics Workout
 https://drive.uber.radio/uber/sportifyaerobics/icecast.audio
-#EXTINF:-1,Sportify - Afrobeats Workout
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/57514542.jpg",Sportify - Afrobeats Workout
 https://drive.uber.radio/uber/sportifyafrobeats/icecast.audio
-#EXTINF:-1,Sportify - Alternative Workout
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/84217996.jpg",Sportify - Alternative Workout
 https://drive.uber.radio/uber/sportifyalternative/icecast.audio
-#EXTINF:-1,Sportify - Bollywood Workout
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/74243676.jpg",Sportify - Bollywood Workout
 https://drive.uber.radio/uber/sportifybollywood/icecast.audio
 #EXTINF:-1,Sportify - Dance Workout
 https://drive.uber.radio/uber/sportifydance/icecast.audio
-#EXTINF:-1,Sportify - Gym Weight Training 115 BPM
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/73964228.jpg",Sportify - Gym Weight Training 115 BPM
 https://drive.uber.radio/uber/sportifybpm115/icecast.audio
-#EXTINF:-1,Sportify - Hard Rock Workout
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/40443630.jpg",Sportify - Hard Rock Workout
 https://drive.uber.radio/uber/sportifyhardrock/icecast.audio
-#EXTINF:-1,Sportify - Hip Hop Workout
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/22348481.jpg",Sportify - Hip Hop Workout
 https://drive.uber.radio/uber/sportifyhiphop/icecast.audio
 #EXTINF:-1,Sportify - K-Pop Workout
 https://drive.uber.radio/uber/sportifykpop/icecast.audio
-#EXTINF:-1,Sportify - Latin Urban Workout
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/50833175.jpg",Sportify - Latin Urban Workout
 https://drive.uber.radio/uber/sportifylatinurban/icecast.audio
-#EXTINF:-1,Sportify - Pop Workout
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/113629891.jpg",Sportify - Pop Workout
 https://drive.uber.radio/uber/sportifypop/icecast.audio
-#EXTINF:-1,Sportify - R&B Workout
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/85285200.jpg",Sportify - R&B Workout
 https://drive.uber.radio/uber/sportifyrandb/icecast.audio
 #EXTINF:-1,Sportify - Rock Workout
 https://drive.uber.radio/uber/sportifyrock/icecast.audio
-#EXTINF:-1,Sportify - Running Workout 160 BPM
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/20470922.jpg",Sportify - Running Workout 160 BPM
 https://drive.uber.radio/uber/sportifybpm160/icecast.audio
 #EXTINF:-1,Sportify - Throwbacks
 https://drive.uber.radio/uber/sportifythrowbacks/icecast.audio
@@ -3515,6 +3537,8 @@ https://listen7.myradio24.com/kinozaltv
 https://a4.radioheart.ru:8041/RH32763
 #EXTINF:-1,Русское Радио - Высоцкий Listen live
 https://rr-vysockij.hostingradio.ru/vysockij96.aacp?0.9385482692548683
+#EXTINF:-1,إذاعة القران الكريم من الشارقة بث مباشر
+https://svs.itworkscdn.net/smcquranlive/quranradiolive/playlist.m3u8
 #EXTINF:-1,دبي اف ام
 https://fm.alarabiya.net/fm/myStream/master.m3u8
 #EXTINF:-1,วิทยุเสียงอิสลาม FM 104.25 MHz Listen live
