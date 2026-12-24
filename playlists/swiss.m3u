@@ -131,16 +131,18 @@ http://livestreaming-node-1.srg-ssr.ch/srgssr/srf3/aac/96
 https://strm112.1.fm/80s_90s_mobile_mp3
 #EXTINF:-1,1.FM - All Euro 80s Radio
 http://strm112.1.fm/80s_90s_mobile_mp3?n=6b5a02c8f62d0846ae1e
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/88573217.jpg",1.FM - All Time & Urban Gospel
+https://strmreg.1.fm/gospel_mobile_mp3
 #EXTINF:-1,1.FM - All Time & Urban Gospel
 https://strmreg.1.fm/spanishparty_mobile_mp3
 #EXTINF:-1,1.FM - All Times & Urban Gospel Radio
 http://strm112.1.fm/gospel_mobile_mp3?n=af45aa1e37190139112c
 #EXTINF:-1,1.FM - All Times && Urban Gospel Radio
 http://strm112.1.fm/gospel_mobile_mp3
-#EXTINF:-1,1.FM - ALTERNATIVE ROCK X HITS
-https://strmreg.1.fm/x_mobile_mp3
 #EXTINF:-1,1.FM - Alternative Rock X Hits - Rock Vibes from Sweden
 https://strm112.1.fm/x_mobile_mp3?stream
+#EXTINF:-1,1.FM - Alternative Rock X Hits live
+https://strmreg.1.fm/x_mobile_mp3
 #EXTINF:-1,1.FM - Alternative Rock X Hits Radio
 http://strm112.1.fm/x_mobile_mp3
 #EXTINF:-1,1.FM - Alternative Rock X Hits Radio
@@ -165,6 +167,8 @@ https://strm112.1.fm/onelive_mobile_aac
 http://strm112.1.fm/onelive_mobile_mp3
 #EXTINF:-1,1.FM - Americas Best Ballads Radio
 http://strm112.1.fm/onelive_mobile_mp3?n=7164028e9fc62ae7c8e0
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/83435072.jpg",1.FM - Amsterdam Trance
+https://strmreg.1.fm/atr_mobile_mp3
 #EXTINF:-1,1.FM - Amsterdam Trance - Dance Beats from Switzerland
 https://strm112.1.fm/atr_mobile_mp3?stream
 #EXTINF:-1,1.FM - Amsterdam Trance Radio
@@ -278,9 +282,9 @@ https://strm112.1.fm/costadelmarchillout_mobile_mp3?stream
 #EXTINF:-1,1.FM - Country One
 https://strm112.1.fm/country_mobile_aac
 #EXTINF:-1,1.FM - Country One Radio
-http://strm112.1.fm/country_mobile_mp3
-#EXTINF:-1,1.FM - Country One Radio
 http://strm112.1.fm/country_mobile_mp3?n=ac4c4a5e37ef36992cc1
+#EXTINF:-1,1.FM - Country One Radio
+https://strm112.1.fm/country_mobile_mp3
 #EXTINF:-1,1.FM - Country Range - Folk Tunes from Switzerland
 https://strm112.1.fm/country_mobile_mp3?stream
 #EXTINF:-1,1.FM - Dance One - Dance Beats from Switzerland
@@ -413,6 +417,8 @@ https://strm112.1.fm/mpb_mobile_mp3
 https://strm112.1.fm/mpb_mobile_mp3?stream
 #EXTINF:-1,1.FM - MPB Hits Radio
 http://strm112.1.fm/mpb_mobile_mp3?n=4aef99557d706f1491d9
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/94685131.jpg",1.FM - Otto's Baroque Music
+https://strmreg.1.fm/baroque_mobile_mp3
 #EXTINF:-1,1.FM - Otto's Baroque Music Radio
 http://strm112.1.fm/baroque_mobile_mp3
 #EXTINF:-1,1.FM - Otto's Baroque Music Radio
@@ -555,8 +561,6 @@ https://strmreg.1.fm/oldschool_mobile_mp3
 https://strmreg.1.fm/electronica_mobile_mp3
 #EXTINF:-1,1.FM – All Euro 80’s Radio
 https://strmreg.1.fm/80s_90s_mobile_mp3
-#EXTINF:-1,1.FM – All Time & Urban Gospel
-https://strmreg.1.fm/gospel_mobile_mp3
 #EXTINF:-1,1.FM – Always Christmas Radio
 https://strmreg.1.fm/christmas_mobile_mp3
 #EXTINF:-1,1.FM – Ambient Psychill
@@ -637,8 +641,6 @@ https://strm112.1.fm/eurovision_mobile_mp3?aw_0_req.gdpr=true&listenerid=e597d5e
 https://strmreg.1.fm/moviesoundtracks_mobile_mp3
 #EXTINF:-1,1.FM – MPB Hits Radio
 https://strmreg.1.fm/mpb_mobile_mp3
-#EXTINF:-1,1.FM – Otto’s Baroque Music Radio
-https://strmreg.1.fm/baroque_mobile_mp3
 #EXTINF:-1,1.FM – Otto’s Classical Music Radio
 https://strmreg.1.fm/classical_mobile_mp3
 #EXTINF:-1,1.FM – Otto’s Opera House Music Radio
@@ -675,8 +677,6 @@ https://strm112.1.fm/ibizachill_mobile_mp3?aw_0_req.gdpr=true&listenerid=e597d5e
 https://strm112.1.fm/hits2000_mobile_mp3?aw_0_req.gdpr=true&listenerid=e597d5e965c72c47068838e53aff8e1c&awparams=companionAds%3Atrue
 #EXTINF:-1,1.FM – Сosta Del Mar
 https://strmreg.1.fm/costadelmarchillout_mobile_mp3
-#EXTINF:-1,1.FM (Amsterdam Trance Radio)
-https://strmreg.1.fm/atr_mobile_mp3
 #EXTINF:-1,1.FM Absolute 90's Radio
 https://strm112.1.fm/90s_mobile_mp3
 #EXTINF:-1,1.fm Back To The 50's
@@ -745,6 +745,8 @@ https://1000hiphop.stream.laut.fm/1000hiphop
 https://icy.unitedradio.it/105Classics.mp3
 #EXTINF:-1,1FM Absolute 90s Radio
 https://www.radiojar.com/g/404/
+#EXTINF:-1,20 Minuten Radio
+http://m1.dmd2streaming.com/20minde
 #EXTINF:-1,20 Minuten Radio
 https://chmedia.streamabc.net/79-virginrockch-mp3-192-2872456
 #EXTINF:-1,32 Goldies
@@ -969,6 +971,8 @@ http://chjlex.stream.laut.fm/chjlex?ref=vtuner
 https://chjlex.stream.laut.fm/chjlex?uuid=6da3fdfd-b9b2-76e4-2570-f4e6e275db60&t302=2026-10-27_10-21-07
 #EXTINF:-1,Christmas Radio
 http://xmasfm1.dmd2streaming.com/christmasradiofm-128.mp3?n=9cd2632a1ef05d5e6575
+#EXTINF:-1,Christmas Radio.FM
+http://xmasfm2.dmd2streaming.com/christmasradiofm-128.mp3
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/42168.v4.png",Christmas Radio.FM
 https://xmasfm1.dmd2streaming.com/christmasradiofm-128.mp3
 #EXTINF:-1,Class 95 FM
@@ -979,8 +983,6 @@ http://livestreaming-node-1.srg-ssr.ch/srgssr/rsc_de/mp3/128
 http://livestreaming-node-1.srg-ssr.ch/srgssr/srfvirus/aac/96
 #EXTINF:-1,Classic | Radio Swiss
 http://livestreaming-node-3.srg-ssr.ch/srgssr/rsc_de/mp3/128
-#EXTINF:-1,Classic | Radio Swiss
-http://livestreaming-node-4.srg-ssr.ch/srgssr/rsc_de/mp3/128
 #EXTINF:-1,Classic | Radio Swiss
 http://livestreaming-node-4.srg-ssr.ch/srgssr/rsp/aac/96
 #EXTINF:-1,Classic Hits 106 Listen live
@@ -1391,6 +1393,8 @@ http://livestreaming-node-4.srg-ssr.ch/srgssr/couleur3/mp3/128
 https://countrymusic.stream.laut.fm/countrymusic?ref=web-app&ampt302=2019-05-29_10-50-50&ampuuid=3e14814e-14d3-4830-9da2-831598d0fed0
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/49952.v2.png",COUNTRY MUSIC
 https://countrymusic.stream.laut.fm/countrymusic
+#EXTINF:-1,COUNTRY MUSIC
+https://countrymusic.stream.laut.fm/countrymusic?ref=web-app&start_time=1629308992303&t302=2021-08-18_19-49-52&uuid=ac83c15d-2087-4a22-99fb-b3b90627e56f
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/2444.v4.png",Country Radio Switzerland
 https://countryradioswitzerland.ice.infomaniak.ch/crs-128.mp3
 #EXTINF:-1,Country Radio Switzerland (CRS)
@@ -2205,8 +2209,6 @@ https://listen.radioking.com/radio/453296/stream/508976
 http://livestreaming-node-4.srg-ssr.ch/srgssr/srf1/mp3/128
 #EXTINF:-1,DRS 3
 https://m201.dmd2streaming.com/radiotell.mp3
-#EXTINF:-1,DRS Virus 78s
-http://livestreaming-node-4.srg-ssr.ch/srgssr/srfvirus/mp3/128
 #EXTINF:-1,DRUM AND BASS ONLINE RADIO | CRAZYBASS
 https://crazybass.stream.laut.fm/crazybass
 #EXTINF:-1,Edm Mb laut.fm
@@ -2669,8 +2671,6 @@ https://chmedia.streamabc.net/79-virginrockch-mp3-192-2872456?sABC=6nr06s15%230%
 https://faennisfm.stream.laut.fm/faennisfm?t302=2026-10-27_10-20-23&uuid=bf7017e4-a428-a22f-5f51-89d32fc5056f
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/45109/logo_eD3c8sWQYO.png",Folk Fantazija Radio
 https://srv.mediastriming.com/8016/stream
-#EXTINF:-1,FOLK ONLINE RADIO | SRF MUSIKWELLE
-http://livestreaming-node-3.srg-ssr.ch/srgssr/srfmw/aac/96
 #EXTINF:-1,France Culture
 http://icecast.radiofrance.fr/franceculture-midfi.mp3?ID=76zqey582k
 #EXTINF:-1,France Inter
@@ -2769,10 +2769,12 @@ https://gospelonther.ice.infomaniak.ch/gospelonther-96.aac
 http://stream.laut.fm/gottesradio.m3u?n=33f3b6b9b999ea1aabb1
 #EXTINF:-1,Gottes Radio
 http://stream.laut.fm/gottesradio.m3u?n=a14dcd396f99f0e5e5d9
-#EXTINF:-1,Grrif
-https://grrif.ice.infomaniak.ch/grrif-high.mp3
+#EXTINF:-1,GRRIF
+http://grrif.ice.infomaniak.ch/grrif-high.mp3
 #EXTINF:-1,GRRIF
 https://rjb.ice.infomaniak.ch/rjb-high.mp3?n=42e11cd1249b7561a152
+#EXTINF:-1,Grrif - 101.2 FM
+http://grrif.ice.infomaniak.ch/grrif-64.aac
 #EXTINF:-1,GV FM
 https://gvfm.ice.infomaniak.ch/gvfm-64.mp3?type=.flv&ampua=Infomaniak%20Flash%20Player%20v2&amp
 #EXTINF:-1,GVFM 100% Chorales - Switzerland - Oulens-sous-Échallens
@@ -2795,6 +2797,8 @@ http://hiradio.stream.laut.fm/hiradio?ref=vtuner
 http://hifreaksradio.stream.laut.fm/hifreaksradio?t302=2026-10-27_10-24-49&uuid=3bac97f7-b193-6fa4-0e9f-71e43e253326
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/54055.v3.png",Hitradio Z
 https://hitradioz.stream.laut.fm/hitradioz?t302=2026-10-25_20-24-42&uuid=d5b9fd27-6985-1638-f27b-e6ce95e61af1
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41852.png",Hitradio Z
+https://hitradioz.stream.laut.fm/hitradioz?t302=2026-10-25_21-07-22&uuid=1061530f-1fca-f514-525f-726c38e5022b
 #EXTINF:-1,Hitradio Z
 https://hitradioz.stream.laut.fm/hitradioz?uuid=5278892c-f191-976e-ebd5-62f31993ece6&t302=2026-10-27_10-20-24
 #EXTINF:-1,Hitradioswitzerland von laut.fm
@@ -2827,6 +2831,8 @@ https://listen.radioking.com/radio/303796/stream/350545
 https://jamesfm.ice.infomaniak.ch/jamesfm.mp3?n=a2142e3553896a7a11f7
 #EXTINF:-1,James FM - good times only
 http://jamesfm.ice.infomaniak.ch/jamesfm.mp3
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41750.png",James FM - good times only
+https://jamesfm.ch/listen.pls
 #EXTINF:-1,Jazz | Radio Swiss
 http://livestreaming-node-2.srg-ssr.ch/srgssr/rsj/mp3/128
 #EXTINF:-1,Jazz | Radio Swiss
@@ -2849,6 +2855,8 @@ http://jugendtrefffm.stream.laut.fm/jugendtrefffm?ref=vtuner
 https://kreuzbergswiss.spcast.eu/stream?time=1793093442
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/101381.v9.png",Jukebox - Nonstop Music
 https://kreuzbergswiss.spcast.eu/stream?time=1792956321
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41678.png",Kanal K - FM 107.9
+https://kanalk.streamabc.net/91-kanalk-mp3-192-5146873?sABC=65797459%230%23q5n90p0q537so0n5654pn22qs04p95p8%23jrofgernz&aw_0_1st.playerid=webstream&amsparams=playerid:webstreamskey:1702458457
 #EXTINF:-1,Kanal K - FM 107.9
 https://kanalk.streamabc.net/91-kanalk-mp3-192-5146873?sABC=6nr06r5p%230%2338p8p0q5024q4675829pp24933p3283p%23jrofrvgr&aw_0_1st.playerid=webseite&amsparams=playerid:webseite;skey:1793093212
 #EXTINF:-1,Kanal K - Switzerland - Aarau
@@ -2895,18 +2903,26 @@ https://ktfm.ice.infomaniak.ch/ktfm-high.mp3
 https://ktfm.ice.infomaniak.ch/ktfm-high.mp3?n=e5d09cfa2daadf5685d9
 #EXTINF:-1,kuschelrock
 https://kuschelrock.stream.laut.fm/kuschelrock?t302=2026-10-27_10-27-49&uuid=2e8da3dd-d86d-5dd2-dcb0-680d0a259c34&ref=radiode
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41684.png",Kuschelrock
+https://kuschelrock.stream.laut.fm/kuschelrock?t302=2021-05-22_10-30-59&uuid=48875a53-bbad-4c94-916b-a9eea9499318
 #EXTINF:-1,Kuschelrock
 https://kuschelrock.stream.laut.fm/kuschelrock?t302=2026-10-25_17-30-33&uuid=cd76bd63-adf1-eed7-f744-c5d19ea392b7
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/67085.v4.png",Kuschelrock
 https://kuschelrock.stream.laut.fm/kuschelrock?t302=2026-10-25_20-26-50&uuid=05059029-23d6-ec84-8a3c-298970ad2c11
 #EXTINF:-1,Kuschelrock
+https://kuschelrock.stream.laut.fm/kuschelrock?t302=2026-10-25_21-06-29&uuid=b45c1027-3410-e83b-3001-f0d03e434a0d
+#EXTINF:-1,Kuschelrock
 https://kuschelrock.stream.laut.fm/kuschelrock?uuid=a1d8e16f-cb29-4c28-90bb-e1acf774a117&t302=2026-10-27_10-20-25
+#EXTINF:-1,LA OTRA LATINA
+http://stream.hdserver.biz:9356/stream
 #EXTINF:-1,LA OTRA LATINA
 http://streaming.hdserver.biz:9356/
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/126518.v1.png",La Radio & les Disques du bord de l'eau
 https://listen.radioking.com/radio/181657/stream/223426
 #EXTINF:-1,La Radio du bord de l'eau
 https://c2.radioboss.fm/stream/1149
+#EXTINF:-1,La Radio du bord de l'eau
+https://listen.radioking.com/radio/181657/stream/223420?
 #EXTINF:-1,La Radio du bord de l’eau
 https://listen.radioking.com/radio/181657/stream/223420
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/2947.v4.png",La Triperie Radio
@@ -2955,6 +2971,8 @@ https://webradio0007.ice.infomaniak.ch/webradio0007-128.mp3
 https://webradio0010.ice.infomaniak.ch/webradio0010-128.mp3
 #EXTINF:-1,LFM Scène Française
 https://webradio0005.ice.infomaniak.ch/webradio0005-128.mp3
+#EXTINF:-1,LFM-97.4 FM
+http://lausannefm.ice.infomaniak.ch/lausannefm-high
 #EXTINF:-1,Life Channel
 https://stream1.lifechannel.ch/LIFECHANNEL?n=56ddf1f5d08d369d92b6
 #EXTINF:-1,Loose Antenna
@@ -3011,8 +3029,6 @@ https://maxxima.mine.nu/maxxima.mp3
 https://maxxima.mine.nu/maxxima.aac
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/2835.v2.png",Maxxima Radio
 http://maxxima.mine.nu:8080/maxxima.mp3
-#EXTINF:-1,Me Gusta fm
-http://stream.hdserver.biz:9356/stream
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/72772.v9.png",Me Gusta fm
 https://securestream.radioshd.info/9356/stream
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/132627.v6.png",Melody Suisse
@@ -3027,6 +3043,8 @@ http://22283.live.streamtheworld.com/MONEY_893
 https://monstraudio.stream.laut.fm/monstraudio?uuid=c80509b1-ac43-0642-d58a-38fa51b8bee4&t302=2026-10-27_10-26-56
 #EXTINF:-1,Monstraudio Radio
 https://monstraudio.stream.laut.fm/monstraudio?t302=2020-06-22_13-59-49&ampuuid=2636e865-7b52-4171-bf93-ae03f752f14d
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41834.png",Monstraudio Radio
+https://monstraudio.stream.laut.fm/monstraudio?t302=2022-10-06_11-41-42&uuid=70998868-ee43-48b7-9d2b-d5041fff6ca5
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/43836.v1.png",Monstraudio Radio
 https://monstraudio.stream.laut.fm/monstraudio?t302=2026-10-25_20-24-48&uuid=2a441009-5e9e-d633-6bcd-226fdfd9c308
 #EXTINF:-1,music-to-relax Listen live
@@ -3101,6 +3119,8 @@ http://my105.stream17.radiohost.de/my105-disconudisco_mp3-192?upd-meta&upd-schem
 http://my105.stream17.radiohost.de/my105-thebattle_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkzMDkzNjA5JmQ9OTAxN2Y3ZTBjOTFmMjg2Y2M3NTU
 #EXTINF:-1,my105 80s
 http://my105.stream16.radiohost.de/my105-80s_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkzMDkzNTE4JmQ9MjcyMzJlNTliZTU2NWQ3OGY2NzE
+#EXTINF:-1,my105 All the Hits
+http://my105.stream17.radiohost.de/my105-allthehits_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkyOTU5MTEyJmQ9MDY2YmRlNzJmZWE0NTc4ZTFjYTE
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/44926/logo_HHw7aBlUCx.png",my105 Charts Radio
 https://my105.stream16.radiohost.de/my105-charts_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzkzMDk0MTI0JmQ9ZjU4YTRiNzI1NWJiZjRiYWM5YWI
 #EXTINF:-1,my105 Chill
@@ -3113,6 +3133,8 @@ https://my105.stream16.radiohost.de/my105-chill_mp3-192?upd-meta&upd-scheme=http
 http://my105.stream16.radiohost.de/my105-xmas_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkzMDkzMzk3JmQ9YmRlMDE0OTdlOTNlYjUwY2U3NDk
 #EXTINF:-1,my105 CoffeeHouse
 https://my105.stream16.radiohost.de/my105-coffeehouse_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzkzMDk0MDIzJmQ9ZGIxNTk2ZjllNGM5ZjA1NjQzNDg
+#EXTINF:-1,my105 Dance
+http://my105.stream16.radiohost.de/my105-dance_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkyOTU5MTExJmQ9YzBiMTVhNmM0OTBmMDY2MTQ0MTE
 #EXTINF:-1,my105 Deep
 http://my105.stream17.radiohost.de/my105-deep_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkzMDkzOTYxJmQ9MmM4ODliNzQ4YmQ2NjQ4M2U3NDg
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/44935/logo_EGb67slEJt.png",my105 Deep Radio
@@ -3142,6 +3164,8 @@ https://my105.stream16.radiohost.de/my105-fresh_mp3-192?upd-meta&upd-scheme=http
 #EXTINF:-1,my105 History
 http://my105.stream17.radiohost.de/my105-allthehits_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkzMDkzODIzJmQ9Y2MzOGI1ZDgzZmE5MGU1Mjk3NGU
 #EXTINF:-1,my105 House
+http://my105.stream17.radiohost.de/my105-house_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkyOTU5MTExJmQ9ZDNjNjZiNTE3OTY4Nzk1YjE5YzQ
+#EXTINF:-1,my105 House
 http://my105.stream17.radiohost.de/my105-house_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkzMDkzNTE4JmQ9MTNkZjhkY2NiOTk0ODc0NjAwNzQ
 #EXTINF:-1,my105 Italian Style
 http://my105.stream17.radiohost.de/my105-todaysbestmusic_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkzMDkzNTE3JmQ9ZDE3ODEwNGRmYTUzMTIyYTI2YjQ
@@ -3165,12 +3189,18 @@ https://my105.stream16.radiohost.de/my105-disconudisco_mp3-192?upd-meta&upd-sche
 http://my105.stream16.radiohost.de/my105-nightbeatsdeluxe_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkzMDkzOTYzJmQ9MTVjOWE1ZTk0NzFhMTI3MjE0NDU
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/44892/logo_e7VhsMwXxt.png",my105 Nightbeats Deluxe Radio
 https://my105.stream16.radiohost.de/my105-nightbeatsdeluxe_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzkzMDk0MTE2JmQ9NTgxNzcxZmViYmJlNmJkODFlMDA
+#EXTINF:-1,my105 Nightbeatsdeluxe
+http://my105.stream17.radiohost.de/my105-nightbeatsdeluxe_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkyOTU5MTExJmQ9MGRjMTJkMWY1MjBjNGUyNTUyZGY
+#EXTINF:-1,my105 Old School
+http://my105.stream16.radiohost.de/my105-oldschool_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkyOTU5MTEyJmQ9MTZjMjgxZjYyZWJiYzkzZGI5OTQ
 #EXTINF:-1,my105 Oldschool
 http://my105.stream17.radiohost.de/my105-oldschool_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkzMDkzMDAwJmQ9ZGRkMjAxYzQzM2NkM2Q4ODZiMGI
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/45073/logo_GAyQqKCQA3.png",my105 Oldschool Radio
 https://my105.stream16.radiohost.de/my105-oldschool_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzkzMDk0MTI3JmQ9MTc5N2M5NDQ4NWM4OWU1ZjdkOTE
 #EXTINF:-1,my105 Original
 http://my105.stream17.radiohost.de/my105-todaysbestmusic_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkyOTQ2MDc4JmQ9ZjBhNTAxNGM1OThmZWI5ZWQ3Mjk
+#EXTINF:-1,My105 Original
+http://my105.stream17.radiohost.de/my105-todaysbestmusic_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkyOTU5MDg5JmQ9MmZhZjBmNmFhZDY2MjkyNWFkMTM
 #EXTINF:-1,My105 Party - Switzerland - Zürich
 https://my105.stream37.radiohost.de/my105-party_mp3-192?_art=dD0xNzM1OTc0NDY2JmQ9NWE3N2FjOGMzNzFjYjNlMTgyYjA
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/44879/logo_Uuy7M2MjQc.png",my105 Party Radio
@@ -3279,6 +3309,8 @@ http://onefm.ice.infomaniak.ch/onefm-high.mp3?type=.mp3/stream.mp3
 https://webradio0001.ice.infomaniak.ch/webradio0001-128.mp3
 #EXTINF:-1,One FM Scène française
 https://openclassics.stream.laut.fm/openclassics?uuid=63ad4ffd-73ee-bcd0-8ca4-d11e055cf6eb&t302=2026-10-27_10-26-57
+#EXTINF:-1,One FM-107.0 FM
+http://onefm.ice.infomaniak.ch/onefm-high.aac
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/2557.v5.png",One FM, Genf
 https://onefm.ice.infomaniak.ch/onefm-high.mp3
 #EXTINF:-1,open broadcast
@@ -3293,6 +3325,8 @@ https://openclassics.stream.laut.fm/openclassics
 http://openclassics.stream.laut.fm/openclassics?ref=vtuner
 #EXTINF:-1,Operavore Listen live
 https://opera-stream.wqxr.org/operavore-web
+#EXTINF:-1,Option Musique - 106.5 FM
+http://livestreaming-node-4.srg-ssr.ch/srgssr/option-musique/mp3/128
 #EXTINF:-1,Ostsee Radio von laut.fm
 http://ostseeradio.stream.laut.fm/ostseeradio?ref=vtuner
 #EXTINF:-1,Ostsee-Radio Listen live
@@ -3301,6 +3335,8 @@ https://ostseeradio.stream.laut.fm/ostseeradio
 https://pewgmusic.stream.laut.fm/pewgmusic?t302=2026-10-27_10-22-44&uuid=f0632a4b-e68a-a067-9260-308d706e3e6f&ref=radiode
 #EXTINF:-1,Phare FM
 https://str0.creacast.com/pharefm
+#EXTINF:-1,Phoenix Superhits
+http://phoenix-superhits.stream.laut.fm/phoenix-superhits?t302=2026-10-25_21-06-21&uuid=5ed6fb8c-278f-6d10-1660-1c11fbedbeec
 #EXTINF:-1,Pineapple Juice
 http://pineapplejuice.stream.laut.fm/pineapplejuice?uuid=fdc4b1d3-c541-5c21-fa05-b89206705023&t302=2026-10-27_10-13-59
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/3297.v2.png",Pineapple Juice Radio
@@ -3321,10 +3357,10 @@ https://strm112.1.fm/gospel_mobile_aac
 https://pixeltelev.stream.laut.fm/pixeltelev?t302=2026-10-27_10-32-06&uuid=17c79b49-a706-df4a-010f-7e626afc128a&ref=radiode
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/55722.v3.png",PixelTecRadio
 https://pixeltelev.stream.laut.fm/pixeltelev
+#EXTINF:-1,Pixeltelev
+http://pixeltelev.stream.laut.fm/pixeltelev?t302=2026-10-25_21-06-11&uuid=85134712-f517-c6b0-b82b-1fe1aa2cc806
 #EXTINF:-1,Pixeltelev laut.fm
 http://pixeltelev.stream.laut.fm/pixeltelev?ref=vtuner
-#EXTINF:-1,Planet 105
-http://m1.dmd2streaming.com/20minde
 #EXTINF:-1,Planet Ambi - HD Radio
 http://planetambi.radioca.st:9019/stream
 #EXTINF:-1,Planet Ambi – HD Radio
@@ -3375,6 +3411,8 @@ http://fra-pioneer08.dedicateware.com:2340/
 https://station.waveradio.org/provodach.mp3?irqlzgjdlfohjixsouex
 #EXTINF:-1,psytrancelicious
 https://psytrancelicious.stream.laut.fm/psytrancelicious?t302=2026-10-27_10-27-51&uuid=926c147a-69b2-4cd5-e083-c2ce877f6ab9&ref=radiode
+#EXTINF:-1,Psytrancelicious
+https://psytrancelicious.stream.laut.fm/psytrancelicious?t302=2022-10-10_17-50-12&uuid=132a4918-be81-4804-9b54-fa5fee8fa8d9
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/60395.v3.png",Psytrancelicious
 https://psytrancelicious.stream.laut.fm/psytrancelicious?t302=2026-10-25_20-27-21&uuid=ece2b21e-676c-8b1f-59af-c5b2079509e8
 #EXTINF:-1,Psytrancelicious
@@ -3397,8 +3435,12 @@ http://94.23.66.155:9334/stream.mp3?ver=156072
 http://stream.radio1.ch/128k.m3u
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/3365.v6.png",Radio 1, Zürich
 https://stream.radio1.ch/128k
+#EXTINF:-1,Radio 105 DJ Night
+http://my105.stream37.radiohost.de/my105-dance_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkyOTU5MDMyJmQ9MzdlOTVlMTZhYTMzNGNkMGIxNTY
 #EXTINF:-1,Radio 15 Uster
 https://chmedia.streamabc.net/79-r24-mp3-192-6659699?sABC=6nr06r64%230%2338p8p0q5024q4675829pp24933p3283p%23puzrqvn-enqvb-jro&aw_0_1st.playerid=chmedia-radio-web&amsparams=playerid:chmedia-radio-web;skey:1793093220
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41605.png",Radio 24
+https://chmedia.streamabc.net/79-r24-mp3-192-6659699?sABC=6nqr615q%230%237s00sr71s506532pp64o899956o6326q%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1792958813
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/44809/logo_RyRuTzXFXD.png",Radio 24
 https://chmedia.streamabc.net/79-r24-mp3-192-6659699?sABC=6nr070o7%230%2338p8p0q5024q4675829pp24933p3283p%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793093815
 #EXTINF:-1,Radio 24
@@ -3439,12 +3481,16 @@ https://chmedia.streamabc.net/79-goldies-mp3-192-3811722
 https://chmedia.streamabc.net/79-goldies-mp3-192-3811722?sABC=6nr06s18%230%2338p8p0q5024q4675829pp24933p3283p%23zlghare&aw_0_1st.playerid=mytuner&amsparams=playerid:mytuner;skey:1793093400
 #EXTINF:-1,Radio 3D
 https://radio3d.stream.laut.fm/radio3d?ref=web-app&ampstart_time=1592912850700&ampt302=2020-06-23_13-47-32&ampuuid=d230a0ed-5c99-4449-bedc-677633b44f66
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41770.png",Radio 3D
+https://radio3d.stream.laut.fm/radio3d?t302=2022-08-20_07-05-09&uuid=22c63425-5e66-4604-b48b-871931ea72b7
 #EXTINF:-1,Radio 3D radio
 https://radio3d.stream.laut.fm/radio3d?uuid=3b134c41-11c0-8378-ddca-c74195e1ee77&t302=2026-10-27_10-30-29
 #EXTINF:-1,Radio 3S / SolarSoundSystem - Switzerland - Lausanne
 https://radio.solarsoundsystem.org/listen/radio3s/radio.mp3
 #EXTINF:-1,Radio 74 – Geneva – Canton of Geneva – CH
 http://radio74.ice.infomaniak.ch/radio74.aac
+#EXTINF:-1,Radio 80er - 90er
+http://80er-90er.stream.laut.fm/80er-90er?t302=2026-10-25_21-06-31&uuid=baa19914-2039-869e-5a0c-1859609a1c0b
 #EXTINF:-1,Radio 80er - 90er
 https://strmreg.1.fm/acpl_mobile_mp3
 #EXTINF:-1,Radio 80er 90er
@@ -3459,6 +3505,8 @@ https://s5.stmxp.net:7014/
 https://s5.stmxp.net:7014/;
 #EXTINF:-1,Radio Alta
 https://transmiss.ion.ovh/listen/alta/radio.mp3
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41606.png",Radio Argovia
+https://chmedia.streamabc.net/79-argovia-mp3-192-3024993?sABC=64957s5p%230%23q7743q2qs1q4oor78nr501oo9nrs94nq%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradioboxskey:1687519068
 #EXTINF:-1,Radio Argovia
 https://chmedia.streamabc.net/79-argovia-mp3-192-3024993?sABC=6nqqr3sq%230%23p93p65o94pn950qsn42r6686665q4nqq%23enqvboebjfre&aw_0_1st.playerid=radiobrowser&amsparams=playerid:radiobrowser;skey:1792926717
 #EXTINF:-1,Radio Argovia
@@ -3515,10 +3563,10 @@ https://rbsw2.stream.laut.fm/rbsw2?uuid=49b807ca-07dc-f649-54f9-831848649f1b&t30
 https://radiosounds.stream.laut.fm/radiosounds?t302=2026-10-25_20-25-21&uuid=6a378084-a287-72a4-0c77-b17429814e45
 #EXTINF:-1,Radio BaselEins radio
 https://radiosounds.stream.laut.fm/radiosounds?uuid=2f7d03f2-3881-2967-d70c-7b9659f88b9f&t302=2026-10-27_10-30-41
+#EXTINF:-1,Radio Basilisk
+http://ohnewerbung.ice.infomaniak.ch/radiobasilisk-64-128-0.mp3
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/2683.v6.png",Radio Basilisk
 https://ohnewerbung.ice.infomaniak.ch/radiobasilisk-64-0.aac
-#EXTINF:-1,Radio Basilisk
-https://ohnewerbung.ice.infomaniak.ch/radiobasilisk-64-128-0.mp3
 #EXTINF:-1,Radio Basilisk Listen live
 https://radiobasilisk-64.ice.infomaniak.ch/radiobasilisk-64-128-2.mp3
 #EXTINF:-1,Radio BeO
@@ -3533,6 +3581,8 @@ https://stream12.radiobeo.ch/beo_mp3_192
 https://chmedia.streamabc.net/79-rbern1-mp3-192-7860422?sABC=6448106p%230%23n1q9s1ns4osoonq326452q0po510q6pp%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1682444396
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/2705.v9.png",Radio Bern1
 https://chmedia.streamabc.net/79-rbern1-mp3-192-7860422?sABC=6nqr576p%230%237s00sr71s506532pp64o899956o6326q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792956268
+#EXTINF:-1,Radio Bern1
+https://chmedia.streamabc.net/79-rbern1-mp3-192-7860422?sABC=6nqr6115%230%237s00sr71s506532pp64o899956o6326q%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1792958741
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/45014/logo_TxUNqhhcjl.png",Radio Bern1
 https://chmedia.streamabc.net/79-rbern1-mp3-192-7860422?sABC=6nr070q3%230%2338p8p0q5024q4675829pp24933p3283p%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793093843
 #EXTINF:-1,RADIO BERN1
@@ -3565,12 +3615,14 @@ http://radiobus.ice.infomaniak.ch:80/radiobus-high
 https://radiobus.ice.infomaniak.ch/radiobus-high.mp3
 #EXTINF:-1,Radio Bus – Zurich – Canton of Zurich – CH
 https://radiobus.ice.infomaniak.ch/radiobus-64.aac
-#EXTINF:-1,Radio Canal 3
+#EXTINF:-1,Radio Canal 3 - D
 https://radio.upstream-cloud.ch/canal3allemand-192.mp3
 #EXTINF:-1,Radio Canal 3 – D – Biel/Bienne – Canton of Bern – CH
 https://radio.upstream-cloud.ch/canal3allemand-128.mp3
 #EXTINF:-1,Radio Canal 3D
 https://radio.upstream-cloud.ch/canal3allemand-192.aac
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41610.png",Radio Central
+https://chmedia.streamabc.net/79-rcentral-mp3-128-3893650?sABC=65n8s753%230%23nnq6r24q6n6q8774q10r921p6879p2q6%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradioboxskey:1705572179
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/3500.v14.png",Radio Central
 https://chmedia.streamabc.net/79-rcentral-mp3-128-3893650?sABC=6nqr576p%230%237s00sr71s506532pp64o899956o6326q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792956268
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/44869/logo_liHugjNE7q.png",Radio Central
@@ -3603,7 +3655,7 @@ https://radiochablais.ice.infomaniak.ch/radiochablais-high.aac
 https://vibrationvintage-high.ice.infomaniak.ch/vibration-vintage.mp3
 #EXTINF:-1,Radio Chutney
 http://streamer.radio.co/sf30c61bda/listen
-#EXTINF:-1,Radio Cité
+#EXTINF:-1,Radio Cite
 http://radiocite.ice.infomaniak.ch:80/radiocite-highest.aac
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/2680.v1.png",Radio Cité - FM 92.2
 https://radiocite.ice.infomaniak.ch/radiocite128.mp3
@@ -3663,6 +3715,8 @@ https://ssl.ndvendas.eu:7126/index.html?sid=1
 https://chmedia.streamabc.net/79-fm1-mp3-192-7523806?sABC=6499o8o6%230%230016or1p1r381r4485n244q3016qs660%23qverpg&aw_0_1st.playerid=direct&amsparams=playerid:directskey:1687795894
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/2468.v5.png",Radio FM1
 https://chmedia.streamabc.net/79-fm1-mp3-192-7523806?sABC=6nqr576p%230%237s00sr71s506532pp64o899956o6326q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792956268
+#EXTINF:-1,Radio FM1
+https://chmedia.streamabc.net/79-fm1-mp3-192-7523806?sABC=6nqr6115%230%237s00sr71s506532pp64o899956o6326q%23bayvarenqvbobk&aw_0_1st.playerid=onlineradiobox&amsparams=playerid:onlineradiobox;skey:1792958741
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/44806/logo_jnibZP2plY.png",Radio FM1
 https://chmedia.streamabc.net/79-fm1-mp3-192-7523806?sABC=6nr070ps%230%2338p8p0q5024q4675829pp24933p3283p%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793093839
 #EXTINF:-1,RADIO FM1
@@ -3673,6 +3727,8 @@ https://chmedia.streamabc.net/79-fm1-mp3-192-7523806?sABC=6499oos8%230%230016or1
 https://chmedia.streamabc.net/79-fm1-mp3-192-7523806?sABC=6nr06s15%230%2338p8p0q5024q4675829pp24933p3283p%23zlghare&aw_0_1st.playerid=mytuner&amsparams=playerid:mytuner;skey:1793093397
 #EXTINF:-1,Radio FR Music
 http://radiofrmusic.ice.infomaniak.ch/radiofrmusic.aac
+#EXTINF:-1,Radio Fr. Fribourg
+https://radiofribourg.ice.infomaniak.ch/radiofribourg-high.mp3
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ch-francisco-maria-logo.jpg",Radio francisco maria
 https://server.vendaslotus.pt:7005/;stream.nsv
 #EXTINF:-1,Radio Freakquency Listen live
@@ -3687,6 +3743,8 @@ https://radiofreiburg.ice.infomaniak.ch/radiofreiburg-high.mp3?.mp3
 http://radiofreiburg.ice.infomaniak.ch:80/radiofreiburg-high.mp3
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/2926.v3.png",Radio Freundes-Dienst
 https://radiofd.ice.infomaniak.ch/radiofd.mp3
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41711.png",Radio Freundes-Dienst
+https://radiofd.ice.infomaniak.ch/radiofd.mp3?listening-from-radio-garden=1665985336
 #EXTINF:-1,Radio Freundesdienst Deutsch
 http://radiofd.ice.infomaniak.ch/radiofd.mp3?n=604b8d2d694307faf6e4
 #EXTINF:-1,Radio Freundesdienst Schweiz
@@ -3785,6 +3843,8 @@ https://maxxima.mine.nu/maxxima.mp3?n=b526bfb1c98644f9cc99
 https://chmedia.streamabc.net/79-rm-mp3-192-7754268?sABC=64726ssr%230%23565o8622n9638n515p1pqq82pnq6q099%23zlghare&aw_0_1st.playerid=mytuner&amsparams=playerid:mytunerskey:1685221374
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/45276/logo_3qeENTWQw0.png",Radio Melody
 https://chmedia.streamabc.net/79-rm-mp3-192-7754268?sABC=6nr070o6%230%2338p8p0q5024q4675829pp24933p3283p%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1793093814
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41615.png",Radio Melody
+https://stream.bauermedia.sk/melody-hi.mp3
 #EXTINF:-1,Radio Melody - Switzerland - Saint Gallen
 https://chmedia.streamabc.net/79-rm-mp3-192-7754268?sABC=6778qs97%230%23220no5q46n0p611nnp688rr217651r99%23enqvbtneqra&aw_0_1st.playerid=radiogarden&amsparams=playerid:radiogarden;skey:1735974807
 #EXTINF:-1,Radio Melody Schweiz
@@ -3809,6 +3869,8 @@ https://icecast.gruppocdt.ch/morcote-256.mp3
 http://streaming.radiomorcoteinternational.com:8000/?type=http&nocache=33
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/45232/logo_j4IGEq8PfA.png",Radio Munot
 https://munot.ch-central-4.streaming.deliver.media/munot_mp3_128
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41636.png",Radio Munot
+https://munot.ch-central-4.streaming.deliver.media/munot_mp3_128?_ic2=1745314904
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/my105-in-da-club-613857-logo.jpg",Radio my105 In Da Club
 http://my105.stream16.radiohost.de/my105-thebattle_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzkzMDk0MzM3JmQ9MjM2YmEzM2Q1NjZlYTZmNDYwN2I
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ch-my105-summer-vibes-logo.jpg",Radio my105 Summer Vibes
@@ -3937,6 +3999,8 @@ https://stxt-audiostreaming.akamaized.net/hls/live/2117380/rr/variant-96.m3u8
 https://stream.srg-ssr.ch/rr/mp3_128.m3u
 #EXTINF:-1,Radio Rumantsch
 http://livestreaming-node-1.srg-ssr.ch/srgssr/rr/mp3/128
+#EXTINF:-1,Radio Rumantsch
+http://livestreaming-node-2.srg-ssr.ch/srgssr/rr/mp3/128
 #EXTINF:-1,Radio Sans Chaine
 http://radio-sans-chaine.ice.infomaniak.ch/radiosanschaine.aac
 #EXTINF:-1,Radio Sans Chaine
@@ -3959,12 +4023,16 @@ http://radio-smooth.stream.laut.fm/radio-smooth?uuid=642702c1-24a5-c0db-3213-c2a
 https://radio-smooth.stream.laut.fm/radio-smooth?uuid=ec35b841-61b9-f89d-f9ec-201dd431e974&t302=2026-10-27_10-22-28
 #EXTINF:-1,Radio Spoon
 http://spoonradio.ice.infomaniak.ch:80/spoonradio-high?.wma
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41647.png",Radio Spoon
+https://ic2527.c972.fastserv.com/spoonradio_aacp_96
 #EXTINF:-1,Radio Spotlight
 https://spotlight.stream.laut.fm/spotlight?t302=2020-06-22_13-14-23&ampuuid=5aab7d9d-b8ac-456c-9515-a6e55bf08b0d
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/60679.v4.png",Radio Spotlight
 https://spotlight.stream.laut.fm/spotlight?t302=2026-10-25_20-24-43&uuid=9f6705a5-723e-547f-0555-41716d2a43a9
 #EXTINF:-1,Radio Spotlight radio
 https://spotlight.stream.laut.fm/spotlight?uuid=e5d95f3c-2815-e23e-2a73-cc3766ba5eb5&t302=2026-10-27_10-30-46
+#EXTINF:-1,Radio SRF 1
+http://livestreaming-node-2.srg-ssr.ch/srgssr/srf1/mp3/128
 #EXTINF:-1,Radio SRF 1
 http://stream.srg-ssr.ch/drs1/aacp_32.m3u?n=73a81f65cd7d68d179e2
 #EXTINF:-1,Radio SRF 1 - Regionaljournal Aargau Solothurn
@@ -3989,18 +4057,24 @@ http://stream.srg-ssr.ch/regi_ag_so/aacp_32.m3u
 http://stream.srg-ssr.ch/regi_ag_so/aacp_32.m3u?n=8d79fa50af462fab189d
 #EXTINF:-1,Radio SRF 1 Aargau Solothurn - Switzerland - Aarau
 http://livestreaming-node-3.srg-ssr.ch/srgssr/regi_ag_so/mp3/128
-#EXTINF:-1,Radio SRF 1 Basel Baselland
-http://livestreaming-node-2.srg-ssr.ch/srgssr/regi_bs_bl/aac/96
+#EXTINF:-1,Radio SRF 1 Basel
+http://livestreaming-node-3.srg-ssr.ch/srgssr/srf1/aac/96
 #EXTINF:-1,Radio SRF 1 Basel Baselland
 http://livestreaming-node-3.srg-ssr.ch/srgssr/regi_bs_bl/aac/96
 #EXTINF:-1,Radio SRF 1 Basel Baselland
 http://stream.srg-ssr.ch/regi_bs_bl/aacp_32.m3u
 #EXTINF:-1,Radio SRF 1 Basel Baselland - Basel
 http://livestreaming-node-1.srg-ssr.ch/srgssr/srf4news/mp3/128
+#EXTINF:-1,Radio SRF 1 Basel Baselland - News
+http://livestreaming-node-2.srg-ssr.ch/srgssr/regi_bs_bl/aac/96
+#EXTINF:-1,Radio SRF 1 Bern Freibourg Wallis
+http://livestreaming-node-2.srg-ssr.ch/srgssr/regi_be_fr_vs/mp3/128
 #EXTINF:-1,Radio SRF 1 Bern Freibourg Wallis
 http://stream.srg-ssr.ch/regi_be_fr_vs/aacp_32.m3u
 #EXTINF:-1,Radio SRF 1 Bern Freibourg Wallis
 http://stream.srg-ssr.ch/regi_be_fr_vs/aacp_32.m3u?n=f618aef37c4718262ffb
+#EXTINF:-1,Radio SRF 1 Bern Freibourg Wallis - Bern
+http://livestreaming-node-1.srg-ssr.ch/srgssr/regi_be_fr_vs/aac/96
 #EXTINF:-1,Radio SRF 1 Bern Freibourg Wallis - Switzerland - Bern
 http://livestreaming-node-1.srg-ssr.ch/srgssr/regi_be_fr_vs/mp3/128
 #EXTINF:-1,Radio SRF 1 Bern Freiburg Wallis | 96k AAC+
@@ -4015,6 +4089,8 @@ http://stream.srg-ssr.ch/regi_ost/aacp_32.m3u
 http://stream.srg-ssr.ch/regi_ost/aacp_32.m3u?n=781f3375a51588e03f8a
 #EXTINF:-1,Radio SRF 1 Ostschweiz | 32k AAC+
 http://livestreaming-node-2.srg-ssr.ch/srgssr/regi_ost/aac/96
+#EXTINF:-1,Radio SRF 1 Ostschweiz-96.0 FM
+http://livestreaming-node-1.srg-ssr.ch/srgssr/regi_ost/aac/96
 #EXTINF:-1,Radio SRF 1 Regionaljournal Aargau, Solothurn
 http://livestreaming-node-2.srg-ssr.ch/srgssr/regi_ag_so/mp3/128
 #EXTINF:-1,Radio SRF 1 Regionaljournal Aargau, Solothurn
@@ -4036,6 +4112,8 @@ http://livestreaming-node-4.srg-ssr.ch/srgssr/regi_zh_sh/mp3/128
 #EXTINF:-1,Radio SRF 1 Regionaljournal Zürich, Schaffhausen
 https://chmedia.streamabc.net/79-pilatus-mp3-192-4664468?sABC=6nr070qs%230%2338p8p0q5024q4675829pp24933p3283p%23puzrqvn&aw_0_1st.playerid=chmedia&amsparams=playerid:chmedia;skey:1793093855
 #EXTINF:-1,Radio SRF 1 Zentralschweiz
+http://livestreaming-node-1.srg-ssr.ch/srgssr/regi_zentr/mp3/128
+#EXTINF:-1,Radio SRF 1 Zentralschweiz
 http://stream.srg-ssr.ch/regi_zentr/aacp_32.m3u
 #EXTINF:-1,Radio SRF 1 Zentralschweiz
 http://stream.srg-ssr.ch/regi_zentr/aacp_32.m3u?n=439c0ef33f86a2217482
@@ -4054,11 +4132,13 @@ http://livestreaming-node-4.srg-ssr.ch/srgssr/srf2/aac/96
 #EXTINF:-1,Radio SRF 2 Kultur (AAC 192)
 https://livestreaming-node-3.srg-ssr.ch/srgssr/srf2/aac/192
 #EXTINF:-1,Radio SRF 3
-http://livestreaming-node-2.srg-ssr.ch/srgssr/srf3/aac/96
-#EXTINF:-1,Radio SRF 3
 http://livestreaming-node-3.srg-ssr.ch/srgssr/srf3/aac/96
+#EXTINF:-1,Radio SRF 3 - Basel-103.6 FM
+http://livestreaming-node-2.srg-ssr.ch/srgssr/srf3/aac/96
 #EXTINF:-1,Radio SRF 3 (AAC 192)
 https://livestreaming-node-2.srg-ssr.ch/srgssr/srf3/aac/192
+#EXTINF:-1,Radio SRF 3-103.6 FM
+http://livestreaming-node-2.srg-ssr.ch/srgssr/srf3/mp3/128
 #EXTINF:-1,Radio SRF 4 News
 http://stream.srg-ssr.ch/drs3/aacp_96.ram
 #EXTINF:-1,Radio SRF 4 News
@@ -4071,6 +4151,8 @@ https://livestreaming-node-1.srg-ssr.ch/srgssr/srf4news/aac/192
 http://livestreaming-node-2.srg-ssr.ch/srgssr/srfmw/aac/96
 #EXTINF:-1,Radio SRF Musikwelle
 http://stream.srg-ssr.ch/drsmw/aacp_32.m3u?n=2e9d4f6c4cfe048629fd
+#EXTINF:-1,Radio SRF Musikwelle Basel-106.5 FM
+http://livestreaming-node-3.srg-ssr.ch/srgssr/srfmw/aac/96
 #EXTINF:-1,Radio SRF Virus
 http://livestreaming-node-3.srg-ssr.ch/srgssr/srfvirus/mp3/128
 #EXTINF:-1,Radio SRF Virus
@@ -4083,6 +4165,8 @@ http://stream.srg-ssr.ch/drsvirus/aacp_96.ram?n=3ef051c0cd69b995b70a
 http://livestreaming-node-1.srg-ssr.ch/srgssr/srfvirus/mp3/128
 #EXTINF:-1,Radio SRF Virus - Indie Rock
 http://livestreaming-node-2.srg-ssr.ch/srgssr/srfvirus/mp3/128
+#EXTINF:-1,Radio SRF Virus-105.75 FM
+http://livestreaming-node-4.srg-ssr.ch/srgssr/srfvirus/mp3/128
 #EXTINF:-1,Radio SRF1
 http://livestreaming-node-3.srg-ssr.ch/srgssr/regi_zentr/aac/192
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/3711.v1.png",Radio Studio Star
@@ -4093,12 +4177,16 @@ http://nr5.newradio.it:8520/;
 https://somedia-1.streaming.deliver.media/rso_mp3_128?suffix0=RSO
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ch-sudostschweiz-logo.jpg",Radio Südostschweiz
 https://somedia-3.streaming.deliver.media/radiogrischa_mp3_128?suffix0=onlineradiobox
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41669.png",Radio Südostschweiz Süd
+https://somedia-1.streaming.deliver.media/radiogrischa_mp3_128?suffix0=tunein&_ic2=1746619563
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/GSMCTY.png",Radio Suisse Classique
 http://livestreaming-node-1.srg-ssr.ch/srgssr/rsc_fr/aac/96
 #EXTINF:-1,Radio Suisse Classique - Switzerland - Bern
 http://livestreaming-node-3.srg-ssr.ch/srgssr/rsc_fr/mp3/128
 #EXTINF:-1,Radio Suisse Jazz
 http://livestreaming-node-2.srg-ssr.ch/srgssr/rsj/aac/96
+#EXTINF:-1,Radio Summernight
+http://radiosummernight.stream.laut.fm/radiosummernight?t302=2026-10-25_21-06-01&uuid=d40802b8-d20a-b630-af8b-932f05a62831
 #EXTINF:-1,Radio Summernight
 https://radiosummernight.stream.laut.fm/radiosummernight?uuid=5863d37c-b208-aea8-5478-43190c4fc67e&t302=2026-10-27_10-14-28
 #EXTINF:-1,Radio Summernight - Switzerland - Aarau
@@ -4109,6 +4197,8 @@ http://1000hiphop.stream.laut.fm/1000hiphop?uuid=43f01f8a-4c64-1ddc-a7a9-724027a
 https://80er-90er.stream.laut.fm/80er-90er?uuid=90b0aa22-2991-db92-90f3-6cc2ad01d511&t302=2026-10-27_10-26-19
 #EXTINF:-1,Radio Summernight – Rap
 https://rap.stream.laut.fm/rap?uuid=d8998dcb-62e0-0ba7-5288-9617ed6aae79&t302=2026-10-27_10-26-19
+#EXTINF:-1,Radio Summernight FM
+https://radiosummernight.stream.laut.fm/radiosummernight?t302=2026-10-25_21-06-09&uuid=a96687f2-08ef-dbd9-cb4f-12b001695f50
 #EXTINF:-1,Radio Summernight Listen live
 https://radiosummernight.stream.laut.fm/radiosummernight?uuid=978f7da2-e2a3-1cdd-8a69-5fb652029ac2&t302=2026-10-27_10-22-28
 #EXTINF:-1,Radio Summernight Rap
@@ -4127,6 +4217,8 @@ https://chmedia.streamabc.net/79-rsunshine-mp3-192-4746851?sABC=6nr06rq0%230%233
 https://chmedia.streamabc.net/79-rsunshine-mp3-192-4746851?sABC=6nqr576p%230%237s00sr71s506532pp64o899956o6326q%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1792956268
 #EXTINF:-1,Radio Svizzera Classica
 http://livestreaming-node-1.srg-ssr.ch/srgssr/rsc_it/mp3/128
+#EXTINF:-1,Radio Svizzera Classica
+http://livestreaming-node-4.srg-ssr.ch/srgssr/rsc_de/mp3/128
 #EXTINF:-1,Radio Svizzera Classica - Switzerland - Bern
 http://livestreaming-node-3.srg-ssr.ch/srgssr/rsc_it/mp3/128
 #EXTINF:-1,Radio Swiss Classic (FR)
@@ -4191,6 +4283,8 @@ https://radiotop.ice.infomaniak.ch/radiotop96.aac
 http://radiotwo-toons.ice.infomaniak.ch/radiotwo-toons-128.aac
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/45231/logo_TTh3h9BtCw.png",Radio Vaanam
 https://sathees.radioca.st/
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41764.png",Radio Vaanam
+https://sathees.radioca.st/?ver=794035
 #EXTINF:-1,Radio Vaanam – Geneva – Canton of Geneva – CH
 http://hyades.shoutca.st:8717/stream
 #EXTINF:-1,Radio Vaanam DAB+ - Switzerland - Geneva
@@ -4259,10 +4353,10 @@ https://radio3d.stream.laut.fm/radio3d?t302=2020-04-23_13-17-09&uuid=d4fc1ccb-21
 https://vstream-cdn.ch/hls/radio3i.m3u8
 #EXTINF:-1,Radio4 Listen live
 https://29346.live.streamtheworld.com/RADIO4_ABR.mp3
-#EXTINF:-1,Radio4TNG
-http://radio4tng.ice.infomaniak.ch/radio4tng-live-web.mp3
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/F5IY34.png",Radio4TNG
 https://radio4tng.ice.infomaniak.ch/radio4tng-live-web
+#EXTINF:-1,Radio4TNG
+https://radio4tng.ice.infomaniak.ch/radio4tng-live-web.mp3
 #EXTINF:-1,RadioAhuga
 http://ahuga.stream.laut.fm/ahuga?ref=vtuner
 #EXTINF:-1,radioenzian
@@ -4271,8 +4365,6 @@ http://radioenzian.stream.laut.fm/radioenzian
 http://radiofreiburg.ice.infomaniak.ch/radiofreiburg-high.mp3?n=9c7b40706477246da87f
 #EXTINF:-1,RadioFr. Fresh
 https://radiofresh.ice.infomaniak.ch/radiofresh.aac
-#EXTINF:-1,RadioFr. Fribourg
-http://radiofribourg.ice.infomaniak.ch/radiofribourg-high.mp3
 #EXTINF:-1,RadioFr. Fribourg
 http://radiofribourg.ice.infomaniak.ch/radiofribourg-high.mp3?n=1c4524c92fdf50cc4767
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ch-radiog-salsa-logo.jpg",RadioG Salsa
@@ -4493,6 +4585,8 @@ http://rouge-suisse.ice.infomaniak.ch/rouge-suisse-128.mp3?n=c1662f6c1f3c6b8e5ce
 http://rouge-metal.ice.infomaniak.ch/rouge-madeinfrance-128.mp3?type=.mp3
 #EXTINF:-1,Rouge France – Zurich – Canton of Zurich – CH
 https://rouge-madeinfrance.ice.infomaniak.ch/rouge-madeinfrance-128.mp3
+#EXTINF:-1,Rouge Italia
+http://rouge-latino.ice.infomaniak.ch/rouge-latino-128.mp3?
 #EXTINF:-1,Rouge Latino – Zurich – Canton of Zurich – CH
 https://rouge-latino.ice.infomaniak.ch/rouge-latino-128.mp3
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/DIFF1J.png",Rouge Made in France
@@ -4506,7 +4600,7 @@ http://rouge-reggae.ice.infomaniak.ch:80/rouge-reggae-64.aac
 #EXTINF:-1,Rouge Reggae – Zurich – Canton of Zurich – CH
 https://rouge-reggae.ice.infomaniak.ch/rouge-reggae-128.mp3
 #EXTINF:-1,Rouge Rock
-https://rouge-rockpop.ice.infomaniak.ch/rouge-rockpop-high.mp3
+http://rouge-rockpop.ice.infomaniak.ch/rouge-rockpop-high.mp3
 #EXTINF:-1,Rouge Urban
 https://rouge-urban.ice.infomaniak.ch/rouge-urban-128.mp3
 #EXTINF:-1,rro - swiss melody
@@ -4519,12 +4613,16 @@ http://livestreaming-node-3.srg-ssr.ch/srgssr/retetre/aac/96
 http://livestreaming-node-2.srg-ssr.ch/srgssr/reteuno/mp3/128
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/2781.v4.png",RSI Rete Due
 http://livestreaming-node-2.srg-ssr.ch/srgssr/retedue/mp3/128
+#EXTINF:-1,RSI Rete Due
+http://livestreaming-node-3.srg-ssr.ch/srgssr/retedue/mp3/128
 #EXTINF:-1,RSI Rete Due – Lugano – Canton Ticino – CH
 https://stream.srg-ssr.ch/retedue/mp3_128.m3u
 #EXTINF:-1,RSI Rete Tre – Lugano – Canton Ticino – CH
 https://stream.srg-ssr.ch/retetre/mp3_128.m3u
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/45220/logo_paqYlbW1BA.png",RSI Rete Tre Radio
 https://stxt-audiostreaming.akamaized.net/hls/live/2117380/retetre/variant-96.m3u8
+#EXTINF:-1,RSI Rete Uno
+http://livestreaming-node-1.srg-ssr.ch/srgssr/reteuno/mp3/128
 #EXTINF:-1,RSI Rete Uno
 http://livestreaming-node-3.srg-ssr.ch/srgssr/reteuno/mp3/128
 #EXTINF:-1,RSI Rete Uno – Lugano – Canton Ticino – CH
@@ -4533,6 +4631,10 @@ https://stream.srg-ssr.ch/reteuno/mp3_128.m3u
 http://livestreaming-node-3.srg-ssr.ch/srgssr/srfmw/mp3/128
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/45188/logo_88VLFjx0V9.png",RSI Rete Uno Radio
 https://stxt-audiostreaming.akamaized.net/hls/live/2117380/reteuno/variant-96.m3u8
+#EXTINF:-1,RSI Rete Uno-88.1 FM
+http://livestreaming-node-4.srg-ssr.ch/srgssr/reteuno/aac/96
+#EXTINF:-1,RSI Uno
+http://livestreaming-node-1.srg-ssr.ch/srgssr/reteuno/aac/96
 #EXTINF:-1,RSO Radio Suedostschweiz - Switzerland - Chur
 https://somedia-2.streaming.deliver.media/rso_mp3_128
 #EXTINF:-1,RSR Couleur 3
@@ -4567,8 +4669,6 @@ http://livestreaming-node-2.srg-ssr.ch/srgssr/rr/aac/96
 http://livestreaming-node-3.srg-ssr.ch/srgssr/espace-2/mp3/128
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/SOXLPU.png",RTS - La 1ère
 http://livestreaming-node-1.srg-ssr.ch/srgssr/la-1ere/aac/96
-#EXTINF:-1,RTS - Option Musique
-http://livestreaming-node-4.srg-ssr.ch/srgssr/option-musique/mp3/128
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/08GBWK.png",RTS Couleur 3
 http://livestreaming-node-3.srg-ssr.ch/srgssr/couleur3/mp3/128
 #EXTINF:-1,RTS Couleur 3 – CH-BE
@@ -4583,8 +4683,6 @@ http://livestreaming-node-2.srg-ssr.ch/srgssr/espace-2/mp3/128
 http://livestreaming-node-4.srg-ssr.ch/srgssr/espace-2/mp3/128
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/44888/logo_WjrOXA6uly.png",RTS Espace 2 Radio
 https://stxt-audiostreaming.akamaized.net/hls/live/2117380/espace-2/variant-96.m3u8
-#EXTINF:-1,RTS La Premiere
-http://livestreaming-node-3.srg-ssr.ch/srgssr/la-1ere/mp3/128
 #EXTINF:-1,RTS La Première - Switzerland - Geneva
 http://livestreaming-node-2.srg-ssr.ch/srgssr/la-1ere/mp3/128
 #EXTINF:-1,RTS La Première – Lausanne – Canton of Vaud – CH
@@ -4595,8 +4693,8 @@ https://stxt-audiostreaming.akamaized.net/hls/live/2117380/la-1ere/variant-96.m3
 http://livestreaming-node-2.srg-ssr.ch/srgssr/option-musique/mp3/128
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/44878/logo_3Ke9wrD1sP.png",RTS Option Musique Radio
 https://stxt-audiostreaming.akamaized.net/hls/live/2117380/option-musique/variant-96.m3u8
-#EXTINF:-1,Rumantsch
-http://livestreaming-node-2.srg-ssr.ch/srgssr/rr/mp3/128
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/107209853.png",RTS Première
+http://livestreaming-node-3.srg-ssr.ch/srgssr/la-1ere/mp3/128
 #EXTINF:-1,Rundfunk.fm
 https://rundfunkfm.broadcast.brandsarelive.com/listen/rundfunk.fm/radio.mp3
 #EXTINF:-1,S4-Radio | ONE
@@ -4684,8 +4782,6 @@ https://spotlight.stream.laut.fm/spotlight?uuid=33b4c5a3-9378-3699-e391-190d259f
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/DHD2K8.png",SRF 1
 http://livestreaming-node-2.srg-ssr.ch/srgssr/srf1/aac/96
 #EXTINF:-1,SRF 1
-http://livestreaming-node-2.srg-ssr.ch/srgssr/srf1/mp3/128
-#EXTINF:-1,SRF 1
 http://livestreaming-node-3.srg-ssr.ch/srgssr/srf1/mp3/128
 #EXTINF:-1,SRF 1 - Switzerland - Zürich
 http://livestreaming-node-2.srg-ssr.ch/srgssr/regi_bs_bl/mp3/128
@@ -4721,8 +4817,6 @@ http://livestreaming-node-4.srg-ssr.ch/srgssr/srf2/mp3/128
 http://livestreaming-node-2.srg-ssr.ch/srgssr/srf2/aac/96
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/45022/logo_LK9LKMGHM5.png",SRF 2 Radio Kultur
 https://stxt-audiostreaming.akamaized.net/hls/live/2117380/srf2/variant-96.m3u8
-#EXTINF:-1,SRF 3
-http://livestreaming-node-2.srg-ssr.ch/srgssr/srf3/mp3/128
 #EXTINF:-1,SRF 3 – Basel – Canton of Basel-Stadt – CH
 http://livestreaming-node-1.srg-ssr.ch/srgssr/srf3/mp3/128
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/45263/logo_z7o5wlakio.png",SRF 3 Radio
@@ -4851,6 +4945,8 @@ https://thurgauerrundfunk.stream.laut.fm/thurgauerrundfunk?
 https://thurgauerrundfunk.stream.laut.fm/thurgauerrundfunk?uuid=0f6abd57-db20-c644-b856-e1d835b6170c&t302=2026-10-27_10-30-49
 #EXTINF:-1,Tinuradio
 https://tinuradio.stream.laut.fm/tinuradio?uuid=93474b09-f8d1-b62a-6037-299d87eb99a9&t302=2026-10-27_10-27-21
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41736.png",TLIG Radio French
+https://stream.tligradio.org/listen/french/radio.mp3
 #EXTINF:-1,TOP TWO
 http://icecast.radiotop.ch/toptwo_128.m3u
 #EXTINF:-1,Top20 Radio
@@ -4985,8 +5081,6 @@ https://www.truehouse.net/chill.m3u?n=97b83fe0a0acd2c1c801
 https://www.truehouse.net/house.m3u?n=e0c03bbe1bb8f34169f7
 #EXTINF:-1,True Life in God Radio - Pray the Rosary
 http://stream.tligradio.org/listen/english/radio.mp3
-#EXTINF:-1,True Life In God Radio French
-https://stream.tligradio.org/listen/french/radio.mp3
 #EXTINF:-1,Truehouse Chill
 https://www.truehouse.net/chill.m3u?n=369faa3e044d8e36d572
 #EXTINF:-1,truehouse stream

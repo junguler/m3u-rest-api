@@ -5,6 +5,8 @@ https://10secondstorock.stream.laut.fm/10secondstorock?t302=2026-10-26_20-23-45&
 http://siamtoday.in.th/8498/
 #EXTINF:-1,102 Radio
 http://media.login.in.th:1100/
+#EXTINF:-1,102 Radio
+http://media.login.in.th:1100/;
 #EXTINF:-1,102 Radio สถานีวิทยุกระจายเสียง ขส.ทบ
 http://media.login.in.th:1100/stream.mp3
 #EXTINF:-1,103 Like FM
@@ -39,6 +41,8 @@ http://radio.servradio.com:9398/;stream.mp3
 http://radio.servradio.com:9398/stream.mp3
 #EXTINF:-1,93.5 Top Radio FM
 https://a10.asurahosting.com:8250/radio.mp3
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/550897.jpg",93.5 Top Radio FM
+https://a10.asurahosting.com:8250/radio.mp3?refresh=1751553164542
 #EXTINF:-1,94 Bangkok Smile radio
 http://stream.pjcdn.com:9000/SuksonRadio?t=1461247913065
 #EXTINF:-1,97qfm
@@ -105,22 +109,22 @@ http://wpr-ice.streamguys.net/wpr-music-mp3-96
 https://media.onair.one:8200/stream
 #EXTINF:-1,City Radio Pattaya
 https://media.onair.one:8200/stream/1/?v=1769497160087
-#EXTINF:-1,CityLife
-http://onair.onair.network:8076/stream/1/
 #EXTINF:-1,CityLife 93.75 FM
 http://onair.onair.network:8076/
 #EXTINF:-1,CityLife FM
 http://onair.onair.network:8076/stream
+#EXTINF:-1,CityLife FM- 93.75 FM
+http://onair.onair.network:8076/stream/1/
 #EXTINF:-1,CMS Radio
 https://c13.radioboss.fm:18190/stream
 #EXTINF:-1,Cool 93 Fahrenheit
 http://coolism-web.cdn.byteark.com/
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/15431.png",COOL 93 Fahrenheit
+https://coolism-web3rd.cdn.byteark.com/stream/1/
+#EXTINF:-1,COOL 93 Fahrenheit 93.0
+https://coolism-webaac.cdn.byteark.com/
 #EXTINF:-1,Cool fahrenheit
 https://coolism-web3rd.cdn.byteark.com/stream/1/?n=a23a406b7a102e1dd35e
-#EXTINF:-1,COOL fahrenheit
-https://coolism-web3rd.cdn.byteark.com/stream/1/
-#EXTINF:-1,Cool Fahrenheit 93°
-https://coolism-webaac.cdn.byteark.com/
 #EXTINF:-1,COOLfahrenheit FM 93 - Thailand - Bangkok
 https://coolism-web.cdn.byteark.com/;stream/1
 #EXTINF:-1,CU Radio
@@ -167,6 +171,10 @@ https://etsradio-2.stream.laut.fm/etsradio-2?t302=2026-10-26_20-23-25&uuid=42718
 https://streaming.exclusive.radio/er/philcollins/icecast.audio
 #EXTINF:-1,Ezy Radio Old – Bangkok – TH
 http://112.121.150.133:9008/
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/15477.png",Family Radio
+https://ais-sa3.cdnstream1.com/2641_64.aac
+#EXTINF:-1,Family Radio
+https://ais-sa3.cdnstream1.com/2641_64.aac?https://ic2.sslstream.com/wfst-am?rnd=3691
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/th-farclubradio-logo.jpg",Farclubradio
 https://radio14.plathong.net/7030/;stream.mp3
 #EXTINF:-1,Farclubradio – Khlong San – Bangkok – TH
@@ -283,7 +291,7 @@ http://radio10.plathong.net:7100/;
 https://radio14.plathong.net/7338
 #EXTINF:-1,Kiss FM
 http://s1.thailandstreaming.net:8020/stream.nsv
-#EXTINF:-1,KISS FM PATTAYA
+#EXTINF:-1,Kiss FM Pattaya
 http://s1.thailandstreaming.net:8020/kiss.mp3
 #EXTINF:-1,Konsurinradio – Bang Kapi – Bangkok – TH
 https://radio10.plathong.net/7230/stream.mp3
@@ -295,6 +303,8 @@ https://radio1.ohmi-design.com/8086/;
 https://pakeefm.org/stream/300006/
 #EXTINF:-1,Looktung Eingdoi Station
 http://43.229.135.187:8000/radio.mp3?type=http
+#EXTINF:-1,Looktung Eingdoi Station เพลงลูกทุ่ง Thailand
+http://server1.lannaradio.com:8000/radio.mp3?type=http&nocache=52097
 #EXTINF:-1,Looktung Eingdoi Station เพลงลูกทุ่ง Thailand
 http://server1.lannaradio.com:8000/stream.nsv
 #EXTINF:-1,Looktung Eingdoi Station เพลงลูกทุ่ง เพื่อชีวิต radio
@@ -341,7 +351,7 @@ http://112.121.150.133:9000/;stream.nsv
 https://mlg-radio.stream.laut.fm/mlg-radio?t302=2026-10-26_20-23-27&ref=radiode&uuid=0cd45065-7dca-3030-c760-13d380b13193
 #EXTINF:-1,MP3 Quran - Islamic Thai Radio
 http://live.mp3quran.net:9934
-#EXTINF:-1,Mun Forward
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/15479.png",Mun FM
 https://cdn-th2.livestreaming.in.th/shoutcast/8730
 #EXTINF:-1,MUNforward Xtra – TH-50
 https://cdn-th2.livestreaming.in.th/shoutcast/8795
@@ -383,12 +393,12 @@ http://s1.thailandstreaming.net:8020/yes2day.mp3/
 https://radio10.plathong.net/7006/;stream.mp3
 #EXTINF:-1,Phuket LIVE 89.5
 https://4118.radio4.thzhost.com/
-#EXTINF:-1,Phuket Live Radio
-https://4118.radio4.thzhost.com/stream.mp3
 #EXTINF:-1,Phuket Live Radio 89.5
 http://radio4.thzhost.com:4118/
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/th-phuket-live-radio-895-logo.jpg",Phuket Live Radio 89.5
 https://4118.radio4.thzhost.com/;stream.mp3
+#EXTINF:-1,Phuket Live Radio 89.5
+https://4118.radio4.thzhost.com/stream.mp3
 #EXTINF:-1,Phuket Live Radio FM 89.5 - Thailand - Phuket
 https://4118.radio4.thzhost.com/;
 #EXTINF:-1,pinop
@@ -437,6 +447,8 @@ https://radio10.plathong.net/7084/;stream.mp3
 http://myradio3.plathong.net:8480/?type=http&nocache=388
 #EXTINF:-1,Radio Red Phuket
 https://stream.chiliradio.app/radiored
+#EXTINF:-1,Radio Report 1
+http://media.login.in.th:8135/;stream
 #EXTINF:-1,Radio Report 1
 http://media.login.in.th:8135/stream
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/tgn-580467-logo.jpg",Radio TGN
@@ -527,6 +539,8 @@ https://stream.pjcdn.com:8200/SuksonRadio?n=c5d8aa6423a731d510ce
 http://103.22.182.105:7072/
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/81002/logo_6DRe7MM9mq.png",Sunshine Radio
 https://cdn-th2.livestreaming.in.th/shoutcast/8030
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/15455.png",Sunshine Radio
+https://sunshine.ice.infomaniak.ch/sunshine-aac96.aac
 #EXTINF:-1,sunshine radio Pattaya
 https://cdn-th2.login.in.th/shoutcast/8030
 #EXTINF:-1,Surat City Radio FM 102.75 - Thailand - Surat Thani
@@ -547,6 +561,8 @@ http://thaipbs-live.cdn.byteark.com/live-en/playlist_720p/index.m3u8?n=c337d02e7
 https://listen.thai-radio.net/trhq
 #EXTINF:-1,THAI RADIO Surin
 http://streaming1.thai-radio.net/SurinHD
+#EXTINF:-1,Three Tops
+http://myradio.plathong.net:8068/;
 #EXTINF:-1,Top News
 https://live.topnews.co.th/hls/topnews.m3u8
 #EXTINF:-1,Top News
@@ -559,14 +575,22 @@ https://radio9.plathong.net/7146/stream.mp3
 https://radio9.plathong.net/7146/;stream.mp3
 #EXTINF:-1,TP TV channel: digital TV channel 10
 https://tv-live.tpchannel.org/live/tv.m3u8
+#EXTINF:-1,Traffic pro
+http://122.155.16.48:8955/stream.mp3
 #EXTINF:-1,Tu Radio 98.1 – 98.1 FM – TH-13
 http://203.131.210.196:8000/stream1/stream_livetype=http&nocache=17
+#EXTINF:-1,Vipak radio
+http://103.22.182.105:7068/;stream.mp3
 #EXTINF:-1,Voice Of MuslimThai - AM 837 - Thailand - Bangkok
 https://radio12.plathong.net/7234/;stream.mp
 #EXTINF:-1,Voice of Navy
-https://radio12.plathong.net/7346/
+http://radio12.plathong.net/7346/
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/15487.png",Voice of Navy
+https://radio12.plathong.net/7346/stream.mp3?listening-from-radio-garden=1663155076
+#EXTINF:-1,Voice of navy 12 Nongkhai
+http://rcp2.plathong.net:9926/
 #EXTINF:-1,Voice of navy 15 Narathiwat
-http://rcp2.plathong.net:9934/
+http://rcp2.plathong.net:9934
 #EXTINF:-1,Voice of navy 2 Bangna
 http://rcp2.plathong.net:9912/
 #EXTINF:-1,Voice of navy 7 Nakhon Phanom
@@ -592,7 +616,7 @@ https://radio12.plathong.net/9934/stream.mp3
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/81035/logo_56TyTv5ZB0.png",Voice of Navy Radio
 https://radio12.plathong.net/9936/stream.mp3
 #EXTINF:-1,Von FM 88 MHz
-http://rcp2.plathong.net:9922
+http://rcp2.plathong.net:9922/
 #EXTINF:-1,von4
 http://rcp1.plathong.net:7356/
 #EXTINF:-1,VR Radio 88.75 MHz - Thailand - Songkhla
@@ -745,6 +769,8 @@ http://media.login.in.th:8235/stream.mp3
 http://media.login.in.th:8220/stream.mp3
 #EXTINF:-1,สถานีวิทยุ ทภ.3 เชียงใหม่
 http://radio.servradio.com:8606
+#EXTINF:-1,สถานีวิทยุ ทภ.3 ลำพูน
+http://radio.servradio.com:9068/stream.mp3
 #EXTINF:-1,สถานีวิทยุกระจายเสียงแห่งประเทศไทย (AM 891 KHz)
 https://cdn-edge.iiptvcdn.com/radio_edge/51dd-90a9-c6ae-c7f7-49d4/playlist.m3u8
 #EXTINF:-1,สถานีวิทยุกระจายเสียงแห่งประเทศไทย (FM 92.5 MHz)
@@ -757,8 +783,6 @@ http://rcp2.plathong.net:9934/stream.utdq
 https://lb-media.mcot.net/RegionRadio/Chanthaburi.stream_aac/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/81097/logo_yLlVtn9aoY.png",สบายดี เรดิโอ Radio
 https://radio9.plathong.net/7264/stream.mp3
-#EXTINF:-1,สวพ Fm 91
-http://122.155.16.48:8955/stream.mp3
 #EXTINF:-1,สวพ.91
 http://122.155.16.48:8955/stream.mp3?n=95ce4891aa591a5fd301
 #EXTINF:-1,สังฆทานธรรม
@@ -773,5 +797,7 @@ http://rcp2.plathong.net:9922/stream.omap
 http://rcp2.plathong.net:9916/stream.vgjo
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/POEWQZ.png",เสียงจากทหารเรือ - Voice Of Navy FM 106Mhz Bangkok
 http://myradio.plathong.net:8648/
+#EXTINF:-1,เสียงจากทหารเรือ ส.ทร.5
+http://radio12.plathong.net/9918/stream.mp3
 #EXTINF:-1,โสรยามิวสิค – Bangkok – TH
 http://radio14.plathong.net:7146

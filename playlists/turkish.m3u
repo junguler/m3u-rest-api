@@ -1299,6 +1299,8 @@ https://i2.streams.ovh:9470/stream
 http://www.country-radio.eu:8044/128.mp3
 #EXTINF:-1,Best Fm
 http://46.20.7.126/;stream.mp3
+#EXTINF:-1,Best FM
+http://46.20.7.125/;
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1004193/logo_DzjFT9ZCFQ.jpg?v=20260529-media-restore",Best FM
 https://officialbestfm.radyotvonline.net/bestfmofficial
 #EXTINF:-1,Best FM – Istanbul – TR
@@ -3669,6 +3671,8 @@ https://anadolu.liderhost.com.tr:10876/
 https://anadolu.liderhost.com.tr:10876/;
 #EXTINF:-1,Halk Tv
 https://halktv.daioncdn.net/halktv/halktv_1080p.m3u8?sid=6vahxsup0jxlu0026app=c86957d3-74a7-44da-9ad2-dc358c769609u0026ce=3
+#EXTINF:-1,Halkın Sesi Radyo - 64 - Greece - athens - folk music - istanbul - politics & current affairs - protest songs - turkish music
+https://yayin.istanbulfm.com.tr/istanbulfm/playlist.m3u8
 #EXTINF:-1,Hamam D-Hotel Maris – Marmaris – TR-48
 http://la-ssd.myautodj.com:8006/
 #EXTINF:-1,Hamsi fm
@@ -4157,8 +4161,6 @@ http://yayin1.canliyayin.org:8210/
 http://dinle.ecefm.com:8646/
 #EXTINF:-1,istanbul fm
 https://live.radyofenomen.com/istanbulfm/128/playlist.m3u8
-#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/48461/logo_wwODvTwDHC.jpg?v=20260529-media-restore",Istanbul Fm
-https://yayin.istanbulfm.com.tr/istanbulfm/playlist.m3u8
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1000011/logo_0bAZFjo6l5.jpg?v=20260529-media-restore",İstanbul FM Akustik
 https://yayin.istanbulfm.com.tr/istanbulfm/akustik/playlist.m3u8
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1000013/logo_0qUC1oG27q.jpg?v=20260529-media-restore",İstanbul FM Alaturka
@@ -4270,6 +4272,8 @@ http://22193.live.streamtheworld.com:3690/JOY_FMAAC_SC
 #EXTINF:-1,Joy Fm
 https://provisioning.streamtheworld.com/pls/JOY_FMAAC.pls
 #EXTINF:-1,Joy FM
+https://22193.live.streamtheworld.com:443/JOY_FMAAC.aac
+#EXTINF:-1,Joy FM
 https://25653.live.streamtheworld.com/JOY_FMAAC_SC
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/48588/logo_yWmwkUQ0Cw.jpg?v=20260529-media-restore",Joy FM
 https://28573.live.streamtheworld.com/JOY_FM128AAC.aac
@@ -4303,6 +4307,8 @@ https://25453.live.streamtheworld.com/JOY_JAZZ128AAC_SC
 https://27913.live.streamtheworld.com/JOY_JAZZ128AAC_SC
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/88524973.png",Joy Jazz dinle
 https://27913.live.streamtheworld.com/JOY_JAZZ128AAC.aac
+#EXTINF:-1,Joy Turk
+https://22183.live.streamtheworld.com:443/JOY_TURKAAC.aac
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/15538.png",Joy Turk
 https://25503.live.streamtheworld.com/JOY_TURK.mp3
 #EXTINF:-1,Joy Turk
@@ -4384,11 +4390,11 @@ https://29083.live.streamtheworld.com/JOY_TURK_SC
 #EXTINF:-1,joytürk fm
 https://27913.live.streamtheworld.com/JOY_TURK_SC
 #EXTINF:-1,JoyTurk Rock
+https://23613.live.streamtheworld.com:443/JOYTURK_ROCK128AAC.aac
+#EXTINF:-1,JoyTurk Rock
 https://25643.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac?dist=onlineradiobox
 #EXTINF:-1,JoyTürk Rock
 http://21633.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac?/;stream.mp3
-#EXTINF:-1,JoyTürk Rock
-http://23613.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac
 #EXTINF:-1,JoyTürk Rock - Rock Vibes from Turkey
 https://23623.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/6062668.png",JoyTurk Rock dinle
@@ -5740,6 +5746,8 @@ https://radio.mihr.com/radio/8000/radio.mp3
 #EXTINF:-1,Mikrasiatis Radio
 http://stream.radio.co/s584f20f45/listen
 #EXTINF:-1,Mio Radio
+http://s2.myradiostream.com:13662/;
+#EXTINF:-1,Mio Radio
 https://s2.myradiostream.com:13662/;?type=http&nocache=1769756485?0.283950275860107
 #EXTINF:-1,Mio Radio
 https://s2.myradiostream.com:13662/?type=http&nocache=1769756485?0.283950275860107
@@ -6173,6 +6181,8 @@ https://yayin.hostwin.net/8888/stream%20%20oyunpiyatfm
 https://yayin.hostwin.net/8888/stream%20%20oyunpiyatfm?n=12690dc7d4111b310b70
 #EXTINF:-1,Öz FM radio
 https://live.ozfm.com.tr:9914/
+#EXTINF:-1,Özel FM
+https://ozelfm.80.yayin.com.tr/;stream/1
 #EXTINF:-1,Özel FM 103.2
 https://ozelfm.80.yayin.com.tr/stream/1/
 #EXTINF:-1,Özgür Kürtçe Müzik
@@ -6417,8 +6427,8 @@ https://listen.powerapp.com.tr/powerdeep/abr/playlist.m3u8
 https://listen.powerapp.com.tr/powerdeep/abr/powerdeep/256/chunks.m3u8
 #EXTINF:-1,Power Deep
 https://live.powerapp.com.tr/powerdeep/mpeg/icecast.audio
-#EXTINF:-1,POWER EARTH
-http://listen.powerapp.com.tr/powerearth/abr/playlist.m3u8
+#EXTINF:-1,Power Earth
+https://listen.powerapp.com.tr/powerearth/abr/playlist.m3u8
 #EXTINF:-1,Power Electronics - 320 - The Russian Federation -
 http://79.111.14.76:8000/powerelectronics
 #EXTINF:-1,Power FM
@@ -7357,6 +7367,8 @@ https://www.4stream.pl/stream/18312
 http://montmartre.ice.infomaniak.ch/montmartre.aac
 #EXTINF:-1,Radio Mood
 http://yayin.radiomoodtr.com:5862/
+#EXTINF:-1,Radio Mood
+http://yayin.radiomoodtr.com:5862/;stream/1
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/68603.v8.png",Radio Mood
 https://radyo.yayin.com.tr:5862/stream
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/100719603.jpg",Radio Mood
@@ -8930,6 +8942,8 @@ https://radyo1.radyo-dinle.tc/8036/server
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/48750/logo_zYqmkDDWhH.png",Radyo Pop Mix
 https://anadolu.liderhost.com.tr:6010/
 #EXTINF:-1,Radyo Pop Mix
+https://anadolu.liderhost.com.tr:6010/;stream.nsv
+#EXTINF:-1,Radyo Pop Mix
 https://anadolu.liderhost.com.tr:6010/stream.nsv
 #EXTINF:-1,Radyo Poturgeli
 https://yayin.radyopoturgeli.com/4444/stream
@@ -9138,11 +9152,11 @@ http://park.netradyom.com:9300/
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/16259.v5.png",Radyo Voyage
 http://voyagewmp.radyotvonline.com/
 #EXTINF:-1,Radyo Voyage
+http://voyagewmp.radyotvonline.com/;
+#EXTINF:-1,Radyo Voyage
 http://voyagewmp.radyotvonline.com/;stream.mp3
 #EXTINF:-1,Radyo Voyage
 https://ssldyg.radyotvonline.com/pozitif/smil:voyage.smil/playlist.m3u8
-#EXTINF:-1,RADYO VOYAGE
-http://voyagewmp.radyotvonline.com/;
 #EXTINF:-1,Radyo Voyage 107.4 FM
 http://voyagesc.radyotvonline.com/
 #EXTINF:-1,Radyo X
