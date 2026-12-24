@@ -135,6 +135,8 @@ https://azura.971solidlovefm.com/listen/solidlovefm/radio.mp3
 http://la-ssd.myautodj.com:8090/listen.pls?sid=1?n=f768ffc4354d26227d05
 #EXTINF:-1,97.9 Home Radio Manila
 http://142.44.212.114:9071/stream
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/51991557.jpg",97.9 Love Radio Cebu
+https://azura.loveradio.com.ph/listen/love_radio_manila/radio.mp3
 #EXTINF:-1,98.3 Home Radio General Santos - DXQS
 http://hrgensan.radioca.st:9341/stream
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/119184414.jpg",98.3 Love Radio Dagupan
@@ -193,6 +195,8 @@ http://28093.live.streamtheworld.com/AXR_MANILA.mp3
 http://27253.live.streamtheworld.com:3690/AXR_SC
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/104598208.jpg",AXR Manila
 https://22243.live.streamtheworld.com/AXR_MANILAAAC.aac?dist=radioly
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/104598208.jpg",AXR Manila
+https://22283.live.streamtheworld.com/AXR_MANILAAAC.aac?dist=radioly
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/84301/logo_dVJ68rKlCr.png",AXR Manila Radio
 https://22253.live.streamtheworld.com/AXR_MANILAAAC.aac
 #EXTINF:-1,Babe Radio
@@ -233,6 +237,8 @@ https://stream.blissradio.net/radio/8000//radio.mp3?n=8c0dea870aae6fbea651
 https://m2gph.online/listen/bmc_radio/radio.mp3
 #EXTINF:-1,Bombo Radyo Davao
 http://28103.live.streamtheworld.com/MORFM_S01AAC_48/HLS/playlist.m3u8
+#EXTINF:-1,Boracay Beach Radio
+http://s7.viastreaming.net:8390/
 #EXTINF:-1,Boracay Beach Radio
 http://s7.viastreaming.net:8390/listen.pls
 #EXTINF:-1,Boracay FM laut.fm
@@ -387,8 +393,6 @@ https://stream.radio.co/s14821250a/listen
 https://stream.appradiofm.com/stream?url=http://stream.radio.co/se9de95c10/listen
 #EXTINF:-1,DZBR Bible Radio
 https://stream.radio.co/se9de95c10/low
-#EXTINF:-1,DZMB - Love Radio Manila 90.7 FM
-https://azura.loveradio.com.ph/listen/love_radio_manila/radio.mp3
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/120221.v2.png",DZME 1530
 http://canada1.reliastream.com:8060/
 #EXTINF:-1,DZMM
@@ -399,12 +403,16 @@ http://209.126.124.126:8852/stream
 http://us2.amfmph.com:8119/high
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/7714593.jpg",DZRH
 https://ssl.gstatic.com/dictionary/static/sounds/20220808/stapes--_gb_1.mp3
+#EXTINF:-1,DZRH News
+https://streamingv2.shoutcast.com/JamendoLounge
 #EXTINF:-1,DZRH News FM GenSan
 http://198.27.74.142:6137/stream
 #EXTINF:-1,DZWM - Work of Mary 864 AM
 https://eradioportal.com/asxfile/dzwm_alaminos.asx
 #EXTINF:-1,Easy Radio Jimalalud
 http://us1.amfmph.com:8641/live
+#EXTINF:-1,Easy Rock
+https://streaming.exclusive.radio/uber/easyrock/icecast.audio
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/56217237.png",Easy Rock 96.3 FM
 https://azura.easyrock.com.ph/listen/easy_rock_manila/radio.mp3
 #EXTINF:-1,Easy Rock Bacolod
@@ -533,6 +541,8 @@ https://edge.mixlr.com/channel/gtqpn?listening-from-radio-garden=1654604184?n=2f
 https://edge.mixlr.com/channel/gtqpn
 #EXTINF:-1,Halo Halo Radio Cebu 105.1 FM
 https://s2.radio.co/s8d8aade20/listen
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/13187.png",Heart FM
+https://media-ssl.musicradio.com/HeartLondon#
 #EXTINF:-1,Heart FM 92.7 Cagayan de Oro
 http://209.126.124.126:8745/stream
 #EXTINF:-1,Heart FM 92.7Mhz Cagayan De Oro City
@@ -543,6 +553,8 @@ https://us1.amfmph.com:2199/tunein/heartfmbukidnon-stream.pls?n=abd28a79e5681515
 https://das-edge14-live365-dal02.cdnstream.com/a23336
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/83930370.jpg",HIGHLIGHTS RADIO
 https://ice66.securenetsystems.net/THEBEAT1041
+#EXTINF:-1,Home Radio
+https://hrmanila.radioca.st/stream
 #EXTINF:-1,Home Radio Davao
 http://142.44.212.114:9357/stream
 #EXTINF:-1,Home Radio Davao
@@ -701,8 +713,6 @@ https://lovemalaybalay.radioca.st/listen.pls?n=e87cc2f7e1d4c5e50b3a
 http://138.201.198.218:8256/stream
 #EXTINF:-1,Love Radio Roxas
 http://loveradioroxas.radioca.st:8216/stream
-#EXTINF:-1,Love Radio Roxas
-https://yesfmurdaneta.radioca.st/
 #EXTINF:-1,Love Radio Santiago
 http://lovesantiago.radioca.st:8832/stream
 #EXTINF:-1,Love Radio Santiago
@@ -755,6 +765,8 @@ https://streamer.radio.co/sec36cd5f1/listen
 https://s5.radio.co/s16a1d562a/listen
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/23623771.jpg",Monsterous Radio
 https://14223.live.streamtheworld.com/SAM08AAC033_SC?dist=radioly
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/23623771.jpg",Monsterous Radio
+https://26313.live.streamtheworld.com/SAM08AAC033_SC?dist=radioly
 #EXTINF:-1,MOR
 http://28103.live.streamtheworld.com/MORFM_S01_SC
 #EXTINF:-1,MOR
@@ -901,14 +913,14 @@ https://xcite.radyoph.com:8000/rbvalencia64
 http://148.72.153.65:8119/high
 #EXTINF:-1,Radyo Katribu Philippines Teleradyo
 https://io.radyoph.com:8020/katribu
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/898552.png",Radyo Natin
+https://sound.amfm.link/radio/8000/dybr
 #EXTINF:-1,Radyo Natin Agoo
 https://pinas.radyonatinfm.com:8000/agoo
 #EXTINF:-1,Radyo Natin Argao
 https://sound.radyonatinfm.com:8030/argao
 #EXTINF:-1,Radyo Natin Baao
 https://xcite.radyonatinfm.com:8030/baao
-#EXTINF:-1,Radyo Natin Bais
-https://sound.amfm.link/radio/8000/dybr
 #EXTINF:-1,Radyo Natin Baler
 https://wave.radyonatinfm.com:8010/baler
 #EXTINF:-1,Radyo Natin Bangued
@@ -1121,6 +1133,8 @@ https://24streams.gr:8057/stream
 https://24streams.gr/8057/stream
 #EXTINF:-1,Shakey's Radio
 https://listen.radioking.com/radio/710294/stream/775835
+#EXTINF:-1,Sky Radio
+https://22543.live.streamtheworld.com/SKYRADIO.mp3?dist=skyradio_web&ttag=talpa_consent:0&gdpr=1&gdpr_consent=CPdYzQAPdYzQAADABCNLCYCgAAAAAEJAAAAAAAAMEgJgAVAAuACAAGQARAAmgBPADEAH4AQAAjAB3gEIAItARwBHQCdgIpAXmAwQAoJAJAAqACAAGQARAAmABPAHeARwBeYqAGAEwAjgC8xkAMAJgBHAF5joBYAFQAQAAyACIAEwAJ4AYgB3gEWAI4AvMcACAAuAQghAEACYAGIAd4BHCQAEAC5KAMAEQAJgAYgB3gEcAXmUgFgAVABAADIAIgATAAngBiAHeARYAjgC8ygAEAC4.YAAAAAAAA7AA
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/13222.png",SLOWLY RADIO
 https://listen.radioking.com/radio/421816/stream/475126
 #EXTINF:-1,SLOWLY RADIO
@@ -1277,6 +1291,8 @@ https://yesfmiligan.radioca.st/listen.pls
 http://yesfmurdaneta.radioca.st:8258/stream
 #EXTINF:-1,Yes The Best Zamboanga
 http://yesfmzamboanga.radioca.st/listen.pls?sid=1?n=bcb200ad8ef64d16e6f3
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/20784164.jpg",Yes Urdaneta 104.1 FM
+https://yesfmurdaneta.radioca.st/
 #EXTINF:-1,Yes! The Best Cebu - DYHR
 http://yesfmcebu.radioca.st:9136/stream
 #EXTINF:-1,Yes! The Best Dumaguete - DYYD

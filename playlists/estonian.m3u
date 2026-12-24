@@ -9,6 +9,8 @@ http://puma.streemlion.com:1810/stream
 https://puma.streemlion.com:1830/stream
 #EXTINF:-1,Country Station Listen live
 https://country-station.stream.laut.fm/country-station?t302=2026-10-26_07-49-35&uuid=b2f7dd67-5ac8-073b-17d8-6e7586bb2d8b
+#EXTINF:-1,DFM
+https://dfm.hostingradio.ru/dfm96.aacp
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/92379.v4.png",Doubleclap Radio
 https://s3.radio.co/scfd7273b2/listen
 #EXTINF:-1,Duo Country
@@ -238,6 +240,8 @@ https://volna.babahhcdn.com/volna
 #EXTINF:-1,Relax cafe
 https://edge04.cdn.bitflip.ee:8888/cafe?_i=44dc3eb7&n=60f39cc52c9a381c5544
 #EXTINF:-1,Relax Cafe
+https://edge02.cdn.bitflip.ee:8888/cafe?_i=44dc3eb7
+#EXTINF:-1,Relax Cafe
 https://edge03.cdn.bitflip.ee:8888/cafe?_i=84c454e3
 #EXTINF:-1,Relax Cafe
 https://edge04.cdn.bitflip.ee:8888/cafe?_i=44dc3eb7
@@ -248,17 +252,23 @@ https://edge03.cdn.bitflip.ee:8888/relax?_i=84c454e3
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/82993.v25.png",Relax FM, Tallinn
 https://edge01.cdn.bitflip.ee:8888/relax?_i=44dc3eb7
 #EXTINF:-1,Relax Instrumental
+https://edge02.cdn.bitflip.ee:8888/instrumental?_i=44dc3eb7
+#EXTINF:-1,Relax Instrumental
 https://edge03.cdn.bitflip.ee:8888/instrumental?_i=84c454e3
 #EXTINF:-1,Relax Instrumental
 https://edge04.cdn.bitflip.ee:8888/instrumental?_i=44dc3eb7
 #EXTINF:-1,Relax Instrumental - Estonia - Tallinn
 https://edge03.cdn.bitflip.ee:8888/instrumental?_i=524de1e9
 #EXTINF:-1,Relax International
+https://edge02.cdn.bitflip.ee:8888/international?_i=44dc3eb7
+#EXTINF:-1,Relax International
 https://edge04.cdn.bitflip.ee:8888/international?_i=44dc3eb7
 #EXTINF:-1,Relax International - Estonia - Tallinn
 https://edge03.cdn.bitflip.ee:8888/international?_i=524de1e9
 #EXTINF:-1,Relax Jazz
 https://edge04.cdn.bitflip.ee:8888/RETRO?_i=5f69097c
+#EXTINF:-1,Relax Spa
+https://edge02.cdn.bitflip.ee:8888/spa?_i=44dc3eb7
 #EXTINF:-1,Relax Spa - Estonia - Tallinn
 https://edge02.cdn.bitflip.ee:8888/spa?_i=524de1e9
 #EXTINF:-1,Retro Fm
@@ -302,6 +312,8 @@ http://skyplus.babahhcdn.com/RR
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/03/c300.png",Russkoe Radio
 https://edge03.cdn.bitflip.ee:8888/RR
 #EXTINF:-1,Russkoe Radio
+https://edge04.cdn.bitflip.ee:8888/RR?_i=5f69097c
+#EXTINF:-1,Russkoe Radio
 https://edge43.cdn.bitflip.ee:8888/RR?_i=34f2dbb8
 #EXTINF:-1,Russkoe Radio ee - Estonia - Tallinn
 https://edge04.cdn.bitflip.ee:8888/RR?_i=524de1e9
@@ -322,6 +334,8 @@ https://sky.babahhcdn.com/SKYgold
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/29037.v10.png",Sky Plus
 https://edge01.cdn.bitflip.ee:8888/SKYPLUS?_i=44dc3eb7
 #EXTINF:-1,Sky Plus
+https://edge04.cdn.bitflip.ee:8888/SKYPLUS?_i=5f69097c
+#EXTINF:-1,Sky Plus
 https://edge42.cdn.bitflip.ee:8888/SKYPLUS?_i=34f2dbb8
 #EXTINF:-1,Sky Plus - Estonia - Tallinn
 https://edge04.cdn.bitflip.ee:8888/SKYPLUS?_i=524de1e9
@@ -329,6 +343,8 @@ https://edge04.cdn.bitflip.ee:8888/SKYPLUS?_i=524de1e9
 http://skyplus.babahhcdn.com/SKYPLUS
 #EXTINF:-1,Sky Plus DnB
 https://edge03.cdn.bitflip.ee:8888/NRJdnb?n=9dfb3fe67367097bd552
+#EXTINF:-1,Sky Plus DNB
+https://edge02.cdn.bitflip.ee:8888/NRJdnb?_i=5e295118
 #EXTINF:-1,Sky Plus DNB
 https://edge43.cdn.bitflip.ee:8888/NRJdnb?_i=34f2dbb8
 #EXTINF:-1,Sky Plus Raadio - Dance
@@ -341,6 +357,8 @@ https://edge43.cdn.bitflip.ee:8888/SKY?_i=34f2dbb8
 https://edge05.cdn.bitflip.ee:8888/SKY?_i=524de1e9
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/03/c300.png",Sky Radio EE
 http://s1.skyradio.com.mk:8002/?1461419091351.mp3
+#EXTINF:-1,Sky Радио
+https://edge02.cdn.bitflip.ee:8888/SKY?_i=44dc3eb7
 #EXTINF:-1,Sky Радио
 https://edge42.cdn.bitflip.ee:8888/SKY?_i=34f2dbb8
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/73248.v8.png",SKY Радио
@@ -381,6 +399,8 @@ http://live.rcast.net:9172/;stream.nsv
 http://live.rcast.net:9172/stream
 #EXTINF:-1,Xl Radio - Estonia
 http://live.rcast.net:9172/stream.nsv
+#EXTINF:-1,Большое Радио
+https://listen2.myradio24.com/8286
 #EXTINF:-1,Радио Ностальгия radio
 https://c16.radioboss.fm:8327/stream
 #EXTINF:-1,Русское Радио

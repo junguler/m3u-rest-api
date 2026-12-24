@@ -1032,9 +1032,9 @@ https://allzic42.ice.infomaniak.ch/allzic56.mp3
 #EXTINF:-1,Allzic Radio Comédies Musicales
 https://allzic46.ice.infomaniak.ch/allzic46.aac
 #EXTINF:-1,Allzic Radio Comptines
-http://allzic05.ice.infomaniak.ch/allzic05.mp3
-#EXTINF:-1,Allzic Radio Comptines
 http://allzic05.ice.infomaniak.ch/allzic05.mp3?n=dfc2de800ec199a9129d
+#EXTINF:-1,Allzic Radio Comptines
+https://allzic05.ice.infomaniak.ch/allzic05.mp3
 #EXTINF:-1,Allzic Radio Country
 http://allzic32.ice.infomaniak.ch/allzic32.mp3?n=417a67e99e0abd3df9c7
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/103182125.png",Allzic Radio COUNTRY
@@ -1052,9 +1052,9 @@ https://allzic31.ice.infomaniak.ch/allzic31.mp3
 #EXTINF:-1,ALLZIC RADIO DEEP DISCO
 http://allzic31.ice.infomaniak.ch/allzic31
 #EXTINF:-1,Allzic Radio Disco
-http://allzic36.ice.infomaniak.ch/allzic36.mp3
-#EXTINF:-1,Allzic Radio Disco
 http://allzic36.ice.infomaniak.ch/allzic36.mp3?n=394f1ebafdadc625e8c1
+#EXTINF:-1,Allzic Radio Disco
+https://allzic36.ice.infomaniak.ch/allzic36.mp3
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/18752301.png",Allzic Radio DISCO
 https://allzic31.ice.infomaniak.ch/allzic31.aac
 #EXTINF:-1,ALLZIC RADIO DISCO
@@ -5168,13 +5168,13 @@ http://stream.vestaradio.com/Skylegend
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/69099.v15.png",Elektro-Choc
 https://manager.conceptradio.fr:1255/stream
 #EXTINF:-1,Elise radio
-https://elise.wanastream.com:25000/;stream.nsv
-#EXTINF:-1,Elise radio
 https://elise.wanastream.com:25000/stream.nsv
 #EXTINF:-1,Elise radio
 https://elise.wanastream.com:25000/stream.nsv?n=122e638ea0bc8ce0f370
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/elise-radio-645031-logo.jpg",Elise Radio
 http://serveur2.wanastream.com:25000/eliseradio.mp3
+#EXTINF:-1,Elise Radio
+https://elise.wanastream.com:25000/;stream.nsv
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/100602.v17.png",Elise Radio
 https://elise.wanastream.com:25000/stream
 #EXTINF:-1,Elise Radio – Morzine – Auvergne Region – FR
@@ -8181,6 +8181,8 @@ https://stream.appradiofm.com/stream?url=http://impactfm2.ice.infomaniak.ch/impa
 https://impactfm-annees60.ice.infomaniak.ch/impactfm-annees60-64.aac
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/55012403.jpg",Impact FM - Années 70
 https://impactfmannees70.ice.infomaniak.ch/impactfmannees70-64.aac
+#EXTINF:-1,Impact FM - Années 80
+https://impactfmannees80.ice.infomaniak.ch/impactfmannees80-64.aac
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/28013524.jpg",Impact FM - Années 90
 https://impactfm-annees90.ice.infomaniak.ch/impactfm-annees90-64.aac
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/22992967.jpg",Impact FM - Chansons Françaises
@@ -8201,8 +8203,6 @@ https://rfm.lmn.fm/rfm-wr15.mp3?aw_0_1st.playerid=lgrdrnwsEcouterRadioEnLigne
 https://impactfm-noel.ice.infomaniak.ch/impactfm-noel-64.aac
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1002773/logo_hvA1jqXxi2.jpg?v=20260529-media-restore",Impact FM – Sur la route
 https://impactfmsurlaroute.ice.infomaniak.ch/impactfm-surlaroute-64.aac
-#EXTINF:-1,Impact FM annees 80
-https://impactfmannees80.ice.infomaniak.ch/impactfmannees80-64.aac
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/6437.v5.png",Impact FM, Lyon
 https://impactfm.ice.infomaniak.ch/impactfm-64.aac
 #EXTINF:-1,In Love Radio
@@ -8341,12 +8341,20 @@ https://jazz-radio-afro.ice.infomaniak.ch/jazz-radio-afro.mp3
 https://jazzblackmusic.ice.infomaniak.ch/jazzblackmusic-high.mp3
 #EXTINF:-1,Jazz Radio - Blues
 https://jazzblues.ice.infomaniak.ch/jazzblues-high
+#EXTINF:-1,Jazz Radio - Blues
+https://jazzblues.ice.infomaniak.ch/jazzblues-high.mp3
 #EXTINF:-1,Jazz Radio - Contemporary Jazz
 https://jazz-wr05.ice.infomaniak.ch/jazz-wr05-128.mp3
 #EXTINF:-1,Jazz Radio - Electro Swing
 https://jazz-wr04.ice.infomaniak.ch/jazz-wr04-128.mp3
 #EXTINF:-1,Jazz Radio - Electro Swing
 https://shout.radiocountryacadienne.com:8004/;stream
+#EXTINF:-1,Jazz Radio - Funk
+https://jazz-wr06.ice.infomaniak.ch/jazz-wr06-128.mp3
+#EXTINF:-1,Jazz Radio - Gospel
+https://jazz-wr07.ice.infomaniak.ch/jazz-wr07-64.aac
+#EXTINF:-1,Jazz Radio - Groov'Up par DJ Master Phil
+https://jazz-wr13.ice.infomaniak.ch/jazz-wr13-128.mp3
 #EXTINF:-1,JAZZ RADIO - Groov'Up par DJ Master Phil
 http://kernews.ice.infomaniak.ch/kernews-128.aac
 #EXTINF:-1,Jazz Radio - Jazz & Cinema
@@ -8358,7 +8366,7 @@ http://jazz-wr17.ice.infomaniak.ch/jazz-wr17-128.mp3?n=25a3153033695b6f217b
 #EXTINF:-1,JAZZ RADIO - Jazz && Classique
 http://jazz-wr17.ice.infomaniak.ch/jazz-wr17-128.mp3
 #EXTINF:-1,Jazz Radio - Jazz Fusion
-http://jazz-radio-fusion.ice.infomaniak.ch/jazz-radio-fusion.mp3
+https://jazz-radio-fusion.ice.infomaniak.ch/jazz-radio-fusion.mp3
 #EXTINF:-1,Jazz Radio - Jazz Gospel
 https://jazz-wr07.ice.infomaniak.ch/jazz-wr07-128.mp3
 #EXTINF:-1,Jazz Radio - Jazz Manouche
@@ -8399,10 +8407,10 @@ https://jazz-wr10.ice.infomaniak.ch/jazz-wr10-128.mp3
 https://jazz-wr12.ice.infomaniak.ch/jazz-wr12-128.mp3
 #EXTINF:-1,Jazz Radio - Soul Food DJ Philgood
 https://icecast.skyrock.net/s/urban_music_aac_64k
-#EXTINF:-1,Jazz Radio - Stax & Motown
-https://jazz-wr15.ice.infomaniak.ch/jazz-wr15-128.mp3
 #EXTINF:-1,Jazz Radio - Stax and Motown
 http://icecast.radiofrance.fr/fbcreuse-lofi.mp3?ID=pd569ib97j
+#EXTINF:-1,Jazz Radio - Stax and Motown
+https://jazz-wr15.ice.infomaniak.ch/jazz-wr15-128.mp3
 #EXTINF:-1,JAZZ RADIO - Stax and Motown
 https://stream.rcs.revma.com/23yuem43ehuvv
 #EXTINF:-1,Jazz Radio - Sunset
@@ -8465,8 +8473,6 @@ https://jazz-wr06.ice.infomaniak.ch/jazz-wr06-64.aac
 https://jazzblackmusic.ice.infomaniak.ch/jazzblackmusic-high.mp3?type=.mp3/stream.mp3
 #EXTINF:-1,Jazz Radio Gospel – Lyon – Auvergne Region – FR
 http://broadcast.infomaniak.ch/jazz-wr07-128.mp3.m3u
-#EXTINF:-1,Jazz Radio Groov up Radio
-http://jazz-wr13.ice.infomaniak.ch/jazz-wr13-128.mp3
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/112504545.png",Jazz Radio Groov'Up
 https://jazz-wr13.ice.infomaniak.ch/jazz-wr13-64.aac
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/5MI4CR.png",Jazz Radio Groov'up DJ MASTERPHIL
@@ -8570,15 +8576,9 @@ https://jzr-saxo.ice.infomaniak.ch/jzr-saxo.mp3?n=baf202301409d602961f
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/47380/logo_fRc5gjIvFP.png",JazzBox Radio International
 https://rcast.pro-fhi.net:9022/stream
 #EXTINF:-1,JazzRadio.fr Blues
-https://jazzblues.ice.infomaniak.ch/jazzblues-high.mp3
-#EXTINF:-1,JazzRadio.fr Blues
 https://jazzblues.ice.infomaniak.ch/jazzblues-high.mp3?n=ea3999b5871fee2f5662
 #EXTINF:-1,JazzRadio.fr Funk
-https://jazz-wr06.ice.infomaniak.ch/jazz-wr06-128.mp3
-#EXTINF:-1,JazzRadio.fr Funk
 https://jazz-wr06.ice.infomaniak.ch/jazz-wr06-128.mp3?n=43ef72f21ce1d04a292a
-#EXTINF:-1,Jazzradio.fr Gospel
-https://jazz-wr07.ice.infomaniak.ch/jazz-wr07-64.aac
 #EXTINF:-1,Jazzradio.fr Gospel
 https://jazz-wr07.ice.infomaniak.ch/jazz-wr07-64.aac?n=7e7fd22cff8980d31bb0
 #EXTINF:-1,JazzRadio.fr Groove
@@ -8931,6 +8931,8 @@ https://manager5.streamradio.fr:1280/stream
 https://listen.radioking.com/radio/333865/stream/382282
 #EXTINF:-1,La French Radio Portugal
 https://listen.radioking.com/radio/540161/stream/598784
+#EXTINF:-1,La Grande Evasion
+https://www.lagrandeevasion.fr/wp-content/uploads/song/2021/06/the-boys-arrive_60b90a7eb0ce5_aac.m4a
 #EXTINF:-1,La Grande Musique
 https://n11.rcs.revma.com/186wgykpq42vv?rj-ttl=5&rj-tok=AAABkeZEpYoA2Z0gtd9IO7x5uA
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/129748.v8.png",La Grande Musique
@@ -9123,6 +9125,8 @@ http://radio-shoutcast.cyber-streaming.com:8002/
 http://radio-shoutcast.cyber-streaming.com:8002/stream/
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/117558.v1.png",La Yaute
 https://ecmanager4.pro-fhi.net:2680/
+#EXTINF:-1,La Yaute
+https://ecmanager4.pro-fhi.net:2680/;stream.nsv
 #EXTINF:-1,La Yaute
 https://ecmanager4.pro-fhi.net:2680/stream
 #EXTINF:-1,La Yaute radio
@@ -11240,7 +11244,7 @@ https://ods.ice.infomaniak.ch/ods-high.aac
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/45653/logo_pU6VzndlAd.png",ODS Radio
 https://ods.ice.infomaniak.ch/ods-savoie.aac
 #EXTINF:-1,ODS Radio - Années 80
-http://ods-wr01.ice.infomaniak.ch/ods-wr01.mp3
+https://ods-wr01.ice.infomaniak.ch/ods-wr01.mp3
 #EXTINF:-1,ODS radio années 80
 https://ods-wr01.ice.infomaniak.ch/ods-wr01.aac
 #EXTINF:-1,ODS radio années 90
@@ -12503,6 +12507,8 @@ http://direct.radioarmenie.com:9029/listen.pls
 http://direct.radioarmenie.com:9029/stream/1/
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/4995.v5.png",Radio Armenie FM
 http://direct.radioarmenie.com:9029/stream/
+#EXTINF:-1,Radio Armenie FM
+http://direct.radioarmenie.com:9029/stream/;
 #EXTINF:-1,Radio Arpitania
 https://listen.radioking.com/radio/28783/stream/64720?n=943cce96bff23bebdcd6
 #EXTINF:-1,Radiô Arpitania – FR-75
@@ -13384,9 +13390,9 @@ https://radioespacefrenchmix.ice.infomaniak.ch/radioespacefrenchmix.aac
 #EXTINF:-1,Radio Espace French Touch
 http://egwr-espace-001.ice.infomaniak.ch/egwr-espace-001.mp3
 #EXTINF:-1,Radio Espace Hot 30
-http://espace-vintage.ice.infomaniak.ch/espace-vintage-high.mp3
-#EXTINF:-1,Radio Espace Hot 30
 http://espace-vintage.ice.infomaniak.ch/espace-vintage-high.mp3?type=.mp3/stream.mp3
+#EXTINF:-1,Radio Espace Hot 30
+https://espace-vintage.ice.infomaniak.ch/espace-vintage-high.mp3
 #EXTINF:-1,Radio Espace Latino
 http://egwr-espace-latino.ice.infomaniak.ch/egwr-espace-latino.mp3
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/63855.v8.png",Radio Espérance
@@ -13411,8 +13417,8 @@ https://cdnradio.streamakaci.com/louange.mp3
 https://esperance.streamakaci.com/louange.mp3
 #EXTINF:-1,Radio Espérance Louange
 https://esperance.streamakaci.com/louange.mp3?n=7e34ef68ef879a7a8ef5
-#EXTINF:-1,Radio Esperance Musique Sacrée
-http://esperance.streamakaci.com/musique.mp3
+#EXTINF:-1,Radio Espérance Musique Sacrée
+https://esperance.streamakaci.com/musique.mp3
 #EXTINF:-1,Radio Espérance Musique Sacrée
 https://esperance.streamakaci.com/musique.mp3?n=29dce2b7563326b5ff56
 #EXTINF:-1,Radio Espérance Parole de Dieu
@@ -14033,10 +14039,10 @@ http://radiojudaica.ice.infomaniak.ch/radiojudaica-128.mp3?_=1
 http://radiojudaica.ice.infomaniak.ch/radiojudaica-128.mp3?_=1?n=453fa4c39b17fc3564bb
 #EXTINF:-1,Radio Judaica – Lyon – Auvergne Region – FR
 http://broadcast.infomaniak.ch/judaica-high.mp3.m3u
+#EXTINF:-1,Radio Judaica Lyon
+https://judaica.ice.infomaniak.ch/judaica-high
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/7163.v5.png",Radio Judaica Lyon
 https://judaica.ice.infomaniak.ch/judaica-high.mp3?ua=InfomaniakPlayer
-#EXTINF:-1,Radio Judaïca Lyon
-http://judaica.ice.infomaniak.ch:80/judaica-high
 #EXTINF:-1,Radio Judaica Lyon - RJL
 https://stunnel1.cyber-streaming.com:9120/
 #EXTINF:-1,Radio Judaïca Strasbourg
@@ -18857,10 +18863,10 @@ https://virageradio.ice.infomaniak.ch/virageradio-high.aac
 https://virageradio.ice.infomaniak.ch/virageradio-villefranche.aac
 #EXTINF:-1,VIRAGE RADIO CHAMBERY
 https://virageradio.ice.infomaniak.ch/virageradio-chambery.aac?i=47784
-#EXTINF:-1,Virage radio Légende du rock
-https://virage-radio-legende-du-rock.ice.infomaniak.ch/virage-radio-legende-du-rock.mp3
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/45248307.jpg",Virage Radio Légende du Rock
 https://virage-radio-legende-du-rock.ice.infomaniak.ch/virage-radio-legende-du-rock.aac
+#EXTINF:-1,Virage Radio Légende du Rock
+https://virage-radio-legende-du-rock.ice.infomaniak.ch/virage-radio-legende-du-rock.mp3
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/45198621.jpg",Virage Radio Metal
 https://virage-radio-metal.ice.infomaniak.ch/virage-radio-metal.aac
 #EXTINF:-1,Virage Radio Metal
@@ -18871,10 +18877,10 @@ https://vir-wr02.ice.infomaniak.ch/vir-wr02.mp3
 http://virage-rock-2000.ice.infomaniak.ch/virage-rock-2000.mp3
 #EXTINF:-1,Virage Radio Rock 80
 http://virage-rock-80.ice.infomaniak.ch/virage-rock-80.mp3
-#EXTINF:-1,Virage Radio Rock 90
-http://vir-wr01.ice.infomaniak.ch/vir-wr01.mp3
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/58681879.jpg",Virage Radio Rock 90
 https://vir-wr01.ice.infomaniak.ch/vir-wr01.aac
+#EXTINF:-1,Virage Radio Rock 90
+https://vir-wr01.ice.infomaniak.ch/vir-wr01.mp3
 #EXTINF:-1,VIRGIN FRANCE METAL
 https://streaming.nrjaudio.fm/ouhm27apu6pb?origine=fluxradios&aw_0_1st.station=Nostalgie-Funk
 #EXTINF:-1,Virgin Radio - 103.5 FM Paris
@@ -19109,6 +19115,8 @@ https://stream.appradiofm.com/stream?url=http://witlove.ice.infomaniak.ch/witlov
 https://stream.appradiofm.com/stream?url=http://witwork.ice.infomaniak.ch/witwork.mp3
 #EXTINF:-1,Wit @Work – FR-75
 https://witwork.ice.infomaniak.ch/witwork.mp3
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/49454455.png",Wit 2000
+https://wit2000.ice.infomaniak.ch/wit2000.mp3
 #EXTINF:-1,Wit 80’s – FR-75
 https://wit80s.ice.infomaniak.ch/wit80s.mp3
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/90337796.png",Wit 90's
@@ -19126,13 +19134,9 @@ http://witwork.ice.infomaniak.ch/witwork.mp3?n=cb9ceeb2edaff7cb15aa
 #EXTINF:-1,Wit FM 100.8 FM
 https://streaming-ice.audiomeans.fr/rtl/feed-rtl-mp3-128?aw_0_1st.broadcast_type=streaming&aw_0_1st.source_type=external&aw_0_1st.platform=external&aw_0_1st.media_category=fm&aw_0_1st.station=rtl&aw_0_1st.program=rtl&id=webRTL&aw_0_1st.playerId=playerliveRTL&aw_0_req.userConsentV2=CPEN8zPPEN8zPAHABBENBTCsAP_AAH_AAAAAGatf_X9fb2vj-_599_t0eY1f9_63v-wzjheNs-8NyZ_X_L4Xo2MSvA36pq4KmR4Eu3LBAQdlHOHcTQkQwIkVqTDsbk2Mr7NKJ7LEilMbe2dYGH9vn8XTuZKY70_8___z_3-__v__7rbgZeASYal8AAmJY4Ek0aVQogQhXEhUAoAKKEYWiawgJHBTsrgI5QQIAABqAjAiBBiCjFgEAAAEASERACAHAgEQBEAgABACpAQgAIkAQWAFgYBAAKAaFgBFAEIEhBkcFRymBARItFBPIGAA.f_gAD_gAAAAA
 #EXTINF:-1,Wit FM 2000
-http://wit2000.ice.infomaniak.ch/wit2000.mp3
-#EXTINF:-1,Wit FM 2000
 http://wit2000.ice.infomaniak.ch/wit2000.mp3?n=673091fb2d72544d6d92
 #EXTINF:-1,Wit FM 80's
 http://149.202.22.75:8248/;
-#EXTINF:-1,Wit FM 90s
-http://direct.radioarmenie.com:9029/stream/;
 #EXTINF:-1,Wit FM 90s
 http://wit90s.ice.infomaniak.ch/wit90s.mp3?n=d92e5799d250bebb2a93
 #EXTINF:-1,Wit FM Arcachon
