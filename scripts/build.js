@@ -1,5 +1,4 @@
 #!/usr/bin/env node
-const fs = require('fs');
 const fsp = require('fs/promises');
 const path = require('path');
 
@@ -12,57 +11,50 @@ function slugify(str) {
     .replace(/^-+|-+$/g, '');
 }
 
-async function ensureDir(p) {
-  await fsp.mkdir(p, { recursive: true });
+// Names with no latin letters give an empty slug, and similar names can clash.
+// Both would silently overwrite a file, so fall back and add -2, -3, ...
+function uniqueSlug(base, used) {
+  const root = slugify(base) || 'playlist';
+  let slug = root;
+  for (let n = 2; used.has(slug); n++) slug = `${root}-${n}`;
+  used.add(slug);
+  return slug;
+}
+
+// The title starts after the first comma that is NOT inside quotes,
+// so tvg-logo="...,..." or group-title="Rock, Pop" don't break it.
+function extinfTitle(line) {
+  const masked = line.replace(/="[^"]*"/g, m => '_'.repeat(m.length));
+  const comma = masked.indexOf(',');
+  return comma === -1 ? null : line.slice(comma + 1).trim() || null;
 }
 
 function parseM3U(content) {
   const items = [];
-  let pending = null;
-  content = content.replace(/^\uFEFF/, '');
-  const lines = content.split(/\r?\n/);
+  const seen = new Set();
+  let name = null;
+  let duplicates = 0;
+  let invalid = 0;
 
-  const commitPending = (url) => {
-    if (pending) {
-      pending.url = url;
-      items.push(pending);
-      pending = null;
-    } else {
-      items.push({ name: null, url, duration: null, attributes: {} });
-    }
-  };
+  for (const rawLine of content.replace(/^\uFEFF/, '').split(/\r?\n/)) {
+    const line = rawLine.trim();
+    if (!line) continue;
 
-  for (let i = 0; i < lines.length; i++) {
-    const raw = (lines[i] || '').trim();
-    if (!raw) continue;
-
-    if (raw.startsWith('#EXTINF')) {
-      const m = raw.match(/^#EXTINF:([^,]*)(?:,(.*))?$/i);
-      const meta = m ? (m[1] || '').trim() : '';
-      const title = m ? (m[2] || '').trim() : null;
-
-      let duration = null;
-      let attributes = {};
-      if (meta) {
-        const [durToken, ...rest] = meta.split(/\s+/);
-        const d = parseFloat(durToken);
-        if (!Number.isNaN(d)) duration = d;
-        const attrStr = rest.join(' ');
-        if (attrStr) {
-          const re = /([\w-]+)="([^"]*)"/g;
-          let a;
-          while ((a = re.exec(attrStr)) !== null) attributes[a[1]] = a[2];
-        }
-      }
-      pending = { name: title || null, url: null, duration, attributes };
+    if (line.startsWith('#')) {
+      if (/^#EXTINF:/i.test(line)) name = extinfTitle(line);
       continue;
     }
 
-    if (raw.startsWith('#')) continue; // ignore other comments/tags
-    commitPending(raw);
+    if (!/^[a-z][a-z0-9+.-]*:\/\//i.test(line)) invalid++;
+    else if (seen.has(line)) duplicates++;
+    else {
+      seen.add(line);
+      items.push({ name, url: line });
+    }
+    name = null;
   }
 
-  return { items };
+  return { items, duplicates, invalid };
 }
 
 async function main() {
@@ -71,71 +63,56 @@ async function main() {
   const OUT_API = path.join(OUT_ROOT, 'api');
   const OUT_PL = path.join(OUT_API, 'playlists');
 
-  await fsp.rm(OUT_ROOT, { recursive: true, force: true });
-  await ensureDir(OUT_PL);
+  // A missing or empty source folder must fail the build,
+  // otherwise an empty API gets deployed over the working one.
+  const files = (await fsp.readdir(SRC)).filter(f => /\.m3u8?$/i.test(f)).sort();
+  if (!files.length) throw new Error(`No .m3u/.m3u8 files in ${SRC}`);
 
-  const entries = await fsp.readdir(SRC).catch(() => []);
-  const files = entries.filter(f => /\.(m3u8?|M3U8?)$/.test(f));
+  await fsp.rm(OUT_ROOT, { recursive: true, force: true });
+  await fsp.mkdir(OUT_PL, { recursive: true });
+
   const list = [];
+  const used = new Set();
   const now = new Date().toISOString();
+  let duplicates = 0;
+  let invalid = 0;
 
   for (const file of files) {
     const base = path.basename(file, path.extname(file));
-    const slug = slugify(base);
-    const text = await fsp.readFile(path.join(SRC, file), 'utf8');
-    const { items } = parseM3U(text);
+    const slug = uniqueSlug(base, used);
+    const result = parseM3U(await fsp.readFile(path.join(SRC, file), 'utf8'));
+    duplicates += result.duplicates;
+    invalid += result.invalid;
 
-    // Keep only name and url in items
-    const itemsSimple = items.map(({ name, url }) => ({ name: name ?? null, url }));
-
-    // No "slug" in sub JSON file
     const data = {
       name: base,
       sourceFile: `playlists/${file}`,
-      count: itemsSimple.length,
+      count: result.items.length,
       generatedAt: now,
-      items: itemsSimple
+      items: result.items
     };
 
-    await fsp.writeFile(
-      path.join(OUT_PL, `${slug}.json`),
-      JSON.stringify(data, null, 2),
-      'utf8'
-    );
+    // Minified: smaller downloads, smaller site
+    await fsp.writeFile(path.join(OUT_PL, `${slug}.json`), JSON.stringify(data));
 
-    // No "slug" in main index entries
-    list.push({
-      name: base,
-      url: `api/playlists/${slug}.json`,
-      count: itemsSimple.length
-    });
+    list.push({ name: base, url: `api/playlists/${slug}.json`, count: result.items.length });
   }
 
-  await ensureDir(OUT_API);
   await fsp.writeFile(
     path.join(OUT_API, 'index.json'),
-    JSON.stringify(
-      {
-        generatedAt: now,
-        totalPlaylists: list.length,
-        playlists: list
-      },
-      null,
-      2
-    ),
-    'utf8'
+    JSON.stringify({ generatedAt: now, totalPlaylists: list.length, playlists: list })
   );
 
   const html = `<!DOCTYPE html>
 <html lang="en">
 <meta charset="utf-8">
-<title>Radio API</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<body><pre>See api/index.json</pre></body>
+<title>Radio API</title>
+<body><pre><a href="api/index.json">api/index.json</a></pre></body>
 </html>`;
-  await fsp.writeFile(path.join(OUT_ROOT, 'index.html'), html, 'utf8');
+  await fsp.writeFile(path.join(OUT_ROOT, 'index.html'), html);
 
-  console.log(`Built ${list.length} playlist(s).`);
+  console.log(`Built ${list.length} playlist(s). Skipped ${duplicates} duplicate and ${invalid} invalid line(s).`);
 }
 
 main().catch(err => {
