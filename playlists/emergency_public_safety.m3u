@@ -30,15 +30,13 @@ http://audio9.broadcastify.com/255554566.mp3
 #EXTINF:-1,Butte County, CA Sheriff, Paradise / Chico Police, Fire, CAL Fire
 http://audio3.broadcastify.com/400803170.mp3
 #EXTINF:-1,Cache County Sheriff&amp#39s Office
-https://hls-o2.broadcastify.com/t/v1.eyJjIjoid2ViIiwidSI6MCwiZiI6MTk5NiwidCI6MTc4OTI5MzY5NSwibiI6IjZjZWVlNmUyNWUyOTNiZTAifQ.jl8klKJ82bcae5Q4tNwgIg/feed/1996/playlist.m3u8
+https://hls-o2.broadcastify.com/t/v1.eyJjIjoid2ViIiwidSI6MjY3NDE1NiwiZiI6MTk5NiwidCI6MTc5NjA1NDI3MSwibiI6IjNkYWRiYTk5NTI3YzczNzYifQ.B6nQjodk79iXsD-ksh91rA/feed/1996/playlist.m3u8
 #EXTINF:-1,Camden, NJ Police
 http://audio3.broadcastify.com/168484428.mp3
 #EXTINF:-1,Carmel, IN Fire Department
 http://audio1.broadcastify.com/685503352
 #EXTINF:-1,Carroll County Sheriff, Fire, and EMS
 http://audio3.broadcastify.com/151925898.mp3
-#EXTINF:-1,Center Moriches, NY Fire, EMS
-http://audio1.broadcastify.com/265299893.mp3
 #EXTINF:-1,Central New York State Sheriff, Police, Fire
 http://audio1.broadcastify.com/809290148
 #EXTINF:-1,Centre County and Clearfield County, PA Fire
@@ -77,6 +75,8 @@ http://audio1.broadcastify.com/313169009.mp3
 http://audio3.broadcastify.com/507686977.mp3
 #EXTINF:-1,Dawes County, NE Fire, EMS
 http://audio1.broadcastify.com/776093173.mp3
+#EXTINF:-1,Dawson County, GA Sheriff, Fire, EMS
+http://audio1.broadcastify.com/dawson.mp3
 #EXTINF:-1,Decatur / Morgan County, AL Public Safety
 http://audio3.broadcastify.com/797743630.mp3
 #EXTINF:-1,Delaware County, NY Sheriff, Fire, EMS
@@ -89,32 +89,14 @@ http://audio9.broadcastify.com/7474788.mp3
 http://audio3.broadcastify.com/867469102.mp3
 #EXTINF:-1,Dover, Medfield, Millis, MA Fire
 http://audio3.broadcastify.com/776962295.mp3
-#EXTINF:-1,East Hartford, CT Police
-http://audio3.broadcastify.com/630718807.mp3
-#EXTINF:-1,East Windsor, CT Fire, EMS
-http://audio1.broadcastify.com/964137991.mp3
-#EXTINF:-1,Eastern Missouri Public Safety
-http://audio3.broadcastify.com/524693656.mp3
 #EXTINF:-1,Eau Claire County, WI Sheriff, Police, Fire
 http://audio1.broadcastify.com/797267932.mp3
-#EXTINF:-1,Elk County, PA Police, Fire, EMS
-http://audio3.broadcastify.com/714972564.mp3
 #EXTINF:-1,Emisora Defensa Civil Colombiana
 https://cloud8.vsgtech.co/8084/stream
 #EXTINF:-1,Erie County, PA Police, Fire
 http://audio1.broadcastify.com/pa_erie2
-#EXTINF:-1,Eureka / Humboldt County, CA Fire, Law, EMS
-http://audio1.broadcastify.com/449001309.mp3
-#EXTINF:-1,Fairfax County, VA Fire, Rescue
-http://audio3.broadcastify.com/233845839.mp3
-#EXTINF:-1,Fairmont and Marion County Fire and EMS
-http://audio9.broadcastify.com/161808749
-#EXTINF:-1,Flint, MI Fire
-http://audio1.broadcastify.com/789315609
-#EXTINF:-1,Flower Mound, TX Police, Fire
-http://audio3.broadcastify.com/714565049
 #EXTINF:-1,FM-UU
-http://fmuu.jp/simul/fmuu_simul_stop.mp3
+https://fmuu.jp/simul/fmuu_simul_stop.mp3
 #EXTINF:-1,FMわぃわぃ
 https://tcc117.jp/fmyy/asx/simulbroadcast.mp3
 #EXTINF:-1,Franklin, MA Police, Fire
@@ -183,8 +165,6 @@ http://audio1.broadcastify.com/955128340.mp3
 https://audio3.broadcastify.com/743884564
 #EXTINF:-1,LaCrosse County, WI Fire, EMS
 http://audio9.broadcastify.com/639084104.mp3
-#EXTINF:-1,Lakes Region, NH Fire
-http://audio1.broadcastify.com/515043645.mp3
 #EXTINF:-1,Laurel County, KY Police, Fire, Rescue, EMS
 http://audio3.broadcastify.com/248756357.mp3
 #EXTINF:-1,Lewis County, NY Sheriff, Police, Fire, EMS
@@ -219,8 +199,6 @@ http://audio3.broadcastify.com/559853167
 http://audio1.broadcastify.com/98883808.mp3
 #EXTINF:-1,Lower Naugatuck Valley, CT Fire and EMS
 http://audio3.broadcastify.com/307479855
-#EXTINF:-1,Macoupin County, IL Sheriff, Police, Fire
-http://audio9.broadcastify.com/vwbn4srz0gmj.mp3
 #EXTINF:-1,Mahoning County, OH Sheriff
 http://audio3.broadcastify.com/214163002.mp3
 #EXTINF:-1,Maplewood/North Saint Paul/Washington County, MN Public Safety
@@ -247,10 +225,14 @@ http://audio3.broadcastify.com/118566445.mp3
 http://audio1.broadcastify.com/al_mobile.mp3
 #EXTINF:-1,Monroe Township, NJ Fire, EMS
 http://audio3.broadcastify.com/927816899.mp3
+#EXTINF:-1,Montgomery County (East), Bucks County (West), PA Fire
+http://audio1.broadcastify.com/373645409.mp3
 #EXTINF:-1,Montgomery, PA Police, Fire, EMA
 http://audio9.broadcastify.com/911031782.mp3
 #EXTINF:-1,Moon, PA Police
 http://audio1.broadcastify.com/724255136
+#EXTINF:-1,Morgan County, CO Sheriff, Police, Fire, EMS
+http://audio1.broadcastify.com/187706076.mp3
 #EXTINF:-1,Morris Township, Morris Plains, and Hanover Twp Police, Fire and EMS
 http://audio1.broadcastify.com/x1h2gvfdntqs.mp3
 #EXTINF:-1,Mount Desert Island, Maine Public Safety
@@ -351,6 +333,8 @@ https://cast1.sql2.smrn.com/7403/
 http://cast1.dfw.smrn.com:7004/command51
 #EXTINF:-1,San Mateo Fire Dispatch Control 2
 https://cast1.sql2.smrn.com/7407/
+#EXTINF:-1,San Mateo Fire Dispatch Palo Alto (Command-25)
+http://cast1.dfw.smrn.com:5802/live
 #EXTINF:-1,San Mateo Fire Dispatch Tac-15
 https://cast1.sql2.smrn.com/7406/
 #EXTINF:-1,San Mateo Fire Dispatch Tac-45
@@ -439,6 +423,8 @@ https://audio3.broadcastify.com/980282616.mp3
 http://audio3.broadcastify.com/627200030.mp3
 #EXTINF:-1,Wadsworth, OH Police, Fire, EMS
 http://audio3.broadcastify.com/543442855.mp3
+#EXTINF:-1,Waltham, MA Fire
+http://audio1.broadcastify.com/297878694.mp3
 #EXTINF:-1,Walworth County/Racine County Sheriff, Fire, EMS
 http://audio1.broadcastify.com/227256263.mp3
 #EXTINF:-1,Warren County, NJ Police, Fire, EMS
@@ -461,8 +447,6 @@ http://audio3.broadcastify.com/429836792.mp3
 http://audio3.broadcastify.com/949123824.mp3
 #EXTINF:-1,Weld County, CO Sheriff, Fire, EMS
 https://audio1.broadcastify.com/co_weld.mp3
-#EXTINF:-1,West Mahoning County, OH Fire
-http://audio9.broadcastify.com/297331373.mp3
 #EXTINF:-1,Westchester County, NY Fire, EMS (Northern Agencies)
 http://audio1.broadcastify.com/110546739.mp3
 #EXTINF:-1,Westfield, NJ Fire
@@ -483,10 +467,6 @@ http://audio1.broadcastify.com/189881703.mp3
 http://audio1.broadcastify.com/205341626.mp3
 #EXTINF:-1,Woodbine/Dennis, NJ Fire, Rescue
 http://audio3.broadcastify.com/228037834.mp3
-#EXTINF:-1,Worcester, MA Fire, EMS
-http://audio3.broadcastify.com/887414287.mp3
-#EXTINF:-1,Worcester, MA Police
-http://audio3.broadcastify.com/190677275.mp3
 #EXTINF:-1,Wyoming County, NY Fire, EMS
 http://audio1.broadcastify.com/455440239.mp3
 #EXTINF:-1,Yadkin County, NC Fire, EMS
