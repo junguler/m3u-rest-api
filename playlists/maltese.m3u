@@ -7,12 +7,8 @@ https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
 https://protostar.shoutca.st/tunein/allhitsmalta.pls
 #EXTINF:-1,Antenna Web Għajnsielem
 https://mars.streamerr.co/8066/stream
-#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/44790/logo_Lv16aowNAy.png",Antenna Web Għajnsielem Radio
-https://halo.streamerr.co/listen/italiavera/stream.mp3
 #EXTINF:-1,Antenna Web La Valletta
 https://leo.streamerr.co/8028/stream
-#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/129320.v8.png",Antenna Web Malta
-https://italiavera.radioca.st/stream
 #EXTINF:-1,Bay Easy 100.2
 http://cdn.voscast.com/resources/?key=249f148a69ad7268c63c10098840e4d6&c=wmp
 #EXTINF:-1,Bay Radio 89.7
@@ -23,7 +19,7 @@ http://stream.bkr.mt:90/
 http://stream.bkr.mt:90/?type=http
 #EXTINF:-1,Calypso Radio
 https://s4.radio.co/sf3aa4c25a/listen?n=e116aa5609935f7a9dbb
-#EXTINF:-1,Calypso Radio 101.8FM
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/8743.v7.png",Calypso Radio 101.8FM
 https://s4.radio.co/sf3aa4c25a/listen
 #EXTINF:-1,Campus FM
 https://mytuner-radio.com/radio/country/malta-stations
@@ -32,21 +28,23 @@ http://philae.shoutca.st:8402/stream?type=http&nocache=165
 #EXTINF:-1,Christmas Radio Malta – MT
 http://philae.shoutca.st:8402/stream
 #EXTINF:-1,Coca-Cola FM Listen live
-https://str3.openstream.co/1084?aw_0_1st.collectionid%3D3908%26stationId%3D3908%26publisherId%3D1108%26k%3D1792957139
+https://str3.openstream.co/1084?aw_0_1st.collectionid%3D3908%26stationId%3D3908%26publisherId%3D1108%26k%3D1797896557
+#EXTINF:-1,Free FM 80s
+https://freefm80.radioca.st/stream?sid=1
+#EXTINF:-1,Free FM Classics
+https://xxdelgado.radioca.st/stream
 #EXTINF:-1,Free FM Gaita Venezuela
 https://gaita.radioca.st/stream
 #EXTINF:-1,Free FM Rock
 https://freefmrock.radioca.st/stream
 #EXTINF:-1,Free FM World
 https://rocafmadrid.radioca.st/stream
-#EXTINF:-1,Galaxy 105 International
-https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,GEM Radio Malta online
 http://195.158.83.101:88/broadwave.mp3
 #EXTINF:-1,Gem Radio Online
 http://195.158.83.101:88/broadwave.mp3?src=1&amprate=1&ampref=
 #EXTINF:-1,Kiss Malta
-http://s38.myradiostream.com:6982/listen.mp3?nocache=1792957189
+http://s38.myradiostream.com:6982/listen.mp3?nocache=1797896581
 #EXTINF:-1,Lehen il-Belt Giorgiana - Malta - Qormi
 https://s37.myradiostream.com/:9088/listen.mp3/;
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/44784/logo_pKvSJSxNkk.png",Lehen il-Belt Gorgjana Radio
@@ -55,10 +53,10 @@ https://s37.myradiostream.com:9088/listen.mp3
 https://likeradiostream.com/likeonemalta
 #EXTINF:-1,Like One Malta radio
 https://likeradiostream.com/likeoneuk
-#EXTINF:-1,Magic Malta
-http://s46.myradiostream.com:6076/listen.mp3
+#EXTINF:-1,Magic Malta - 91.7 FM
+http://s46.myradiostream.com:6076
 #EXTINF:-1,Magic Malta 91.7
-http://s46.myradiostream.com:6076/
+http://s46.myradiostream.com:6076/listen.mp3
 #EXTINF:-1,Magic Malta FM 91.7 - Malta - Pieta
 https://s46.myradiostream.com/:6076/listen.mp3/;
 #EXTINF:-1,Magic Malta Radio
@@ -67,12 +65,14 @@ https://s46.myradiostream.com/:6076/
 https://tvmi.mt/live/5
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/44789/logo_Tpk5Weddr0.png",Mediterranea Radio
 https://stream2.xdevel.com/audio6s194-49/stream/icecast.audio
+#EXTINF:-1,MICS Radio
+http://micsradio.ddns.net:90/
+#EXTINF:-1,Mics Radio 93.3 Fm
+http://micsradio.ddns.net:90/;
 #EXTINF:-1,ONE Radio
 https://station.voscast.com/546b83d7db185/
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/44770/logo_OGNCEptE1J.png",Pure Radio
 http://65.109.97.137:8010/stream
-#EXTINF:-1,Pure Radio, Balzan
-https://sp1.19cloudsnetwork.gr/8010/stream
 #EXTINF:-1,Radio 105
 http://station.voscast.com/5ed0e7635a47c/
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/mt-radio-105-logo.jpg",Radio 105
@@ -97,6 +97,8 @@ https://cuore-radio105network.radioca.st/;
 https://halo.streamerr.co/radio/8220/radio.mp3
 #EXTINF:-1,Radio 105 FM Malta
 http://ca7.rcast.net:8056/stream.mp3
+#EXTINF:-1,Radio 105 FM Retro
+http://ca9.rcast.net:8040/
 #EXTINF:-1,Radio 105 Mellow
 https://mellow-radio105network.radioca.st/
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/mt-radio-105-mellow-logo.jpg",Radio 105 Mellow
@@ -133,6 +135,8 @@ https://az.wannastream.com/radio/8050/radjubambina
 http://ca7.rcast.net:8056/;stream.mp3
 #EXTINF:-1,Radio Galaxy 105 FM
 http://ca7.rcast.net:8056/
+#EXTINF:-1,Radio Joystick | laut.fm/joy
+http://joy.stream.laut.fm/joy?t302=2023-04-25_19-38-45&uuid=d1969181-eb46-4718-a39f-adc9931611f0
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/magic-malta-592499-logo.jpg",Radio Magic Malta
 http://s46.myradiostream.com:6076/;
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/7990.v4.png",Radio Malta
@@ -141,8 +145,8 @@ https://s38.myradiostream.com:6982/
 http://s11.myradiostream.com:4954/listen.mp3
 #EXTINF:-1,Radio Malta 2 – 105.9 FM – Għargħur – Ħal Għargħur – MT
 http://s11.myradiostream.com:4954/
-#EXTINF:-1,Radio Maria Malta
-http://dreamsiteradiocp.com:8102/
+#EXTINF:-1,Radio Malta 93.7
+http://stream.v3.network:8014/stream
 #EXTINF:-1,Radio Maria Malta – Rabat – Victoria – MT
 https://cdn.cloudrad.io/radiomariamalta/listen.pls
 #EXTINF:-1,Radio Maria Malta – Radju Marija
@@ -152,22 +156,22 @@ https://radiopatata.stream.laut.fm/radiopatata
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/mt-radju-malta-2-logo.jpg",Radio Radju Malta 2
 http://s11.myradiostream.com:4954/;
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/radju-malta-2-603270-logo.jpg",Radio Radju Malta 2
-http://s11.myradiostream.com:4954/listen.mp3?nocache=1792957212
+http://s11.myradiostream.com:4954/listen.mp3?nocache=1797896601
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/radju-marija-569455-logo.jpg",Radio Radju Marija
 http://dreamsiteradiocp2.com:8096/;
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/mt-radju-marija-malta-logo.jpg",Radio Radju Marija Malta
 http://dreamsiteradiocp.com:8102/;stream.nsv
 #EXTINF:-1,Radio101 FM
 https://as1.radioserveri.com:8090/radio.mp3
-#EXTINF:-1,Radju Lehen il-Belt
-https://az.wannastream.com/radio/8010/radjulehenil-beltvictoria?1585159351
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/44757/logo_PoMu5YJVEn.png",Radju Lehen il-Belt Radio
 https://az.wannastream.com/radio/8010/radjulehenil-beltvictoria
+#EXTINF:-1,Radju Lehen il-Belt Victoria
+https://az.wannastream.com/radio/8010/radjulehenil-beltvictoria?1585159351
 #EXTINF:-1,Radju Leħen il-Belt Victoria
 http://az.wannastream.com:8010/radjulehenil-beltvictoria
 #EXTINF:-1,Radju Lehen il-Qala
 http://az.wannastream.com/radio/8020/radjulehenil-qala
-#EXTINF:-1,Radju Luminaria radio
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/8707.v8.png",Radju Luminaria
 https://az.wannastream.com/radio/8000/radjuluminaria
 #EXTINF:-1,Radju Malta
 http://s38.myradiostream.com:6982/listen.mp3
@@ -175,6 +179,8 @@ http://s38.myradiostream.com:6982/listen.mp3
 https://s38.myradiostream.com:6982/;
 #EXTINF:-1,Radju Malta 1
 http://5.135.154.91:6982/
+#EXTINF:-1,Radju Malta 1 - 93.7 FM
+http://s38.myradiostream.com:6982/listen.mp3?nocache=1797886967
 #EXTINF:-1,Radju Malta 2
 https://s11.myradiostream.com/:4954/listen.mp3
 #EXTINF:-1,Radju Malta 2 - Malta - Pieta
@@ -183,17 +189,17 @@ https://s11.myradiostream.com/:4954/;
 http://dreamsiteradiocp.com:8102/?n=18a9d3ac16ce14bd807d
 #EXTINF:-1,Radju Marija
 http://dreamsiteradiocp.com:8102/stream
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/8686.v22.png",Radju Marija Malta
+http://dreamsiteradiocp.com:8102/
 #EXTINF:-1,RADJU MARIJA MALTA
 http://dreamsiteradiocp.com:8102/stream?n=167ebe2d77be6c536e63
 #EXTINF:-1,RADJU MARIJA MALTA
 http://philae.shoutca.st:8402/stream?type=httpu0026nocache=165
+#EXTINF:-1,Radju Marija Malta - 102.3 MHz FM, Rabat, Malta
+https://generationfm-underground.ice.infomaniak.ch/generationfm-underground-high.mp3
 #EXTINF:-1,Radju Marija Malta radio
 http://dreamsiteradiocp.com:8102/stream.nsv
 #EXTINF:-1,RTK Radio
 http://s46.myradiostream.com:6076/stream/1/
-#EXTINF:-1,Trance Radio Malta
-http://chicago.discovertrance.com:9216/
 #EXTINF:-1,Valeta line
 https://stream1.svrdedicado.org:7176/stream
-#EXTINF:-1,YouGo Radio
-https://listen.radioking.com/radio/425008/stream/478492

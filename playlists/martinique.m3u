@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1,Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
-#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/76044/logo_W2ZYMraxIw.png",Antenna Web Fort-de-France Radio
-https://halo.streamerr.co/listen/italiavera/stream.mp3
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/A7ZMNF.png",Bel Radio Martinique
 https://n02.rcs.revma.com/9b1a2gyspwzuv?rj-ttl=5&rj-tok=AAABc0Ik_AMA0ZyROiyl2gapDw
 #EXTINF:-1,Bel Radio Martinique
@@ -31,8 +29,6 @@ https://freefmrock.radioca.st/stream
 https://rocafmadrid.radioca.st/stream
 #EXTINF:-1,Fun Radio
 http://163.172.96.134:8110/
-#EXTINF:-1,Fun Radio Antilles
-https://listen.radioking.com/radio/154186/stream/194791
 #EXTINF:-1,Fun Radio Martinique
 http://163.172.96.134:8110/stream.mp3
 #EXTINF:-1,FUSION
@@ -40,7 +36,7 @@ https://stunnel2.cyber-streaming.com:9276/stream?type=http&nocache=27045
 #EXTINF:-1,Fusion FM 95.3 – 95.3 FM – Rivière-Pilote – MQ-MQ
 http://france16.coollabel-productions.com:8276/stream/
 #EXTINF:-1,gong fm Workout Listen live
-https://0nlineradio.stream13.radiohost.de/0r-trending-charts?ref=tiny&path=addrad.io%2F4459cq2&upd-meta&upd-scheme=https&_art=dD0xNzkyOTU1MTEyJmQ9MDI1YWU5NjQyYzkwM2I3Yzk4YjE
+https://0nlineradio.stream39.radiohost.de/0r-trending-charts?ref=tiny&path=addrad.io%2F4459cq2&upd-meta&upd-scheme=https&_art=dD0xNzk3ODk1NTEwJmQ9NGJlYWEyY2Y5OGNmZDcxNDAxMmY
 #EXTINF:-1,Identité Radio - Martinique - La Trinité
 https://listen.radioking.com/radio/26860/stream/59584
 #EXTINF:-1,KANNE'L ma Web Radio
@@ -53,18 +49,18 @@ https://audio.bfmtv.com/rmcradio_128.mp3
 http://martinique.ice.infomaniak.ch/martinique-128.mp3?n=6519a96f6fe88161c9bb
 #EXTINF:-1,Martinique la 1ère
 https://martinique.ice.infomaniak.ch/martinique-128.mp3
+#EXTINF:-1,MAXXI Martinique
+https://maxxi.studio/listen/maxximq/radio.mp3
 #EXTINF:-1,MAXXI RMC
 http://france16.coollabel-productions.com:8276/;listen.m3u
-#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/76035/logo_f2kKJ59tpb.png",Mouv FM Radio
-https://listen.radioking.com/radio/255529/stream/300100
 #EXTINF:-1,Mouv’ FM – 104.8 FM – Rivière-Pilote – MQ-MQ
 https://listen.radioking.com/radio/255529/stream/300106
 #EXTINF:-1,NEWDARKSIDE Listen live
-https://newdarkside.stream.laut.fm/newdarkside?ref=radiode&uuid=f56c74de-8cec-4aa1-d22d-fa4a53f29040&t302=2026-10-25_20-00-08
+https://newdarkside.stream.laut.fm/newdarkside?t302=2026-12-22_00-20-08&ref=radiode&uuid=e26d33ca-0d44-c7d3-1770-2be107240ea7
 #EXTINF:-1,Nord FM Martinique
 https://nordfm.ice.infomaniak.ch/nordfm-128.mp3
-#EXTINF:-1,Nord FM Martinique - Martinique - Le Lorrain
-https://nordfm.ice.infomaniak.ch/nordfm-128.mp3?_=1
+#EXTINF:-1,NORD FM Martinique
+http://nordfm.ice.infomaniak.ch/nordfm-128.mp3?_=1
 #EXTINF:-1,NRJ martinique
 https://streaming.nrjaudio.fm/ouquwgyoeo8p
 #EXTINF:-1,Othentik Radio
@@ -85,26 +81,24 @@ http://france16.coollabel-productions.com:8276/listen.m3u?n=da021a2cd1e02326460d
 http://france16.coollabel-productions.com:8276/;
 #EXTINF:-1,Radio Fusion 95.3
 https://stunnel2.cyber-streaming.com:9276/stream
+#EXTINF:-1,Radio Fusion 953
+http://live.97radio.online
 #EXTINF:-1,Radio Inter Tropicale – Le Gros-Morne – MQ-MQ
 http://centova12.instainternet.com:8004/stream
 #EXTINF:-1,Radio Lévé Doubout Matinik
 http://srv2.streaming-ingenierie.fr:8176/stream.mp3
 #EXTINF:-1,Radio Mojito
-https://fmcpmediatest.ice.infomaniak.ch/fmcp-128.mp3
+https://maxxi.studio/listen/cheriefmmq/radio.mp3
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/rfo-martinique-170255-logo.jpg",Radio RFO Martinique
+http://mp3.live.tv-radio.com/rfo/all/rfomartinique-128k.mp3
 #EXTINF:-1,Radio RLDM
 http://srv2.streaming-ingenierie.fr:8176/
-#EXTINF:-1,Radio St Louis 99.5 FM - Martinique - Fort-de-France
-https://stunnel2.cyber-streaming.com:9142/;stream.mp3
 #EXTINF:-1,Radio Sud-Est 89.3 FM
 http://stream.vestaradio.com/RADIOSUDEST#.mp3
-#EXTINF:-1,Radio Trinipondy
-https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,Radio Zoukla
 https://ecmanager4.pro-fhi.net:2605/stream
-#EXTINF:-1,Radio ZOUKLA - Martinique - Saint-Pierre
-https://ecmanager4.pro-fhi.net:2600/stream
 #EXTINF:-1,raidfm Listen live
-https://raidfm.stream.laut.fm/raidfm?ref=radiode&uuid=69f691da-9f3a-6db0-fcc3-1cf08a8660d0&t302=2026-10-25_20-00-08
+https://raidfm.stream.laut.fm/raidfm?ref=radiode&uuid=35765137-369d-edf5-baf5-9f36f8eae471&t302=2026-12-22_00-20-08
 #EXTINF:-1,RBR 103.4 FM
 http://stream.vestaradio.com/RBR
 #EXTINF:-1,RCI – Radio Caraïbes International Martinique – Fort-de-France – MQ-MQ

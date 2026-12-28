@@ -15,6 +15,8 @@ https://generationfm-underground.ice.infomaniak.ch/generationfm-underground-high
 https://radio3.tv3.lt/
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/lt-favor-radio-lithuania-logo.jpg",Favor Radio (Lithuania)
 https://a10.asurahosting.com:7660/lithuania.mp3
+#EXTINF:-1,FM99 – 99 FM – Alytus – LT
+https://www.fm99.lt/FM99.m3u
 #EXTINF:-1,Free FM 80s
 https://freefm80.radioca.st/stream?sid=1
 #EXTINF:-1,Free FM Classics
@@ -27,6 +29,12 @@ https://freefmrock.radioca.st/stream
 https://rocafmadrid.radioca.st/stream
 #EXTINF:-1,Fréquence Protestante
 https://freqpro.streamakaci.com/frequenceprotestante.mp3
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/44376/logo_mmDyg405NC.png",Geras FM Radio
+https://stream.goldfm.lt/gerasfm.aac?date=1762616617563
+#EXTINF:-1,Geras2 FM
+https://stream.goldfm.lt/gerasfm.mp3
+#EXTINF:-1,Gold FM
+http://stream.goldfm.lt/goldfm.aac
 #EXTINF:-1,Jazz FM
 https://wowzaott1.penki.lt/jazzfm/jazzfm.stream/playlist.m3u8
 #EXTINF:-1,Jazz FM – Vilnius – Vilnius County – LT
@@ -41,10 +49,14 @@ https://radios.solumedia.com:10935/
 https://stream-live.lrt.lt/opus/master.m3u8
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/44355/logo_45cj51IZOi.png",LRT RADIJAS Radio
 https://stream-live.lrt.lt/radijas/master.m3u8
+#EXTINF:-1,Mano
+http://stream.goldfm.lt/gerasfm.aac
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/30274.v3.png",Mano FM
+http://stream.manofm.lt/listen?
 #EXTINF:-1,Mano FM 94.4
 http://stream.manofm.lt/listen
 #EXTINF:-1,MANO FM LT
-http://stream.manofm.lt/listen?
+http://stream.manofm.lt/listen??n=093229ac06ab4ea35d17
 #EXTINF:-1,MANO FM LT
 http://stream.manofm.lt/listen??n=f303b3a3640d22460a41
 #EXTINF:-1,Mantinho Dance Pulse FM
@@ -59,8 +71,18 @@ https://stream.palanga.live:8443/palanga128.mp3?n=d899e81e4aef8a7223ff
 https://stream.palanga.live/palanga128.mp3
 #EXTINF:-1,Palanga Street Radio (PSR)
 http://stream.palanga.live:8000/palanga128.mp3
-#EXTINF:-1,Positive Impact Radio
+#EXTINF:-1,PMR LT - Folk Tunes from Lithuania
+https://stream.pmr.lt/pmr.mp3?stream
+#EXTINF:-1,pmr.lt - world music radio
+http://stream.pmr.lt/pmr.aac
+#EXTINF:-1,pmr.lt - world music radio
+http://stream.pmr.lt/pmr.aac?n=f1f2a92aa5534dd30344
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/44390/logo_KODZ2Z3TIv.png",PMR.lt Radio
+https://stream.pmr.lt/pmr.mp3?
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/122511.v3.png",Positive Impact Radio
 https://ec6.yesstreaming.net:1215/stream
+#EXTINF:-1,Power Gold LT
+https://n12-eu.rcs.revma.com/asdpz3qfbhuvv
 #EXTINF:-1,Power Hit Radio
 https://n03a-eu.rcs.revma.com/f31w7e0fveuvv?rj-ttl=5&rj-tok=AAABiLP4vmEAemisnp4GxXxL0g
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/31840.png",Power Hit Radio
@@ -69,10 +91,10 @@ https://stream.rcs.revma.com/f31w7e0fveuvv?nocache=0.7723610697770348
 https://n11.rcs.revma.com/f31w7e0fveuvv?nocache=0.03151924556314589&rj-tok=AAABid9r-hAAK7OsKTuX1mbt7A&rj-ttl=5
 #EXTINF:-1,Power Hit Radio Gold – Vilnius – Vilnius County – LT
 https://stream.rcs.revma.com/asdpz3qfbhuvv
-#EXTINF:-1,Power Hit Radio Lithuania
-https://stream.rcs.revma.com/f31w7e0fveuvv
 #EXTINF:-1,Power Hit Radio LT
 https://n02a-eu.rcs.revma.com/f31w7e0fveuvv
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/29972.v11.png",Power Hit Radio, Vilnius
+https://stream.rcs.revma.com/f31w7e0fveuvv
 #EXTINF:-1,Power LT
 http://cast1.my-control-panel.com:8527/
 #EXTINF:-1,Power LT
@@ -81,10 +103,14 @@ http://cast1.my-control-panel.com:8527/;
 https://audio-edge-qse4n.yyz.g.radiomast.io/56f301cf-9788-4407-a0db-0bfea5d82b01
 #EXTINF:-1,Pulsas
 https://audio-edge-qse4n.yyz.g.radiomast.io/56f301cf-9788-4407-a0db-0bfea5d82b01?n=f1a299c0905adf757d4b
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/44351/logo_pN5N9LeO6H.png",Radijo Gold FM Radio
+https://stream.goldfm.lt/goldfm.mp3
 #EXTINF:-1,Radijo Musikii
 https://stream.radijo-musikii.net/radio/8000/radio.mp3
 #EXTINF:-1,Radijo XXL FM en Vivo - 88.8-99.5 MHz FM, Telšiai, Lituania
 http://91.211.246.42:8000/XXL-FM
+#EXTINF:-1,Radio 3
+https://n23-eu.rcs.revma.com/8cwskd80zxcwv?rj-ttl=5&rj-tok=AAABoLM9aPsAjNpxlJ9phX3bxg
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/lt-draugystes-radijas-logo.jpg",Radio Draugystės radijas
 http://213.226.189.174:8000/radio.mp3
 #EXTINF:-1,Radio Elite International Listen live
@@ -95,7 +121,11 @@ http://91.211.246.42:8000/Kapsai-HD
 http://91.211.246.42:8000/Mazeikiai
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/pulsas-163026-logo.jpg",Radio Pulsas
 https://audio-edge-5bkfj.fra.h.radiomast.io/56f301cf-9788-4407-a0db-0bfea5d82b01
-#EXTINF:-1,radio.audiomastering.lt
+#EXTINF:-1,Radio Vilnius - Lithuania - Vilnius
+https://transliacija.audiomastering.lt/radiovilnius-mp3
+#EXTINF:-1,Radio Znad Wilii
+https://plays.zw.lt:443/zw128
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/30146.v7.png",radio.audiomastering.lt
 http://radio.audiomastering.lt:8000/hq
 #EXTINF:-1,radio.audiomastering.lt
 http://radio.audiomastering.lt:8000/live
@@ -103,13 +133,9 @@ http://radio.audiomastering.lt:8000/live
 https://server9.emitironline.com:19288/stream?listening-from-radio-garden=1666264696
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/44396/logo_GavkMZcDBb.png",RELAX FM Sentimentai Radio
 https://klausyk.radijas.lt/listen/sentimentai/live
-#EXTINF:-1,Revo Banga Rock
-http://sigi2kas.asuscomm.com:8000/stream
-#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/31838.png",Rock FM
-https://edge01.cdn.bitflip.ee:8888/rck?_i=7cfd46c3
 #EXTINF:-1,Rock radio Listen live
 https://sonicpanel.streaming10.net/8054/server
-#EXTINF:-1 tv-logo="https://im1.lixty.com/images/lt-rs2-radio-logo.jpg",RS2 Radio
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/30186.v4.png",RS2 Radio
 https://stream.radios.rs:9010/stream
 #EXTINF:-1,Ruskoje Radio
 https://rusradio.hostingradio.ru/rusradio96.aacp?0.9122947621874058
@@ -117,6 +143,8 @@ https://rusradio.hostingradio.ru/rusradio96.aacp?0.9122947621874058
 https://mytuner-radio.com/radio/country/united-kingdom-stations
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/44413/logo_XkxBP44wJx.png",Tavo Balsas Radio
 https://c18.radioboss.fm:8529/stream
+#EXTINF:-1,thisislit
+https://transliacija.audiomastering.lt/pure
 #EXTINF:-1,TopFM - Dance Beats from Lithuania
 https://radio.topfm.lt/listen/topfm/topfm-320
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/9AY78.png",Truckers Rave
@@ -127,15 +155,17 @@ https://listen5.myradio24.com/eugenijus
 https://stream-live.lrt.lt/klasika/master.m3u8
 #EXTINF:-1,Vilnius line
 https://stream1.svrdedicado.org/8356/stream
+#EXTINF:-1,World music radio (PMR.lt)
+http://stream.pmr.lt/pmr.mp3
 #EXTINF:-1,X-RADIO
 http://185.8.60.5:8000/
 #EXTINF:-1,X-RADIO
 http://185.8.60.5:8000/;
 #EXTINF:-1,Zip FM is Kasetes
 https://klausyk.radijas.lt/listen/is-kasetes/live
+#EXTINF:-1,ZW FUN Radio - Pop Hits from Lithuania
+https://plays.zw.lt/zwfun
 #EXTINF:-1,zzz-rock-zzz
 https://listen.radioking.com/radio/423556/stream/476950
-#EXTINF:-1,Радио RDTK
-https://rdtk.out.airtime.pro/rdtk_a
 #EXTINF:-1,Радио Свободынх Народов
 https://radio.freenations.online/listen/radio_free_nations/radio.mp3?refresh=1768495046250

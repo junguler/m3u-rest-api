@@ -3,6 +3,8 @@
 https://9554.brasilstream.com.br/stream
 #EXTINF:-1,Alô FM
 http://wz3.dnip.com.br/energiafmjf1/energiafmjf1.stream/playlist.m3u8
+#EXTINF:-1,Alto Jequitibá Fm
+http://109.199.99.74:7984/;
 #EXTINF:-1,Alto Rio Grande FM
 https://s39.maxcast.com.br:8196/live
 #EXTINF:-1,Apolo Mix Rádio
@@ -37,8 +39,6 @@ https://player.streaminghd.net.br/ssl.php?p=7338&s=stm1
 https://servidor21.brlogic.com:7196/live
 #EXTINF:-1,Contagiante
 https://player.srvstm.com/proxy/11714
-#EXTINF:-1,Cooee Beats FM
-https://server14.srvsh.com.br:8360/stream
 #EXTINF:-1,Cultura FM
 https://ssl.conectastreaming.com:14796/;
 #EXTINF:-1,D2 FM
@@ -51,8 +51,6 @@ https://server3.webradios.com.br:19448/9448
 https://servidor31-5.brlogic.com:8124/live
 #EXTINF:-1,DJ Juninho Rádio
 https://player.xcast.com.br/proxy/7880
-#EXTINF:-1,Educativa FM Congonhas
-https://5a2b083e9f360.streamlock.net/97congonhas/97congonhas.stream/playlist.m3u8
 #EXTINF:-1,Energia Dance Radio
 https://s05.w3bserver.com:20025/;.mp3
 #EXTINF:-1,Folha
@@ -68,7 +66,7 @@ http://wz1.dnip.com.br/itanewshd/itanewshd.stream/playlist.m3u8
 #EXTINF:-1,J FM
 https://player.xcast.com.br/proxy/6724
 #EXTINF:-1,Jet Radio
-https://player.srvsh.com.br/proxy/7446
+http://62.171.179.197:7446/;
 #EXTINF:-1,Jovem FM
 https://casthttps1.suaradionanet.net/13409/stream
 #EXTINF:-1,Jovem Pan Patos de Minas
@@ -83,8 +81,6 @@ https://servidor32.brlogic.com:7676/live
 http://sv11.hdradios.net:7354/;
 #EXTINF:-1,Mais FM
 https://5a57bda70564a.streamlock.net/amigosfm/amigosfm.stream/playlist.m3u8
-#EXTINF:-1,Mantiqueira FM
-http://controleflash.omegasistemas.net:8575/stream
 #EXTINF:-1,Mariana FM
 https://8155.brasilstream.com.br/stream
 #EXTINF:-1,Mega Hits Web Rádio
@@ -95,10 +91,14 @@ https://player.stream2.com.br/proxy/8808
 https://stm15.xcast.com.br:10644/stream
 #EXTINF:-1,Monte Verde FM 107.9
 https://servidor39-2.brlogic.com:8550/live
+#EXTINF:-1,Morada Nova Fm
+https://player.stream2.com.br/proxy/7176
 #EXTINF:-1,Multisom Cataguases
 https://servidor28-3.brlogic.com:8124/live
 #EXTINF:-1,Multisom Hits
 https://servidor25-5.brlogic.com:8084/live
+#EXTINF:-1,Multisom Sertaneja
+https://servidor38-2.brlogic.com:8154/live
 #EXTINF:-1,Muzirama
 http://centova4.transmissaodigital.com:8317/;stream.nsv
 #EXTINF:-1,Nossa Radio
@@ -115,6 +115,8 @@ https://str1.streamhostpg.com.br:8108/stream
 https://s02.transmissaodigital.com:7094/
 #EXTINF:-1,Power Web Radio
 http://live9.livemus.com.br:27460/;stream.nsv
+#EXTINF:-1,Princípios Web Rádio
+https://server01.ouvir.radio.br:8009/stream
 #EXTINF:-1,Rádio +IFMG
 https://ssl.srvstm.com:6968/1
 #EXTINF:-1,Rádio 10 Online
@@ -127,6 +129,8 @@ https://s16.maxcast.com.br:8835/live
 https://servidor33-4.brlogic.com:8090/live
 #EXTINF:-1,Rádio 88 FM
 http://cast4.hoost.com.br:8841/live
+#EXTINF:-1,Rádio 89 FM
+https://srv1.braudio.com.br/7320
 #EXTINF:-1,Radio 92 FM
 https://s35.maxcast.com.br:8092/live
 #EXTINF:-1,Rádio 93.3 FM
@@ -135,36 +139,38 @@ https://sws.onradio.biz:10878/;
 https://ssl.xcast.com.br:10156/;
 #EXTINF:-1,Radio 96 FM Muriaé
 http://wz1.dnip.com.br/fm96muriae/fm96muriae.stream/playlist.m3u8
+#EXTINF:-1,Rádio 96 FM Nova Serrana
+http://9779.brasilstream.com.br/stream
 #EXTINF:-1,Rádio 97 FM
 https://player.xcast.com.br/proxy/7010/;
 #EXTINF:-1,Rádio 98 FM
 https://str1.streamhostpg.com.br:8064/stream
+#EXTINF:-1,Rádio 98 FM Diamantina
+http://184.174.32.250:7116/;
 #EXTINF:-1,Rádio A Marca do Rock
 https://ssl.conectastreaming.com:8830/;
+#EXTINF:-1,Rádio Acorde
+https://player.streaminghd.net.br/proxy.php?p=28456:stm1
+#EXTINF:-1,Rádio Aliança do Reino
+https://01.megadinamica.com:7028/stream
 #EXTINF:-1,Radio Aliança Fm
 https://server01.srvsh.com.br:13788/;
 #EXTINF:-1,Rádio Aliança FM
 http://stm7.sejaguia.com.br:13788/;
-#EXTINF:-1,Rádio Alternativa FM
-https://02.painelstreaming.com.br:27002/stream
 #EXTINF:-1,Rádio Alternativa-1 FM
 https://5a57bda70564a.streamlock.net/alternativa1fmhd/alternativa1fmhd.stream/playlist.m3u8
+#EXTINF:-1,Rádio Alterternativa FM
+https://ssl.srvstm.com:14582/;
 #EXTINF:-1,Radio Alvorada
 https://stm10.painelvox.com:6788/stream
 #EXTINF:-1,Rádio Antena 10
 https://servidor26-2.brlogic.com:8148/live
 #EXTINF:-1,Rádio Aparecida do Sul AM
 https://s32.maxcast.com.br:8260/live
-#EXTINF:-1,Rádio Aranãs FM
-http://148.72.158.239:8137/live
 #EXTINF:-1,Rádio Arca Online
 https://player.xcast.com.br/proxy/9270;?1617441902321
 #EXTINF:-1,Rádio Asafe FM
 https://ssl.srvstm.com:6720/;
-#EXTINF:-1,Rádio Atividade FM 99.1
-https://player.stream2.com.br/proxy/7026
-#EXTINF:-1,Radio Aurélius retrô
-http://server10.srvsh.com.br:6860/;
 #EXTINF:-1,Rádio Barbacena Online
 https://s19.maxcast.com.br:8250/live
 #EXTINF:-1,Rádio Betim Web
@@ -197,8 +203,6 @@ https://live8.livemus.com.br:27050/stream
 http://wz2.dnip.com.br/cidadearcos/cidadearcos.stream/playlist.m3u8
 #EXTINF:-1,Radio Cidade Betim
 https://stm27.srvaudio.com.br:10304/stream
-#EXTINF:-1,Rádio Cidade FM 104.3
-https://s26.maxcast.com.br:8291/live
 #EXTINF:-1,Radio City Classic Hits
 https://sonic1.transmissaodigital.com:7010/;
 #EXTINF:-1,Rádio Clube
@@ -217,12 +221,10 @@ https://live8.livemus.com.br:27130/stream
 https://cast3.hoost.com.br:20167/stream
 #EXTINF:-1,Radio Criativa
 https://ssl.xcast.com.br:9650/mountpoint
-#EXTINF:-1,Rádio Difusora
-https://stm01.virtualcast.com.br:8290/difusoraourofino
+#EXTINF:-1,Rádio Diário FM
+http://62.171.130.241:7188/;
 #EXTINF:-1,Rádio Difusora Bondespachense
 https://ssl.conectastreaming.com:7040/;
-#EXTINF:-1,Radio Dimensão Gospel
-https://ssl.xcast.com.br:6788/;
 #EXTINF:-1,Rádio Disco Funk
 https://s30.maxcast.com.br:8084/live
 #EXTINF:-1,Rádio Divina Vontade 10
@@ -231,8 +233,6 @@ https://stm2.srvif.com:6728/;
 http://hd4.matutos.com.br:9138/;stream.mp3
 #EXTINF:-1,Radio Dj Guiga
 http://sonic.oficialserver.com:9958/;
-#EXTINF:-1,Rádio do Povo AM
-https://player.srvsh.com.br/proxy/7062
 #EXTINF:-1,Rádio Ecológica FM 98,7 Mhz (São João Del Rei - MG)
 https://server06.srvsh.com.br:7440/stream
 #EXTINF:-1,Rádio Educativa FM
@@ -249,6 +249,8 @@ https://s46.maxcast.com.br:8026/live
 http://server3.webradios.com.br:9454/9454?1503416289119
 #EXTINF:-1,Rádio Estrada Real FM
 https://9981.brasilstream.com.br/stream
+#EXTINF:-1,Rádio Estúdio
+https://ssl.streamproarte.com.br:7060/stream
 #EXTINF:-1,Rádio Everyday
 https://servidor31-5.brlogic.com:8146/live
 #EXTINF:-1,Rádio Expresso FM
@@ -265,6 +267,8 @@ http://centova4.transmissaodigital.com:8362/;stream.nsv
 https://casthttps1.suaradionanet.net/13689/stream
 #EXTINF:-1,Rádio Frutal FM
 https://8549.brasilstream.com.br/stream
+#EXTINF:-1,Rádio Fumec
+https://centova4.transmissaodigital.com:20058/stream
 #EXTINF:-1,Rádio Futura
 https://s32.maxcast.com.br:8350/live
 #EXTINF:-1,Rádio Futura FM
@@ -281,6 +285,8 @@ https://s03.transmissaodigital.com:6754/
 https://player.stream2.com.br/proxy/7092/;
 #EXTINF:-1,Rádio Grande Vale FM
 https://sonicpanel.oficialserver.com:7004/;stream.nsv&type=ac+
+#EXTINF:-1,Rádio Guaicuí FM
+https://cast4.hoost.com.br:20261/stream
 #EXTINF:-1,Rádio Hits Fm 103,1
 http://stream2.svrdedicado.org:8044/;stream.nsv
 #EXTINF:-1,Radio Horizonte FM - Minas
@@ -297,8 +303,8 @@ http://centova4.transmissaodigital.com:8542/stream
 https://ssl.voxhd.com.br:8284/stream
 #EXTINF:-1,Rádio Itatiaia
 https://8903.brasilstream.com.br/stream
-#EXTINF:-1,Rádio Jornal da Manhã FM
-https://www.appradio.app:8107/live
+#EXTINF:-1,Radio Jazz Medley
+https://server01.ouvir.radio.br:8006/stream
 #EXTINF:-1,Rádio Jovem FM
 https://cast2.hoost.com.br:20137/stream
 #EXTINF:-1,Rádio Jovem Rio FM
@@ -313,14 +319,22 @@ https://player.srvvox.com.br/proxy/7116
 https://casthttps.suaradionanet.net/10778/stream
 #EXTINF:-1,Rádio Mais FM
 https://s46.maxcast.com.br:8088/live
+#EXTINF:-1,Rádio Malhação
+https://ssl.xcast.com.br:11248/;
 #EXTINF:-1,Radio Marcante
 http://cast2.hoost.com.br:8380/stream
+#EXTINF:-1,Rádio Marimba FM
+https://s37.maxcast.com.br:8096/live
 #EXTINF:-1,Rádio Max FM
 https://9843.brasilstream.com.br/stream
 #EXTINF:-1,Rádio Mega Hits
 https://player.ipstm.net/ssl.php?ip=srv8.ipstm.net&port=31834&mount=/;
 #EXTINF:-1,Radio Melodia FM
 https://cast4.hoost.com.br:20084/stream
+#EXTINF:-1,Rádio Melodia FM
+https://server01.ouvir.radio.br:8033/stream
+#EXTINF:-1,Radio Metropolitana Poté Mg
+http://62.171.140.175:6846/;
 #EXTINF:-1,Rádio Minas AM/FM
 https://minasfmaac.jmvstream.com/stream
 #EXTINF:-1,Rádio Mix FM 88,9 MHz (Juiz de Fora - MG)
@@ -357,8 +371,6 @@ http://euroticast5.euroti.com.br:8560/;
 https://stm01.virtualcast.com.br:8090/ondapocos
 #EXTINF:-1,Rádio Onda Sul FM
 https://stm01.virtualcast.com.br:8886/ondasulcrc
-#EXTINF:-1,Rádio Onda Verde FM
-https://live1.livemus.com.br:6704/stream
 #EXTINF:-1,Rádio Ondas Verdes FM 104.9
 http://143.208.11.100:8200/;transmitir/1
 #EXTINF:-1,Rádio Ouro Branco
@@ -373,14 +385,18 @@ https://cast2.hoost.com.br:20026/stream
 https://s22.maxcast.com.br:8308/live
 #EXTINF:-1,Rádio Paulo Adriano
 https://s42.maxcast.com.br:8048/live
+#EXTINF:-1,Rádio Pegada
+https://s30.maxcast.com.br:8391/live?id=718640590282
 #EXTINF:-1,Rádio Pegada Sertaneja
 https://c13.radioboss.fm:18347/autodj
+#EXTINF:-1,Rádio Pentecostal JF
+https://audio.rcast.com.br/listen/cidade/stream
+#EXTINF:-1,Rádio Pirapetinga AM
+http://161.97.148.159:7396/;
 #EXTINF:-1,Rádio PL FM
 http://wz3.dnip.com.br/plfm/plfm.stream/playlist.m3u8
 #EXTINF:-1,Rádio Ponte Nova
 https://5a57bda70564a.streamlock.net/pontenova/pontenova.stream/playlist.m3u8
-#EXTINF:-1,Rádio Pop FM
-http://sv10.hdradios.net:17334/;
 #EXTINF:-1,Rádio Profecia Expresso
 https://stm14.xcast.com.br:10110/;stream.nsv
 #EXTINF:-1,Rádio Província FM
@@ -389,6 +405,8 @@ http://wz5.dnip.com.br:1935/provinciafm/provinciafm.stream/playlist.m3u8
 http://wz6.dnip.com.br/lfm979/lfm979.stream/playlist.m3u8
 #EXTINF:-1,Rádio Radical Web
 https://s11.maxcast.com.br:8062/live?id=220044455111
+#EXTINF:-1,Rádio Ramalhete
+https://stm27.srvaudio.com.br:11478/stream
 #EXTINF:-1,Rádio RCB 2
 https://s42.maxcast.com.br:8282/live?id=1553428712926
 #EXTINF:-1,Rádio Real FM
@@ -415,6 +433,8 @@ https://stm1.voxplayer.com.br:7002/stream
 https://servidor38-3.brlogic.com:8762/live
 #EXTINF:-1,Rádio Santa Cruz FM
 https://casthttps.suaradionanet.net/10769/stream
+#EXTINF:-1,Rádio Santana FM
+http://194.163.148.159:7202/;
 #EXTINF:-1,Radio Santefi
 https://player.streaminghd.net.br/proxy.php?p=7210:stm2
 #EXTINF:-1,Rádio São Francisco de Assis
@@ -435,6 +455,8 @@ https://5a2b083e9f360.streamlock.net/solfm1/solfm1.stream/playlist.m3u8
 http://s01.onradio.biz:7666/stream
 #EXTINF:-1,Radio Sucesso Web Strean
 http://stm15.xcast.com.br:13572/;
+#EXTINF:-1,Rádio Sul de Minas
+http://109.199.99.33:7980/;
 #EXTINF:-1,Rádio Super FM
 https://servidor32.brlogic.com:8200/live
 #EXTINF:-1,Rádio Super Funk Melody
@@ -449,10 +471,14 @@ https://server2.webradios.com.br:19196/9196
 https://sws.onradio.biz:10947/;
 #EXTINF:-1,Radio Terras Altas FM
 http://stm1.centralcast.com.br:7004/;
+#EXTINF:-1,Rádio Tombos Sonora FM
+https://casthttps.suaradionanet.net/10897/stream
 #EXTINF:-1,Rádio Torre FM
 https://stm6.painelvox.com:8344/stream
 #EXTINF:-1,Rádio Trans BJ FM
 https://srv2.braudio.com.br/sc/7078
+#EXTINF:-1,Rádio Transmineral FM
+http://stm2.stream2.com.br:7070/stream
 #EXTINF:-1,Rádio Três
 https://stm1.centralcast.com.br:7026/stream
 #EXTINF:-1,Rádio Tropical
@@ -465,6 +491,8 @@ https://servidor37-5.brlogic.com:8044/live?source=website
 https://player.xcast.com.br/proxy/8104
 #EXTINF:-1,Rádio Uai FM
 https://player.ipstm.net/ssl.php?ip=srv6.ipstm.net&port=25750&mount=/;
+#EXTINF:-1,Rádio União FM
+http://sd.dnip.com.br:13980/stream
 #EXTINF:-1,Rádio Unimontes FM
 https://s25.maxcast.com.br:8100/live
 #EXTINF:-1,Radio Vale Fm
@@ -477,6 +505,8 @@ https://casthttps.suaradionanet.net/8982/stream?ver=338763
 https://5a2b083e9f360.streamlock.net/vertentesfm/vertentesfm.stream/playlist.m3u8
 #EXTINF:-1,Rádio Viola Sertaneja
 https://s17.maxcast.com.br:8669/live
+#EXTINF:-1,Rádio Visão FM
+https://whd1.webradios.com.br:18598/8598
 #EXTINF:-1,Rádio Vitral Católica
 https://servidor27-4.brlogic.com:8470/live
 #EXTINF:-1,Rádio Viva Voz
@@ -491,8 +521,6 @@ https://s39.maxcast.com.br:8036/live
 http://stm.cenahost.com.br:7186/stream
 #EXTINF:-1,Rádio Web Feito Em Casa
 https://ssl.srvstm.com:6946/;
-#EXTINF:-1,Rádio Web Furnas
-https://s44.maxcast.com.br:8209/live?id=1616679137219
 #EXTINF:-1,Rádio Web Infinito 8
 https://s37.maxcast.com.br:8042/live
 #EXTINF:-1,Rádio Web Lagoacred
@@ -503,12 +531,16 @@ https://servidor28-4.brlogic.com:8072/live
 https://stm9.srvvox.com.br:7802/stream
 #EXTINF:-1,Rádio ZOZ
 https://s03.transmissaodigital.com:6752/
+#EXTINF:-1,RadioWeb '71
+https://servidor37.brlogic.com:7010/live
 #EXTINF:-1,Rede Tropical Barbacena
 https://servidor37-5.brlogic.com:8044/live
 #EXTINF:-1,Renascer Gospel
 https://player.xcast.com.br/proxy/9264/;
 #EXTINF:-1,RPA Webrádio
 https://stm01.virtualcast.com.br:8236/live
+#EXTINF:-1,Sara Varginha
+https://server01.ouvir.radio.br:8000/stream
 #EXTINF:-1,Sintonize Web Rádio
 https://s27.maxcast.com.br:8038/live
 #EXTINF:-1,Studio AG1 Webrádio
@@ -531,14 +563,14 @@ https://sws.onradio.biz/9964/stream
 https://cc6.streammaximum.com:20030/stream
 #EXTINF:-1,Voz FM
 http://s01.transmissaodigital.com:7394/;
-#EXTINF:-1,Web Rádio ADC
-https://servidor23-1.brlogic.com:9764/live
+#EXTINF:-1,Web Estrela FM
+https://s03.transmissaodigital.com:7610/stream
+#EXTINF:-1,Web Radio Bacaana
+https://live3.livemus.com.br:7022/;
 #EXTINF:-1,Web Rádio CCB
 http://stm1.hoststreaming.com.br:7088/;stream.nsv
 #EXTINF:-1,Web Rádio Central FM 10
 https://servidor28-1.brlogic.com:8714/live
-#EXTINF:-1,Web Rádio e TV Eventos de Novos e Velhos Talentos
-https://casthttps1.suaradionanet.net/13624/stream
 #EXTINF:-1,Web Rádio Franciscana
 https://ssl.xcast.com.br:10436/;
 #EXTINF:-1,Web Rádio Gênesis
@@ -561,5 +593,3 @@ https://player.xcast.com.br/proxy/9298
 https://player.ipstm.net/ssl.php?ip=srv11.ipstm.net&port=33016&mount=/;
 #EXTINF:-1,Web Radio Terra Do Sol Mais Voce Top
 https://fps3.listen2myradio.com:2199/listen.php?ip=109.169.23.124&port=8389&type=s1
-#EXTINF:-1,Web Rádio Vitrola do ET
-https://centova01.logicahost.com.br:20015/stream/;
