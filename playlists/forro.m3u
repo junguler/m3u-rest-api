@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1,94,3 rs2 - Dance Listen live
-https://topradio.stream10.radiohost.de/rs2-dance_mp3-192?agend=true&upd-meta&upd-scheme=https&_art=dD0xNzkyOTQ5NTQxJmQ9MmQ0NjM2M2EwNWI0MzE4YzMxNWQ
+https://topradio.stream10.radiohost.de/rs2-dance_mp3-192?agend=true&upd-meta&upd-scheme=https&_art=dD0xNzk3ODkxOTc2JmQ9OGMxM2Q2MGQ5NzU0OThlZGRiY2E
 #EXTINF:-1,Antonio Feliciano de Oliveira
 http://stm1.hoststreaming.com.br:7088/stream/1/
 #EXTINF:-1,BFBS Canada Listen live
@@ -26,7 +26,7 @@ http://stm16.xcast.com.br:10582/
 #EXTINF:-1,Forrobregando
 https://player.stms.live/proxy/7556/1/
 #EXTINF:-1,Game FM Listen live
-https://game-fm.stream.laut.fm/game-fm?t302=2026-10-25_18-27-21&uuid=de2e08bd-4387-8dbc-4a21-738a788154e7
+https://game-fm.stream.laut.fm/game-fm?t302=2026-12-21_23-21-16&uuid=5617f161-d8e3-38cb-31d5-802f0b323af3
 #EXTINF:-1,Hunter.FM - Pisadinha
 http://live.hunter.fm/pisadinha_high
 #EXTINF:-1,Itacaré FM
@@ -48,7 +48,7 @@ http://servidor35-1.brlogic.com:7344/live
 #EXTINF:-1,Rádio 040 Mix
 https://servidor20-3.brlogic.com:7814/live
 #EXTINF:-1,Radio 200 FM Listen live
-https://200fm.stream.laut.fm/200fm?t302=2026-10-25_18-27-20&uuid=449c9ffd-099e-481d-eede-f8733718b074
+https://200fm.stream.laut.fm/200fm?uuid=c7d9bbfc-a3a2-54d8-7dc0-afefbff88967&t302=2026-12-21_23-21-15
 #EXTINF:-1,Radio Batida
 https://s33.maxcast.com.br:8208/autodj
 #EXTINF:-1,Rádio Bem Web FM
@@ -79,16 +79,18 @@ https://radio.stmsrv.com:8354/stream/1/
 http://sv10.hdradios.net:25380/
 #EXTINF:-1,Rádio Jambeiro FM
 http://cast4.hoost.com.br:9751/live
-#EXTINF:-1,Rádio Jampa
-http://sv11.hdradios.net:7708/
 #EXTINF:-1,Radio liberdade FM Ubajara
 https://stm12.pluscast.com.br:7218/
+#EXTINF:-1,Rádio MPB Máquina do Tempo
+https://servidor28.brlogic.com:8032/live
 #EXTINF:-1,Rádio Nova Estação FM
 http://stm12.pluscast.com.br:7122/
 #EXTINF:-1,Rádio Olímpia FM
 http://stm1.streamproarte.com.br:7574
+#EXTINF:-1,Rádio Poço Fundo
+https://stm5.painelcast.com:7592/stream
 #EXTINF:-1,Radio Porteira Velha
-https://player.srvsh.com.br/proxy/7850
+http://161.97.76.39:7850/;
 #EXTINF:-1,Radio RBP FM
 https://9085.brasilstream.com.br/stream
 #EXTINF:-1,Rádio Salgueiro 102.9 FM
@@ -101,8 +103,6 @@ https://server2.webradios.com.br:19190/9190
 https://stm21.xcast.com.br:10044/stream/1/
 #EXTINF:-1,Rádio Top Forró
 https://stm13.xcast.com.br:9632/
-#EXTINF:-1,Rádio Vale do Interior web
-https://stm21.xcast.com.br:10412/stream
 #EXTINF:-1,Rádio Verde Oeste
 https://server2.webradios.com.br:19202/9202
 #EXTINF:-1,Rádio Voz do Sertão
@@ -111,13 +111,9 @@ http://sv10.hdradios.net:10246/
 https://s22.maxcast.com.br:8048/live?id=1340137844631
 #EXTINF:-1,RádioSat Só Forró
 https://ssl.xcast.com.br:10734/stream/1/
-#EXTINF:-1,SAN FM
-https://player.audiovox.pw/proxy/6782
 #EXTINF:-1,São Joaquim FM 104.7
 http://stm1.xcast.com.br:10952/
 #EXTINF:-1,São Miguel FM
 https://stm3.srvvox.com.br:7594/stream/
-#EXTINF:-1,Vilabela FM 94,3
-https://audio01.stmserver.com/radio/8010/radio
 #EXTINF:-1,Гоп FM - Radio Record Listen live
 https://radiorecord.hostingradio.ru/gop96.aacp
