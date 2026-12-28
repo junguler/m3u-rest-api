@@ -3,24 +3,20 @@
 https://freakquency.stream.laut.fm/freakquency?pl=pls&t302=2023-05-09_22-09-12&uuid=ed066126-6e48-4031-8022-637c18a4992d
 #EXTINF:-1,1.FM - Gorilla FM Radio
 https://strmreg.1.fm/gorillafm_mobile_mp3
-#EXTINF:-1,104.1 Emisora Comunitaria - La Radio de Todos
-https://streamyes.alsolnet.com/comunitariafm/live/chunklist_w7037173.m3u8
+#EXTINF:-1,1A Rock
+http://1a-rock.radionetz.de/1a-rock.mp3
 #EXTINF:-1,3chords
 http://3chords.stream.laut.fm/3chords
 #EXTINF:-1,801 Indie
-https://801indie.stream.laut.fm/801indie?t302=2026-10-25_19-10-39&uuid=2ae10bde-94ce-138b-17d5-47beeef16c3a
+https://801indie.stream.laut.fm/801indie?uuid=99abe1c0-0c70-e16b-344a-e4878b9f253e&t302=2026-12-21_23-49-40
 #EXTINF:-1,801indie
 http://801indie.stream.laut.fm/801indie
-#EXTINF:-1,ACORD ANTIOQUIA RADIO
-https://radio25.virtualtronics.com:20061/;
 #EXTINF:-1,All Gold 365
-https://das-edge13-live365-dal02.cdnstream.com/a04739
+https://das-edge63-live365-dal03.cdnstream.com/a04739
 #EXTINF:-1,alpaka beach radio
 http://alpaka-beach-radio.stream.laut.fm/alpaka-beach-radio
 #EXTINF:-1,Alterground Radio
 https://servidor21.brlogic.com:7178/live
-#EXTINF:-1,Andina Stereo 95.1 FM
-https://impactodigitalcol.com/8018/stream
 #EXTINF:-1,Armonias Boyacenses 950 AM
 https://virtualtronics.net/proxy/armoniasboyacenses?mp=/;
 #EXTINF:-1,Bacatá Stereo 94.4 FM
@@ -29,10 +25,12 @@ http://radio25.virtualtronics.com:8356/;
 https://ice9.securenetsystems.net/BWNR
 #EXTINF:-1,BDPST ROCK Rádió (Hi-Fi / Lossless / FLAC)
 http://s2.audiostream.hu:8091/bdpstrock_FLAC
+#EXTINF:-1,BELEN STEREO 95.3 FM
+https://server2.ejeserver.com:9976/stream
 #EXTINF:-1,bomfisch radio
 http://bomfisch-radio.stream.laut.fm/bomfisch-radio
 #EXTINF:-1,boom fm 99.1 cali
-https://streamming.dobitsoluciones.com:7028/live
+https://streamming.dobitsoluciones.com:7030/live
 #EXTINF:-1,Briceño Stereo 105.4 FM
 https://streamingmediaradio.live/8026/stream
 #EXTINF:-1,Brisa FM 93.1
@@ -65,6 +63,8 @@ http://79.111.14.76:8000/crossoverprog
 https://www.rads2.com/radio/8060/radio.mp3
 #EXTINF:-1,Diamantina Stereo
 http://diamantinastereo.listen2myradio.com/
+#EXTINF:-1,Energía 102.5 FM
+http://audio1.energia1025.com:8000/;
 #EXTINF:-1,Fiesta 102.7 FM
 https://server1.intermediacolombia.com:8008/stream
 #EXTINF:-1,Fiesta Stereo 88.1 FM
@@ -100,7 +100,7 @@ https://radiohd4.streaminghd.co:8187/stream
 #EXTINF:-1,la costeña 91.0 montería
 https://radiohd4.streaminghd.co:8015/stream
 #EXTINF:-1,La CrossOver FM
-https://lacrossoverfm.com/envivo/
+https://lacrossoverfm.com/browser-check/index.html?i=b54e923707338c63&a=8ea9ad70d787e0dd,8f878a33bf68c7ab,a66e8d51cd4bcbe9&s=c4&k=5876b89db34d2d6aa0023cf8&g=4381e7b926a9ac8f74425e836b475c65&x=on&h=lacrossoverfm.com&u=/envivo/
 #EXTINF:-1,La Estacion Latina Uk
 https://cloudstream2036.conectarhosting.com/8216/stream
 #EXTINF:-1,La Kalle Aruba 91.5 FM
@@ -134,17 +134,13 @@ http://endzeitfm.stream.laut.fm/endzeitfm?t302=2023-04-25_19-36-33&uuid=a12798e2
 #EXTINF:-1,laut.fm Freakout
 http://freakout.stream.laut.fm/freakout?t302=2023-04-25_19-35-35&uuid=3123fb05-5677-43ce-ba78-a05381e63437
 #EXTINF:-1,laut.fm Soundmania
-http://soundmania.stream.laut.fm/soundmania?t302=2026-10-25_19-11-10&uuid=35588e59-63c4-85c1-6119-d4cd71d45dca
-#EXTINF:-1,leon haardt
-http://leon_haardt.stream.laut.fm/leon_haardt
-#EXTINF:-1,maravilla stereo 105.7 valledupar
-https://r90.letio.com/io/?gs=7282&type=live.m3u8
+http://soundmania.stream.laut.fm/soundmania?t302=2026-12-21_23-49-53&uuid=7d37a3a8-0a2d-d7d2-265e-f2d226e02ccd
 #EXTINF:-1,mciradio
 http://mciradio.stream.laut.fm/mciradio
 #EXTINF:-1,Metropolis Stereo
 https://streaming.radiosenlinea.com.ar:10898/
 #EXTINF:-1,MIX 103.9 FM Barranquilla
-https://26413.live.streamtheworld.com/MIX_BARRANQUILLAAAC.aac?dist=oro_web
+https://14843.live.streamtheworld.com/MIX_BARRANQUILLAAAC.aac?dist=oro_web
 #EXTINF:-1,mixed choize
 http://mixed-choize.stream.laut.fm/mixed-choize
 #EXTINF:-1,Musicpassion
@@ -158,9 +154,9 @@ http://nordlicht.stream.laut.fm/nordlicht
 #EXTINF:-1,Nueva Era Algeciras Sterio 107.8 FM
 https://radiohd.streaminghd.co:7154/stream
 #EXTINF:-1,Olímpica Stéreo 104.5 Cali
-https://24383.live.streamtheworld.com/OLP_CALI.mp3
+https://26493.live.streamtheworld.com/OLP_CALI.mp3
 #EXTINF:-1,Olimpica Stereo Bucaramanga 97.7 FM
-https://29321.live.streamtheworld.com/OLP_BUCARAMANGAAAC.aac
+https://24483.live.streamtheworld.com/OLP_BUCARAMANGAAAC.aac
 #EXTINF:-1,omega stereo 105.0 saagún
 https://radiohd.streaminghd.co:7369/stream
 #EXTINF:-1,papa mike
@@ -177,6 +173,8 @@ http://79.111.14.76:8002/crossoverprog
 https://virtualtronics.net/proxy/vcertain?mp=/;
 #EXTINF:-1,Radio Elettrica
 http://nr8.newradio.it:9562/stream
+#EXTINF:-1,radio indecente
+http://indecentes.duckdns.org:8000/live
 #EXTINF:-1,radio online fusagasuga
 http://real2.streaming-co.com:8016
 #EXTINF:-1,Radio Seagull
@@ -187,8 +185,6 @@ https://station3.webradio-host.net/8012/stream
 https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/632ce1416197360894629aa6
 #EXTINF:-1,rockhuhn
 http://rockhuhn.stream.laut.fm/rockhuhn
-#EXTINF:-1,RockNet Radio
-https://s2.myradiostream.com:31836/listen.mp3?nocache=1695117973
 #EXTINF:-1,rockthiscountry
 http://rockthiscountry.stream.laut.fm/rockthiscountry
 #EXTINF:-1,saloniker kinder radio
@@ -204,10 +200,8 @@ http://technigro-musicradio.stream.laut.fm/technigro-musicradio
 #EXTINF:-1,The Prog Rock Machine
 https://theproganrockmachine.out.airtime.pro/theproganrockmachine_a
 #EXTINF:-1,Tropicana Popayán 106.1
-https://24483.live.streamtheworld.com/TR_POPAYAN_SC
+https://27613.live.streamtheworld.com/TR_POPAYAN_SC
 #EXTINF:-1,Ultra Dark Radio
 https://ultradarkradio.stream.laut.fm/ultradarkradio
-#EXTINF:-1,villanueva mía 102.8 fm
-https://streaming.radiosenlinea.com.ar/8890/stream/;type=mp3
 #EXTINF:-1,Радио Орфей - Классика музыкального кроссовера
 https://channels.fonotron.ru:8000/Chan_6_192.mp3
