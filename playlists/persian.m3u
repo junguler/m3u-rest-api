@@ -1,16 +1,38 @@
 #EXTM3U
-#EXTINF:-1,..mohammed_ayyub
-https://qurango.net/radio/mohammed_ayyub
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/122891.v12.png",40.200 Radio Villa
 https://servidor.40200radiovilla.com/40200radiovilla/stream
 #EXTINF:-1,40.200 Radio Villa
 https://sonic.sistemahost.es/8192/stream
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/130220.v3.png",70er Hits
+https://live-bauerdk.sharp-stream.com/RP37_premium_96.aac
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/02/129954.v3.png",864hiphopradio
+http://das-edge13-live365-dal02.cdnstream.com/a26691
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/26123.v4.png",8CCC
+https://27263.live.streamtheworld.com/8CCC.mp3
+#EXTINF:-1,92.3 The Fox
+https://19273.live.streamtheworld.com/KOFXFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
 #EXTINF:-1,Afghan Voice Radio
 http://solid41.streamupsolutions.com:10019/
-#EXTINF:-1,Ariana FM
-https://streams.radio.co/sa3345aaa8/listen
+#EXTINF:-1,Al Jihad Fm – IR
+http://i.klikhost.net:8044/
+#EXTINF:-1,Al-bilad Radio/Yaqoubi
+https://streamer.radio.co/sb38bf6e66/listen
+#EXTINF:-1,Al-bilad Radio/Yaqoubi
+https://streamer.radio.co/sb38bf6e66/listen?n=f57eb15da6d4a41c7b65
+#EXTINF:-1,All Day Jazz
+https://mediaserv73.live-streams.nl:8027/stream
+#EXTINF:-1,Ariana FM 93.5
+http://streams.radio.co/sa3345aaa8/listen
+#EXTINF:-1,attecoubefm
+https://listen.radioking.com/radio/708230/stream/773741
+#EXTINF:-1,Baha'i Radio
+https://milkyway.tangledwires.io/stream.m3u8
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/fr-balance-la-sauce-la-radio-logo.jpg",Balance la Sauce - La Radio
+https://hosting.studioradiomedia.fr:2445/stream
+#EXTINF:-1,Cartoonito Latinoamerica
+https://23203.live.streamtheworld.com/8CCC_SC
 #EXTINF:-1,CMS Radio
 https://c13.radioboss.fm:18190/stream
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/129829.v15.png",Coffe time
@@ -19,72 +41,150 @@ http://51.254.29.39:80/stream2
 https://a1.asurahosting.com:8720/radio.mp3
 #EXTINF:-1,enationFM
 http://dal4.ir.enationfm.stream:8308/
-#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/131992.v2.png",Focus Web Rádio
-https://servidor22.brlogic.com:7192/live
+#EXTINF:-1,enationFM
+http://dal4.ir.enationfm.stream:8308/;
+#EXTINF:-1,Eshghe Iran
+http://iranianradio.com/
+#EXTINF:-1,Free FM 80s
+https://freefm80.radioca.st/stream?sid=1
+#EXTINF:-1,Free FM Classics
+https://xxdelgado.radioca.st/stream
+#EXTINF:-1,Free FM Gaita Venezuela
+https://gaita.radioca.st/stream
+#EXTINF:-1,Free FM Rock
+https://freefmrock.radioca.st/stream
+#EXTINF:-1,Free FM World
+https://rocafmadrid.radioca.st/stream
+#EXTINF:-1,GL Radio
+http://shoutcast.glwiz.com:8000/RadioGL.mp3
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/CB9HC8.png",Haray
+https://carina.streamerr.co/stream/ozharay
 #EXTINF:-1,Hitradio Oldies
-http://hitradiooldies.stream.laut.fm/hitradiooldies?t302=2026-10-25_07-41-33&uuid=748be146-9d02-a607-33b8-ad64cbe559d9
+http://hitradiooldies.stream.laut.fm/hitradiooldies?t302=2026-12-21_21-30-19&uuid=a56531a7-7519-eabf-00ef-74c551355ee8
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/129775.v8.png",HITS 506
+https://das-edge15-live365-dal02.cdnstream.com/a72387
+#EXTINF:-1,Ibiza Underground Radio
+https://soundcloud.com/play-team-997840642/podcast-1-dj-noyan-dj-set-2021?ref=clipboard&p=i&c=1
 #EXTINF:-1,Iran On Air
-http://ice41.securenetsystems.net/KIRN
+http://ice41.securenetsystems.net/KIRN?n=c66d19d6bd1d30fef4a0
+#EXTINF:-1,IranianRadio.com - Persian Pop
+http://iranianradio.com/radio/iranianradio-pop128.php?file=pls
+#EXTINF:-1,IranianRadio.com – Eshghe Iran – Tehran – IR-07
+http://iranianradio.com/radio/iranianradio-eshgheiran128.php?file=pls
+#EXTINF:-1,IranianRadio.com – Persian Pop – Tehran – IR-07
+http://iranianradio.com/radio/iranianradio-pop24.php?file=pls
 #EXTINF:-1,IranRadio: Die Stimme der Islamischen Republik Iran - 128 - Islamic Republic Of Iran - information
 https://live.iranradio.ir:8190/live-de.mp3
-#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83712/logo_BIAxbWyy0f.png",IRIB Radio Abadan
-https://s1.cdn3.iranseda.ir/liveedgeprovincial/radio-abadan/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83705/logo_xfNd74edFK.png",IRIB Radio Ava
-https://s1.cdn3.iranseda.ir/liveedge/radio-avaa/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83718/logo_tKEEphrl7e.png",IRIB Radio Gilan
-https://s1.cdn3.iranseda.ir/liveedgeprovincial/radio-gilan/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83728/logo_OWABEFSx7x.png",IRIB Radio Goftego
-https://s1.cdn3.iranseda.ir/liveedge/radio-goftego/chunklist_w1816972193.m3u8
-#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83720/logo_20D6KyjXef.png",IRIB Radio Golestan
-https://s1.cdn3.iranseda.ir/liveedgeprovincial/radio-golestan/playlist.m3u8
 #EXTINF:-1,IRIB Radio Iran - 90.0 MHz FM, Tehran, Iran
 https://generationfm-underground.ice.infomaniak.ch/generationfm-underground-high.mp3
-#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83716/logo_UpCAuXRdH1.png",IRIB Radio Isfahan
-https://s1.cdn3.iranseda.ir/liveedgeprovincial/radio-esfahan/chunklist_w1453611851.m3u8
-#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83725/logo_l4KHJOq4xl.png",IRIB Radio Javan
-https://s1.cdn3.iranseda.ir/liveedge/radio-nama-javan/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83706/logo_BJ0XWm2LDZ.png",IRIB Radio Maaref
-https://s2.cdn1.iranseda.ir/liveedge/radio-maaref/playlist.m3u8
+#EXTINF:-1,Jesus Coming FM - Persian
+http://live.jesuscomingfm.com:8266/
+#EXTINF:-1,Kardasti Radio
+https://stream.server5.de/listen/farsi/kardasti-radio.mp3
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/02/133474.v2.png",La Ochentera 91.9 FM
+https://tupanel.info/stream/emisora919fm
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/co-la96-radio-logo.jpg",La96 Radio
+https://fpsnew2.listen2myradio.com:2199/listen.php?ip=212.84.160.3u0026port=5581u0026type=s1
+#EXTINF:-1,MIBL Radio
+https://www.miblradio.com.au/mibl
+#EXTINF:-1,MIBL Radio — Instrumental
+https://www.miblradio.com.au/mibl2
+#EXTINF:-1,Mihan Radio
+https://radio.mihantv.com/stream
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/16327.v4.png",Mihan TV
 https://radio.mihantv.com/mihan
 #EXTINF:-1,Muhammad Siddiq al-Minshawi
 https://qurango.net/radio/mohammed_siddiq_alminshawi
-#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1004040/logo_b9AVJGJ9Mj.jpg?v=20260529-media-restore",Navahang
-https://navairan.com/;stream.nsv
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/us-oklahoma-victorious-worship-radio-logo.jpg",Oklahoma Victorious Worship Radio
+https://streamer.radio.co/s86cabaeeb/listen
+#EXTINF:-1,Parastande
+http://streamer.radio.co/sa75a4bb19/listen
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83726/logo_agqvUN4aLu.png",ParsToday Radio English
+https://live4.presstv.ir/irib/irib8/playlist.m3u8
+#EXTINF:-1,Persian Vibe Radio
+https://radio.aydayazdani.com/stream
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/L7DRT2.png",Quran TV
 http://www.quran-radio.org:8002/
+#EXTINF:-1,Radio 4 Fasl
+https://mixlr.com/users/2911133/embed
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/au-8ccc-logo.jpg",Radio 8CCC
+https://23203.live.streamtheworld.com/8CCC.mp3?dist=onlineradiobox
 #EXTINF:-1,Radio AFNL
 https://bozztv.com/1gbw5/tintv/tintv/chunklist.m3u8
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/39495212.jpeg",Radio Ali (راديو على)
 https://vidapi.aaroaj.com/images/landing/bw/qm/23519/7.jpg
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/uk-asylum-of-echoes-logo.jpg",Radio Asylum of Echoes
 http://198.27.66.225:8960/stream
+#EXTINF:-1,Radio Ava Turkiye
+http://play.markaradyo.com:8002/stream
+#EXTINF:-1,Radio AvazFarsi radio
+https://radio.avazfarsi.com:8000/radio.mp3
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/uk-bbc-persian-logo.jpg",Radio BBC Persian
 https://www.bbc.com/persian
-#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-darvish-156570-logo.jpg",Radio Darvish
+#EXTINF:-1,radio campus
+http://streamer.radiocampus.be/stream.mp3?n=3926ed23fc5b73587025
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/31371.v1.png",Radio Darvish
 https://radiodarvish.radio12345.com/
+#EXTINF:-1,Radio Donya
+https://www.radiojar.com/g/404/
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/31574.v4.png",Radio Eram
+https://audio.radioeram.com/auth
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/6VPMX.png",Radio Eram
 https://radio1.radioeram.com/auth
+#EXTINF:-1,Radio ESJC
+https://stream4.vestaradio.com/RadioESJC
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/br-focus-web-radio-logo.jpg",Radio Focus Web Rádio
+https://servidor22.brlogic.com:7192/live
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/ca-hits-506-logo.jpg",Radio HITS 506
+https://das-edge16-live365-dal02.cdnstream.com/a72387
+#EXTINF:-1,Radio Iran International
+http://ice9.securenetsystems.net/SHADI
+#EXTINF:-1,Radio Jahani - World Radio Network in Persian
+http://shoutcast.wrn.org:8025/vor
 #EXTINF:-1,Radio Jawanan FM
 https://s3.radio.co/s3a13a855f/listen
+#EXTINF:-1,Radio Kalameh Omid
+https://listen.radioking.com/radio/330505/stream/378796
 #EXTINF:-1,Radio Killid Kabul
 http://stream.radiosrood.com:8000/live
-#EXTINF:-1,Radio Ma Va Shoma
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/id-radio-kpi-project-iain-ternate-logo.jpg",Radio KPI Project IAIN Ternate
+https://void.idserverhost.com/8038/radio
+#EXTINF:-1,Radio Ma Va Shoma radio
 https://global.citrus3.com:8244/stream
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/br-maraca-fm-logo.jpg",Radio Maracá Fm
+https://stm1.aovivodigital.com.br:10638/;
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/us-mihan-tv-logo.jpg",Radio Mihan TV
 https://radio.mihantv.com/mihan;
-#EXTINF:-1,Radio Mojahed - رادیو مجاهد
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/74929.v5.png",Radio Mojahed
 https://s2.radio.co/s830691c74/listen
+#EXTINF:-1,Radio Mojahed - رادیو مجاهد
+https://s2.radio.co/s830691c74/listen?n=09b868aade4f49d2b7f3
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/02/14056.v1.png",Radio Mojdeh
 http://ic2317.c1261.fast-serv.com/rm64
 #EXTINF:-1,Radio Mojdeh
 http://ic2326.c1261.fast-serv.com/rm128
+#EXTINF:-1,Radio Mojdeh
+http://ic2326.c1261.fast-serv.com/rm128?n=3771b2978dc8bec6ca86
 #EXTINF:-1,Radio Mojdeh - Iranian Farsi/Persian Christian music and talk
 https://ic2326.c1261.fastserv.com/rm128
+#EXTINF:-1,Radio Mojdeh - Iranian Farsi/Persian Christian music and talk
+https://ic2326.c1261.fastserv.com/rm128?n=1744b6188333f2f83e26
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83732/logo_FlGskNpwjz.png",Radio Mokashefeh
 https://s2.radio.co/sbe3f44c5d/listen
+#EXTINF:-1,Radio Narmak
+https://das-edge93-live365-dal05.cdnstream.com/a99375
+#EXTINF:-1,Radio Navahang
+http://radio.navahang.com:9000/stream.nsv
+#EXTINF:-1,Radio Navahang - 128 - Islamic Republic Of Iran - middle eastern music - pop
+https://navairan.com/;stream.nsv
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/iq-radio-nawa-logo.jpg",Radio Nawa
 https://www.radionawa.com/Live.aspx
+#EXTINF:-1,Radio NRG - Tirana 106.6 FM
+http://ice31.securenetsystems.net/AL09
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/us-otat247-logo.jpg",Radio OTAT247
+https://das-edge15-live365-dal02.cdnstream.com/a49483_2
+#EXTINF:-1,Radio Rooz
+https://streams.radio.co/s44c31f45b/listen
 #EXTINF:-1,Radio Salam Watandar
 http://s10.myradiostream.com:12238/
 #EXTINF:-1,Radio Salam Watandar
@@ -93,22 +193,66 @@ https://s10.myradiostream.com/:12238/;
 http://sadayezindagi.com:8000/.mp3
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/131987.v3.png",Radio Serra Azul 87,9 Fm Ibaretama
 https://srv1.braudio.com.br:7454/
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/br-radio-serra-azul-879-fm-ibaretama-logo.jpg",Radio Serra Azul 87,9 Fm Ibaretama
+https://srv1.braudio.com.br:7454/;
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83896/logo_9UFPT2Oxs6.png",Radio Setareh رادیو ستاره
 https://s2.free-shoutcast.com/stream/18256
+#EXTINF:-1,Radio Shadi
+https://ice9.securenetsystems.net/SHADI?n=b3522ffc193d05d1e4b3
+#EXTINF:-1,Radio Shadi
+https://streamdb6web.securenetsystems.net/v5/index.cfm?stationCallSign=SHADI
+#EXTINF:-1,Radio Shahab
+http://radioshahab.stream.laut.fm/radioshahab?t302=2026-12-22_02-15-38&uuid=07ea2265-2f93-3e5a-5813-6c8393ad4f0b
+#EXTINF:-1,Radio Shemroon
+http://usa7.fastcast4u.com:5919/
+#EXTINF:-1,Radio Shemroon
+http://usa7.fastcast4u.com:5919/stream?n=55e42409f08a2596ba81
 #EXTINF:-1,Radio Shemroon Top Music
 https://s35.myradiostream.com/:33640/listen.mp3?nocache=1747114644
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/125726.v5.png",Radio Spacca Napoli
 http://167.86.86.4:8028/stream
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/us-spinz-929-logo.jpg",Radio Spinz 92.9
+https://das-edge15-live365-dal02.cdnstream.com/a27237
 #EXTINF:-1,Radio Srood
 http://stream.cloud.radiosrood.com:8000/live
+#EXTINF:-1,Radio Toranj
+http://eagle.streemlion.com:4091/stream
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/br-web-radio-edificanndo-vidas-logo.jpg",Radio Web rádio Edificanndo vidas
+https://stm19.voxhd.com.br:10260/;
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/br-web-radio-marco-100-fm-logo.jpg",Radio Web Rádio Marco 100 Fm
+https://live1.livemus.com.br:6722/;
+#EXTINF:-1,Radio Yar
+http://192.34.153.102:8000/RadioYAR.mp3
+#EXTINF:-1,Radio ZZA (Zan Zendegi Azadi)
+https://listen.radioking.com/radio/526993/stream/585379
+#EXTINF:-1,RadioVino
+https://listen.radioking.com/radio/40700/stream/77213
 #EXTINF:-1,RadioYar
 https://shoutcast.glwiz.com/RadioYAR.mp3
+#EXTINF:-1,RadioYar
+https://shoutcast.glwiz.com/RadioYAR.mp3?n=d273cc548634f3f76e49
 #EXTINF:-1,REDE FM LIVE BRAZIL
 https://stream2.svrdedicado.org/8266/stream
+#EXTINF:-1,RTSH-Radio Tirana1
+http://167.114.131.90:5054/stream.mp3
+#EXTINF:-1,Sadaye Zindagi
+http://www.sadayezindagi.com:8000/
+#EXTINF:-1,Sadaye Zindagi - Afghan Christian Radio
+http://afghanradio.org:8000/.mp3
+#EXTINF:-1,Sawtal Shaab – IR
+http://sirius.shoutca.st:8390/index
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1004038/logo_JxHzkb0R76.jpg?v=20260529-media-restore",Tapesh
 https://radio.persianvip.com:8888/;
+#EXTINF:-1,The Old-School Archives
+https://a4.asurahosting.com:7160/radio.mp3
+#EXTINF:-1,uploadkon
+https://uploadkon.ir/uploads/eb9812_26Highrise-grab-diva.mp3
 #EXTINF:-1,امبدد
 http://auds1.intacs.com/adorationgospelfm
+#EXTINF:-1,امبدد
+http://auds1.intacs.com/adorationgospelfm?n=43300f71515575e2da2a
+#EXTINF:-1,ایران‎ Radio Liberty (Iran) (official stream)
+https://ice41.securenetsystems.net/KIRN
 #EXTINF:-1,رادیو جیبی - Radio Jibi
 https://radiolivestream.net/hls/radio/live.m3u8
 #EXTINF:-1,رادیو گلها (Radio Golha)

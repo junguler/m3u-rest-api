@@ -1,8 +1,8 @@
 #EXTM3U
 #EXTINF:-1,1000 Melodien Listen live
-https://1000melodien.stream.laut.fm/1000melodien?t302=2026-10-25_19-12-11&uuid=3827a95d-22f7-fdbe-2657-b0809657aac9
+https://1000melodien.stream.laut.fm/1000melodien?t302=2026-12-21_23-50-28&uuid=907145f8-00c3-1757-de3d-fe10ba5b712a
 #EXTINF:-1,60s Forever Listen live
-https://60s-forever.stream.laut.fm/60s-forever?t302=2026-10-25_19-12-11&uuid=6f23aeb9-274b-49ae-f7ab-3c5050d1434a
+https://60s-forever.stream.laut.fm/60s-forever?t302=2026-12-21_23-50-28&uuid=698adf49-bbfa-7ca3-a698-840f59e4698d
 #EXTINF:-1,Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
 #EXTINF:-1,Al7an Radio | راديو ألحان
@@ -37,20 +37,14 @@ https://gaita.radioca.st/stream
 https://freefmrock.radioca.st/stream
 #EXTINF:-1,Free FM World
 https://rocafmadrid.radioca.st/stream
-#EXTINF:-1,Hayat FM 100.8
-https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,Mohammed Rateb Al-Nabulsi Channel – Al Bīrah – West Bank – Palestine
 http://104.7.66.64:8091/?icy=http
-#EXTINF:-1,Nas FM ( راديو ناس) – East Jerusalem – West Bank – Palestine
-https://streaming.zaytonatube.com/NasRadio.aac?type=http&nocache=64437
 #EXTINF:-1,Plenty Valley FM - Mill Park, Melbourne - 88.6 FM (AAC+)
-http://28853.live.streamtheworld.com/3PVRAAC.aac
+http://23203.live.streamtheworld.com/3PVRAAC.aac
 #EXTINF:-1,Plenty Valley FM - Mill Park, Melbourne - 88.6 FM (MP3)
 http://14533.live.streamtheworld.com/3PVR.mp3
 #EXTINF:-1,Positively Successful Listen live
 https://streaming.positivity.radio/pr/posisuccessful/icecast.audio
-#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/8PFES7.png",Quran Radio
-http://www.quran-radio.org:8002/
 #EXTINF:-1,r4fm – Khan Yunis – Gaza Strip – Palestine
 http://radio.r4fm.ps:8044/stream.mp3
 #EXTINF:-1,Radio Alam (راديو علم) – Hebron – West Bank – Palestine
@@ -70,15 +64,15 @@ https://sawtelghad.org:7006/;
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ps-radyw-kwkb-alshrq-logo.jpg",Radio راديو كوكب الشرق
 http://sawtelghad.org:8006/;
 #EXTINF:-1,radio-kolka Listen live
-https://radio-kolka.stream.laut.fm/radio-kolka?ref=radiode&uuid=a31181e8-3f02-638b-8470-a8642bc0f360&t302=2026-10-25_19-12-11
+https://radio-kolka.stream.laut.fm/radio-kolka?ref=radiode&t302=2026-12-21_23-50-28&uuid=3df213e9-2525-395e-27f5-5ed54557f72a
 #EXTINF:-1,Rap Fm | راب إف إم
 https://sawtelghad.org:7004/
 #EXTINF:-1,Sawt El Ghad - Akhbaar - Palestine - Ramallah
 https://sawtelghad.org:8012/;
 #EXTINF:-1,Sawt El Ghad - Al-Haan - Palestine - Ramallah
-https://sawtelghad.org/8666/stream
+https://sawtelghad.org:7011/stream
 #EXTINF:-1,Sawt El Ghad - Quran Al Kareem - Palestine - Ramallah
-https://sawtelghad.org/8888/stream
+https://sawtelghad.org:7000/stream
 #EXTINF:-1,Sawt El Ghad - Rap - Palestine - Ramallah
 https://sawtelghad.org:7004/;
 #EXTINF:-1,Sawt El Ghad - Trance - Palestine - Ramallah
@@ -91,6 +85,8 @@ https://sawtelghad.org:8444/;
 https://sawtelghad.org:7000/
 #EXTINF:-1,Sawt El Ghad FM 105 - Al Awli - Palestine - Ramallah
 https://sawtelghad.org:7000/;
+#EXTINF:-1,Tafsir Quran & Islam Radio Station
+https://radio.quranradiotafsir.com/9992/stream?n=94ce1937889bbf69133a
 #EXTINF:-1,Tafsir Quran && Islam Radio Station
 https://radio.quranradiotafsir.com/9992/stream
 #EXTINF:-1,Tarab FM | راديو طرب
@@ -115,6 +111,8 @@ https://sawtelghad.org:7005/stream.mp3/
 https://sawtelghad.org:7003/;
 #EXTINF:-1,راديو الناس
 https://cdna.streamgates.net/RadioNas/Live-Audio/icecast.audio
+#EXTINF:-1,راديو الناس
+https://cdna.streamgates.net/RadioNas/Live-Audio/icecast.audio?n=82ca72b560126902fc21
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83857/logo_jRVaBc0HEn.png",راديو ترانس Radio
 https://sawtelghad.org:8002/
 #EXTINF:-1,راديو زمان radio

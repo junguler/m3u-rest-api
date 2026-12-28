@@ -7,6 +7,8 @@ https://whmsonic.radio.gov.pk:8070/relay?type=http&nocache=9
 https://whmsonic.radio.gov.pk:8070/relay?type=http&nocache=9?n=26075c7bbde4e7260881
 #EXTINF:-1,101peshawar
 https://whmsonic.radio.gov.pk:8070/relay?type=httpu0026nocache=9
+#EXTINF:-1,92 News TV
+http://92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8
 #EXTINF:-1,Abdulbasit Abdulsamad
 https://cdn.voscast.com/resources/?key=4e1e2d7ac97ea7ad9493c529df2ab16cu0026c=wmp
 #EXTINF:-1,Abdulbasit Abdulsamad
@@ -38,9 +40,7 @@ https://whmsonic.radio.gov.pk:8088/stream?type=http&nocache=4
 #EXTINF:-1,BAHAWAL PUR MW STATION
 https://whmsonic.radio.gov.pk:8088/stream?type=httpu0026nocache=4
 #EXTINF:-1,BaseRadio Listen live
-https://baseradio.stream.laut.fm/baseradio?t302=2026-10-26_13-13-10&uuid=36430d56-330a-ce55-48bb-d98bd07e3f78
-#EXTINF:-1,Big Fm 98
-https://streaming.brol.tech/rtfmlounge
+https://baseradio.stream.laut.fm/baseradio?t302=2026-12-22_17-40-29&uuid=464473a1-89ef-b5c4-0402-162335b98811
 #EXTINF:-1,Buzz FM – Karachi – Sindh – PK
 http://fusion.shoutca.st:8112/stream
 #EXTINF:-1,Buzz FM 97
@@ -61,10 +61,6 @@ https://whmsonic.radio.gov.pk:7007/stream/;
 https://whmsonic.radio.gov.pk:7007/stream?type=http\u0026nocache=12
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83774/logo_LCvc8vaNZJ.png",Dhanak Radio
 https://whmsonic.radio.gov.pk:7007/stream?type=http&ampnocache=12
-#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/118878301.jpg",Dil FM Gujrat
-https://my4.radiolize.com/radio/8110/radio.mp3
-#EXTINF:-1,Dil FM Live
-https://www.radiojar.com/g/404/
 #EXTINF:-1,Dostiplace
 http://radio.dostiplace.com:9222/stream.mp3
 #EXTINF:-1,DostiPlace
@@ -122,7 +118,7 @@ http://162.244.80.118:3024/stream.mp3?ver=349829?n=e4205f3ddd7ed391ad26
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83751/logo_GyuPLt7itV.png",Fm 100 Pakistan Radio
 https://cast4.servcast.net/proxy/karachi/stream
 #EXTINF:-1,FM 101
-https://101fm.stream.laut.fm/101fm?ref=radiode&uuid=1c6ab646-815c-6e4e-f690-a9f3915f666e&t302=2026-10-25_09-20-36
+https://101fm.stream.laut.fm/101fm?ref=radiode&t302=2026-12-21_21-50-35&uuid=21134e5e-4269-b8e9-712a-f53075ef37d4
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/13042.png",FM 101
 https://whmsonic.radio.gov.pk:7008/stream
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/25923.v4.png",FM 101
@@ -147,6 +143,8 @@ https://whmsonic.radio.gov.pk:8048/stream?n=355b790f6e089a269658
 https://whmsonic.radio.gov.pk:8054/stream
 #EXTINF:-1,FM 101 Kohat
 http://whmsonic.radio.gov.pk:8068/stream
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/59476312.jpg",FM 101 Lahore
+https://whmsonic.radio.gov.pk:7000/101lahore
 #EXTINF:-1,FM 101 Larkana
 https://whmsonic.radio.gov.pk:8050/stream?n=87d9b58e9838a607a429
 #EXTINF:-1,FM 101 Mianwali - Pakistan - Mianwali
@@ -219,6 +217,8 @@ http://whmsonic.radio.gov.pk:8036/stream/
 https://whmsonic.radio.gov.pk:8036/relay?n=8edd2325028d60442764
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83775/logo_JKXyzxWobY.png",FM 93 Rawalpindi Radio
 https://whmsonic.radio.gov.pk:8036/relay
+#EXTINF:-1,FM 97 Khanewal
+http://s7.reliastream.com:8218/Tune-In%20Links/
 #EXTINF:-1,FM-101 - Pakistan - Faisalabad
 https://whmsonic.radio.gov.pk:8024/relay/;
 #EXTINF:-1,FM-101 Multan - Pakistan - Multan
@@ -231,44 +231,28 @@ http://s33.myradiostream.com:13872/listen.m4a
 https://whmsonic.radio.gov.pk:8088/stream?type=http
 #EXTINF:-1,FM101.5 Peshawar - Pakistan - Peshawar
 https://whmsonic.radio.gov.pk:8070/relay/;
-#EXTINF:-1,FM104 KASHMORE
-http://www.listen2myradio.com/
-#EXTINF:-1,FM91 Pakistan
-http://cc.vmakerhost.com:8147/stream
-#EXTINF:-1,FM91 Pakistan - Karachi
-http://172.93.237.106:8147/stream
-#EXTINF:-1,Free FM Classics
-https://xxdelgado.radioca.st/stream
-#EXTINF:-1,Free FM Gaita Venezuela
-https://gaita.radioca.st/stream
-#EXTINF:-1,Free FM Rock
-https://freefmrock.radioca.st/stream
-#EXTINF:-1,Free FM World
-https://rocafmadrid.radioca.st/stream
 #EXTINF:-1,FunCafe
 https://radio.fun.cafe/radio/8800/radio.mp3?FunCafe
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83773/logo_u48zI7ZMHQ.png",FunCafe Radio
 https://radio.fun.cafe/radio/8800/radio.mp3
 #EXTINF:-1,Funfm
 http://awaz.listen2myradio.com
-#EXTINF:-1,Funny Paki
-http://funnypakiradio.mooo.com:8886/
 #EXTINF:-1,Hot FM 105
 http://172.93.237.106:8000/listen.mp3
 #EXTINF:-1,Hot FM 105
 http://172.93.237.106:8000/listen.mp3?n=988431693228349ec4c2
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/WIVZAI.png",Hot FM 105
+http://172.93.237.106:8038/stream.nfd8
 #EXTINF:-1,HOT FM 105
 http://172.93.237.106:8000/
+#EXTINF:-1,Hot FM 105 Badin
+http://172.93.237.106:8038/
 #EXTINF:-1,Hot FM 105 Hyderabad
 http://172.93.237.106:8030/
 #EXTINF:-1,Hot FM 105 Karachi
 http://172.93.237.106:8000/stream
 #EXTINF:-1,Hot FM 105 Larkana – 105 FM – Larkana – Sindh – PK
 http://172.93.237.106:8032/
-#EXTINF:-1,Hot FM 105 Quetta
-http://172.93.237.106:8066/
-#EXTINF:-1,Hot FM 105.6 Nushehro Feroz
-http://172.93.237.106:8004/
 #EXTINF:-1,Hot FM 97 Chitral – 97 FM – Chitrāl – Khyber Pakhtunkhwa – PK
 http://172.93.237.106:8042/
 #EXTINF:-1,HOT FM 98 Jacobabad
@@ -280,25 +264,29 @@ https://server.mediacast4u.stream/8002/stream
 #EXTINF:-1,Hum FM 106.2
 https://server.mediacast4u.stream/8002/stream?n=de1984d6aae763c8bc23
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/90405B.png",In Touch Ministries
-https://26423.live.streamtheworld.com/ITRN_SC
+https://29320.live.streamtheworld.com/ITRN_SC
 #EXTINF:-1,Insaf Radio
 https://cdn.voscast.com/resources/?key=4e1e2d7ac97ea7ad9493c529df2ab16c&c=wmp
 #EXTINF:-1,Insaf Radio
 https://cdn.voscast.com/resources/?key=4e1e2d7ac97ea7ad9493c529df2ab16c&c=wmp?n=0cd496995e59a9bcd0ad
-#EXTINF:-1,JEAY FM 88 | SUKKUR
-http://108.163.245.230:9152/stream.mp3
 #EXTINF:-1,Jeevay Pakistan Quran Radio
 http://s2.reliastream.com:8239/Tune-In%20Links/;
+#EXTINF:-1,Kompis FM
+http://eu2.fastcast4u.com:4196/
 #EXTINF:-1,Kompis FM – Karachi – Sindh – PK
 http://eu2.fastcast4u.com:4196/stream
 #EXTINF:-1,live
 http://live.mp3quran.net:9752/
 #EXTINF:-1,live
 https://whmsonic.radio.gov.pk:8074/?type=http
+#EXTINF:-1,LUMHS FM 96.6
+http://s2.free-shoutcast.com:18200/
 #EXTINF:-1,Mera FM
 https://samaaisb107-itelservices.radioca.st/stream
 #EXTINF:-1,MERA FM
 https://samaakhi107-itelservices.radioca.st/stream.mp3
+#EXTINF:-1,Mera FM 107.4
+http://162.244.80.118:4900/;stream.mp3
 #EXTINF:-1,Mera FM 107.4
 https://samaakhi107-itelservices.radioca.st/stream?n=e0164544368bb1b9a5be
 #EXTINF:-1,MERA FM 107.4
@@ -313,12 +301,16 @@ https://samaalhr107-itelservices.radioca.st/stream
 https://samaapew107-itelservices.radioca.st/stream
 #EXTINF:-1,MERA FM 107.4 – Sialkot – 107.4 FM – Siālkot – PK-PB
 https://samaastt107-itelservices.radioca.st/stream
+#EXTINF:-1,MixGupShup Radio
+https://shoutcast.k-planet.eu/8008/
 #EXTINF:-1,NCAC News and Current affairs channel - Pakistan - Islamabad
 https://whmsonic.radio.gov.pk:7004/stream/;
 #EXTINF:-1,NCAC Radio Pakistan
 https://whmsonic.radio.gov.pk:7004/stream
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83813/logo_TLPkjvOk6M.png",NCS MUSIC Radio
 http://178.33.135.244:2528/stream
+#EXTINF:-1,Pakistanlivefm radio
+https://sonic01.instainternet.com:7012/
 #EXTINF:-1,Papa John's Pizza Pakistan
 https://whmsonic.radio.gov.pk:8070/relay?type=http
 #EXTINF:-1,PBC Saut Ul Quran Chanel
@@ -337,38 +329,40 @@ http://fusion.shoutca.st:8128/stream
 http://fusion.shoutca.st:8096/stream
 #EXTINF:-1,Radio Central 24
 https://casper.radioca.st/;
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pk-dhanak-logo.jpg",Radio Dhanak
+https://whmsonic.radio.gov.pk:7007/stream?type=httpu0026nocache=12
 #EXTINF:-1,Radio Dosti FM 98 CRI
 https://whmsonic.radio.gov.pk:7041/stream?type=http&nocache=10
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/dostiplace-588780-logo.jpg",Radio Dostiplace
+https://sonic.whitelabelservers.co.uk/9222/;
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/dunya-news-tv-580780-logo.jpg",Radio Dunya News TV
+https://dunyanews.tv/newsite/live_stream/new1_live_tv.php
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/pk-fm-100-pakistan-0-logo.jpg",Radio Fm 100 Pakistan
 http://162.244.80.118:3024/;stream.mp3
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/fm-101-182777-logo.jpg",Radio FM 101
 https://whmsonic.radio.gov.pk:7008/stream?type=httpu0026nocache=12
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pk-fm-101-faisalabad-logo.jpg",Radio FM 101 Faisalabad
+https://whmsonic.radio.gov.pk:8024/relay?
 #EXTINF:-1,Radio FM100 Pakistan
 http://162.244.80.118:4900/stream/1/
-#EXTINF:-1 tv-logo="https://im1.lixty.com/images/fm91-pakistan-karachi-580284-logo.jpg",Radio FM91 Pakistan - Karachi
-http://172.93.237.106:8147/;
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/hot-fm-105-599909-logo.jpg",Radio Hot FM 105
 http://172.93.237.106:8000/;
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hot-fm-105-badin-599917-logo.jpg",Radio Hot FM 105 Badin
+http://172.93.237.106:8038/;
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/hot-fm-105-hyderabad-599915-logo.jpg",Radio Hot FM 105 Hyderabad
 http://172.93.237.106:8030/;
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/hot-fm-105-larkana-599918-logo.jpg",Radio Hot FM 105 Larkana
 http://172.93.237.106:8032/;
-#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pk-hot-fm-105-naushero-feroz-logo.jpg",Radio Hot FM 105 Naushero Feroz
-http://172.93.237.106:8004/;
-#EXTINF:-1 tv-logo="https://im1.lixty.com/images/hot-fm-105-quetta-599921-logo.jpg",Radio Hot FM 105 Quetta
-http://172.93.237.106:8066/;
-#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pk-hot-fm-1052-sangar-logo.jpg",Radio Hot FM 105.2 Sangar
-http://172.93.237.106:8068/;
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/pk-hot-fm-97-chitral-logo.jpg",Radio Hot FM 97 Chitral
 http://172.93.237.106:8042/;
 #EXTINF:-1,Radio Jeevay Pakistan FM – PK
 http://158.69.227.214:8155/
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pk-lumhs-fm-966-logo.jpg",Radio LUMHS FM 96.6
+http://s2.free-shoutcast.com:18200/;
 #EXTINF:-1,Radio Mirpur
 https://whmsonic.radio.gov.pk:8074/?type=http&nocache=9
 #EXTINF:-1,Radio Mirpur
 https://whmsonic.radio.gov.pk:8074/?type=httpu0026nocache=9
-#EXTINF:-1,Radio One FM 91 Gwadar
-http://cc.vmakerhost.com:8147/stream?n=6a3072ef7fc57874de1d
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/pk-radio-pak-filmi-logo.jpg",Radio Pak Filmi
 http://74.91.125.187:8214/stream/;
 #EXTINF:-1,Radio Pak Filmi
@@ -379,14 +373,10 @@ http://74.91.125.187:8214/stream
 https://whmsonic.radio.gov.pk:7003/stream?type=http&nocache=12
 #EXTINF:-1,Radio Pakistan - External Service
 http://whmsonic.radio.gov.pk:8014/stream
-#EXTINF:-1,Radio Pakistan - FM 101 Abbotabad
-http://whmsonic.radio.gov.pk:8064/stream
 #EXTINF:-1,Radio Pakistan - FM 101 Hyderabad
 http://whmsonic.radio.gov.pk:8044/stream
 #EXTINF:-1,Radio Pakistan - FM 101 Islamabad
 http://whmsonic.radio.gov.pk:8018/stream
-#EXTINF:-1,Radio Pakistan - FM 101 Lahore
-https://whmsonic.radio.gov.pk:7000/101lahore
 #EXTINF:-1,Radio Pakistan - FM 101 Peshawar
 http://101.50.87.129:8070/stream
 #EXTINF:-1,Radio Pakistan - FM 101 Quetta
@@ -400,7 +390,7 @@ http://whmsonic.radio.gov.pk:8008/stream
 #EXTINF:-1,Radio Pakistan - News and Current Affairs Channel (NCAC)
 http://whmsonic.radio.gov.pk:8010/stream
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/6B0QE2.png",Radio Pakistan - Rawalpindi I
-https://26733.live.streamtheworld.com/CSPANRADIO_SC
+https://17813.live.streamtheworld.com/CSPANRADIO_SC
 #EXTINF:-1,Radio Pakistan - Saut Ul Quran
 http://whmsonic.radio.gov.pk:8006/stream/
 #EXTINF:-1,Radio Pakistan - World Service
@@ -415,8 +405,6 @@ https://whmsonic.radio.gov.pk:7004/stream?type=http&nocache=12
 https://whmsonic.radio.gov.pk:7005/stream?type=http&nocache=12
 #EXTINF:-1,Radio Pakistan Bahawalpur
 https://whmsonic.radio.gov.pk:8092/relay?n=00b6765275a2aa75cc0a
-#EXTINF:-1,Radio Pakistan D.I. Khan MW 711
-https://whmsonic.radio.gov.pk:7000/Dikhan
 #EXTINF:-1,Radio Pakistan External Service
 https://whmsonic.radio.gov.pk:7006/stream
 #EXTINF:-1,Radio Pakistan Faisalabad FM-93
@@ -431,8 +419,6 @@ https://whmsonic.radio.gov.pk:7003/stream?n=cb910414d55523c3db0a
 https://whmsonic.radio.gov.pk:7004/stream?type=http
 #EXTINF:-1,Radio Pakistan Karachi MW 639
 https://whmsonic.radio.gov.pk:7000/MW639khi?type=http&nocache=9
-#EXTINF:-1,Radio Pakistan Karachi MW 639 KHz
-https://whmsonic.radio.gov.pk:7000/MW639khi?n=fc66d7d4a466759693ab
 #EXTINF:-1,Radio Pakistan Khuzdar
 https://whmsonic.radio.gov.pk:8062/stream/
 #EXTINF:-1,Radio Pakistan Lahore
@@ -441,6 +427,8 @@ https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9
 https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9?n=4967cf2701e5a566a7f3
 #EXTINF:-1,Radio Pakistan Lahore News and Current Affair AM 1332 KHZ
 https://whmsonic.radio.gov.pk:7004/stream?type=http&nocache=12?n=9c908f01d37117293070
+#EXTINF:-1,Radio Pakistan Lahore News and Current Affair AM 1332 KHZ
+https://whmsonic.radio.gov.pk:7004/stream?type=httpu0026nocache=12
 #EXTINF:-1,Radio Pakistan Larkana
 https://whmsonic.radio.gov.pk:8050/stream/
 #EXTINF:-1,Radio Pakistan Multan
@@ -449,12 +437,12 @@ https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12
 https://whmsonic.radio.gov.pk:8034/stream
 #EXTINF:-1,Radio Pakistan Multan MW
 https://whmsonic.radio.gov.pk:8034/stream?n=30fb6ac9d42b4cfe8ed9
-#EXTINF:-1,Radio Pakistan Muzaffarabad
-http://101.50.87.129:8080/stream
 #EXTINF:-1,Radio Pakistan MW 639 Karachi
 https://whmsonic.radio.gov.pk:7000/MW639khi
-#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83777/logo_BxdPXHwAy9.png",Radio Pakistan Peshawar
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/71196189.jpg",Radio Pakistan Peshawar
 https://whmsonic.radio.gov.pk:8072/relay
+#EXTINF:-1,Radio Pakistan Peshawar MW
+https://whmsonic.radio.gov.pk:8034/stream?type=httpu0026nocache=12
 #EXTINF:-1,Radio Pakistan Peshawar MW
 https://whmsonic.radio.gov.pk:8072/relay?n=05c325ae48c515c2d576
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83784/logo_uT8sxQvFVY.png",Radio Pakistan Quetta
@@ -467,18 +455,24 @@ https://s3.radio.co/s3b10a57ef/listen
 https://whmsonic.radio.gov.pk:7005/stream?n=e116dad396d57c2c8371
 #EXTINF:-1,Radio Pakistan WS
 https://whmsonic.radio.gov.pk:7005/stream?type=httpu0026nocache=12
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pakistanlivefm-617440-logo.jpg",Radio Pakistanlivefm
+https://sonic01.instainternet.com:7012/;?
+#EXTINF:-1,Radio Pakwafa
+https://www.radiojar.com/g/404/
 #EXTINF:-1,Radio Peshawar MW
 http://101.50.87.129:8072/stream
 #EXTINF:-1,Radio Rabenwind Listen live
-https://rabenwind.stream.laut.fm/rabenwind?uuid=7717726d-ef8a-b181-8c67-67558dcf71b5&ref=radiode&t302=2026-10-26_13-13-09
+https://rabenwind.stream.laut.fm/rabenwind?ref=radiode&t302=2026-12-22_17-40-28&uuid=5eb8e323-14f9-8929-920a-0f6eb51ea272
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/pk-road-safety-fm-95-nhmp-national-highways-and-motorway-police-logo.jpg",Radio Road Safety FM 95 NHMP National Highways & Motorway Police
 http://37.157.242.104:22002/;
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/pk-saut-ul-quran-logo.jpg",Radio Saut Ul Quran
+https://whmsonic.radio.gov.pk:7002/stream?type=httpu0026nocache=12
 #EXTINF:-1,Radio Super Cricket
 https://serverhostingcenter.com/
-#EXTINF:-1,Radio1 FM 91
-http://172.93.237.106:8147/
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/waqt-news-580779-logo.jpg",Radio WAQT News
+https://waqtnews.tv/
 #EXTINF:-1,Rj Sehar100
-http://myradiostream.com/2/9414
+http://kymiline.on-air.fm/free/
 #EXTINF:-1,Rjadeelshahid
 https://www.facebook.com/RJAdeelShahid
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/96176.v12.png",Road Safety FM 95 NHMP National Highways & Motorway Police
@@ -503,8 +497,6 @@ https://whmsonic.radio.gov.pk:7002/stream/;
 https://audiomedia-sbs.akamaized.net/urdu_9ee39114-fbde-441a-97e2-216e603ab138.mp3
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/34909952.jpg",Shopen Anime Radio
 https://s97.radiolize.com:8040/radio.mp3
-#EXTINF:-1,Sindh Police FM 88.6
-https://sindhpolice-awazradionetwork.radioca.st/stream?type=http&nocache=21253?n=a0eef161f4858e3feed1
 #EXTINF:-1,Sindh Police FM 88.6 radio
 https://sindhpolice-awazradionetwork.radioca.st/stream
 #EXTINF:-1,SOUTUL QURAN PBC FM 93.4 ISLAMABAD
@@ -516,6 +508,6 @@ https://uk5.listen2myradio.com:2199/tunein/urduisla.pls
 #EXTINF:-1,World Service - Pakistan - Islamabad
 https://whmsonic.radio.gov.pk:7005/stream/;
 #EXTINF:-1,Wupperwelle Listen live
-https://wupperwelle.stream.laut.fm/wupperwelle?uuid=db74c06f-e47a-a6f4-b9f6-bb44ea6577d2&ref=radiode&t302=2026-10-26_13-13-10
+https://wupperwelle.stream.laut.fm/wupperwelle?ref=radiode&t302=2026-12-22_17-40-28&uuid=d6522270-2591-c120-20de-05adfd3ddfc9
 #EXTINF:-1,ZU FM 98.2
 http://radio.itelservices.net:8102/stream
