@@ -5,8 +5,6 @@ https://ecmanager4.pro-fhi.net/102fmoriginale
 https://rfmreunio.ice.infomaniak.ch/rfmrun-128.mp3
 #EXTINF:-1,Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
-#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/78112/logo_V0ltHDNbtC.png",Antenna Web Saint-Denis Radio
-https://halo.streamerr.co/listen/italiavera/stream.mp3
 #EXTINF:-1,Azot Radio - Réunion - Le Tampon
 https://azotradio1.ice.infomaniak.ch/azotradio1-128.mp3
 #EXTINF:-1,CANAL RADIO JEUNESSE
@@ -19,10 +17,10 @@ https://capitalfmreunion.ice.infomaniak.ch/capitalfmreunion.mp3
 https://exofmreunion.ice.infomaniak.ch/exofmreunion-64.aac
 #EXTINF:-1,EXO FM Reunion
 https://exofmreunion.ice.infomaniak.ch/exofmreunion-128.aac
+#EXTINF:-1,First Reunion Radio
+http://radio7.pro-fhi.net/listen-zntwyaal-stream.mp3
 #EXTINF:-1,France Inter
 https://stream.radiofrance.fr/franceinter/franceinter.m3u8?id=radiofrance
-#EXTINF:-1,Free Dom 1 FM 97.4 - Réunion - Saint-Denis
-https://freedomice.streamakaci.com/freedom.mp3
 #EXTINF:-1,Free Dom 2 FM 94.5 - Réunion - Saint-Denis
 https://freedomice.streamakaci.com/freedom2.mp3
 #EXTINF:-1,Free FM 80s
@@ -41,10 +39,10 @@ https://frequenceoasis.ice.infomaniak.ch/frequenceoasis-128.mp3
 http://ecmanager5.pro-fhi.net:2060/
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/re-frequence-sud-radio-logo.jpg",Fréquence Sud Radio
 http://ecmanager5.pro-fhi.net:2060/;
-#EXTINF:-1,Fun Radio - Réunion - Saint-Pierre
-https://cdnradio.streamakaci.com/funradio.mp3
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/fun-radio-reunion-162862-logo.jpg",Fun Radio Reunion
 https://admin77ip.org/
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/OAKNWW.png",Fun Radio Réunion
+https://cdnradio.streamakaci.com/funradio.mp3
 #EXTINF:-1,Hit FM - Réunion - Saint-Denis
 https://hitfm.ice.infomaniak.ch/hitfm-192.mp3
 #EXTINF:-1,Hit FM Reunion - Réunion - Saint-Denis
@@ -53,8 +51,8 @@ https://hitfm.ice.infomaniak.ch/hitfm-192.mp3?.mp3
 http://radio10.pro-fhi.net/flux-xtpkbazl/stream
 #EXTINF:-1,KIF Réunion radio
 https://radio10.pro-fhi.net/flux-xtpkbazl/stream?ver=571280
-#EXTINF:-1,Kréol FM
-http://kreolfm.ice.infomaniak.ch/kreolfm-96.aac
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/Y9EOAU.png",Kréol FM
+https://kreolfm.ice.infomaniak.ch/kreolfm-96.aac
 #EXTINF:-1,Kreolkoneksyon Radio
 https://listen.radioking.com/radio/511600/stream/569401
 #EXTINF:-1,Le passage du chat blanc
@@ -65,18 +63,28 @@ https://radio5.pro-fhi.net/flux-yyxaxjnw/stream?1638273243815
 http://radio5.pro-fhi.net/flux-yyxaxjnw/stream
 #EXTINF:-1,louange radio
 https://radio13.pro-fhi.net:19079/
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/0IFXQR.png",lovaradio
+https://str3.openstream.co/572?aw_0_1st.collectionid%3D3119%26stationId%3D3119%26publisherId%3D596%26k%3D1797885377
 #EXTINF:-1,MaronRfm
 https://listen.radioking.com/radio/331087/stream/379402
 #EXTINF:-1,NEO FM
 http://neofming.streamakaci.com:80/neofm.mp3
 #EXTINF:-1,Neo FM 104.1 - Réunion - Le Port
 https://cdnradio.streamakaci.com/neofm.mp3
-#EXTINF:-1,Passion Tropical
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/I0UPN6.png",Passion Tropical
+https://listen.radioking.com/radio/7495/stream/16988
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/5F05.png",Passion Tropical
 https://listen.radioking.com/radio/7495/stream/63343
 #EXTINF:-1,R.I.L FM
 http://91.121.29.128:8068/
 #EXTINF:-1,Radio Arc en Ciel
 https://stric6.streamakaci.com/radioarcenciel.mp3
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/9OPIQ.png",Radio Arc en Ciel - Réunion
+https://cdnradio.streamakaci.com/radioarcenciel.mp3
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/DAMTQ4.png",RADIO DES MAKES
+https://ecmanager2.pro-fhi.net/radiodesmakes
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/92EL2D.png",Radio Freedom FM
+https://freedomice.streamakaci.com/freedom.mp3
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/78106/logo_A0FkHrwoYd.png",Radio Frysson
 https://ecmanager.pro-fhi.net/radiofrysson2
 #EXTINF:-1,Radio Kayanm FM – 106.9 FM – Saint-Denis – Réunion – Réunion
@@ -97,6 +105,8 @@ https://stream4.vestaradio.com/RADIOPIKAN?nocache=6650
 http://online2.gkvr.ru:8000/retro_izh_64.aac
 #EXTINF:-1,Radio Reunion Mix
 https://webradiostream.eu:8240/stream
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/rfo-reunion-176937-logo.jpg",Radio RFO Reunion
+http://mp3.live.tv-radio.com/rfo/all/rfo_reunion-128k.mp3
 #EXTINF:-1,Radio Salazes
 http://radiosalazesfm.ice.infomaniak.ch/radiosalazesfm-64.aac
 #EXTINF:-1,Radio Soleil
@@ -119,18 +129,18 @@ https://reunion.ice.infomaniak.ch/reunion-128.mp3
 https://rfm.lmn.fm/rfm.mp3
 #EXTINF:-1,Rire et Chansons Réunion
 https://streaming.nrjaudio.fm/oun3wuqn5eyc
-#EXTINF:-1,ROCK STATION
-http://ecmanager2.pro-fhi.net:1420/?type=http&nocache=1622566595
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/station-logo-no.png",ROCK STATION
+https://ecmanager2.pro-fhi.net:1420/?type=http&nocache=1622566595
 #EXTINF:-1,RPI 974
 http://rpiradio974.ice.infomaniak.ch/rpiradio974-32.aac
 #EXTINF:-1,RSL Radio - Réunion - La Rivière
 https://rslradio.ice.infomaniak.ch/rslradio-128.mp3
 #EXTINF:-1,RTL Réunion FM 107.7 - Réunion - Saint-Denis
 https://rtlre.ice.infomaniak.ch/rtlre-64.aac
-#EXTINF:-1,sensuelle radio
-https://str3.openstream.co/572?aw_0_1st.collectionid%3D3119%26stationId%3D3119%26publisherId%3D596%26k%3D1792951412
-#EXTINF:-1,sensuelle radio - Réunion - Saint-Pierre
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/5O6M8S.png",sensuelle radio
 https://radio10.pro-fhi.net/radio/9169/stream.mp3
+#EXTINF:-1,sensuelle radio
+https://str3.openstream.co/572?aw_0_1st.collectionid%3D3119%26stationId%3D3119%26publisherId%3D596%26k%3D1797893134
 #EXTINF:-1,Sensuelle Radio Réunion
 https://radio10.pro-fhi.net/radio/9169/stream
 #EXTINF:-1,SKY FM
@@ -142,11 +152,9 @@ https://listen.radioking.com/radio/355933/stream/405250
 #EXTINF:-1,tbkradio
 https://listen.radioking.com/radio/266320/stream/311557
 #EXTINF:-1,TOP FM (ile de la Réunion)
-https://str3.openstream.co/1182?aw_0_1st.collectionid%3D4339%26stationId%3D4339%26publisherId%3D1206%26k%3D1792951427
+https://live.hits1.fr/stream/ptdk159q?14=
 #EXTINF:-1,Top FM 80s
 https://str3.openstream.co/2134
-#EXTINF:-1,Top FM Réunion 98.5 - Réunion - Saint Joseph
-https://radio6.pro-fhi.net/radio/9070/stream
 #EXTINF:-1,Top FM Urban
 https://strmreg.1.fm/top40_mobile_mp3
 #EXTINF:-1,Unika Radio UK

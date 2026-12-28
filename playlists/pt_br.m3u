@@ -1,10 +1,12 @@
 #EXTM3U
+#EXTINF:-1,96 FM Maceió
+https://streaming.livespanel.com:20096/radio96fm
 #EXTINF:-1,Adore 89,3 FM Maceió
 https://03.painelstreaming.com.br:27014/stream
-#EXTINF:-1,Alagoas FM 102,5 Penedo
-https://stm26.xcast.com.br:11260/stream
 #EXTINF:-1,Alerta Penedo
 http://stm28.srvaudio.com.br:11706/stream
+#EXTINF:-1,Atlântico Sul 105,7 FM
+https://streaming.livespanel.com:21057/stream
 #EXTINF:-1,CBN 104,5 FM Maceió
 http://v3.directradios.com:8229/stream
 #EXTINF:-1,Classic pan 96,1 FM
@@ -27,8 +29,6 @@ https://gaita.radioca.st/stream
 https://freefmrock.radioca.st/stream
 #EXTINF:-1,Free FM World
 https://rocafmadrid.radioca.st/stream
-#EXTINF:-1,Gazeta FM 94,1 Maceió
-https://www.appradio.app:8061/stream
 #EXTINF:-1,Globo FM 88,1
 https://26583.live.streamtheworld.com:443/RADIO_GLOBO_RJAAC.aac?dist=radioscombr
 #EXTINF:-1,Grande Rio FM 99,1 Penedo
@@ -55,6 +55,8 @@ https://cast4.audiostream.com.br:20004/jp95
 http://stm21.srvaudio.com.br:9358/stream
 #EXTINF:-1,Mar azul 104,9 FM Maceió
 http://stm25.xcast.com.br:7666/stream
+#EXTINF:-1,Metropolitana FM 97,7 Maceió
+https://streaming.livespanel.com:8032/maceiofm
 #EXTINF:-1,Mix FM 98,3 Maceió
 https://virtues.live:8184/stream
 #EXTINF:-1,Morada FM 98.1 Araraquara
@@ -67,6 +69,8 @@ https://stm16.painelcast.com:7206/stream
 https://servidor25.brlogic.com:7024/live
 #EXTINF:-1,Rádio Caturité
 http://radio01.logicahost.com.br:8255/;stream.nsv?1732909310643
+#EXTINF:-1,Rádio jovem pan 107,3 FM Varginha
+https://server01.ouvir.radio.br:8042/stream
 #EXTINF:-1,Rádio Record 77,1 FM
 https://stm10.voxhd.com.br:9702/stream
 #EXTINF:-1,Radio S D S
