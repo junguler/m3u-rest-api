@@ -6,7 +6,7 @@ http://www.181.fm/stream/pls/181-hairband.pls
 #EXTINF:-1,181.FM 80's HairBand
 https://listen.181fm.com/181-hairband_128k.mp3
 #EXTINF:-1,92.3 The Fox
-https://18193.live.streamtheworld.com/KOFXFMAAC.aac?dist=onlineradiobox
+https://19273.live.streamtheworld.com/KOFXFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,97.9 KAFA-FM
 http://ice9.securenetsystems.net/KAFA?type=.mp3
 #EXTINF:-1,ABC 106.5MHz FM Mount Isa QLD Northwest Queensland Local Radio
@@ -21,6 +21,10 @@ https://streaming.abc-cdn.net.au/audio/hls/localfarnorth.m3u8
 https://streaming.abc-cdn.net.au/audio/hls/newsradio.m3u8
 #EXTINF:-1,ABC Radio Australia 20220701
 https://streaming.abc-cdn.net.au/audio/hls/ramulti.m3u8
+#EXTINF:-1,ABC Radio National
+https://streaming.abc-cdn.net.au/audio/hls/rnnsw.m3u8
+#EXTINF:-1,ABC Sydney
+https://streaming.abc-cdn.net.au/audio/hls/localsydney.m3u8
 #EXTINF:-1,ABC Triple J Queensland 20220701
 https://streaming.abc-cdn.net.au/audio/hls/triplejqld.m3u8
 #EXTINF:-1,AIR Akashvani Maitree Kolkata
@@ -29,18 +33,14 @@ https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio245/hlspbaudio24564k
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio005/hlspbaudio00564kbps.m3u8
 #EXTINF:-1,AIR Kolkata Geetanjali
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio055/hlspbaudio05564kbps.m3u8
-#EXTINF:-1,AIR Kozhikode Real FM - 129 - India - air - all india radio - india - kozhikode - malayalam
-http://air.pc.cdn.bitgravity.com/air/live/pbaudio083/playlist.m3u8
+#EXTINF:-1,AIR Madurai AM1269
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio127/chunklist.m3u8
 #EXTINF:-1,AIR Malayalam
 http://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8
 #EXTINF:-1,AIRPORT LOUNGE RADIO - 128 - Canada - aereoporto - airport - ambient - chill - chillout - easy listening - house - lounge - smooth - smooth jazz
 https://az1.mediacp.eu/listen/airport-lounge-radio/radio.mp3
-#EXTINF:-1,airpunjabi - 127 - India -
-https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/playlist.m3u8
 #EXTINF:-1,Al Jazeera - Arabic
 http://live-hls-audio-web-aja.getaj.net/VOICE-AJA/index.m3u8
-#EXTINF:-1,Albuquerque International Sunport Airport (KABQ)
-https://s1-bos.liveatc.net/kabq2_3?nocache=2026102506165263941
 #EXTINF:-1,All Oldies Channel
 https://radio.alloldieschannel.com/listen/all_oldies_channel/stream
 #EXTINF:-1,Big R Radio - 80s Metal FM
@@ -49,8 +49,6 @@ https://bigrradio.cdnstream1.com/5186_128?listenerid=ea4ef9d7-dc2d-496b-9f18-5bb
 https://nerbioi.radiopopular.eus/bizkaiairratia2
 #EXTINF:-1,CFRY 920 Portage La Prairie - MB - 64 - Canada - country
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio022/chunklist.m3u8
-#EXTINF:-1,Cincinnati/Northern Kentucky International Airport (KCVG)
-https://s1-bos.liveatc.net/cyqb1_app_124000?nocache=2026102506165355330
 #EXTINF:-1,Converge Radio 101.9 FM Eau Claire - WI - 128 - The United States Of America - alternative
 http://onair1.cpbc.co.kr:1935/tv/mp4:live720/playlist.m3u8
 #EXTINF:-1,DrGnu - 70th Rock
@@ -63,6 +61,8 @@ https://fluxfm.streamabc.net/flx-metalfm-mp3-320-9154971?sABC=6202r2p8%230%23sor
 https://fluxfm.streamabc.net/flx-event04-mp3-320-5268754?sABC=6202r047%230%23sorr1p583723p06268o324o2ps5n399q%23fgernzf.syhksz.qr&amsparams=playerid:streams.fluxfm.de;skey:1644355655
 #EXTINF:-1,Efteling Kids Radio
 http://i1.cdn.jetstre.am:8000/sz=efteling=hdstream?token=8a2ecf514ebcfce588dde256db3e942d&time=64481053
+#EXTINF:-1,EPIC CLASSICAL - Classical Fairy Tales
+https://0nlineradio.stream39.radiohost.de/classical-classical-fairy-tales?upd-meta&upd-scheme=https&_art=dD0xNzk3ODkyNzI2JmQ9M2M3ZjdjODNkOTIyZTljYTRkZWM
 #EXTINF:-1,FM La Boca 90.1 Buenos Aires
 https://s24.myradiostream.com/:14984/listen.mp3?nocache=1674464727
 #EXTINF:-1,Hard Rock Heaven
@@ -90,13 +90,9 @@ https://audio1.broadcastify.com/919896480.mp3
 #EXTINF:-1,Nashe Radio
 https://nashe1.hostingradio.ru/nashe-128.mp3
 #EXTINF:-1,Nashe Radio - 0 - The Russian Federation - live air
-http://d141.rndfnk.com/ard/ndr/ndr2/niedersachsen/mp3/128/ct/stream.mp3?aggregator=airable&cid=01FBQ2CWDYWJHGF4QAJ0SVV730&sid=3LCGC5cOZsofkkwd5ZJcRC3j4ty&token=c1qDOcoVD2InZclYOwDzRypGowY7eDxnl_YIxFFCptk&tvf=m7yjcaHq4RhkMTQxLnJuZGZuay5jb20
+http://d111.rndfnk.com/ard/ndr/ndr2/niedersachsen/mp3/128/ct/stream.mp3?aggregator=airable&cid=01FBQ2CWDYWJHGF4QAJ0SVV730&sid=3NnoyD95jTp7JPMK06jXHBMsaEK&token=r30fs-zqPVS9F3ju-JhjnWXHAWR8dpfwVeaqPvhShl8&tvf=pRO8NUx58xhkMTExLnJuZGZuay5jb20
 #EXTINF:-1,Not the BCFM Politics Show - 128 - The United Kingdom Of Great Britain And Northern Ireland - parapolitics - politics - public affairs
 https://gpm.hostingradio.ru/gpm-energyfm495.aacp
-#EXTINF:-1,ONAIR PLUS - PASSION FM - FUNG.Live
-https://plus.onair.network:8170/fung
-#EXTINF:-1,ONAIR66 CANAL 01
-https://manager8.streamradio.fr:1670/stream
 #EXTINF:-1,Pigy.cz – Pohádky - 128 - Czechia - fairytales - kids
 https://secureonair.krone.at/pirate.aac
 #EXTINF:-1,Prairie Public Radio FM 3 (KDSU) - 96 - The United States Of America - jazz - npr - public radio - rock - roots
@@ -120,27 +116,33 @@ http://onair20.xdevel.com:8320/1/
 #EXTINF:-1,Radyo Natin Candon
 https://io.radyonatinfm.com:8030/candon
 #EXTINF:-1,RNZ Pacific MP3 - 64 - New Zealand - features - national affairs - news - pacific
-https://s2-webradio.rockantenne.de/hair-metal/stream/mp3
+https://s6-webradio.rockantenne.de/hair-metal/stream/mp3
 #EXTINF:-1,ROCK ANTENNE Hair Metal
 https://s2-webradio.rockantenne.de/hair-metal/stream/aacp
 #EXTINF:-1,ROCK ANTENNE Hair Metal - 0 - Germany -
-https://s5-webradio.rockantenne.de/hair-metal/stream/aacp
+https://s4-webradio.rockantenne.de/hair-metal/stream/aacp
 #EXTINF:-1,Rock Antenne Hair Metal - 128 - Germany - rock
 https://s9-webradio.rockantenne.de/hair-metal/stream
 #EXTINF:-1,Santa Clarita Valley, CA Sheriff, Fire, Airport
 https://audio3.broadcastify.com/ca_losangeles3.mp3
+#EXTINF:-1,Schwany 7 - Märchen
+https://tree.streampanel.cloud/7-maerchen
+#EXTINF:-1,Skyrock PLM
+https://icecast.skyrock.net/s/plm_aac_128k?tvr_name=apistreamfm
 #EXTINF:-1,Skyrock PLM - 128 - France - militaire
 https://fastcast4u.com/player/airspectrum-wnua/?pl=vlc&c=0
 #EXTINF:-1,Star 102.7 - Cairns - 102.7 FM (MP3) - 128 - Australia - commercial - hot adult contemporary
 http://onairmediagroup.live24.gr/star888xanthi
+#EXTINF:-1,The Hairband Channel
+http://bigrradio.cdnstream1.com/5119_128
+#EXTINF:-1,The Hairband Channel - 128 - The United States Of America -
+http://www.aceradio.net/itunes/hairband.pls
 #EXTINF:-1,WACKENRADIO by rautemusik (rm.fm) - 192 - Germany - alternative rock - classic rock - hard rock - heavy metal; wacken; radio bob - pop rock - punk - rock - wacken - wacken open air
 https://gpm.hostingradio.ru/gpm-relaxfm495.aacp
 #EXTINF:-1,WCSP 90.1 "C-SPAN Radio" Washington - DC - 40 - The United States Of America - current affairs - national news - news - politics
 https://wcwm.broadcasttool.stream/wcwm-onair
 #EXTINF:-1,WFKL "Fickle 93.3" Fairport - NY - 64 - The United States Of America - fairport - variety
 http://wfuv-onair.streamguys.org/onair-hi
-#EXTINF:-1,World FM
-http://www.worldfm.co.nz:8882/worldfm.aac
 #EXTINF:-1,WSHU 91.1 Fairfield - CT - 128 - The United States Of America - classical - fairfield - npr - university radio
 http://wshu.streamguys.org/wshu-air
 #EXTINF:-1,WSHU Classical Stream - Fairfield - CT - 128 - The United States Of America - classical - fairfield - public radio

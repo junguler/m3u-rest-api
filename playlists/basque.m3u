@@ -3,8 +3,12 @@
 https://server8.emitironline.com:18444/stream
 #EXTINF:-1,Bizkaia Irratia
 https://nerbioi.radiopopular.eus/bizkaiairratia2
+#EXTINF:-1,Bizkaia Irratia
+https://nerbioi.radiopopular.eus/bizkaiairratia2?n=037c03256c9092737241
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/124657.v3.png",EiTB Euskal Kantak
 https://multimedia.eitb.eus/live-content/eitbeuskalkantak-hls/master.m3u8
+#EXTINF:-1,EITB Euskal Kantak
+http://multimedia.eitb.eus/live-content/eitbeuskalkantak-hls/master.m3u8?n=1794335927c472fd66e1
 #EXTINF:-1,EITB Irratia
 http://mp3-eitb.stream.flumotion.com/eitb/eitbmusika.mp3
 #EXTINF:-1,Euskadi irratia
@@ -51,6 +55,8 @@ https://hosting.studioradiomedia.fr:1365/stream?n=2dcd8e11e03209620a8c
 http://185.90.211.134:8081/live/ondaolleria/playlist.m3u8
 #EXTINF:-1,Mozoilo Irratia
 https://a10.asurahosting.com:9060/radio.mp3
+#EXTINF:-1,punk irratia
+https://streaming.eguzki.eus/eguzki.mp3
 #EXTINF:-1,Radio Euskadi
 http://mp3-eitb.stream.flumotion.com/eitb/radioeuskadi.mp3
 #EXTINF:-1,radio flash back
@@ -59,7 +65,17 @@ https://generationfm-underground.ice.infomaniak.ch/generationfm-underground-high
 https://hosting.studioradiomedia.fr:1345/stream
 #EXTINF:-1,Radio Vitoria
 http://mp3-eitb.stream.flumotion.com/eitb/radiovitoria.mp3
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/es-zintzilik-irratia-logo.jpg",Radio Zintzilik Irratia
+https://aizu.maritxusarea.eus/listen/zintzilik_irratia/radio.mp3
+#EXTINF:-1,Radixu Irratia
+https://www.radixu.info/zuzenean/radixu-live-128
 #EXTINF:-1,Segura irratia
 https://soporte.ikernet.net:6443/listen/segura_irratia/radio.mp3
+#EXTINF:-1,Todo Americano
+https://streaming.radiosenlinea.com.ar/8806/stream
 #EXTINF:-1,Xiberoko Botza
 https://hosting.studioradiomedia.fr:2975/stream
+#EXTINF:-1,Xiberoko Botza Irratia
+https://xxdelgado.radioca.st/stream
+#EXTINF:-1,Xorroxin Irratia
+https://xorroxinirratia.streaming-pro.com:6002/xorroxinirratia.mp3

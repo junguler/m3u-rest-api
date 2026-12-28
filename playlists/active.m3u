@@ -2,9 +2,7 @@
 #EXTINF:-1,..:: RADiO LuDNiCA :: Original Croatian Internet Radio ::..
 http://patmos.cdnstream.com:8222/stream?type=http&nocache=120427
 #EXTINF:-1,0nlineradio Classic Rock
-https://0nlineradio.stream42.radiohost.de/0r-classic-rock?upd-meta&upd-scheme=https&_art=dD0xNzkyOTIxMDY4JmQ9YmM5YWE1MDU5MzMwYWMwNTAxMGY
-#EXTINF:-1,100.7 The Viper - KFNS-FM
-https://ice24.securenetsystems.net/KFNSFM
+https://0nlineradio.stream13.radiohost.de/0r-classic-rock?upd-meta&upd-scheme=https&_art=dD0xNzk3ODg5NjUzJmQ9ZTFlZmJiNWQ4NDY1MGNiY2Q3NTI
 #EXTINF:-1,101 WRIF
 https://wrif.com/
 #EXTINF:-1,104FM Only Rock
@@ -13,6 +11,8 @@ https://sr1.publicssl.net/srv/8004/live
 https://ice5.securenetsystems.net/KRRX
 #EXTINF:-1,107.7 The RockIt
 https://das-edge11-live365-dal03.cdnstream.com/a86728
+#EXTINF:-1,1A Rock
+https://1a-rock.radionetz.de/1a-rock.mp3
 #EXTINF:-1,92.7 KTRX
 https://ice42.securenetsystems.net/KTRX
 #EXTINF:-1,93.1 K-Rock
@@ -41,6 +41,8 @@ http://streaming.enantena.com:8000/taronjadigital-bages128.mp3
 https://ice6.securenetsystems.net/KCCRFM
 #EXTINF:-1,Catalunya Música
 https://shoutcast.ccma.cat/ccma/catalunyamusicaHD.mp3
+#EXTINF:-1,Cooltura FM
+https://server9.emitironline.com:19244/
 #EXTINF:-1,Diversia Radio Activa
 https://vivo.miradio.in/8120/stream
 #EXTINF:-1,FM 96
@@ -67,10 +69,12 @@ https://26273.live.streamtheworld.com:443/CKYKFMAAC.aac
 http://streaming.enantena.com:8000/livefm128.mp3
 #EXTINF:-1,Llagostera Radio
 https://relay.stream.enacast-cloud.com:40248/llagosteraradioHD.mp3
+#EXTINF:-1,Máquina do Tempo (Internacional)
+http://servidor28.brlogic.com:8212/live
 #EXTINF:-1,Nova Radio Lloret 90.2 FM
 https://lloret.frilab.com:8443/lloret
-#EXTINF:-1,Nuclear Fallout Radio
-https://s4.radioforge.com:5170/stream
+#EXTINF:-1,ON Rock
+https://0n-rock.radionetz.de/0n-rock.mp3
 #EXTINF:-1,Ona de Sants Montjuic
 https://edge.mixlr.com/channel/dlyio
 #EXTINF:-1,Power 97
@@ -80,7 +84,7 @@ https://stream.appradiofm.com/stream?url=http://streaming.enantena.com:8000/radi
 #EXTINF:-1,Proxima FM
 http://91.187.93.115:8000/
 #EXTINF:-1,Raadio Relax International
-https://edge03.cdn.bitflip.ee:8888/international?_i=44dc3eb7
+https://edge43.cdn.bitflip.ee:8888/international?_i=032a9d70
 #EXTINF:-1,RAB Ràdio
 https://s3.radio.co/sf09831a0e/listen
 #EXTINF:-1,RAC 105 - 105.0 FM
@@ -99,8 +103,6 @@ https://relay.stream.enacast-cloud.com:40086/radioarenysdemar128.mp3
 http://79.148.125.91:8020/stream/2/
 #EXTINF:-1,Ràdio Calella
 https://sonic.sistemahost.es/8100/radiocalellatv
-#EXTINF:-1,Radio Canet
-http://streaming.enacast.com:8000/radiocanetdemar56.mp3
 #EXTINF:-1,Ràdio Cardedeu
 https://azuracast.rtvc.cat/radio/8000/radio.mp3?hash=1627324563305.mp3
 #EXTINF:-1,Radio Ciudadana
@@ -109,8 +111,6 @@ https://s2.mexside.net/8026/stream
 http://streaming.enantena.com:8000/radiob128.mp3
 #EXTINF:-1,Radio Cubelles
 http://streaming.enantena.com:8000/cubelles128.mp3
-#EXTINF:-1,Ràdio Cunit
-https://streaming.enacast.com/radiocunitHD.mp3
 #EXTINF:-1,Ràdio Desvern
 http://streaming.enantena.com:8000/radiodesvern128.mp3
 #EXTINF:-1,Ràdio Falset 107.6 FM
@@ -155,8 +155,8 @@ http://streaming.enantena.com:8000/radiovic56.mp3
 https://streaming.enacast.com/radiovilablareix128.mp3
 #EXTINF:-1,Ràdio Vilafranca
 http://194.32.133.102:8000/
-#EXTINF:-1,Radio Xiuxiu
-http://live.radioxiuxiu.com:8040/;
+#EXTINF:-1,RAP 107 FM
+https://relay.stream.enacast-cloud.com:40048/rapradio128.mp3
 #EXTINF:-1,Real Rock 99.3
 https://ice23.securenetsystems.net/KCGQ
 #EXTINF:-1,Rock 92.1
