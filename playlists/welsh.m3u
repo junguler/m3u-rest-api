@@ -1,20 +1,26 @@
 #EXTM3U
+#EXTINF:-1,80s ALIVE Listen live
+https://stream.80sa.live/80s-alive.mp3
 #EXTINF:-1,BBC Radio Cymru (128k)
 http://as-hls-ww-live.akamaized.net/pool_24792333/live/ww/bbc_radio_cymru/bbc_radio_cymru.isml/bbc_radio_cymru-audio%3d128000.norewind.m3u8
 #EXTINF:-1,BBC Radio Cymru 2 (128k)
 http://as-hls-ww-live.akamaized.net/pool_98610936/live/ww/bbc_radio_cymru_2/bbc_radio_cymru_2.isml/bbc_radio_cymru_2-audio%3d128000.norewind.m3u8
 #EXTINF:-1,Blas-Folk Radio Cymru
-http://14833.live.streamtheworld.com/SAM08AAC119_SC
+http://29327.live.streamtheworld.com/SAM08AAC119_SC
 #EXTINF:-1,broradio
 https://streaming.broadcastradio.com:8422/brorad?=&&___cb=380218828489260
 #EXTINF:-1,broradio
 https://streaming.broadcastradio.com:8422/brorad?=&&___cb=380218828489260?n=d9382d162fd78b7f09ea
+#EXTINF:-1,Cambrian Radio
+https://securestreams3.autopo.st:1430/stream
 #EXTINF:-1,Capital FM Cymru
 http://media-ice.musicradio.com/CapitalCymru
 #EXTINF:-1,Capital FM Cymru
 http://media-ice.musicradio.com/CapitalCymru?n=6aedefaf0763a7c5ab74
 #EXTINF:-1,Cymru FM
 http://streamer.radio.co/s6832865c1/listen
+#EXTINF:-1,Exclusively Olivia Newton John Listen live
+https://streaming.exclusive.radio/er/onj/icecast.audio
 #EXTINF:-1,Free FM Classics
 https://xxdelgado.radioca.st/stream
 #EXTINF:-1,Free FM Gaita Venezuela
@@ -27,3 +33,9 @@ https://rocafmadrid.radioca.st/stream
 https://listen-nation.sharp-stream.com/tccarmarthenshire.mp3
 #EXTINF:-1,Radio Platfform
 https://streaming.broadcastradio.com/wmcorg
+#EXTINF:-1,Radio Wapa Listen live
+https://stream.radio.co/sb52bde625/listen
+#EXTINF:-1,Rock N Rave Listen live
+https://rock-n-rave.stream.laut.fm/rock-n-rave?uuid=36f129dc-5f01-17bd-0b91-139ab98c98c7&t302=2026-12-21_21-35-02
+#EXTINF:-1,schlagerbox Listen live
+https://schlagerbox.stream.laut.fm/schlagerbox?ref=radiode&uuid=0834d136-c984-5f8c-d896-2b1bb08aca31&t302=2026-12-21_21-35-02

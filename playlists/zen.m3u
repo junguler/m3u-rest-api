@@ -1,10 +1,8 @@
 #EXTM3U
 #EXTINF:-1,#1 Splash Spa
 https://ais-sa2.cdnstream1.com/2347_128.mp3
-#EXTINF:-1,3 music Harmony
-http://misato.ru-hoster.com:8057/stream
 #EXTINF:-1,92.3 The Fox
-https://19273.live.streamtheworld.com/KOFXFMAAC.aac?dist=onlineradiobox
+https://18193.live.streamtheworld.com/KOFXFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,All about that music
 http://88.198.10.229:9500/stream
 #EXTINF:-1,Allzic Radio - Zen
@@ -14,7 +12,7 @@ https://server8.emitironline.com:18392/stream
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1005714/logo_Y84aKtdjf7.jpg?v=20260529-media-restore",Birdsong FM
 https://a1.radio.co/s5c5da6a36/listen
 #EXTINF:-1,BR24
-https://f111.rndfnk.com/ard/br/br24/live/mp3/128/stream.mp3?cid=01FBPVVJDPGF0BJ5TAJ8Z7JSX9&sid=3LCLfzjLjxvXM0GvrOg5keGGKcG&token=139DU0pdLE5Q8XcnlHlSEyY6vXDKDhA9i2hp8q609J8&tvf=012aPhft4RhmMTExLnJuZGZuay5jb20
+https://d131.rndfnk.com/ard/br/br24/live/mp3/128/stream.mp3?cid=01FBPVVJDPGF0BJ5TAJ8Z7JSX9&sid=3NnsWXvgMUxxVdG3PwqbuE85ezc&token=HP1stxdqPUtExEJ_y0Et6s_84NYcxFbciouf2Bol2bI&tvf=hNt7VeR68xhkMTMxLnJuZGZuay5jb20
 #EXTINF:-1,Buzzen.FM radio
 https://live365.com/listen
 #EXTINF:-1,Calm Radio - Shakuhachi
@@ -35,6 +33,8 @@ http://178.238.223.39:8000/konnyuzene.m3u
 https://n15a-eu.rcs.revma.com/ffynknv9n98uv?rj-ttl=5&rj-tok=AAABiLP4X2AA0LFmyLC9qNsPbg
 #EXTINF:-1,Golden Oldies Radio, Nederlands Beste Oldies Zender
 https://sonic.magicdragon.nl/8022/stream
+#EXTINF:-1,Hotmix Zen
+https://streaming.hotmixradio.com/hotmix-zen-en-mp3?provider=radiobrowser
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/45469/logo_c3PJPX9NIg.png",Hotmixradio Zen
 https://streaming.hotmixradio.com/hotmix-zen-en-mp3?
 #EXTINF:-1,Jazz Radio – Zen Attitude
@@ -42,21 +42,19 @@ http://zen-attitude.ice.infomaniak.ch/zen-attitude.aac
 #EXTINF:-1,Joint Radio Beat
 https://betelgeuse.nucast.co.uk/stream/jrn-beat
 #EXTINF:-1,laut.fm Katzenpuff - 128 - Germany - deep house - deep techno
-http://katzenpuff.stream.laut.fm/katzenpuff?t302=2026-10-25_19-34-07&uuid=804a9c26-d93c-1200-2e00-8cb4cf36ac34
+http://katzenpuff.stream.laut.fm/katzenpuff?t302=2026-12-22_00-03-25&uuid=c6ef4b14-59e3-711e-e9ab-87fff23e276b
 #EXTINF:-1,laut.fm Schwarze Szene - 128 - Germany - dark wave - electro - gothic - industrial - medieval - metal - neofolk
-http://schwarzeszene.stream.laut.fm/schwarzeszene?t302=2026-10-25_19-34-07&uuid=a0211484-2ef7-4deb-6c11-aee03f6639ed
+http://schwarzeszene.stream.laut.fm/schwarzeszene?uuid=d87dfa5a-58a3-41dd-105c-498281f419cc&t302=2026-12-22_00-03-25
 #EXTINF:-1,Majapca Radio
 https://server2.inetcast.nl:2275/stream
-#EXTINF:-1,Midnight Sunset
-https://24293.live.streamtheworld.com/SAM06AAC247.mp3
-#EXTINF:-1,PlayZen Radio
-https://streaming.brol.tech/rtfmlounge
+#EXTINF:-1,Music Radio Zen
+https://radio.musicradio.ai/listen/music_radio_zen/radio.mp3
 #EXTINF:-1,Radio Bautzen - 128 - Germany - dance - edm - house - local news - party hits - schlager
-http://radiobautzen.stream.laut.fm/radiobautzen?t302=2026-10-25_19-34-08&uuid=df8ba24c-46cd-1478-3f99-6a5a526072d2
+http://radiobautzen.stream.laut.fm/radiobautzen?uuid=9518d9b8-16ee-3495-cd77-794acc57981b&t302=2026-12-22_00-03-26
 #EXTINF:-1,Radio FG Chic Zen
 https://stream.rcs.revma.com/ffynknv9n98uv
 #EXTINF:-1,Radio grenzenlos - Radio grenzenlos - 320 - Switzerland - charts - dance - gay - mainstream - mundart - oldies - pop - queer - schlager - schweiz - top 40
-https://grenzenlos.spcast.eu/stream?time=1792953248
+https://grenzenlos.spcast.eu/stream?time=1797894206
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/45893/logo_jMxN80r2Bo.png",Radio Loup Blanc
 https://listen.radioking.com/radio/483362/stream/539918
 #EXTINF:-1,radioveronique
@@ -66,17 +64,17 @@ http://audiotainment-sw.streamabc.net/atsw-yogasounds-mp3-128-4096431?sABC=64480
 #EXTINF:-1,RPR1. Yoga Sounds
 http://audiotainment-sw.streamabc.net/atsw-yogasounds-aac-128-4880564?sABC=64480r50%230%23n1q9s1ns4osoonq326452q0po510q6pp%23gjy20&aw_0_1st.playerid=twl20&amsparams=playerid:twl20;skey:1682443856
 #EXTINF:-1,Satzentrale - 128 - Germany - musik
-http://satzentrale-projekt.stream.laut.fm/satzentrale-projekt?t302=2026-10-25_19-34-23&uuid=664b9f9f-b2b7-3fc2-52be-0cde4a0a0cd9
+http://satzentrale-projekt.stream.laut.fm/satzentrale-projekt?uuid=487dd595-34d9-243a-b28d-44f4c3f6fd57&t302=2026-12-22_00-03-27
 #EXTINF:-1,SATzentrale - Das Radio - 128 - Germany - 80s - information - world music
-http://satzentrale.stream.laut.fm/satzentrale?t302=2026-10-25_19-34-22&uuid=a706d661-c700-71a8-2b73-fcb39ebf910a
+http://satzentrale.stream.laut.fm/satzentrale?t302=2026-12-22_00-03-27&uuid=cfe7ce56-90c9-a798-800a-af5395b7ba6e
 #EXTINF:-1,SATzentrale - Retro - 128 - Germany -
-http://satzentrale-retro.stream.laut.fm/satzentrale-retro?t302=2026-10-25_19-34-22&uuid=8cbdec13-3a36-4056-ec0f-b924521c4fcc
+http://satzentrale-retro.stream.laut.fm/satzentrale-retro?t302=2026-12-22_00-03-27&uuid=9ce93b89-bf4c-df0b-d3b3-784d4aeafdb2
 #EXTINF:-1,SATzentrale Deluxe - 128 - - discofox+schlager
-http://satzentrale-deluxe.stream.laut.fm/satzentrale-deluxe?t302=2026-10-25_19-34-22&uuid=55334fe0-1096-3c88-8546-eb6f4d4031e5
+http://satzentrale-deluxe.stream.laut.fm/satzentrale-deluxe?uuid=d49a6edd-1801-d90a-1407-b1e297818496&t302=2026-12-22_00-03-27
 #EXTINF:-1,Schallgrenzen - 128 - - alternative - alternative rock - folk - gothic - indie - post-punk - post-rock - progressive rock - shoegaze
-http://schallgrenzen.stream.laut.fm/schallgrenzen?uuid=1ec221d1-436a-b1fe-ec46-47aaca17e75a&t302=2026-10-25_19-34-23
+http://schallgrenzen.stream.laut.fm/schallgrenzen?t302=2026-12-22_00-03-27&uuid=bb3be325-bf63-9f17-d6ff-b34a05ed403d
 #EXTINF:-1,Schwany 4 Blasmusik
-https://volkstuemlich.spcast.eu/stream
+https://schw3.streampanel.cloud/4-blasmusik
 #EXTINF:-1,Schwarzeszene - 128 - Germany - gothic - industrial - synthpop
 http://stream.laut.fm/schwarzeszene.m3u
 #EXTINF:-1,Slowly Radio
@@ -96,6 +94,6 @@ https://tower.hayva.ru/15by8-96
 #EXTINF:-1,zenderbizon
 https://server-28.stream-server.nl:8854
 #EXTINF:-1,zendpiraat - 320 - The Netherlands - folk music
-https://27943.live.streamtheworld.com/TOPZEN.mp3
+https://28993.live.streamtheworld.com/TOPZEN.mp3
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/386/logo_xeHQ4eQ7mF.png",Наедине с природой - Relax FM Radio
 https://pub0101.101.ru/stream/trust/mp3/128/263

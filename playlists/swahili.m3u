@@ -4,9 +4,11 @@ http://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream
 #EXTINF:-1,80svibe
 https://s28.myradiostream.com/:29338/listen.mp3?nocache=1715177850
 #EXTINF:-1,80sVibe
-https://s28.myradiostream.com/:29338/listen.mp3?nocache=1793036812
+https://s28.myradiostream.com/:29338/listen.mp3?nocache=1797969303
 #EXTINF:-1,91.3 Capital FM
 https://efmradio-atunwadigital.streamguys1.com/efmradio
+#EXTINF:-1,93.3 KFM
+https://worldradio.online/proxy/?q=http%3A%2F%2Fradio.kfm.co.ug%3A8000%2Fstream&plugin_id=13399&site_id=13513928
 #EXTINF:-1,94.9 HFM
 http://streamlive1.hearthis.at:8080/10899101.ogg
 #EXTINF:-1,98.4 Capital FM
@@ -49,14 +51,10 @@ https://fps5.listen2myradio.com:2199/listen.php?ip=78.129.139.48&port=8024&type=
 http://5230.cloudrad.io:8354/
 #EXTINF:-1,Beatlock
 http://stream11.shoutcastsolutions.com:8203/
-#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/9057227.jpg",Bethel Radio Tanzania
-https://a5.asurahosting.com:7290/radio.mp3
-#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/77958092.jpg",Boresha Radio
-https://halo.streamerr.co/listen/radio_boresha/radio.mp3
-#EXTINF:-1,Boresha Radio
-https://tlk.io/audio/new.mp3
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/4089040.jpg",Breakthru
 https://edge.mixlr.com/channel/yjpbp
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/132068.v6.png",Bs Radio Tanzania
+http://apollo.shoutca.st:8022/
 #EXTINF:-1,Capital FM - 98.4 FM
 http://capitalfm.atunwadigital.streamguys1.com/capitalfm
 #EXTINF:-1,Capital Radio
@@ -69,8 +67,6 @@ http://live2.rcast.net:8590/;stream.mp3
 http://live2.rcast.net:8590/stream.mp3
 #EXTINF:-1,Choice FM - 102.5 FM
 https://media-ssl.musicradio.com/CapitalXTRANational
-#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/84522.v7.png",Christ FM 91.6
-https://s39.myradiostream.com/:15664/
 #EXTINF:-1,Classic 105
 https://classic105-atunwadigital.streamguys1.com/classic105
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/31841.v7.png",Clouds FM
@@ -79,14 +75,18 @@ http://eu6.fastcast4u.com:5306/
 https://sk.cri.cn/kenya.m3u8
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/tz-d-fm-radio-logo.jpg",D-FM Radio
 https://listen.radioking.com/radio/474527/stream/530720
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/83638019.jpg",Divine Radio FM
+https://streamlive2.hearthis.at:8000/10321602.ogg
+#EXTINF:-1,Divine Radio FM
+https://streamlive2.hearthis.at:8000/10321602.ogg?time=1658498168
 #EXTINF:-1,DW NEWS
-https://f121.rndfnk.com/ard/dw/dw08/mp3/64/stream.mp3?cid=01FMA3P53A77CS879ZHAN721HS&sid=3LCXnmC28XVpfLm5PtsSuLeqfJr&token=Son9yYH1_XFay_nn4SnbpwgDrfoZmSZOpGLmVks_10Y&tvf=c9tu9Ify4RhmMTIxLnJuZGZuay5jb20
+https://d111.rndfnk.com/ard/dw/dw08/mp3/64/stream.mp3?cid=01FMA3P53A77CS879ZHAN721HS&sid=3NnzuKj1caeH1hsCdBI4sKCyfA4&token=_d89vnyNlFmyTvYbeF0Hgd0MPbXr_TGnyWjeTocKvYg&tvf=eNbhdDR-8xhkMTExLnJuZGZuay5jb20
 #EXTINF:-1,DW NEWS
-https://f141.rndfnk.com/ard/dw/dw08/mp3/64/stream.mp3?cid=01FMA3P53A77CS879ZHAN721HS&sid=3LF58uWaOQLX70iIxlwoZcG2UCU&token=-2N-Oyp9nLCIHNFPP9lKJHPnlmoKFjaxM11v-Pnp460&tvf=VOSw8yE54hhmMTQxLnJuZGZuay5jb20
+https://d141.rndfnk.com/ard/dw/dw08/mp3/64/stream.mp3?cid=01FMA3P53A77CS879ZHAN721HS&sid=3NqKm4plERc0l0dvAS7AmB3Vysa&token=hG1y77YAvtDi8v3APX1ZxwRuxzrJEs35jiZZhZ3NVRc&tvf=1GDlUzW_8xhkMTQxLnJuZGZuay5jb20
 #EXTINF:-1,East Africa Radio
 https://eatv.radioca.st/stream
-#EXTINF:-1,EJazz Extra
-https://c32.radioboss.fm:18320/stream
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/131100.v3.png",EMC Radio
+https://c22.radioboss.fm:18040/stream
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/46902295.jpg",EMOO FM
 https://emoofm-atunwadigital.streamguys1.com/emoofm
 #EXTINF:-1,Empire FM 96.5 MHz
@@ -105,7 +105,7 @@ https://freefmrock.radioca.st/stream
 https://rocafmadrid.radioca.st/stream
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/tz-fungua-radio-logo.jpg",Fungua Radio
 http://65.108.124.70:7435/stream
-#EXTINF:-1,Gospel Radio-East Africa
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/48027.v10.png",Gospel Radio-East Africa
 http://c32.radioboss.fm:8451/stream
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/12698.png",GOSPEL RADIO-EAST AFRICA
 https://c32.radioboss.fm:18451/stream
@@ -119,14 +119,12 @@ https://a2.asurahosting.com:6790/radio.mp3
 https://a2.asurahosting.com:6790/uganda.mp3
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/93106.v7.png",Hii5 Radio
 https://studio22.radiolize.com/radio/8000/radio.mp3
-#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/40293963.jpg",Hills Fm
-https://s40.myradiostream.com:21392/
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/121319.v5.png",Hills FM 100.4
+http://s40.myradiostream.com:21392/
 #EXTINF:-1,Hossana FM Radio
 https://servidor40-5.brlogic.com:7252/live
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/30898.v4.png",Impact FM 98.4
 https://imc.ug/
-#EXTINF:-1,Inka FM
-https://securestreams4.autopo.st:1848/stream.mp3
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/76042443.jpg",Inooro FM 88.9 FM
 https://originalfm-atunwadigital.streamguys1.com/inoorofm
 #EXTINF:-1,JESUS IS LORD Radio
@@ -137,6 +135,8 @@ https://kamemefm-atunwadigital.streamguys1.com/kamemefm
 https://egesafm-atunwadigital.streamguys1.com/egesafm
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ug-kampala-business-radio-logo.jpg",Kampala Business Radio
 https://servidor38.brlogic.com:7218/live
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/tz-kasibante-fm-radio-logo.jpg",Kasibante FM Radio
+http://s26.myradiostream.com:20788/listen.mp3
 #EXTINF:-1,KBC Coro FM
 https://mytuner-radio.com/radio/country/kenya-stations
 #EXTINF:-1,KBS Ekisweko FM - 93.0 FM
@@ -151,22 +151,28 @@ https://c18.radioboss.fm:8597/stream
 https://kiss100fm-atunwadigital.streamguys1.com/kiss100fm
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/81503.v5.png",Kiss FM Tanzania
 https://s3.radio.co/sbe50ddddb/listen
-#EXTINF:-1,KKCR 91.7FM
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/87801.v16.png",KKCR 91.7FM
 https://kkcradio.urdt.net:8000/radio.mp3
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/108165.v6.png",Kyela Fm Radio 96.1 Mhz Mbeya
 https://edge.mixlr.com/channel/ehipp
-#EXTINF:-1,manukato radio
-https://strw3.openstream.co/1819?aw_0_1st.collectionid%3D5257%26stationId%3D5257%26publisherId%3D1843%26k%3D1792948388
+#EXTINF:-1,LD Radio
+https://player.voxservidor.com/proxy/7114
+#EXTINF:-1,Magic FM 90.7
+http://listen.rba.co.rw:8080/
+#EXTINF:-1,Mayian FM 100.7
+https://www.radiojar.com/g/404/
 #EXTINF:-1,Mbaitu FM
 http://201.netromedia.com/MbaituFM001/MbaituFM001/playlist.m3u8
+#EXTINF:-1,Mega 100 FM
+https://s2.myradiostream.com:8560/listen.mp3?nocache=1797969298
 #EXTINF:-1,Meru FM
 https://merufm-atunwadigital.streamguys1.com/merufm
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/132314.v2.png",Messiah Radio
 https://a4.asurahosting.com:6910/radio.mp3
-#EXTINF:-1,Milele FM
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/7169.v12.png",Milele FM
 https://milelefm-atunwadigital.streamguys1.com/milelefm
 #EXTINF:-1,MJF radio
-https://15113.live.streamtheworld.com/SAM07AAC134_SC
+https://24293.live.streamtheworld.com/SAM07AAC134_SC
 #EXTINF:-1,MPD Radio
 https://listen.radioking.com/radio/746983/stream/813619
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/47419053.jpg",Mulembe FM
@@ -199,14 +205,10 @@ https://uksoutha.streaming.broadcast.radio/familyradio?1727155039480=
 https://streaming.shoutcast.com/radio-47
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ug-913-capital-fm-logo.jpg",Radio 91.3 Capital FM
 https://capitalfm.cloudrad.io/stream
-#EXTINF:-1 tv-logo="https://im1.lixty.com/images/sr-antenna-web-paramaribo-logo.jpg",Radio Antenna Web Paramaribo
-https://halo.streamerr.co/listen/italiavera/stream.mp3
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/beat-fm-616871-logo.jpg",Radio Beat FM
 http://5230.cloudrad.io:8354/;
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ug-christ-fm-916-logo.jpg",Radio Christ FM 91.6
 https://s39.myradiostream.com/:15664/;
-#EXTINF:-1,Radio Citizen
-https://citizen.digital/
 #EXTINF:-1,Radio Citizen FM - 106.7 FM
 https://radiocitizen-atunwadigital.streamguys1.com/radiocitizen
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/tz-city-fm-logo.jpg",Radio City FM
@@ -218,10 +220,10 @@ http://s3.radio.co/s8df0149e0/listen
 #EXTINF:-1,Radio Habari Njema
 http://uk4-vn.mixstream.net:8084/listen.mp3?_=1
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/tz-hfm-logo.jpg",Radio HFM
-https://s38.myradiostream.com:15892/listen.mp3?nocache=1793036796
+https://s38.myradiostream.com:15892/listen.mp3?nocache=1797969287
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ug-hills-fm-1004-logo.jpg",Radio Hills FM 100.4
 http://s40.myradiostream.com:21392/;
-#EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-jambo-615945-logo.jpg",Radio Jambo
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/7195.v10.png",Radio Jambo
 https://atunwapodcasts.com/player/radiojambo.html
 #EXTINF:-1,Radio Jambo
 https://radiojambo-atunwadigital.streamguys1.com/radiojambo
@@ -239,6 +241,8 @@ http://uk4-vn.mixstream.net:8052/;
 http://uk4-vn.mixstream.net:8052/listen.mp3
 #EXTINF:-1,Radio Maria (Tanzania)- 89.1 FM
 http://dreamsiteradiocp2.com:8034/stream
+#EXTINF:-1,Radio Maria Tanzania 103.5 FM
+http://dreamsiteradiocp2.com:8034/
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ug-nbs-894-fm-logo.jpg",Radio NBS 89.4 FM
 https://khodeyo.radioca.st/stream
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ug-one-fm-logo.jpg",Radio One FM
@@ -253,20 +257,22 @@ https://radiopacisuganda.radioca.st/stream/1/
 http://212.227.150.101:6801/;
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ug-rock-fm-ug-logo.jpg",Radio Rock Fm Ug
 http://titan.shoutca.st:8341/;stream.nsv
+#EXTINF:-1,Radio Rwanda 100.7 FM
+http://listen.rba.co.rw:8000/
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/30944.v5.png",Radio Sapientia
 https://www.radiosapientia.com/live
 #EXTINF:-1,Radio Scolaire Nderagakura
 https://eu10.fastcast4u.com/nderagakura
 #EXTINF:-1,RADIO SIMBA 91.3 FM
 https://radiosimba-atunwadigital.streamguys1.com/radiosimba
-#EXTINF:-1,Radio Thome
-https://s3.free-shoutcast.com/stream/18028
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/119161.v6.png",Radio Suécia Boas Novas De Paz
+https://ssl.xcast.com.br:6908/mountpoint
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ug-trust-fm-logo.jpg",Radio Trust FM
 http://cast4.my-control-panel.com:8270/stream
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/74084.v6.png",Radio Uhai
 https://s2.citrus3.com:8050/stream
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/uhuru-fm-598392-logo.jpg",Radio Uhuru FM
-https://s5.myradiostream.com:42756/listen.mp3?nocache=1793036750
+https://s5.myradiostream.com:42756/listen.mp3?nocache=1797969230
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/tz-utukufu-fm-logo.jpg",Radio Utukufu fm
 https://servidor32.brlogic.com:7080/live
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ug-voice-of-heaven-logo.jpg",Radio Voice Of Heaven
@@ -283,10 +289,6 @@ http://212.227.150.101:6801/
 https://audio.rehoboth.no/rehoboth_mq
 #EXTINF:-1,REPLAY NEWS - Kiswahili
 https://replaynewssw.ice.infomaniak.ch/replaynewssw-128.mp3
-#EXTINF:-1,RFI Kiswahili
-https://rfienswahili64k.ice.infomaniak.ch/rfienswahili-64.mp3
-#EXTINF:-1,RFI Kiswahili - 96 - France - news
-https://rfiswahili96k.ice.infomaniak.ch/rfiswahili-96k.mp3
 #EXTINF:-1,rmbb
 https://radio4.pro-fhi.net/live/RadioMotoButemboBeni?1712401009868
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/107725.v7.png",Rock Fm Ug
@@ -295,10 +297,8 @@ http://titan.shoutca.st:8341/
 http://titan.shoutca.st:8341/;
 #EXTINF:-1,Rock Fm Ug FM
 http://titan.shoutca.st:8341/stream.nsv
-#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/49043.v22.png",Safari Media
+#EXTINF:-1,Safari Radio FM
 http://41.59.206.28:88/broadwave.mp3
-#EXTINF:-1,Safina Radio
-http://s9.myradiostream.com:46284/listen.mp3
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/104838096.jpg",Sanyu FM
 https://s44.myradiostream.com:8138/listen.mp3?nocache=1655454679
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/97882.v7.png",Savior Radio
@@ -313,7 +313,7 @@ https://servidor15.brlogic.com:7116/live
 http://uk3-vn.mixstream.net:8144/;
 #EXTINF:-1,Shalom Radio Arusha
 http://uk3-vn.mixstream.net:8144/listen.mp3
-#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/67256520.jpg",Snow FM Kasese
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/106650.v4.png",Snow Fm Kasese
 https://sp.streams.ovh/8032/stream
 #EXTINF:-1,Standard Radio
 http://s26.myradiostream.com:19546/listen.m4a
@@ -324,7 +324,7 @@ https://streaming.radio.co/s6df48fd88/listen
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/72275.v11.png",Storm FM, Geita
 http://199.115.115.71:10018/stream
 #EXTINF:-1,Street One Radio
-https://strw3.openstream.co/1803?aw_0_1st.collectionid%3D5234%26stationId%3D5234%26publisherId%3D1827%26k%3D1793036811
+https://strw3.openstream.co/1803?aw_0_1st.collectionid%3D5234%26stationId%3D5234%26publisherId%3D1827%26k%3D1797969298
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/31433640.jpg",Sulwe FM
 https://sulwefm-atunwadigital.streamguys1.com/sulwefm
 #EXTINF:-1,Sure Fm 99.9
@@ -337,14 +337,14 @@ https://a4.asurahosting.com:7590/radio.mp3
 https://edge.mixlr.com/channel/ofrkn
 #EXTINF:-1,Touch FM
 http://s2.yesstreaming.net:7091/stream?
-#EXTINF:-1,Tradio/tfm Tororo
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/124502.v2.png",Tradio/tfm Tororo
 https://streaming.radio.co/se495a11f2/listen
 #EXTINF:-1,Truth & Freedom Radio
 https://listen.radioking.com/radio/267544/stream/312847
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/ug-uganda-martyrs-university-radio-logo.jpg",Uganda Martyrs University Radio
 http://s46.webcastserver.com:11190/;
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/32090.v11.png",Uhuru FM
-https://s5.myradiostream.com:42756/listen.mp3?nocache=1792959004
+https://s5.myradiostream.com:42756/listen.mp3?nocache=1797897741
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/105228599.jpg",Uhuru FM
 https://s5.myradiostream.com/:42756/listen.mp3?nocache=1684149316
 #EXTINF:-1,Ukombozi Fm Geita
@@ -359,10 +359,6 @@ http://usa1-vn.mixstream.net:8090/listen.mp3
 http://hydra.shoutca.st:8209/;
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/112459.v8.png",Victory Radio, Dar es Salaam
 http://hydra.shoutca.st:8209/
-#EXTINF:-1,voice of Africa Radio
-http://s13.myradiostream.com:40212/;stream.nsv
-#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/101792.v2.png",voice of Africa Radio Kampala
-http://s13.myradiostream.com:40212/
 #EXTINF:-1,Voice of Teso
 https://s46.webcastserver.com:12368/listen.mp3
 #EXTINF:-1,VU Radio
@@ -371,11 +367,9 @@ https://s5.radio.co/sdf8bf7e2a/listen
 http://vuukafm.atunwadigital.streamguys1.com/vuukafm
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/9707107.jpg",Vuuka FM
 https://atunwadigital.streamguys1.com/vuukafm
-#EXTINF:-1,Wasafi Fm
-https://streaming.brol.tech/rtfmlounge
-#EXTINF:-1,XFM 94.8 FM
-https://stream.hydeinnovations.com:2020/stream/xfm/stream
+#EXTINF:-1,Vybez Radio
+https://s39.myradiostream.com/:15664/
 #EXTINF:-1,XFM Kenya
 https://xfm-atunwadigital.streamguys1.com/xfm
 #EXTINF:-1,Радио Линия
-https://a9.radioheart.ru:9050/RH8642
+https://stream.platform.radioheart.ru:8443/stn_aLDIfIkt

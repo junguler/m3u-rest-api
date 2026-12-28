@@ -47,20 +47,18 @@ https://radio13.servidorderadio.net/8086/stream
 http://media.dominiocreativo.com:9006/
 #EXTINF:-1,Poder FM
 http://195.154.33.87:7530/
-#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/91851189.jpg",Presencia Radio
-https://ss.redradios.net:8051/stream
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/19269.png",Punto 105
 https://punto105-stream2muchgroup.radioca.st/
 #EXTINF:-1,Punto 105
 https://punto105-stream2muchgroup.radioca.st/stream
+#EXTINF:-1,Radio Adventista
+https://cloudstream2030.conectarhosting.com/9866/stream
 #EXTINF:-1,Radio Bautista
 https://s2.radio.co/s3a7dc3d82/listen
 #EXTINF:-1,Radio Catolica El Socorro
 https://ssl.xcast.com.br:7628/live
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/120952033.png",Radio Chalatenango
 https://new.radiostreampro.com/8524/stream
-#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/14227993.jpg",Radio Cristiana WDC
-https://stream4.305stream.com:9454/stream
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/19316.png",Radio Cristo Te Llama
 https://hd.streamingfullhd.net/8194/stream
 #EXTINF:-1,Radio Cuscatlán
@@ -71,8 +69,6 @@ https://jm8n.net:7025/stream
 https://streamingcwsradio30.com/8156/stream
 #EXTINF:-1,Radio El Salvador del Mundo
 https://radio15.servidorderadio.net:7019/stream
-#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/23543321.jpg",Radio Elohim
-https://whmsonic.playerfullhd.com/9498/stream
 #EXTINF:-1,Radio Estereo Vision
 https://server2.watahosting.com/radio/8004/radio.mp3
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/99063351.jpg",Radio Estereo Vision 90.5 FM
@@ -87,8 +83,8 @@ https://s22.myradiostream.com/:8212/
 https://s22.myradiostream.com/:8212/listen.mp3?nocache=1630659595
 #EXTINF:-1,Radio Jesús
 https://streamingned.com:7114/stream
-#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/37731078.jpg",Radio La Voz Salvadora
-https://whmsonic.playerfullhd.com/8096/s
+#EXTINF:-1,Radio La Cachimbona
+http://147.135.130.215:8184/stream
 #EXTINF:-1,Radio Lemuel
 http://195.154.33.87:9308/stream.nsv
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/66699533.jpg",Radio Luz y Verdad
@@ -109,8 +105,6 @@ http://centova.hostingelectrica.net:8090/index
 https://01.solumedia.com.ar:8418/stream
 #EXTINF:-1,Radio Progreso 90.5 FM
 https://www.streamingcp.com:2000/stream/radioprogreso/
-#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/69573051.jpg",Radio Promessa Viva
-https://server.radiogs.net/8200/stream
 #EXTINF:-1,Radio Ranchera
 https://sp4.colombiatelecom.com.co/8024/stream
 #EXTINF:-1,Radio Rasta Jah Online
@@ -125,8 +119,6 @@ http://streamingcontrol.com:8500/
 https://whmsonic.playerfullhd.com/8032/stream
 #EXTINF:-1,Radio Tendencia On Line
 https://tecnoservix.stream/proxy/radiotendencia?mp=/stream
-#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/10598066.jpg",Radio VEA - El Salvador
-https://ss.redradios.net:8052/stream#
 #EXTINF:-1,Radio Vicentina 503
 http://centova.hostingelectrica.net:8264/index.htmlstream.nsv
 #EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/49775164.jpg",Radio Vida 90.5 FM El Salvador
@@ -140,7 +132,7 @@ http://65.60.45.74:5340/
 #EXTINF:-1,Radio Zona 503
 https://jm8n.net:7025/
 #EXTINF:-1,Radio Zona 503 - Radio de El Salvador
-https://strw3.openstream.co/285?aw_0_1st.collectionid%3D7197%26stationId%3D7197%26publisherId%3D105%26k%3D1792956200
+https://strw3.openstream.co/285?aw_0_1st.collectionid%3D7197%26stationId%3D7197%26publisherId%3D105%26k%3D1797896040
 #EXTINF:-1,RadioCaseraSV
 https://whmsonic.playerfullhd.com/8014/stream
 #EXTINF:-1,REAL 98.1 FM
@@ -161,6 +153,8 @@ https://hd.streamingfullhd.net:7065/live
 https://c20.radioboss.fm:18108/stream
 #EXTINF:-1,YSKL la Poderosa
 http://media.dominiocreativo.com:8000/radioyskl
+#EXTINF:-1 tvg-logo="https://d371i8ihhgym7w.cloudfront.net/19245.png",YSKL la Poderosa
+https://media.dominiocreativo.com:1140/stream/1/
 #EXTINF:-1,YSUCA
 https://fast.citrus3.com:8314/stream
 #EXTINF:-1,YXY 105.7

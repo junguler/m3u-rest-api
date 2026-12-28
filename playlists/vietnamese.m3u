@@ -1,15 +1,23 @@
 #EXTM3U
 #EXTINF:-1,Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/bbc-radio-cymru-2-648177-logo.jpg",BBC Radio Cymru 2
+https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/cfs/bbc_radio_cymru_2.m3u8
 #EXTINF:-1,BRN Radio - Arabic Channel
 http://192.241.185.108:8094/stream?n=7706925462ad342465fd
 #EXTINF:-1,CALI Saigon Radio 106.3 FM
 http://ice5.securenetsystems.net/KALI
+#EXTINF:-1,CHẠM RADIO
+https://vnno-ne-2-tf-multi-playlist-zmp3.zmdcdn.me/j20SDlO5EQk/zhls/playback-realtime/audio/59a2ee0ed24b3b15625a/audio.m3u8
+#EXTINF:-1,CHKG-FM 96.1 "Fairchild Radio" Vancouver, BC
+https://5b2959fe11444.streamlock.net/radio/fm961.stream/playlist.m3u8
 #EXTINF:-1,CHKG-FM 96.1 Fairchild Radio Vancouver, BC
 https://5b2959fe11444.streamlock.net/radio/fm961.stream/playlist.m3u8?n=49eac55a379b67590e5a
 #EXTINF:-1,CMS Radio
 https://c13.radioboss.fm:18190/stream
-#EXTINF:-1,Dai Phat Thanh Viet Nam
+#EXTINF:-1,CRI Tiếng Việt
+https://ice5.securenetsystems.net:80/KALI
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/02/23557.v2.png",Dai Phat Thanh Viet Nam
 https://c13.radioboss.fm:18127/stream
 #EXTINF:-1,Đài PTTH Cà Mau – Cà Mau – Vietnam
 http://tv.ctvcamau.vn/live/radio/radio.m3u8
@@ -18,7 +26,13 @@ http://118.107.85.4:1935/live/smil:CRTV.smil/playlist.m3u8
 #EXTINF:-1,Đài PTTH Lai Châu – Thị Xã Lai Châu – Lai Châu – Vietnam
 https://ll4mfr7mnaliv.vcdn.cloud/laichau/radio/playlist.m3u8
 #EXTINF:-1,Dasliveradio2 Listen live
-https://dasliveradio2.stream.laut.fm/dasliveradio2?ref=radiode&uuid=b39cfe71-9685-d321-2fcb-2f40fc864df8&t302=2026-10-25_20-41-11
+https://dasliveradio2.stream.laut.fm/dasliveradio2?ref=radiode&t302=2026-12-22_00-44-31&uuid=1e2597c9-ca40-81f7-11db-4602d69f48d5
+#EXTINF:-1,EXA FM: Pop music in Spanish and English
+https://27063.live.streamtheworld.com/XHPSFMAAC.aac?n=071224344a25af262464
+#EXTINF:-1,Free FM 80s
+https://freefm80.radioca.st/stream?sid=1
+#EXTINF:-1,Free FM Classics
+https://xxdelgado.radioca.st/stream
 #EXTINF:-1,Free FM Gaita Venezuela
 https://gaita.radioca.st/stream
 #EXTINF:-1,Free FM Rock
@@ -31,6 +45,8 @@ https://ha-noi-community-radio.radiocult.fm/stream
 https://cdn.thhp.vn/live/285c1421f29d05045909836b37313898e2f/playlist.m3u8
 #EXTINF:-1,Hmong Kaaj Sab Christian Radio – Hanoi – Vietnam
 http://s4.viastreaming.net:8870/
+#EXTINF:-1,KC Radio Asia 80s & 90s
+https://kcradio.asia/stream/80s90s
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/92134/logo_dvRkYYtUJm.png",KCHN 1050 AM Radio
 https://video1.getstreamhosting.com:2000/stream/8216
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/97725/logo_nQzYzhcMOk.jpg?v=20260529-media-restore",KSJX
@@ -40,19 +56,23 @@ http://162.244.80.20:9464/stream.mp3
 #EXTINF:-1,L0ves0n9scafe
 http://listen.57fm.com/lscafe
 #EXTINF:-1,Quran in Vietnamese
+https://www.qurantranslations.net/sound/English/AbdulBaset_AbdulSamad/002.mp3?type=.mp3/;stream.mp3
+#EXTINF:-1,Quran in Vietnamese radio
 https://www.qurantranslations.net/sound/English/AbdulBaset_AbdulSamad/002.mp3?type=.mp3/stream.mp3
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83677/logo_Bg1MndJWux.png",Quran in Vietnamese Radio
 https://www.qurantranslations.net/sound/English/AbdulBaset_AbdulSamad/002.mp3?type=.mp3%2F%3Bstream.mp3
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/100735/logo_SMLuYRwctp.png",Radio Saigon Houston KREH 900 AM
 http://centova87.instainternet.com:8070/stream
-#EXTINF:-1,RFI Tiếng Việt - 64 - Vietnam - news
-https://rfienvietnamien64k.ice.infomaniak.ch/rfienvietnamien-64.mp3
-#EXTINF:-1,RFI Vietnamese Radio
-https://rfivietnamien96k.ice.infomaniak.ch/rfivietnamien-96k.mp3
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/02/45352.v2.png",RADIO VNCR 106.3 FM
+https://vncr.mixlr.com/
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/vsam1040-570269-logo.jpg",Radio VSAM1040
+https://tulix.com/iframe/playout2multi11/radio.php
 #EXTINF:-1,Saigon Houston AM900
 http://142.4.215.82:8070/stream?type=http&nocache=151
 #EXTINF:-1,Saigon Houston AM900
 http://142.4.215.82:8070/stream?type=httpu0026nocache=151
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/7478.v7.png",Saigon Radio
+https://radio.securenetsystems.net/v5/index.cfm?CFID=6377ffb6-8e76-417d-a4da-fbc6aa7b67e5&CFTOKEN=0&stationCallSign=KALI
 #EXTINF:-1,Saigon Radio Hai Ngoai 106.3
 http://ice3.securenetsystems.net/KALIM?playSessionID=B2EF8726-042D-601D-0DB377897A7EDF85
 #EXTINF:-1,Saigon Radio Houston 900 AM
@@ -85,17 +105,49 @@ http://streaming.abc-cdn.net.au/audio/ice/newsradio.pls
 https://www.voatiengviet.com/podcast/?count=1&zoneId=1957
 #EXTINF:-1,VOV 1
 https://str.vov.gov.vn/vovlive/vov1vov5Vietnamese.sdp_aac/playlist.m3u8
+#EXTINF:-1,VOV 2
+http://media.kythuatvov.vn:7003/;stream.nsv
+#EXTINF:-1,VOV 2 radio
+http://media.kythuatvov.vn:7003/stream.nsv
 #EXTINF:-1,VOV 3
 https://str.vov.gov.vn/vovlive/vov3.sdp_aac/chunklist_w796335891.m3u8
+#EXTINF:-1,VOV Giao thông Hà Nội
+https://play.vovgiaothong.vn/live/gthn/playlist.m3u8
 #EXTINF:-1,VOV Giao Thông Hà Nội – Hanoi – Vietnam
 https://str.vov.gov.vn/vovlive/vovGTHN.sdp_aac/chunklist_w601606653.m3u8
+#EXTINF:-1,VOV Giao Thông Hà Nội live
+http://media.kythuatvov.vn:7025/
+#EXTINF:-1,VOV GT (FM91) HCMC
+https://play.vovgiaothong.vn/live/gthcm/playlist.m3u8
 #EXTINF:-1,VOV GTHN (HD + for copyrighted contents)
 https://tfx70gr4nhct1gwzdrcttfa5urmmbqi1g153ppt3zgmusp75nh7uq.100ycdn.com/audio-lss.vov.vn/live/giao_thong_ha_noi.m3u8
+#EXTINF:-1,VOV1
+http://media.kythuatvov.vn:7001/stream/?n=d340f0f69e50c39bae36
+#EXTINF:-1,VOV1 - Thời sự live
+http://media.kythuatvov.vn:7001/stream/
+#EXTINF:-1,VOV1 Radio
+http://113.164.229.226:7001/stream
+#EXTINF:-1,VOV2
+http://media.kythuatvov.vn:7003/stream/?n=9401d144e5042c3510db
 #EXTINF:-1,VOV2 (HD + for copyrighted contents)
 https://audio-lss.vov.vn/live/vov2.m3u8
-#EXTINF:-1,VOV3 Music live
-https://str.vov.gov.vn/vovlive/vov3.sdp_aac/playlist.m3u8
+#EXTINF:-1,VOV2 FM 96.5 – 96.5 FM – Hanoi – Vietnam
+https://str.vov.gov.vn/vovlive/vov2.sdp_aac/playlist.m3u8
+#EXTINF:-1,VOV3
+http://media.kythuatvov.vn:7005/stream/?n=3d15291083e28640c4b9
 #EXTINF:-1,VOV5 WORLD RADIO
 http://142.4.215.82:8070/stream?type=http
 #EXTINF:-1,VOVGT - TP Hồ Chí Minh
 https://str.vov.gov.vn/vovlive/vovGTHCM.sdp_aac/chunklist_w1213978008.m3u8
+#EXTINF:-1,VOVMedia - VOV Giao thông Hồ Chí Minh
+http://media.kythuatvov.vn:7023/stream/?n=efdca6bd60c5d7184180
+#EXTINF:-1,WSTX-AM 970 Christiansted
+http://wstxradio2.serverroom.net:8340/?n=20bd6744ed57ebae5647
+#EXTINF:-1,WSTX-FM 100.3 Christiansted
+http://wstxradio.serverroom.net:7490/?n=5fb4656e7457313a3601
+#EXTINF:-1,XONE FM
+https://vnno-ne-2-tf-multi-playlist-zmp3.zmdcdn.me/Wbo0diyYozY/zhls/playback-realtime/audio/e75e51f26db784e9dda6/audio.m3u8
+#EXTINF:-1,ZING BOLERO
+https://vnno-ne-3-tf-multi-playlist-zmp3.zmdcdn.me/BJ7DyJjfG_E/zhls/playback-realtime/audio/5bace800d4453d1b6454/audio.m3u8
+#EXTINF:-1,云南国际广播 Yunnan International Radio
+https://gbw.ynradio.cn/radio/gjgb.stream/playlist.m3u8
