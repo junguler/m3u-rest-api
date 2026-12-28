@@ -1,12 +1,16 @@
 #EXTM3U
-#EXTINF:-1,. القارئ محمد أيوب
-https://qurango.net/radio/mohammed_ayyub
 #EXTINF:-1,.. مختصر التفسير
 https://qurango.net/radio/mukhtasartafsir
 #EXTINF:-1,Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
+#EXTINF:-1,Al Huda Radio (اذاعة الهدى)
+https://mytuner-radio.com/radio/country/iraq-stations
 #EXTINF:-1,Al rasheed fm
 https://streaming.shoutcast.com/alrasheed-fm?1719771692024
+#EXTINF:-1,Al-bilad Radio/Yaqoubi
+https://streamer.radio.co/sb38bf6e66/listen
+#EXTINF:-1,Al-bilad Radio/Yaqoubi
+https://streamer.radio.co/sb38bf6e66/listen?n=f57eb15da6d4a41c7b65
 #EXTINF:-1,Al-Mirbad radio
 https://almirbad.mixlr.com/
 #EXTINF:-1,Alhurra (قناة الحرة) – Baghdad – Mayorality of Baghdad – IQ
@@ -25,9 +29,13 @@ https://www.bbc.com/arabic
 https://a1.asurahosting.com:10050/radio.mp3
 #EXTINF:-1,Darusalam / دار السلام
 https://streams.radio.co/s0975ec186/listen
+#EXTINF:-1,Darusalam Radio
+https://streams.radio.co/s0975ec186/listen?n=53ca655e26d4ffaab69b
 #EXTINF:-1,Dengi Kurdsat
 http://uk3.internet-radio.com:8011/;
 #EXTINF:-1,Dengi Kurdsat
+http://uk3.internet-radio.com:8011/stream?type=http&nocache=74?n=bd7f498f93c7ba76f74a
+#EXTINF:-1,Dengi Kurdsat (ده كاى ميدياي كوردسات)
 http://uk3.internet-radio.com:8011/stream
 #EXTINF:-1,Dengi Kurdsat radio
 http://uk3.internet-radio.com:8011/
@@ -50,13 +58,17 @@ http://listen.radioking.com/radio/96766/stream/135421
 #EXTINF:-1,HAWA DIJLAH – Al Mawşil al Jadīdah – Nineveh – IQ
 https://listen.radioking.com/radio/96766/stream/136030
 #EXTINF:-1,Hawa Dijlah Radio
-https://audio-edge-sb7rk.ams.i.radiomast.io/04b1ce4c-24f2-4172-b756-065832ef78bf?referer=onlinetingfm
+https://audio-edge-vqwx4.yyz.g.radiomast.io/04b1ce4c-24f2-4172-b756-065832ef78bf?referer=onlinetingfm
 #EXTINF:-1,Hawa Dijlah Radio - Iraq - Baqubah
 https://listen.radioking.com/radio/96766/stream/136027
 #EXTINF:-1,ITB – إذاعة غرفة تجارة بغداد – Najaf – IQ-NA
 https://radio.al7eah.net/8012/stream
 #EXTINF:-1,kanal 8
 https://live.channel8.com/Channel8-Kurdish/tracks-a1/index.fmp4.m3u8
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83839/logo_iaXu2Ay3La.png",Kirkuk FM Radio
+https://video1.getstreamhosting.com:8154/stream
+#EXTINF:-1,Kurdistan 24
+https://audio-edge-3mayu.fra.h.radiomast.io/04b1ce4c-24f2-4172-b756-065832ef78bf?n=12da779f499316553632
 #EXTINF:-1,Kurdistan 24 – Erbil – IQ-AR
 https://audio-edge-kef8b.ams.s.radiomast.io/04b1ce4c-24f2-4172-b756-065832ef78bf
 #EXTINF:-1,Kurdistan24 radio
@@ -69,16 +81,14 @@ http://usa13.fastcast4u.com:5908/
 http://usa13.fastcast4u.com:5908/stream.nsv
 #EXTINF:-1,Monte Carlo Doualiya FM
 https://montecarlodoualiya128k.ice.infomaniak.ch/mc-doualiya.mp3
-#EXTINF:-1,New Life Radio
+#EXTINF:-1,New Life Radio (راديو الحياة الجديدة)
 https://s2.radio.co/sd3c7f8539/listen
 #EXTINF:-1,Parzink
 https://a1.asurahosting.com/listen/parzink/radio.mp3
-#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83840/logo_cLVpyF1v5S.png",Parzink Radio
-https://a1.asurahosting.com:8240/radio.mp3
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83828/logo_4CLqJzbAzl.png",Quran In Kurdish Radio
+https://strw3.openstream.co/2388
 #EXTINF:-1,Radio Al Rasheed
 https://streaming.shoutcast.com/alrasheed-fm
-#EXTINF:-1,Radio Al-Bilad
-https://streamer.radio.co/sb38bf6e66/listen
 #EXTINF:-1,Radio Al-Salam
 http://178.32.146.187:5117/stream
 #EXTINF:-1,Radio Firat Fm
@@ -87,6 +97,8 @@ http://yayin.firatfm.com:3065
 https://radio.kurdland.net
 #EXTINF:-1,radio maria iraq
 http://dreamsiteradiocp4.com:8046/stream
+#EXTINF:-1,radio maria iraq
+http://dreamsiteradiocp4.com:8046/stream?n=3d67ecc6b2386372e9fb
 #EXTINF:-1,Radio Mariam Iraq
 http://dreamsiteradiocp4.com:8044/stream.mp3
 #EXTINF:-1,Radio Quran Kurdish
@@ -104,9 +116,11 @@ https://radiofloh.stream.laut.fm/radiofloh
 #EXTINF:-1,radioleav ayam ativhon
 https://liveradio.co.il:9040/
 #EXTINF:-1,RauteMusik - Solo Piano Listen live
-https://rautemusik.stream43.radiohost.de/solopiano?upd-meta&upd-scheme=https&_art=dD0xNzkyOTYxMjc5JmQ9ZjgzOWJhNWZlZWY4ZDI5YjY2NDM
+https://rautemusik.stream37.radiohost.de/solopiano?upd-meta&upd-scheme=https&_art=dD0xNzk3ODk5NTM1JmQ9ZmMzMmQzZDg1YjRkNzVmNDQwZGU
 #EXTINF:-1,Rudaw TV
 http://svs.itworkscdn.net/rudawlive/rudawlive.smil/chunklist_b2000000.m3u8
+#EXTINF:-1,Rudaw TV
+http://svs.itworkscdn.net/rudawlive/rudawlive.smil/chunklist_b2000000.m3u8?n=a0a07782b44bc9c78c98
 #EXTINF:-1,Shafaaq Radio
 http://radio.shafaq.com/radio
 #EXTINF:-1,Sumer FM
@@ -116,7 +130,7 @@ http://audiostreaming.itworkscdn.com:9012/
 #EXTINF:-1,Sumer FM radio
 https://l3.itworkscdn.net/itwaudio/9012/stream
 #EXTINF:-1,SumerFm Iraq
-https://streaming.brol.tech/rtfmlounge
+https://l3.itworkscdn.net/itwaudio/9012/stream?n=cba00a4221c7d78b8cef
 #EXTINF:-1,Times Square Radio 102.5 FM - Iraq - Basrah
 https://edge.mixlr.com/channel/slpyo
 #EXTINF:-1,Türkmen FM 90.1 - Iraq - Kirkuk
@@ -124,9 +138,9 @@ https://radyo1.radyo-dinle.tc/8284/stream;
 #EXTINF:-1,Turkmen FM تركمان إف إم
 https://radyo1.radyo-dinle.tc/8284/stream
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/R4ZOOX.png",Vin TV
-https://14013.live.streamtheworld.com/KHTIFM_SC
+https://14553.live.streamtheworld.com/KHTIFM_SC
 #EXTINF:-1,WAMC - WAMC Northeast Public Radio 90.3 FM Listen live
-https://18323.live.streamtheworld.com/WAMCFM.mp3
+https://26273.live.streamtheworld.com/WAMCFM.mp3
 #EXTINF:-1,Welat FM - Iraq - Erbil
 https://rasti.out.airtime.pro/rasti_a
 #EXTINF:-1,WRJR Real Jamz Radio Listen live

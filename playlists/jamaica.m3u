@@ -3,8 +3,10 @@
 https://101fm.stream.laut.fm/101fm
 #EXTINF:-1,108.9 Jamaica HD Radio – 108.9 FM – Spanish Town – JM-14
 http://janus.shoutca.st:8139/
+#EXTINF:-1,4FourPlay Radio
+http://s4.radio.co/s6d6bf355e/listen.m3u?n=9d884c01f48ee8b6c3dd
 #EXTINF:-1,94,3 rs2 - Relax Listen live
-https://topradio.stream02.radiohost.de/rs2-relax_mp3-192?agend=true&upd-meta&upd-scheme=https&_art=dD0xNzkzMDA1OTI5JmQ9NGMzZDE5ZWIwODU4YzJiOTE3ZTE
+https://topradio.stream02.radiohost.de/rs2-relax_mp3-192?agend=true&upd-meta&upd-scheme=https&_art=dD0xNzk3OTQ1OTYxJmQ9MWJlMzRmOWUyNDhlN2YxYmU0OTY
 #EXTINF:-1,Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
 #EXTINF:-1,Allzic Radio Reggae
@@ -13,8 +15,10 @@ https://allzic43.ice.infomaniak.ch/allzic43.mp3
 http://alphaboys-live.streamguys1.com/alphaboys.aac
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/89369/logo_UjXE5LxfGm.png",Alpha Boys Radio
 https://alphaboys-live.streamguys1.com/alphaboys.mp3
+#EXTINF:-1,Alpha Boys School Radio
+http://alphaboys-live.streamguys1.com/alphaboys.mp3?n=61ebbbcf6cce3214c5db
 #EXTINF:-1,Antenne-Dachau Listen live
-https://antenne-dachau.stream.laut.fm/antenne-dachau?t302=2026-10-26_10-07-08&uuid=c3f16cff-5321-62ad-f7b7-8d325c5cd8af
+https://antenne-dachau.stream.laut.fm/antenne-dachau?uuid=44bbf912-98c4-c554-1626-5ef5eceee81a&t302=2026-12-22_14-21-00
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/89419/logo_3g46JLkVvy.png",baddajam Radio
 https://dc2.serverse.com/stream/baddajam
 #EXTINF:-1,Bust A Bust Radio
@@ -29,8 +33,12 @@ https://rjrfame-ioriver-cdn.encoders.immergo.tv/master.m3u8
 https://solid9.streamupsolutions.com:2199/tunein/aceycmcz.pls
 #EXTINF:-1,Fetedayz iRadio - Jamaica - Kingston
 https://a6.asurahosting.com:7750/radio.mp3
+#EXTINF:-1,FIT FM 96.7
+https://studio25.radiolize.com/radio/8040/radio.mp3?1585981637
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/89390/logo_7IAqd42cad.png",FIT FM 96.7 Radio
 https://listen.radioking.com/radio/691724/stream/756497
+#EXTINF:-1,FIT FM 967
+https://studio25.radiolize.com/radio/8040/radio.mp3
 #EXTINF:-1,five3radio.com
 https://auds1.intacs.com/five3radio
 #EXTINF:-1,Free FM 80s
@@ -45,6 +53,8 @@ https://freefmrock.radioca.st/stream
 https://rocafmadrid.radioca.st/stream
 #EXTINF:-1,Fyah 105
 https://listen.radioking.com/radio/459389/stream/514595
+#EXTINF:-1,Fyah 105
+https://listen.radioking.com/radio/459389/stream/514595?n=7779749b0badcd94cc42
 #EXTINF:-1,Fyah105 FM
 https://listen.radioking.com/radio/459389/stream/514601
 #EXTINF:-1,GGFM 90.1 Discovery Bay
@@ -72,25 +82,19 @@ https://usa19.fastcast4u.com:7430/
 #EXTINF:-1,Irie Holiday Sunshine
 https://irieholidaysunshine.stream.laut.fm/irieholidaysunshine?t302=2023-04-25_20-35-21&uuid=c4a248c9-ab88-446b-b2a8-28c09fea3f0f
 #EXTINF:-1,Irie Holiday Sunshine radio
-https://irieholidaysunshine.stream.laut.fm/irieholidaysunshine?t302=2026-10-26_10-09-23&uuid=04d754fb-c02e-3b19-96a6-d9fd736eba33
+https://irieholidaysunshine.stream.laut.fm/irieholidaysunshine?uuid=3124ac08-b42e-892e-53f1-6f9c5d83dfc0&t302=2026-12-22_14-22-54
 #EXTINF:-1,IRIE Storm Radio
 https://auds1.intacs.com/iriestormradio
 #EXTINF:-1,IRIE Storm Radio
 https://auds1.intacs.com/iriestormradio?n=3b941ea3e0a3d813f685
 #EXTINF:-1,Jairie Radio – Mandeville – JM-12
 https://c15.radioboss.fm:8509/jairie_radio
-#EXTINF:-1,Jam1Rock Radio
-http://s39.radiolize.com:8220/radio.mp3
-#EXTINF:-1,JAM1ROCK Radio – Falmouth – JM-07
-https://s39.radiolize.com/radio/8220/radio.mp3?1617855575
-#EXTINF:-1,Jam1Rock Radio Jamaica
-https://s39.radiolize.com/radio/8220/radio.mp3
 #EXTINF:-1,Joint Radio Reggae
 https://betelgeuse.nucast.co.uk/stream/jrn-reggae
 #EXTINF:-1,Kente Radio Listen live
 https://streamer.radio.co:80/s362651905/listen
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/kidz-hub-pmps-radio-589169-logo.jpg",KiDz HuB (PMPS) Radio
-https://radio.securenetsystems.net/v5/index.cfm?CFID=79e9f24b-8eee-4eea-a8d0-6d80e4e55a98&CFTOKEN=0&stationCallSign=PMPS
+https://radio.securenetsystems.net/v5/index.cfm?CFID=14fc3bd6-7b7c-43bf-8f1e-63cd311c214b&CFTOKEN=0&stationCallSign=PMPS
 #EXTINF:-1,Kingdom Sound Radio - Jamaica - Montego Bay
 https://listen.radioking.com/radio/525463/stream/585010
 #EXTINF:-1,Kingdom Sound Radio International
@@ -111,6 +115,8 @@ https://201.netromedia.com/offcom/offcom/playlist.m3u8
 https://newstalk93fm.radioca.st/stream/1/
 #EXTINF:-1,Newstalk 93 FM
 https://newstalk93fm.radioca.st/stream
+#EXTINF:-1,NewsTalk 93 FM
+http://procyon.shoutca.st:8083/quality196?type=http%26amp
 #EXTINF:-1,NewsTalk 93 FM – 93 FM – JM-01
 http://procyon.shoutca.st:8083/quality196
 #EXTINF:-1,Omega KLAS Radio - God and Sports
@@ -126,7 +132,9 @@ https://www.radiojar.com/g/404/
 #EXTINF:-1,Prince Data Radio – JM-01
 https://s4.radio.co/s5e92d4c81/listen
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/mega-jamz-98-fm-181606-logo.jpg",Radio Mega Jamz 98 FM
-https://radio.securenetsystems.net/v5/index.cfm?CFID=795767e4-ca5e-46f3-83d1-a56e5bf11c28&CFTOKEN=0&stationCallSign=MEGAJAMZ
+https://radio.securenetsystems.net/v5/index.cfm?CFID=25b9050d-439b-4ae1-a4cb-fa2cd32c74c3&CFTOKEN=0&stationCallSign=MEGAJAMZ
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/jm-mixx969fm-logo.jpg",Radio Mixx96.9Fm
+http://31.14.40.21:8826/;
 #EXTINF:-1,Radio Reggae
 https://s25.maxcast.com.br:8136/live?id=1676015300359
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/stylzfm-175437-logo.jpg",Radio StylzFM
@@ -152,29 +160,27 @@ https://testvibz-silcomwireless.radioca.st/stream.mp3
 #EXTINF:-1,Riddim 1 Radio
 http://us2.internet-radio.com:8183/stream
 #EXTINF:-1,Riddim FM
-http://audio-edge-qse4n.yyz.g.radiomast.io/383d13cd-4729-4a94-abd5-9418fa7ef3ee?latency=low%3Ftype%3D.mp3
-#EXTINF:-1,Riddimfm102
-https://audio-edge-hy4wy.blr.d.radiomast.io/383d13cd-4729-4a94-abd5-9418fa7ef3ee?latency=low%3Ftype%3D.mp3
+http://audio-edge-vqwx4.yyz.g.radiomast.io/383d13cd-4729-4a94-abd5-9418fa7ef3ee?latency=low%3Ftype%3D.mp3
 #EXTINF:-1,Righteous Vibes Radio (RVR)
 http://usa8.fastcast4u.com:7794/stream
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/976WU0.png",RVR 24/7
 http://usa8.fastcast4u.com:7794/
+#EXTINF:-1,Simply Irie Radio
+https://simplyradio.com/radio-files/simply-irie.m3u
 #EXTINF:-1,SimplyRadio.com Simply Irie Radio The Sounds of Kingston
 http://s6.autopo.st:8626/stream
 #EXTINF:-1,Stylz FM radio
-https://radio.securenetsystems.net/v5/index.cfm?CFID=d9d72e1c-915e-4eb7-87ba-5e5b33cc20b0&CFTOKEN=0&stationCallSign=STYLZFM
-#EXTINF:-1,SunCity Radio
+https://radio.securenetsystems.net/v5/index.cfm?CFID=3ce0131d-6fe1-4865-b8cc-48080d50b168&CFTOKEN=0&stationCallSign=STYLZFM
+#EXTINF:-1,SunCity 104.9 FM
 https://edge.mixlr.com/channel/ibrdq
-#EXTINF:-1,Syndicate Radio 876ix
-https://streaming.brol.tech/rtfmlounge
-#EXTINF:-1,Talk Jamaica Radio
-https://stream.radio.co/s865966bbf/listen
 #EXTINF:-1,The Edge 105 FM
 https://listen.radioking.com/radio/331171/stream/387835?n=7ff33c1ba07d1dcee872
 #EXTINF:-1,The Edge 105 FM - Jamaica - Kingston
 https://listen.radioking.com/radio/331171/stream/379498
 #EXTINF:-1,The Edge 105.3 FM – 105.3 FM – JM-01
 https://listen.radioking.com/radio/331171/stream/387835
+#EXTINF:-1,TJR - Talk Jamaica Radio
+https://stream.radio.co/s865966bbf/listen
 #EXTINF:-1,Tony Culture Time
 https://s39.myradiostream.com:11784/stream/1/
 #EXTINF:-1,UnityXM Radio
@@ -187,8 +193,6 @@ https://sonic.mediacp.eu/8070/stream/1/
 https://securestreams2.autopo.st:1243/live
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/89397/logo_w03v7xrhwt.png",Worl Vybz Radio
 https://fra-pioneer01.dedicateware.com:1390/stream
-#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/M69WI2.png",Worlvybz radio
-http://hoth.alonhosting.com:1500/stream
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/J2LXM.png",Worship365 FM
 https://servidor32.brlogic.com:7438/live
 #EXTINF:-1,Worship365 FM – Portmore – JM-14
@@ -201,3 +205,5 @@ https://carina.streamerr.co:8008/stream
 https://carina.streamerr.co/stream/madantslive
 #EXTINF:-1,Yeah Mon Radio
 https://www.yeahmonradio.com/
+#EXTINF:-1,ZINC FM
+https://s5.radio.co/sce05fa099/listen

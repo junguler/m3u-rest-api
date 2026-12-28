@@ -1,12 +1,10 @@
 #EXTM3U
 #EXTINF:-1,92.3 The Fox
-https://18193.live.streamtheworld.com/KOFXFMAAC.aac?dist=onlineradiobox
+https://16643.live.streamtheworld.com/KOFXFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,92.3 The Fox
-https://19273.live.streamtheworld.com/KOFXFMAAC.aac?dist=onlineradiobox
+https://18193.live.streamtheworld.com/KOFXFMAAC.aac?dist=onlineradiobox
 #EXTINF:-1,Agape Radio
 https://s3.radio.co/s43b65d791/listen
-#EXTINF:-1,Apple Kugel Radio
-https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,Chabad.org Jewish Music
 https://stream.radio.co/sdfd68a101/listen
 #EXTINF:-1,Chabad.org Torah Classes Radio
@@ -28,23 +26,21 @@ https://icecast.kab.tv/live1-heb-574bcfd5.mp3
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83897/logo_rWLHZcrN3l.png",Kabbalah TV Radio
 https://edge3.uk.kab.tv/live/tvrus-rus-high/playlist.m3u8
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1004517/logo_UCBiv2v9QH.jpg?v=20260529-media-restore",Kan Moreshet
-https://29340.live.streamtheworld.com/KAN_MORESHET.mp3
+https://27743.live.streamtheworld.com/KAN_MORESHET.mp3
 #EXTINF:-1,Kol Barama
 https://radio.streamgates.net/stream/kolbarama
 #EXTINF:-1,Kol-Barama radio
 https://cdn.cybercdn.live/Kol_Barama/Live_Audio/icecast.audio
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/104038/logo_jTw7A1Eqo9.jpg?v=20260529-media-restore",Lev Haeir Radio
 https://liveradio.co.il:7050/stream
-#EXTINF:-1,Mt. Scopus Radio 106.0 FM
-https://msradio.huji.ac.il/wwwroot/basics/48Kmancreation.mp3
+#EXTINF:-1,Nachum Segal Network
+https://nsn.streamguys1.com/nsnstream
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/10911.v8.png",Radio 2000, Tel Aviv
 https://cdn.cybercdn.live/Radio2000/MP3/icecast.audio
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/83866/logo_33GmSwCkN7.jpg?v=20260529-media-restore",Radio 5
 https://liveradio.co.il:8070/
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83866/logo_VhkAbNpkjR.png",RADIO 5
 https://liveradio.co.il:8070/stream
-#EXTINF:-1,RADIO 5
-https://liveradio.co.il/radio5
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/10789.v6.png",Radio B.B Bukharian Jewish Music
 https://liveradio.co.il:1100/?type=http&ampampnocache=1641830637
 #EXTINF:-1,Radio B.B Bukharian Jewish Music
@@ -59,6 +55,8 @@ https://stream.radiobreslev.co.il/live
 http://stream.radiocenter.net:9960/
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/83983/logo_2j71DZkGN2.jpg?v=20260529-media-restore",Radio EL-HI
 https://a2.asurahosting.com:6760/radio.mp3
+#EXTINF:-1,Radio Hamesh
+https://cdn88.mediacast.co.il/995-hfa-live/995fm_aac/icecast.audio
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/104035/logo_05U9gyadp2.jpg?v=20260529-media-restore",Radio Holmim Mizrahit
 https://liveradio.co.il:9070/index.html/;
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/12874.v4.png",Radio Judaica
@@ -79,16 +77,12 @@ https://live.kcm.fm/live-new
 https://live.kcm.fm/livemusic
 #EXTINF:-1,Radio Kol-Chai בשיעור-חי
 https://live.kcm.fm/livetorani
-#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/103354/logo_CBHmC8AmZJ.jpg?v=20260529-media-restore",Radio Lev Hayam Hatichon (רדיו לב הים התיכון)
-http://liveradio.co.il:8010/;?type=http&nocache=129
 #EXTINF:-1,Radio Noshmim Mizrahit radio
 https://rs.mizrahit.fm/
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1004322/logo_hniv1iXOVb.jpg?v=20260529-media-restore",Radio Orenu
 https://listen7.myradio24.com/orenu
 #EXTINF:-1,Radio RCJ.Info 94.8 FM
 https://str0.creacast.com/radio-rcj
-#EXTINF:-1,Radio Shaarei Shalom
-http://stm1.painelvox.xyz:6708/
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/radio-shalom-569596-logo.jpg",Radio Shalom
 https://listen.radioking.com/radio/130300/stream/170152
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/95680/logo_qM6lTTPoXR.png",Radio Shofar FM
@@ -103,13 +97,15 @@ http://208.93.20.18:80/radioj
 https://stream.rcs.revma.com/138w9xn95tuvv
 #EXTINF:-1,RKH Radio Kol Hachalom
 http://radiokolhachalom.ice.infomaniak.ch/radiokolhachalom-high.mp3
-#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/90105/logo_VnO8XaU7qE.png",SIMJA TORAH RADIO
-http://204.12.193.98:8381/
-#EXTINF:-1,SIMJA TORAH RADIO
-http://204.12.193.98:8381/;
 #EXTINF:-1,Toker FM
 https://broadcast.adpronet.com/radio/6060/radio.mp3
-#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83996/logo_b22SCe8bnN.png",רדיו כחול לבן Radio
-https://ams-pioneer02.dedicateware.com/appa
+#EXTINF:-1,ברסלב פוריו: הלכות ודף יומי
+https://cast.breslevforyou.co.il/listen/halachot/radio.mp3
+#EXTINF:-1,ברסלב פוריו: ספרי ברסלב
+https://cast.breslevforyou.co.il/listen/books/radio.mp3
+#EXTINF:-1,ברסלב פוריו: קצר וקולע
+https://cast.breslevforyou.co.il/listen/shorts/radio.mp3
+#EXTINF:-1,כאן רקע Kan Reka
+https://n-121-5.il.cdn-redge.media/livehls/oil/kancdn-live/live/radio/kan_reka/live.livx/playlist.m3u8?renditions
 #EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/100223.v6.png",רדיו עסקים
 https://icecast.live/ivr

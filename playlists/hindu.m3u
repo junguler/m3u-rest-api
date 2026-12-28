@@ -33,8 +33,6 @@ https://s2.radio.co/s44bb88930/listen
 https://s3.radio.co/s2f19d44d0/listen
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/82669/logo_q2bqfZ1im8.jpg?v=20260529-media-restore",Bollywood Punjabi Radio
 https://mars.streamerr.co/8154/stream
-#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/55381/logo_18djChjOYe.png",CADENA CRISTIANA DEL PERU Radio
-https://maximacenterdata.com/8104/stream
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/88312/logo_Q6NzAfcdEf.png",Connect FM 101.7 Radio
 https://stream.rcs.revma.com/f6tn0q3t2f8uv
 #EXTINF:-1,Connect FM 91.5
@@ -71,6 +69,8 @@ http://79.111.14.76:8002/indianfolk
 http://indifun.net:7000/stream
 #EXTINF:-1,Indifun Radio
 http://indifun.net:7000/stream.nsv
+#EXTINF:-1,ISKCON - Los Angeles Temple Live radio
+https://585a4aa0150cc.streamlock.net/allTemples/LosAngeles/Los%20Angeles/playlist.m3u8
 #EXTINF:-1,Kripalu Bhakti Dhara Radio
 https://kbd.out.airtime.pro/kbd_a
 #EXTINF:-1,Madhur Awaz
@@ -93,10 +93,10 @@ https://hbhamra4.radioca.st/
 https://hbhamra4.radioca.st/;
 #EXTINF:-1,Radio Afsana
 http://us9.streamingpulse.com:7058/stream
-#EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/85517/logo_7k9fD4RMlU.jpg?v=20260529-media-restore",Radio Apna 990 AM
-https://14533.live.streamtheworld.com/NZME_236_SC
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1005353/logo_pPqnbeLkMO.jpg?v=20260529-media-restore",Radio Badal
-https://str3.openstream.co/1717?aw_0_1st.collectionid%3D6654%26stationId%3D6654%26publisherId%3D1741%26k%3D1792951902
+https://str3.openstream.co/1717?aw_0_1st.collectionid%3D6654%26stationId%3D6654%26publisherId%3D1741%26k%3D1797893402
+#EXTINF:-1 tv-logo="https://im1.lixty.com/images/in-radio-badal-0-logo.jpg",Radio Badal
+https://str3.openstream.co/1717?aw_0_1st.collectionid%3D6654%26stationId%3D6654%26publisherId%3D1741%26k%3D1797893407
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1008152/logo_fpyUPnP7bU.jpg?v=20260529-media-restore",Radio Indigo
 https://a5.asurahosting.com:8600/radio.mp3
 #EXTINF:-1,Radio Khaos radio
@@ -124,15 +124,17 @@ https://mystation.micast.media/radio/8090/radio.mp3
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/50020/logo_Ab4BQbi2iW.png",Sanskar Radio
 https://radio.canstream.co.uk:8024/live.mp3
 #EXTINF:-1,Shaivam
-https://15113.live.streamtheworld.com/SP_R2925215_SC
+https://24293.live.streamtheworld.com/SP_R2925215_SC
 #EXTINF:-1 tv-logo="https://media.pcradio.app/media/logos/180/1004847/logo_UYP746cloy.jpg?v=20260529-media-restore",Shaivam Radio
 https://24293.live.streamtheworld.com/SP_R2923580_SC
 #EXTINF:-1,Shaivam Radio
-https://26343.live.streamtheworld.com/SP_R2925215_SC?dist=onlineradiobox
+https://24293.live.streamtheworld.com/SP_R2925215_SC?dist=onlineradiobox
 #EXTINF:-1,SomaFM Suburbs of Goa (64k AAC)
 https://ice5.somafm.com/suburbsofgoa-64-aac
 #EXTINF:-1,StArtFM Madina radio
 https://ssg.streamingmurah.com:9944/stream.nsv
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/83186/logo_enfbhBicUd.png",StArtFM Madina Radio
+https://ssg.streamingmurah.com:9944/
 #EXTINF:-1,Tune India Radio
 https://s2.radio.co/se5e166e2f/listen
 #EXTINF:-1,VDesi Radio

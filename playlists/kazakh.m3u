@@ -5,36 +5,36 @@ https://generationfm-underground.ice.infomaniak.ch/generationfm-underground-high
 https://listen9.myradio24.com/5967
 #EXTINF:-1,Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
-#EXTINF:-1,Aloha FM radio
-https://listen6.myradio24.com/alohafm
 #EXTINF:-1,Berliner Rundfunk - Rik De Lisle Radio Listen live
-https://topradio.stream01.radiohost.de/brf-rik_mp3-128?agend=true&upd-meta&upd-scheme=https&_art=dD0xNzkyOTU3NzI3JmQ9ZjlhYzM3NjBlOTVmY2VjNmE0OTY
+https://topradio.stream05.radiohost.de/brf-rik_mp3-128?agend=true&upd-meta&upd-scheme=https&_art=dD0xNzk3ODk3MDc3JmQ9YjI3NTBmYTM3NWZlNGU1NzE3Yzk
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/FN2UZS.png",Best FM - 100.5 FM
+http://nashe1.hostingradio.ru/best-128.mp3
 #EXTINF:-1,Bulbul
 https://radiobulbul.stream.laut.fm/radiobulbul?t302=2020-04-23_02-49-10&uuid=0e662e05-5e4b-442e-8341-d92ccad032f8
 #EXTINF:-1,BulBul
-http://radiobulbul.stream.laut.fm/radiobulbul?t302=2026-10-25_20-45-44&uuid=0a89ab7f-7cc7-bbe6-7632-a39175b6e16c
+http://radiobulbul.stream.laut.fm/radiobulbul?uuid=35c42713-b551-7432-f87a-ec9ee171e0e0&t302=2026-12-22_00-47-05
 #EXTINF:-1,Bulbul FM - Kazakhstan - Almaty
 https://radiobulbul.stream.laut.fm/radiobulbul?t302=2025-01-07_08-10-02&uuid=cfbac02c-0511-4d1e-801f-a1002f48c170
-#EXTINF:-1,Business FM ( Biznes FM ) FM - 89.6,FM - 105.6
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/80248/logo_Elgl6HYSdL.png",Business FM Radio
 https://bfmreg.hostingradio.ru/kz.bfm128.mp3
 #EXTINF:-1,Chérie FM Guyane Listen live
 https://cheriefmguyane.ice.infomaniak.ch/cheriefmguyane-64.aac
 #EXTINF:-1,Classic FM Kz
 https://stream2.n340.com/12_love_28_reg_23737
-#EXTINF:-1,Classic radio
-https://radio-streams.kaztrk.kz/classic/classic/icecast.audio
 #EXTINF:-1,CNR-17 قازاقشا راديو
 http://satellitepull.cnr.cn/live/wxhygb/playlist.m3u8?wsSession=5047841c34cc76f1a161d1fe-174726561703025&wsIPSercert=29f90b67755e3a4646651f7aa8eb5fd6
 #EXTINF:-1,CNR-17 哈语广播（2）
 http://satellitepull.cnr.cn/live/wxhygb/playlist.m3u8
+#EXTINF:-1,Darhan Radio
+https://stream.darhanradio.com/live
 #EXTINF:-1,Europa Plus
 https://emgregion.hostingradio.ru:8064/moscow.europaplus.mp3
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/CZMPC.png",Europa Plus Light
 https://emg02.hostingradio.ru/ep-light128.mp3
 #EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/MQ69FI.png",Europa Plus New
 https://emg02.hostingradio.ru/ep-new128.mp3
-#EXTINF:-1,Europa Plus Qazaqstan - Kazakhstan - Almaty
-https://emgregion.hostingradio.ru:8064/kazakhstan.europaplus.mp3
+#EXTINF:-1 tvg-logo="https://radio.streamitter.com/images/logos/7U6BCS.png",Europa Plus Top 40
+http://eptop128server.streamr.ru:8033/eptop128
 #EXTINF:-1,Exclusively Frank Sinatra Listen live
 https://streaming.exclusive.radio/er/franksinatra/icecast.audio
 #EXTINF:-1,Free FM 80s
@@ -53,10 +53,10 @@ https://listen3.myradio24.com/87888
 https://listen9.myradio24.com/87888
 #EXTINF:-1,Ghana Music Radio Listen live
 https://streaming.radio.co/s92f890821/listen
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/80255/logo_FEbhy8ekM8.png",Green Dance Radio
+https://listen.radio-greendance.su/listen/green_dance/green_dance
 #EXTINF:-1,HITRADIO MMD Listen live
-https://hitradiommd.stream.laut.fm/hitradiommd?ref=radiode&uuid=b7453980-3c30-1f60-13fe-aa64282a53e0&t302=2026-10-25_20-43-47
-#EXTINF:-1,Keygen FM – KZ
-http://95.143.216.164:8080/
+https://hitradiommd.stream.laut.fm/hitradiommd?t302=2026-12-22_00-46-17&ref=radiode&uuid=ec1a4a24-04c8-c1c7-fd3e-b0ace923f20d
 #EXTINF:-1,KTK TV
 http://89.218.30.37/ktklive/live.hq/playlist.m3u8
 #EXTINF:-1,KTK TV
@@ -78,13 +78,17 @@ http://stream2.n340.com/12_love_24_reg_23737
 #EXTINF:-1,LuxFM
 https://icecast.luxfm.kz/luxfm?n=3aaaa4cd0aafb408d44d
 #EXTINF:-1,Novoe TV
+http://serv25.vintera.tv:8081/novoetv/nov_tv/playlist.m3u8
+#EXTINF:-1,Novoe TV
 http://serv25.vintera.tv:8081/novoetv/nov_tv/playlist.m3u8?n=808fb7dc38fb9bf3bca7
 #EXTINF:-1,NS-Rock
+https://icecast.ns.kz/radions?n=6e59923c7f04e0b8edae
+#EXTINF:-1,NS-Rock
 https://icecast.ns.kz/radions?n=88a3b3e9f73dcf2c6955
-#EXTINF:-1,Qazaq Radiosy
-https://radio-streams.kaztrk.kz/qazradio/qazradio/icecast.audio
 #EXTINF:-1,Radio 7 Kz
 http://listen4.myradio24.com:9000/8334
+#EXTINF:-1,Radio 90s Eurodance
+https://listen1.myradio24.com/5967
 #EXTINF:-1,Radio 90s Eurodance
 https://listen1.myradio24.com/5967?n=013ebfde303e5cb8f4ee
 #EXTINF:-1,Radio alau
@@ -92,17 +96,23 @@ https://fps1.listen2myradio.com:2199/listen.php?ip=95.154.228.120&ampport=8335&a
 #EXTINF:-1,Radio Azamat
 https://listen4.myradio24.com/8162
 #EXTINF:-1,Radio Azamat
+https://listen4.myradio24.com/8162?n=324629319a5063005595
+#EXTINF:-1,Radio Azamat
 https://listen4.myradio24.com/8162?n=66c78aa890ca23d5b6be
 #EXTINF:-1,Radio Bulbul
-https://radiobulbul.stream.laut.fm/radiobulbul?ref=radiode&uuid=6905edb6-dcf2-dd63-06e5-13cbef3e5453&t302=2026-10-25_08-18-19
+https://radiobulbul.stream.laut.fm/radiobulbul?ref=radiode&t302=2026-12-21_22-16-05&uuid=d898d9e3-a9e4-0184-de70-7ea40be71ef6
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/3257.v8.png",Radio Bulbul
+https://radiobulbul.stream.laut.fm/radiobulbul?t302=2026-12-21_21-13-49&uuid=82323e07-c058-1e3d-6ad7-53db4fd71237
 #EXTINF:-1 tv-logo="https://im1.lixty.com/images/kz-radio-bulbul-logo.jpg",Radio Bulbul
-https://radiobulbul.stream.laut.fm/radiobulbul?t302=2026-10-25_11-15-12&uuid=fc1566df-4ad9-d0a5-c8cc-24148003b7bb
+https://radiobulbul.stream.laut.fm/radiobulbul?t302=2026-12-21_22-16-10&uuid=71206b6a-37fa-7ab2-a2ec-b4135e0cff36
 #EXTINF:-1,Radio Bulbul
-https://radiobulbul.stream.laut.fm/radiobulbul?t302=2026-10-25_20-43-44&uuid=28e49550-f6d4-e773-ba94-4dbb6dd9c800
+https://radiobulbul.stream.laut.fm/radiobulbul?uuid=5e4c5302-5329-259a-4f95-848964b6c0ef&t302=2026-12-22_00-46-13
 #EXTINF:-1,Radio Bulbul laut.fm
 http://radiobulbul.stream.laut.fm/radiobulbul
 #EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/80241/logo_Ie6J2BaKYH.png",Radio City Almaty
 https://icecast.cityradio.kz/city
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/30716.v10.png",Radio Classic, Astana
+https://radio-streams.kaztrk.kz/classic/classic/icecast.audio
 #EXTINF:-1,Radio Green
 https://liveonlineradio.net/file/
 #EXTINF:-1,Radio Lux FM
@@ -111,16 +121,16 @@ https://icecast.luxfm.kz/luxfm
 https://listen8.myradio24.com/alexx333
 #EXTINF:-1,Radio Nostalgie Kazakhstan
 https://listen7.myradio24.com/alexx333?n=48b9049731770f05cfea
-#EXTINF:-1,Radio Rauan 104 FM
-http://aska.ru-hoster.com:8025/stream
 #EXTINF:-1,Radio Sana 103.3
 https://listen4.myradio24.com/radiosana
-#EXTINF:-1,Retro FM
-http://retroserver.streamr.ru:8043/retro128
 #EXTINF:-1,Retro FM 70s
 http://retro70.hostingradio.ru:8025/retro70-128.mp3?type=.mp3
-#EXTINF:-1,Shalkar Radio
-https://radio-streams.kaztrk.kz/shalqar/shalqar/icecast.audio
+#EXTINF:-1,Retro FM Kazakhstan
+http://retroserver.streamr.ru:8043/retro128
+#EXTINF:-1,Russian Dance Radio
+https://lux-radio.com:8015/stream
+#EXTINF:-1,Shalqar
+https://radio-streams.kaztrk.kz/shalqar/shalqar/icecast.audio?n=15496fc9fe66bf0a9306
 #EXTINF:-1,Shalqar
 https://radio-streams.kaztrk.kz/shalqar/shalqar/icecast.audio?n=b20e615f1d85ea30f0b3
 #EXTINF:-1,Shalqar radiosy
@@ -131,12 +141,12 @@ http://listen1.myradio24.com:9000/5967
 https://streams.svetilo.online/listen/svetilo.online/radio.mp3
 #EXTINF:-1,tatarskoe-radio-tmk
 https://a4.radioheart.ru:9036/RH13170
-#EXTINF:-1,The Holy Quran by Sheikh Mahmoud Al-Husari
-https://qurango.net/radio/mahmoud_khalil_alhussary_warsh
 #EXTINF:-1,Айсын FM radio
 http://s0.radioheart.ru:8000/RH65571
 #EXTINF:-1,Европа Плюс 91.7 FM Listen live
 http://ep128.hostingradio.ru:8030/ep128
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/30712.v6.png",Қазақ радиосы
+https://radio-streams.kaztrk.kz/qazradio/qazradio/icecast.audio
 #EXTINF:-1,Милицейская волна ( Police wave )
 https://stream.appradiofm.com/stream?url=http://radiomv.hostingradio.ru:80/radiomv128.mp3
 #EXTINF:-1,Новое Радио / Жаңа FM
@@ -164,17 +174,15 @@ https://service.ns.kz/bc/live
 #EXTINF:-1,Радио SANA
 https://listen4.myradio24.com/radiosana?n=7584a7e52e1f5f01a762
 #EXTINF:-1,Радио АВЕРС
-https://listen9.myradio24.com/8134?redirect=1
+https://listen1.myradio24.com/8134?redirect=1
 #EXTINF:-1,Радио АВЕРС radio
-https://listen9.myradio24.com/8134
+https://listen1.myradio24.com/8134
 #EXTINF:-1,Радио Азамат radio
 https://listen2.myradio24.com/8162
 #EXTINF:-1,Радио Бұлбұл Listen live
-https://radiobulbul.stream.laut.fm/radiobulbul?ref=radiode&uuid=a25a3458-8380-38d3-8907-bc709b1b157b&t302=2026-10-25_20-43-46
+https://radiobulbul.stream.laut.fm/radiobulbul?t302=2026-12-22_00-46-16&ref=radiode&uuid=176ed47c-4c95-d409-861a-27b0d52c700e
 #EXTINF:-1,Радио Вышка Казахстан
 https://stream.vyshka24.ru/kz
-#EXTINF:-1,Радио Микс Казахстан
-https://streaming.brol.tech/rtfmlounge
 #EXTINF:-1,Радио Рауан
 https://listen4.myradio24.com/rauan
 #EXTINF:-1,Радио Рауан
@@ -183,15 +191,17 @@ https://listen4.myradio24.com/rauan?n=0ce6c9a1a675479bd67c
 https://listen2.myradio24.com/rauan
 #EXTINF:-1,РетроFM Казахстан - Kazakhstan - Almaty
 https://europaplus.hostingradio.ru:8014/retro320.mp3
+#EXTINF:-1 tvg-logo="https://radiospinner.com/media/logos/180/80263/logo_YoZXPFdQAz.png",Русское Радио Азия
+https://rusradioreg.hostingradio.ru/asia.rusradio128.mp3
 #EXTINF:-1,ХИТ FМ (Hit FM)
 https://hitfm.hostingradio.ru/hitfm96.aacp
 #EXTINF:-1,ХИТ FМ (Hit FM) – KZ-ALA
 https://hitfm.hostingradio.ru/hitfm96.aacp?0.22558728576139542
+#EXTINF:-1 tvg-logo="https://radiostationslive.com/uploads/2024/01/30702.v9.png",Шалқар Радиосы
+https://radio-streams.kaztrk.kz/shalqar/shalqar/icecast.audio
 #EXTINF:-1,Юмор FM Казахстан
 https://s0.radioheart.ru:8000/RH41924
 #EXTINF:-1,Юмор FM Казахстан - Pop Hits from Kazakhstan
 https://c28.radioboss.fm:18234/stream
-#EXTINF:-1,喀什综合广播
-https://live.ximalaya.com/radio-first-page-app/live/2773/64.m3u8?transcode=ts
 #EXTINF:-1,新疆哈语广播
 http://satellitepull.cnr.cn/live/wxxjhygb/playlist.m3u8

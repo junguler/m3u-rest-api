@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1,Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
+#EXTINF:-1 tv-logo="",Aspara Radio
+http://khiptv.com/fm97/default.aspx
 #EXTINF:-1,Family FM 99.5 (Witthyu Krousar)
 https://s14.myradiostream.com:10064/;.mp3
 #EXTINF:-1,Free FM 80s
@@ -17,23 +19,19 @@ https://rocafmadrid.radioca.st/stream
 http://malisresidences.com:89/broadwave.mp3
 #EXTINF:-1,National Radio of Kampuchea
 http://119.82.252.6:8080/broadwave.mp3?n=5b3726c127973f75003a
-#EXTINF:-1,Phnom Penh Radio FM 103
-http://radio99.servradio.com:9294/
 #EXTINF:-1,Pop Radio 21
 https://listen.radioking.com/radio/318317/stream/365846
 #EXTINF:-1,Radio National of Kampuchea
 https://mytuner-radio.com/radio/country/cambodia-stations
-#EXTINF:-1,RFI Cambodgien
-https://rficambodgien96k.ice.infomaniak.ch/rficambodgien-96k.mp3
-#EXTINF:-1,RFI Cambodgien
-https://rfiencambodgien64k.ice.infomaniak.ch/rfiencambodgien-64.mp3?
 #EXTINF:-1,RNK FM 96 (Radio National Kampuchea)
 https://streaming.radio.co/sd48fd711d/listen
+#EXTINF:-1,Sweet FM 103.5 – Banteay Meanchey – 103.5 FM – Poipet – Banteay Meanchey – KH
+http://radio99.servradio.com:9306/stream.mp3
+#EXTINF:-1,Sweet FM 103.5 – Kampong Cham – 103.5 FM – Kampong Cham – KH
+http://radio99.servradio.com:9314/stream.mp3
 #EXTINF:-1,Sweet FM 88 (Siem Reap)
 https://n12.rcs.revma.com/whn9hqwstk3vv
-#EXTINF:-1,ទ្យុបារាំងអន្តរជាតិ RFI ខេមរភាសា
-https://rfiencambodgien64k.ice.infomaniak.ch/rfiencambodgien-64.mp3
-#EXTINF:-1,វិទ្យុ ខេមរា ខេត្តបាត់ដំបង (Khemara Radio)
+#EXTINF:-1,វិទ្យុ សិង្ហមាស ព្រះសីហនុ (Soeungmeas FM) – 104. FM – Sihanoukville – Preah Sihanouk – KH
 https://www.radiojar.com/g/404/
 #EXTINF:-1,វិទ្យុគ្រួសារ FM 99.5 - Cambodia - Phnom Penh
 https://s14.myradiostream.com/:10064/;.mp3
